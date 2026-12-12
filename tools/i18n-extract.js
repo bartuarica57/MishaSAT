@@ -4,7 +4,7 @@ const fs=require('fs'),path=require('path'),vm=require('vm'),acorn=require('acor
 const ROOT=path.join(__dirname,'..'),SKIP=new Set(['dict.js','dict2.js','i18n.js','i18n_content.js','icons.js','mascot.js']);
 const TR=/[çğıöşüÇĞİÖŞÜ]|\b(ve|bir|bu|için|ile|olur|değil|gibi|kadar|yani|ama|çünkü|hadi|ders|konu)\b/i;
 const SPLIT=new Set(['ico','bear','cat','face','wrap']);               // bu çağrılar HTML öğesi üretir: metni böler
-const TAG=/<(?:[^>"']|"[^"]*"|'[^']*')*>|<>/g;
+const TAG=/<\/?[a-zA-Z](?:[^>"']|"[^"]*"|'[^']*')*>|<>/g;
 function extract(){
   const c={window:{}};vm.createContext(c);vm.runInContext(fs.readFileSync(path.join(ROOT,'data/i18n.js'),'utf8'),c);
   const hand=new Set(c.window.I18N.map(r=>r[0])),out=new Set();

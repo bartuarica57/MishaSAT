@@ -1,0 +1,12 @@
+name: Translation problem
+description: Missing or wrong English or Russian text
+labels: ["translation"]
+body:
+  - type: dropdown
+    id: lang
+    attributes: { label: Language, options: [English, Русский] }
+    validations: { required: true }
+  - type: textarea
+    id: text
+    attributes: { label: Which text, and where do you see it?, description: "A screenshot helps. A better wording is even more helpful." }
+    validations: { required: true }

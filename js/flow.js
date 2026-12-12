@@ -6,6 +6,7 @@ function startLesson(kind,id,step){
   if(kind==='vocab')list=vocabQs();
   else if(kind==='mistakes')list=shuf(S.mistakes).slice(0,8);
   else if(kind==='placement'){DG=dgInit();const f=dgNextQ(DG);list=f?[f]:[]}
+  else if(kind==='daily'){const q=dailyQ();list=q?[q]:[]}
   else list=buildLesson(kind,id,step);
   if(!list.length){alert('Bu ders için yeterli soru bulunamadı.');return}
   Z={kind,id,step,list,i:0,correct:0,pick:null,sel:null,combo:0,bestCombo:0,missed:[],opts:null,mood:'normal',said:'',hinted:false,showHint:false,okMap:[],t0:Date.now()};
@@ -84,6 +85,7 @@ function next(){
 function endLesson(){
   clearInterval(TM);
   if(Z.kind==='placement'){finishPlacement(Z);HM=null;go('placeres');return}
+  if(Z.kind==='daily'){endDaily();return}
   if(Z.kind==='mock'){endModule();return}
   finishLesson(Z);HM=null;scheduleNags();
   if(Z.kind==='tutor'){tutorEnd(Z);go('tutorres');return}
@@ -104,7 +106,7 @@ function result(){
   (Z.newBadges||[]).forEach(b=>notes.push(`<div class="card flat badge-new"><span class="bi">${b[3]}</span><div><b>Yeni rozet: ${b[1]}</b><br><span class="mut">${b[2]}</span></div></div>`));
   return `<div class="center mt"><div class="tada" style="display:flex;justify-content:center">${bear(mood,160)}</div><div class="stars">${[0,1,2].map(i=>`<span class="star ${i<stars?'on':''}" style="animation-delay:${.35+i*.3}s">${ico('star',44)}</span>`).join('')}</div>
   <h1>${Z.unitDone?'Beceri tamam':Z.fixDone?'Toparlandın':gated?'Bu sefer olmadı':'Ders tamam'}</h1>
-  <div class="bubble mt" style="margin-left:8px">${said}</div>${(Z.pj=Z.pj||(Math.random()<.75?jk('P',acc===1?'perfect':acc>=.6?'okay':'poor'):''))?`<div class="gap mt">${cat(acc>=.6?'happy':'sad',54)}<div class="bubble">${Z.pj}</div></div>`:''}${Z.goalHit?'<div class="goalhit">Günlük hedef tamam</div>':''}
+  <div class="bubble mt" style="margin-left:8px">${said}</div>${(Z.pj=Z.pj||(Math.random()<.75?jk('P',acc===1?'perfect':acc>=.6?'okay':'poor'):''))?`<div class="gap mt">${cat(acc>=.6?'happy':'sad',54)}<div class="bubble">${Z.pj}</div></div>`:''}${milestoneCard()}${feedbackCard()||starPrompt()}${Z.goalHit?'<div class="goalhit">Günlük hedef tamam</div>':''}
   <div class="card mt"><div class="row"><span>Doğru</span><b>${Z.correct} / ${Z.list.length}</b></div><div class="row mt"><span>Kazanılan XP</span><b style="color:var(--pri)">+<span id="xpn" data-v="${Z.xp}">0</span></b></div><div class="row mt"><span>Seri</span><b style="color:var(--warn)">${liveStreak()} gün</b></div>
   ${Z.missed.length?`<p class="sm mt" style="text-align:left">Dikkat edilecek konular: <b>${Z.missed.map(esc).join(', ')}</b></p>`:''}${gated?`<p class="sm mt" style="text-align:left">Bu aşamayı geçmek için en az %${(Z.kind==='cur'&&Z.step===3)||(Z.kind==='rem'&&Z.step===2)?70:60} doğru gerekiyor.</p>`:''}</div></div>${notes.join('')}
   ${gated?`<button class="btn" onclick="startLesson('${Z.kind}','${Z.id}',${Z.step})">Tekrar dene</button><button class="btn sec" onclick="go('home')">Yola dön</button>`:`<button class="btn" onclick="go('home')">Devam</button>`}`;
@@ -209,8 +211,10 @@ function initView(){
 }
 if(!S.lang&&!S.grade){const l=((navigator.language||'tr')+'').slice(0,2);S.lang=['tr','en','ru'].includes(l)?l:'en'}
 document.documentElement.lang=lang();
+if(!S.grade)S.seenV=APP_V;
 applyTheme();
 view=initView();render();
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!NATIVE)navigator.serviceWorker.register('sw.js').catch(()=>{});
 
 scheduleNags();
+pingStats();

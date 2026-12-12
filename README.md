@@ -1,5 +1,7 @@
 # Misha SAT
 
+[![Web](https://github.com/bartuarica57/MishaSAT/actions/workflows/pages.yml/badge.svg)](https://github.com/bartuarica57/MishaSAT/actions/workflows/pages.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-7c3aed.svg)](LICENSE) [![Stars](https://img.shields.io/github/stars/bartuarica57/MishaSAT?color=7c3aed)](https://github.com/bartuarica57/MishaSAT/stargazers)
+
 <img src="docs/img/banner.png" alt="Misha SAT screenshots" width="100%">
 
 A free app for studying for the digital SAT. It runs in a browser and as an Android app, works offline, and has no accounts, ads or tracking.
@@ -7,7 +9,7 @@ A free app for studying for the digital SAT. It runs in a browser and as an Andr
 You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also joke about your streak when you skip a day.
 
 **Try it:** https://bartuarica57.github.io/MishaSAT/
-**Android:** open the Actions tab, run "Android APK" and download the artifact (tagged versions also land under Releases).
+**Android:** [download the APK](https://github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk) (rebuilt on every push; Android may ask to allow installs from unknown sources).
 
 <table>
 <tr>
@@ -42,9 +44,19 @@ npx serve .         # any static server works; opening index.html directly will 
 
 No framework and no build step for the web version: plain JavaScript files loaded in order by `index.html`, state kept in one object in `localStorage`. Questions come from hand-written banks plus small template generators in `data/`. The Android app is the same files wrapped with Capacitor. There is a longer (Turkish) walkthrough in [docs/DEVELOPER.tr.md](docs/DEVELOPER.tr.md) and publishing notes in [docs/YAYIN.md](docs/YAYIN.md).
 
+## Roadmap
+
+Finish the English and Russian translation, an offline Russian word list, keyboard shortcuts on desktop, an iOS build. The list of starter tasks is in [docs/good-first-issues.md](docs/good-first-issues.md).
+
 ## Help wanted
 
 Translating English and Russian, finding wrong questions, adding university profiles, writing more Desmos lessons, and an iOS build (needs a Mac). Small pull requests are easiest to review.
+
+## Thanks
+
+<a href="https://github.com/bartuarica57/MishaSAT/graphs/contributors"><img src="https://contrib.rocks/image?repo=bartuarica57/MishaSAT" alt="Contributors"></a>
+
+[![Star history](https://api.star-history.com/svg?repos=bartuarica57/MishaSAT&type=Date)](https://star-history.com/#bartuarica57/MishaSAT&Date)
 
 ## License
 

@@ -1,10 +1,13 @@
 // Ekranlar (statik görünümler)
 let view,Z=null,HM=null,LC=null,MK=null,lastView=null,TM=null,ANIM=false;
-let OB={step:0,name:S.name,grade:S.grade||9,uni:S.uni,goal:S.goal,tone:S.tone==null?1:S.tone,target:S.target,exam:S.exam||'',focus:S.focus||'bal'};
+let OB={step:0,name:S.name,grade:S.grade||9,uni:S.uni,goal:S.goal,tone:S.tone==null?1:S.tone,target:S.target,exam:S.exam||'',focus:S.focus||'bal',cur:S.cur||0,studyAt:S.studyAt||'',dream:S.dream||''};
 const opt=(list,cur)=>list.map(([k,l])=>`<option value="${k}" ${String(cur)===String(k)?'selected':''}>${l}</option>`).join('');
 const prefFields=(p,on)=>`<label class="sm">Hedef SAT puanın</label><select id="tg" ${on('target','+this.value')}>${opt([...Array(41)].map((_,i)=>[1600-i*10,1600-i*10]),p.target)}</select>
   <label class="sm">Sınav tarihin (isteğe bağlı)</label><input id="ex" type="date" value="${esc(p.exam||'')}" ${on('exam','this.value')}>
-  <label class="sm">En çok nerede zorlanıyorsun?</label><select id="fc" ${on('focus','this.value')}>${opt([['bal','Emin değilim / ikisi de'],['M','Math'],['RW','Reading & Writing']],p.focus||'bal')}</select>`;
+  <label class="sm">En çok nerede zorlanıyorsun?</label><select id="fc" ${on('focus','this.value')}>${opt([['bal','Emin değilim / ikisi de'],['M','Math'],['RW','Reading & Writing']],p.focus||'bal')}</select>
+  <label class="sm">Şu anki SAT puanın (biliyorsan)</label><select id="cu" ${on('cur','+this.value')}>${opt([[0,'Bilmiyorum / hiç girmedim']].concat([...Array(25)].map((_,i)=>[400+i*50,400+i*50])),p.cur||0)}</select>
+  <label class="sm">Ne zaman çalışmayı seversin?</label><select id="sa" ${on('studyAt','this.value')}>${opt([['','Fark etmez'],['morning','Sabah'],['noon','Öğle'],['evening','Akşam'],['night','Gece']],p.studyAt||'')}</select>
+  <label class="sm">Seni motive eden şey (isteğe bağlı)</label><input id="dr" type="text" maxlength="40" placeholder="Örn. MIT'de robotik" value="${esc(p.dream||'')}" ${on('dream','this.value')}>`;
 const toneBtns=(cur,fn)=>`<div class="goals" style="grid-template-columns:1fr">${TONES.map((t,i)=>`<button class="${cur===i?'on':''}" onclick="${fn(i)}"><b>${t.k}</b> <span class="sm">${t.d}</span><br><span class="sm" style="font-style:italic">“${t.ex}”</span></button>`).join('')}</div>`;
 const secName=s=>s==='M'?'Math':'Reading & Writing';
 const secIcon=s=>s==='M'?'calc':'pen';
@@ -13,9 +16,9 @@ const STAT={new:'Yeni',weak:'Zayıf',learning:'Öğreniyor',strong:'Güçlü'};
 const go=v=>{view=v;render()};
 function render(){
   let h='';
-  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres};
+  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres};
   h=(V[view]||home)();
-  $('#app').innerHTML=h;i18nApply($('#app'));
+  $('#app').innerHTML=h+(view==='home'?homeFooter():'');i18nApply($('#app'));
   if(view!==lastView){window.scrollTo(0,0);lastView=view;const a=$('#app');a.classList.remove('enter');void a.offsetWidth;a.classList.add('enter')}
   if(ANIM){const q=$('.qrow');if(q)q.classList.add('slidein');ANIM=false}
   if(view==='result'||view==='mockres'||view==='placeres')celebrate();
@@ -46,7 +49,7 @@ function onboard(){
 }
 function obNext(){OB.name=$('#nm').value.trim()||'Şampiyon';OB.grade=+$('#gr').value;OB.step=1;render()}
 function obUni(k){OB.uni=k;OB.target=UNI[k].target;OB.step=2;render()}
-function obGoal(){S.name=OB.name||'Şampiyon';S.grade=OB.grade;S.uni=OB.uni;S.goal=OB.goal;S.tone=OB.tone;S.target=OB.target;S.exam=OB.exam;S.focus=OB.focus;replan();save();OB.step=3;render()}
+function obGoal(){S.name=OB.name||'Şampiyon';S.grade=OB.grade;S.uni=OB.uni;S.goal=OB.goal;S.tone=OB.tone;S.target=OB.target;S.exam=OB.exam;S.focus=OB.focus;S.cur=OB.cur||0;S.studyAt=OB.studyAt||'';S.dream=(OB.dream||'').trim().slice(0,40);replan();save();OB.step=3;render()}
 
 /* ---- yol ---- */
 function home(){
@@ -66,6 +69,7 @@ function home(){
   });
   if(!units.length)body=`<div class="card center mt">${bear('proud',110)}<h2 class="mt">Müfredat tamam</h2><p class="mut mt">Tüm becerileri bitirdin. Deneme sınavı çöz, günlük tekrarla seviyeni koru.</p></div>`;
   return `${topbar()}<div class="card gap" onclick="HM=mishaHome();render()" style="cursor:pointer"><div class="float">${bear(HM[0],92)}</div><div class="bubble">${HM[1]}</div></div>
+  ${dailyCard()}${whatsNewCard()}${apkBanner()}${iosBanner()}${qrBanner()}
   <button class="btn" onclick="openTutor()">${ico('cap',18)} Misha’dan özel ders iste</button>
   ${body}
   <div class="card"><div class="row"><h3>Günlük hedef</h3><span class="sm">${S.todayXp} / ${S.goal} XP</span></div><div class="bar mt"><i style="width:${pct}%"></i></div></div>
@@ -119,6 +123,7 @@ function profile(){
   const dn=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'];
   return `<div class="top"><h1>Hedef</h1></div>
   <div class="card gap">${bear('proud',84)}<div><span class="tag">Hedefin</span><h2>${U.n} · ${U.target}+</h2><div class="sm">${U.prog}</div>${daysLeft()!==null?`<b>Sınava ${daysLeft()} gün</b>`:''}${(S.alts||[]).length?`<div class="sm">Diğer tercihlerin: ${S.alts.join(', ')}</div>`:''}</div></div>
+  ${scoreCard()}${weekCard()}
   <div class="card"><p>${U.desc}</p><div class="mt2">${bar('Math',aM,U.accM)}</div><div class="mt2">${bar('Reading & Writing',aR,U.accR)}</div><p class="sm mt">Doğruluk yüzdeleri son cevaplarından hesaplanır. Hedef çizgisi kendi çalışma hedefindir, resmî şart değildir.</p></div>
   ${(()=>{const r=rankOf(),nb=Object.keys(S.badges||{}).length;return `<div class="card"><div class="row"><h3>Rütben: ${r.name}</h3><span class="sm">${S.xp} XP</span></div><div class="bar mt"><i style="width:${r.pct}%"></i></div><p class="sm mt">${r.next?`${r.next} rütbesine ${r.to-S.xp} XP kaldı.`:'En yüksek rütbedesin.'}</p>
   <h3 class="mt2">Rozetler (${nb} / ${BADGES.length})</h3><div class="badges mt">${BADGES.map(b=>{const got=!!(S.badges||{})[b[0]];return `<div class="bd ${got?'got':''}" title="${esc(b[2])}"><span class="bi">${got?b[3]:'🔒'}</span><b>${b[1]}</b><span class="sm">${b[2]}</span></div>`}).join('')}</div></div>`})()}
@@ -136,7 +141,7 @@ function settings(){
   <label class="sm">Sınıf</label><select id="gr">${[9,10,11,12,13].map(g=>`<option value="${g}" ${S.grade===g?'selected':''}>${g>12?'Mezun':g+'. sınıf'}</option>`).join('')}</select>
   <label class="sm">Hedef üniversite</label><select id="un">${Object.keys(UNI).map(k=>`<option value="${k}" ${S.uni===k?'selected':''}>${k==='Genel'?'Genel 1550+':UNI[k].n}</option>`).join('')}</select>
   ${[0,1].map(i=>`<label class="sm">${i+2}. tercih</label><select id="al${i}">${opt([['','Yok']].concat(Object.keys(UNI).filter(k=>k!=='Genel').map(k=>[k,k])),(S.alts||[])[i]||'')}</select>`).join('')}
-  ${prefFields({target:uni().target,exam:S.exam,focus:S.focus},()=>'')}
+  ${prefFields({target:uni().target,exam:S.exam,focus:S.focus,cur:S.cur||0,studyAt:S.studyAt||'',dream:S.dream||''},()=>'')}
   <label class="sm">Günlük hedef (XP)</label><select id="gl">${[30,50,80,120].map(g=>`<option ${S.goal===g?'selected':''}>${g}</option>`).join('')}</select>
   <button class="btn" onclick="saveSet()">Kaydet</button></div>
   <div class="card"><h3>Dil</h3>${langBtns()}</div>
@@ -149,8 +154,9 @@ function settings(){
   ${S.notif?`<button class="btn sec" onclick="notify('Misha SAT','Test bildirimi')">Test bildirimi gönder</button><button class="btn sec" onclick="S.notif=false;save();render()">Bildirimleri kapat</button>`:`<button class="btn" onclick="enableNotif()">Bildirimleri aç</button>`}
   <p class="sm mt">Web sürümünde bildirimler uygulama ya da sekme açıkken çalışır. Kapalıyken de gelmesi için mobil uygulama sürümü gerekir.</p></div>
   <div class="card"><h3>Yedek</h3><p class="sm mt">İlerlemen sadece bu tarayıcıda saklanır. Tarayıcı verisi silinirse ya da başka cihaza geçersen kaybolur. Düzenli olarak yedek indir.</p><button class="btn sec" onclick="exportBackup()">Yedeği indir</button><label class="btn sec" style="display:block;text-align:center;cursor:pointer">Yedeği yükle<input type="file" accept="application/json,.json" style="display:none" onchange="importBackup(this)"></label></div>
-  <div class="card"><h3>Hatalı soru bildirimleri</h3><p class="sm mt">Soru çözerken “Soru hatalı mı?” dediklerin burada birikir (${(S.reports||[]).length}). Kopyalayıp geliştiriciye gönderebilirsin.</p>${(S.reports||[]).length?`<button class="btn sec" onclick="copyReports(this)">Bildirimleri kopyala</button>`:''}</div>
+  ${aboutCard()}
+  <div class="card"><h3>Hatalı soru bildirimleri</h3><p class="sm mt">Soru çözerken “Soru hatalı mı?” dediklerin burada birikir (${(S.reports||[]).length}). Kopyalayıp geliştiriciye gönderebilirsin.</p>${(S.reports||[]).length?`<button class="btn" onclick="reportGithub()">GitHub'da gönder</button><button class="btn sec" onclick="copyReports(this)">Bildirimleri kopyala</button>`:''}</div>
   <div class="card"><button class="btn bad" style="margin:0" onclick="if(confirm('Tüm ilerleme silinsin mi?')){localStorage.removeItem(KEY);location.reload()}">Tüm ilerlemeyi sıfırla</button></div>`;
 }
 function copyReports(b){const t=JSON.stringify(S.reports||[],null,1);try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Kopyalandı'},()=>prompt('Kopyala:',t))}catch(e){prompt('Kopyala:',t)}}
-function saveSet(){S.name=$('#nm').value.trim()||S.name;S.grade=+$('#gr').value;const u=$('#un').value,t=+$('#tg').value;S.target=u!==S.uni&&t===uni().target?UNI[u].target:t;S.uni=u;S.exam=$('#ex').value;S.focus=$('#fc').value;S.alts=[...new Set([$('#al0').value,$('#al1').value])].filter(k=>k&&k!==u);S.goal=+$('#gl').value;replan();save();HM=null;go('home')}
+function saveSet(){S.name=$('#nm').value.trim()||S.name;S.grade=+$('#gr').value;const u=$('#un').value,t=+$('#tg').value;S.target=u!==S.uni&&t===uni().target?UNI[u].target:t;S.uni=u;S.exam=$('#ex').value;S.focus=$('#fc').value;S.alts=[...new Set([$('#al0').value,$('#al1').value])].filter(k=>k&&k!==u);S.cur=+$('#cu').value||0;S.studyAt=$('#sa').value;S.dream=$('#dr').value.trim().slice(0,40);S.goal=+$('#gl').value;replan();save();scheduleNags();HM=null;go('home')}

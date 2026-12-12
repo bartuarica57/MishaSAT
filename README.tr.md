@@ -1,5 +1,7 @@
 # Misha SAT
 
+[![Web](https://github.com/bartuarica57/MishaSAT/actions/workflows/pages.yml/badge.svg)](https://github.com/bartuarica57/MishaSAT/actions/workflows/pages.yml) [![Lisans: MIT](https://img.shields.io/badge/lisans-MIT-7c3aed.svg)](LICENSE) [![Yıldız](https://img.shields.io/github/stars/bartuarica57/MishaSAT?color=7c3aed)](https://github.com/bartuarica57/MishaSAT/stargazers)
+
 <img src="docs/img/banner.png" alt="Misha SAT ekran görüntüleri" width="100%">
 
 Dijital SAT'a hazırlanmak için ücretsiz bir uygulama. Tarayıcıda ve Android'de çalışır, internetsiz de açılır. Hesap, reklam ya da takip yok.
@@ -7,7 +9,7 @@ Dijital SAT'a hazırlanmak için ücretsiz bir uygulama. Tarayıcıda ve Android
 Hedef üniversiteni ve puanını seçiyorsun, uygulama çalışma yolunu buna göre kuruyor. Sana iki karakter eşlik ediyor: koçun Misha (sert bir Rus ayısı) ve Desmos derslerine, sınav taktiklerine bakan Pamuk (Türkiye'den bir Van kedisi). Bir gün çalışmazsan serin üzerinden şaka da yaparlar.
 
 **Dene:** https://bartuarica57.github.io/MishaSAT/
-**Android:** Actions sekmesinden "Android APK"yı çalıştırıp çıkan dosyayı indir (etiketli sürümler Releases'e de düşer).
+**Android:** [APK'yı indir](https://github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk) (her push'ta yeniden derlenir; Android bilinmeyen kaynak izni isteyebilir).
 
 <table>
 <tr>
@@ -42,9 +44,19 @@ npx serve .         # herhangi bir statik sunucu olur; index.html'i doğrudan a�
 
 Web sürümünde framework de derleme adımı da yok: `index.html` sırayla düz JavaScript dosyalarını yüklüyor, durum tek bir nesnede `localStorage`'da tutuluyor. Sorular elle yazılmış bankalar ve `data/` içindeki küçük şablon üreteçlerinden geliyor. Android uygulaması aynı dosyaların Capacitor ile paketlenmiş hâli. Daha uzun anlatım [docs/DEVELOPER.tr.md](docs/DEVELOPER.tr.md) içinde, yayın notları [docs/YAYIN.md](docs/YAYIN.md) içinde.
 
+## Yol haritası
+
+İngilizce ve Rusça çevirinin bitmesi, çevrimdışı Rusça kelime listesi, masaüstünde klavye kısayolları, iOS sürümü. Başlangıç görevlerinin listesi [docs/good-first-issues.md](docs/good-first-issues.md) içinde.
+
 ## Yardım lazım
 
 İngilizce ve Rusça çeviri, hatalı soru avı, üniversite profilleri, yeni Desmos dersleri, bir de iOS sürümü (Mac gerekiyor). Küçük pull request'leri incelemek daha kolay.
+
+## Teşekkürler
+
+<a href="https://github.com/bartuarica57/MishaSAT/graphs/contributors"><img src="https://contrib.rocks/image?repo=bartuarica57/MishaSAT" alt="Katkıda bulunanlar"></a>
+
+[![Yıldız geçmişi](https://api.star-history.com/svg?repos=bartuarica57/MishaSAT&type=Date)](https://star-history.com/#bartuarica57/MishaSAT&Date)
 
 ## Lisans
 

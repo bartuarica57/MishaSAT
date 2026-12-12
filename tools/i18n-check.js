@@ -7,6 +7,6 @@ I18N.forEach(r=>{if(r.length!==3||r.some(x=>!x)){console.log('eksik:',r[0]);bad+
   if(seen.has(r[0])&&r[0]!=="Misha’nın karnesi")console.log('yinelenen:',r[0]);seen.add(r[0]);
   if(ph(r[0])!==ph(r[1])||ph(r[0])!==ph(r[2])){console.log('yer tutucu uyuşmuyor:',r[0]);bad++}});
 const keys=l=>Object.keys(LINES_L[l]).join();if(keys('en')!==keys('ru')){console.log('LINES_L en/ru anahtarları farklı');bad++}
-for(const l of ['en','ru'])for(const w of 'MP')for(const k in JK_L[l][w])JK_L[l][w][k].forEach(t=>{if(ph(t)&&/\{(?!n\}|uni\}|target\}|skill\}|streak\}|combo\}|xp\}|h\}|days\}|due\})/.test(t)){console.log('bilinmeyen yer tutucu:',t);bad++}});
+for(const l of ['en','ru'])for(const w of 'MP')for(const k in JK_L[l][w])JK_L[l][w][k].forEach(t=>{if(ph(t)&&/\{(?!n\}|uni\}|target\}|skill\}|streak\}|combo\}|xp\}|h\}|days\}|due\}|dream\})/.test(t)){console.log('bilinmeyen yer tutucu:',t);bad++}});
 const C=require('vm').runInNewContext(fs.readFileSync(__dirname+'/../data/i18n_content.js','utf8').replace('window.I18N_C','this.X')+';X',{});for(const l in C)for(const k in C[l])if(ph(k)!==ph(C[l][k])){console.log('içerik yer tutucu:',k.slice(0,50));bad++}
 console.log('sözlük satırı:',I18N.length,bad?'| SORUN '+bad:'| TAMAM');process.exit(bad?1:0);

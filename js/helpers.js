@@ -40,6 +40,7 @@ function vocabQs(){
 }
 const noMotion=()=>window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function confetti(n){
+  if(typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   if(noMotion())return;
   const c=document.createElement('div');c.className='cf';
   const cols=['#7c3aed','#a78bfa','#c026d3','#18181b','#ffffff','#ddd6fe'];
@@ -59,10 +60,10 @@ function joke(){
 }
 function jk(who,key,v,p){
   if(p!=null&&Math.random()>=p)return null;
-  const o=(window.JK_L||{})[lang()];let a=(o&&o[who]&&o[who][key])||(JK[who]||{})[key];if(!a||!a.length)return null;
+  const o=(window.JK_L||{})[lang()];let a=(o&&o[who]&&o[who][key])||(JK[who]||{})[key];if(a)a=a.filter(x=>S.dream||!/\{dream\}/.test(x));if(!a||!a.length)return null;
   if(who==='M'&&key==='idle'&&JOKES.by[S.uni]&&(lang()==='tr'||CL()[JOKES.by[S.uni]]!=null)&&Math.random()<.25)a=[JOKES.by[S.uni]];
   const alt=(S.alts||[]).filter(k=>UNI[k]),un=alt.length&&Math.random()<.2?pick(alt):S.uni&&S.uni!=='Genel'?uni().n:'hayalindeki okul';
-  v=Object.assign({n:S.name||'Şampiyon',uni:un,target:uni().target},v||{});
+  v=Object.assign({n:S.name||'Şampiyon',uni:un,target:uni().target,dream:esc(S.dream||'')},v||{});
   let s=pick(a);if(lang()!=='tr'){const c=trC(s);if(c===s&&/[çğıöşüÇĞİÖŞÜ]/.test(s))return null;s=c}
   return s.replace(/\{(\w+)\}/g,(m,k)=>v[k]!=null?v[k]:'');
 }
@@ -113,6 +114,7 @@ function mishaHome(){
     const days=S.last?dayDiff(S.last,dk()):0;
     return days>=3?['sad',jk('M','comeback',{days},.5)||say('comeback',{days})]:['sad',jk('M','lost',{days},.5)||say('lost',{days})];
   }
+  if(inWin()&&!doneToday()){const p=jk('M','prime',{},.5);if(p)return['wink',p]}
   return[t===0?pick(['happy','wink','normal','reading']):pick(['focus','angry','normal','cool']),jk('M','idle',{},.55)||(t===0?trOr(pick(uni().lines),say('idle')):say('idle'))];
 }
 function reaction(Z,good,rep){

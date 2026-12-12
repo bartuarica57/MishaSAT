@@ -1,10 +1,72 @@
 {
   "name": "Misha SAT",
   "short_name": "Misha SAT",
-  "description": "SAT 1550+ için Duolingo tarzı çalışma uygulaması",
+  "description": "Free, open source SAT prep with a Russian bear and a Turkish cat. Türkçe · English · Русский",
+  "lang": "tr",
+  "id": "./",
   "start_url": "./",
+  "scope": "./",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#000000",
   "theme_color": "#000000",
-  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+  "categories": [
+    "education"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "img/home.png",
+      "sizes": "600x1101",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Study path"
+    },
+    {
+      "src": "img/lesson.png",
+      "sizes": "600x1101",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "A lesson"
+    },
+    {
+      "src": "img/tactics.png",
+      "sizes": "600x1101",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Desmos lessons"
+    },
+    {
+      "src": "img/target.png",
+      "sizes": "600x1101",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Goal screen"
+    }
+  ]
 }

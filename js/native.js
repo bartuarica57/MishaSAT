@@ -11,7 +11,7 @@ async function scheduleNags(){
     const out=[],step=Math.max(30,S.nagMin||90)*6e4,now=Date.now();let id=1;
     for(let d=0;d<5&&out.length<60;d++){
       if(d===0&&doneToday())continue;
-      const a=new Date();a.setDate(a.getDate()+d);a.setHours(9,30,0,0);const end=new Date(a).setHours(22,30,0,0);
+      const a=new Date();a.setDate(a.getDate()+d);const w=winOf();a.setHours(w[0],w[1],0,0);const end=new Date(a).setHours(w[2],w[3],0,0);
       for(let t=a.getTime();t<end&&out.length<60;t+=step)if(t>now+6e4)out.push({id:id++,title:'Misha SAT',body:say('nag'),schedule:{at:new Date(t),allowWhileIdle:true}});
     }
     if(out.length)await L.schedule({notifications:out});

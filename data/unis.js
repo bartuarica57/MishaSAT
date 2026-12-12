@@ -116,7 +116,7 @@ window.UNI={
   "weekly": [
    "Her gün en az 1 ders",
    "Hata defterini sık boşalt",
-   "Haftada bir tam deneme sınavı çöz (ileride eklenecek)",
+   "Haftada bir tam deneme sınavı çöz",
    "Zayıf konuya öncelik ver"
   ],
   "lines": [

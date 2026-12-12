@@ -15,14 +15,15 @@ git push -u origin main
 3. Adres: `https://<kullanici>.github.io/misha-sat/`. Uygulama göreli yollar kullanır, alt klasörde sorunsuz çalışır. Telefonda "Ana ekrana ekle" ile PWA gibi kurulur.
 
 ## 3) Android
-**Hazır APK (kurulum gerektirmez):** Actions > `Android APK` > Run workflow. Bitince "Artifacts" altından debug APK'yı indir. `v0.9.0` gibi bir etiket (tag) atarsan APK Releases'e de eklenir.
+**Hazır APK:** `main`'e her push (ve Actions > Android APK > Run workflow) APK'yı derler ve Releases altındaki `apk-latest` sürümüne koyar. Sabit, girişsiz indirme adresi: `https://github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk`. Web uygulamasındaki "APK'yı indir" düğmesi bu adrese gider.
+**İmza:** APK, repodaki herkese açık test anahtarıyla (`tools/debug.keystore`) imzalanır; her derleme aynı anahtarı kullandığı için yeni sürüm eskisinin üstüne kurulur ve ilerleme silinmez. Anahtar açık olduğundan bu kanal test içindir. Google Play için kendi özel anahtarınla ayrı bir imza gerekir. Önceki (rastgele anahtarlı) bir APK kuruluysa, bir kez kaldırıp yenisini kurman gerekir; önce Ayarlar'dan yedek indir.
 **Kendi bilgisayarında:** Node 24+, Android Studio (JDK 21) kur, sonra:
 ```bash
 npm ci && npx cap add android
 npx capacitor-assets generate --android   # assets/ klasöründeki ikon ve açılış ekranı
 npm run android                            # Android Studio açılır, Run'a bas
 ```
-**Google Play:** (1) `capacitor.config.json` içindeki `appId` değerini kendi benzersiz kimliğinle değiştir (ör. `io.github.kullanici.mishasat`); Play'e yüklendikten sonra değişmez. (2) Android Studio > Build > Generate Signed Bundle (AAB) ile kendi keystore'unla imzala; keystore dosyasını ve şifresini **repoya koyma, yedekle**. (3) Play Console hesabı tek seferlik 25 USD; gizlilik politikası olarak `docs/PRIVACY.md`'nin Pages adresini ver.
+**Google Play:** (1) `capacitor.config.json` içindeki `appId` değerini kendi benzersiz kimliğinle değiştir (ör. `io.github.kullanici.mishasat`); Play'e yüklendikten sonra değişmez. (2) Android Studio > Build > Generate Signed Bundle (AAB) ile **kendi özel keystore'unla** imzala; bu dosyayı ve şifresini repoya koyma, yedekle. (3) Play Console hesabı tek seferlik 25 USD; gizlilik politikası olarak `docs/PRIVACY.md`'nin Pages adresini ver.
 
 ## 4) iOS
 Mac, Xcode ve Apple Developer hesabı (yıllık 99 USD) gerekir. `npx cap add ios && npm run ios`, Xcode'da Signing ekibini seç, cihazda dene, sonra App Store Connect'e yükle. Mac yoksa önce Android ve web ile yayına çık.
@@ -43,3 +44,9 @@ npm test
 
 ## 7) Sürüm çıkarma
 `package.json` ve `sw.js` içindeki `CACHE` sürümünü artır, `git tag v0.9.1 && git push --tags`.
+
+## 8) Repo otomasyonu ve isteğe bağlı sayaç
+- **Etiketler:** `.github/labels.yml` değişince ya da Actions > Sync labels çalışınca etiketler otomatik oluşur.
+- **Başlangıç görevleri:** Actions > Create starter issues'ı **bir kez** çalıştır; `docs/good-first-issues.md`'deki görevler `good first issue` etiketiyle açılır. Önce `node tools/create-issues.js --dry` ile listeyi görebilirsin.
+- **Hoş geldin mesajı:** İlk issue ya da PR açan kişiye otomatik teşekkür yorumu gider (`welcome.yml`).
+- **Aktif kullanıcı sayacı (isteğe bağlı):** Varsayılan kapalı, uygulama hiçbir sunucuya istek göndermez. Ölçmek istersen goatcounter.com'da (ücretsiz, çerezsiz) bir site aç, kodu `js/stats.js` içindeki `STATS_SITE`'a yaz. O zaman cihaz başına günde en fazla bir kimliksiz ziyaret sayılır, Ayarlar'da kapatma düğmesi görünür. `docs/PRIVACY.md`'deki sayaç maddesi bunu zaten anlatıyor; açmadan önce README'deki "hesap/takip yok" ifadelerini de buna göre gözden geçir.

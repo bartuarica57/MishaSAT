@@ -1,0 +1,12 @@
+name: Create starter issues
+on: workflow_dispatch
+permissions: { issues: write, contents: read }
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - run: node tools/create-issues.js
+        env: { GH_TOKEN: "${{ github.token }}" }

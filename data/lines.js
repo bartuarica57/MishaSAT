@@ -252,3 +252,9 @@ P:{
  idle:['Misha’ya semaver yetmiyor, benim çaydanlığım da var. Rekabet bu.','Simit ve peynir ders çalışırken olmaz diyenlere inanma.','Van Gölü kadar sakin ol. Ama süre tut.','Kapadokya’da balon uçar, senin puanın da uçsun.','Baklava gibi: katman katman çalışırsan tatlı olur.','{uni} için bugün küçük bir adım yeter.','Desmos’u çalışmayı unutma. Taktik sekmesinde bekliyorum.']
 }};
 JK.M.idle=JK.M.idle.concat(JOKES.rus,JOKES.uni);
+
+// Motivasyon cümlesi ({dream}) ve kişisel çalışma saati ('prime') replikleri
+JK.M.idle.push('{dream}: unutma. Bugün bir ders buna yaklaştırır.','{dream} için çalışıyorsun. Kar küreği eline, ders başlasın.');
+JK.P.idle.push('{dream}… Düşün, sonra bir ders çöz. Çay hazır.');
+JK.M.prime=['Senin saatin geldi, {n}. Bir ders yeter.','Tam çalışma saatin. Ayı hazır, soru hazır.'];
+JK.P.prime=['Çalışma saatin geldi, çay demlendi.','Tam zamanı, {n}. Bir ders, bir yudum çay.'];

@@ -1,0 +1,9 @@
+- { name: good first issue, color: "7057ff", description: Good for newcomers }
+- { name: help wanted, color: "008672", description: Extra attention is needed }
+- { name: translation, color: "0e8a16", description: English or Russian text }
+- { name: question-bug, color: "d93f0b", description: Wrong or confusing question }
+- { name: bug, color: "d73a4a", description: Something is broken }
+- { name: enhancement, color: "a2eeef", description: New feature or request }
+- { name: documentation, color: "0075ca", description: Docs and README }
+- { name: android, color: "3ddc84", description: Android app }
+- { name: desmos, color: "7c3aed", description: Desmos lessons }

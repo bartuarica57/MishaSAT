@@ -1,0 +1,16 @@
+name: Wrong or confusing question
+description: A question, answer or explanation that looks wrong
+labels: ["question-bug"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: Paste the question and options. The in-app "Send on GitHub" button (Settings) fills this in for you.
+    validations: { required: true }
+  - type: input
+    id: skill
+    attributes: { label: Skill, description: "For example m-sys or r-punc1 (shown in the skill list)" }
+  - type: textarea
+    id: notes
+    attributes: { label: What looks wrong?, description: What do you think the right answer or explanation is? }
