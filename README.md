@@ -1,21 +1,53 @@
-# Misha SAT 🐻🐱
+# Misha SAT
 
-**TR:** Misha (Rus ayı koç) ve Pamuk (Van kedisi) ile oyunlaştırılmış SAT hazırlık uygulaması. Hedef üniversiteye ve puana göre kişisel yol, Desmos dersleri, taktikler, tanı sınavı ve denemeler. Framework yok, sunucu yok: tarayıcıda çalışır, Capacitor ile Android/iOS'a paketlenir. Türkçe, English, Русский.
+<img src="docs/img/banner.png" alt="Misha SAT screenshots" width="100%">
 
-**EN:** A gamified SAT prep app coached by Misha (a strict Russian bear) and Pamuk (a Turkish Van cat). Personalised path by target university and score, Desmos lessons, test-taking tactics, diagnostic and mock tests. No framework, no backend: runs in the browser and ships to Android/iOS with Capacitor. Turkish, English, Russian.
+A free app for studying for the digital SAT. It runs in a browser and as an Android app, works offline, and has no accounts, ads or tracking.
 
-## Çalıştır / Run
+You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also joke about your streak when you skip a day.
+
+**Try it:** https://bartuarica57.github.io/MishaSAT/
+**Android:** open the Actions tab, run "Android APK" and download the artifact (tagged versions also land under Releases).
+
+<table>
+<tr>
+<td><img src="docs/img/home.png" alt="Study path" width="200"></td>
+<td><img src="docs/img/lesson.png" alt="A lesson" width="200"></td>
+<td><img src="docs/img/tactics.png" alt="Desmos lessons" width="200"></td>
+<td><img src="docs/img/target.png" alt="Goal screen" width="200"></td>
+</tr>
+</table>
+
+## What it does
+
+There are 39 skills in four stages, Math and Reading & Writing mixed according to your target. Each skill has a short lesson, then practice. You can only move on after answering enough questions correctly, and topics you keep missing get a repair unit added to your path. A diagnostic test at the start skips what you already know. Later there are timed mock tests that follow the real two-module format, a mistake book, a word book (tap any English word), and private lessons where Misha solves an example step by step.
+
+The Tactics tab has nine Desmos lessons and a list of test-taking tactics. Everything is stored on your device.
+
+## Status
+
+Turkish is complete. English is partly translated and Russian only has the menus so far, so some explanations still show up in Turkish. Translation is the biggest open job, see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+The questions are original, not real SAT questions, and a few are probably wrong. Score estimates are rough guides, not predictions. If you find a bad question, please open an issue. This project is not affiliated with College Board. SAT is their trademark, and Desmos belongs to Desmos Studio.
+
+## Run it locally
+
 ```bash
 npm ci
-npm test            # e2e + soru denetimi + çeviri kontrolü
-npx serve .         # ya da index.html'i herhangi bir statik sunucuyla aç
+npm test            # plays every lesson, checks the question bank and the translations
+npx serve .         # any static server works; opening index.html directly will not register the service worker
 ```
-Mobil, yayın ve çeviri: [docs/YAYIN.md](docs/YAYIN.md) · Mimari: [docs/DEVELOPER.tr.md](docs/DEVELOPER.tr.md) · Gizlilik: [docs/PRIVACY.md](docs/PRIVACY.md)
 
-## Katkı / Contributing
-Yeni soru, şablon, replik, çeviri ya da hata düzeltmesi için PR aç. Her PR'dan önce `npm test`.
+## How it is built
 
-## Uyarı / Disclaimer
-Bu proje College Board ile bağlantılı değildir; "SAT" College Board'un tescilli markasıdır. Sorular özgündür, gerçek sınav sorusu değildir. Puan tahminleri kabaca bir göstergedir. / Not affiliated with or endorsed by College Board. Questions are original. Score estimates are rough.
+No framework and no build step for the web version: plain JavaScript files loaded in order by `index.html`, state kept in one object in `localStorage`. Questions come from hand-written banks plus small template generators in `data/`. The Android app is the same files wrapped with Capacitor. There is a longer (Turkish) walkthrough in [docs/DEVELOPER.tr.md](docs/DEVELOPER.tr.md) and publishing notes in [docs/YAYIN.md](docs/YAYIN.md).
 
-MIT License.
+## Help wanted
+
+Translating English and Russian, finding wrong questions, adding university profiles, writing more Desmos lessons, and an iOS build (needs a Mac). Small pull requests are easiest to review.
+
+## License
+
+MIT. See [LICENSE](LICENSE) and [docs/PRIVACY.md](docs/PRIVACY.md).
+
+Türkçe: [README.tr.md](README.tr.md)

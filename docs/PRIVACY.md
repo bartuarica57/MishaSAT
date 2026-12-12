@@ -1,7 +1,8 @@
 # Gizlilik / Privacy
-- Hesap yok, sunucu yok. İlerleme, ayarlar ve kelime defteri sadece cihazında (localStorage) durur. Yedeği sen indirir/paylaşırsın.
-- İnternet yalnızca kelime çevirisi için kullanılır (Rusça çeviride ve sözlükte olmayan kelimelerde): dokunduğun kelime MyMemory çeviri servisine gönderilir. Başka veri gönderilmez, reklam ya da analiz yok.
+- Hesap yok, sunucu yok, reklam yok, analiz yok. Uygulama hiçbir sunucuya veri göndermez ve çalışmak için internete ihtiyaç duymaz.
+- İlerleme, ayarlar ve kelime defteri sadece cihazında (localStorage) durur. Yedeği sen indirir ya da paylaşırsın.
 - Bildirimler cihazda yerel olarak planlanır, hiçbir sunucudan gelmez.
+- Bilmediğin kelimede "Google Translate'te aç" bağlantısına sen dokunursan tarayıcında Google'ın sayfası açılır. Bu isteğe bağlıdır.
 - Sorular için: GitHub Issues.
 
-No accounts, no servers, no ads, no analytics. Progress stays on your device. The only network use is word translation (the tapped word is sent to MyMemory). Notifications are scheduled locally.
+No accounts, servers, ads or analytics. The app sends no data anywhere and works fully offline. Progress stays on your device. Notifications are scheduled locally. The optional "open in Google Translate" link only opens when you tap it.

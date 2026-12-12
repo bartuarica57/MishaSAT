@@ -30,14 +30,16 @@ Mac, Xcode ve Apple Developer hesabı (yıllık 99 USD) gerekir. `npx cap add io
 ## 5) Bildirimler (mobil)
 Uygulama kapalıyken de çalışır: yerel bildirimler önümüzdeki 5 gün için planlanır (en fazla 60) ve uygulama her açıldığında ya da ders bitince yenilenir. Bugünkü ders bittiyse bugünün bildirimleri iptal edilir. Android 13+ izin ister (Ayarlar > Bildirimleri aç).
 
-## 6) Tam çeviri (EN/RU)
-Elle yazılmış sözlük (arayüz) `data/i18n.js`'te. Kalan ~2.800 metin (açıklamalar, beceri anlatımları, Desmos, rozetler, replikler) Claude API ile çevrilir:
+## 6) Çeviri (EN/RU), API'siz
+Arayüz (menüler, düğmeler) `data/i18n.js`'te hazır. Kalan metinler (soru açıklamaları, beceri anlatımları, Desmos, rozetler, replikler) parça parça çevrilir:
 ```bash
-node tools/i18n-extract.js                        # kaç metin var?
-ANTHROPIC_API_KEY=sk-... npm run translate        # en+ru, yaklaşık 110 istek/dil, önbelleğe alınır
-npm test                                          # yer tutucular bozulmuş mu kontrol eder
+node tools/translate.js                  # durum: kaç metin çevrildi?
+node tools/translate.js todo en 150      # sıradaki 150 metni tools/i18n-cache/en.todo.json'a yazar
+# dosyadaki boş değerleri çevir ({n}, {uni}, {=c-b} gibi yer tutucuları aynen koru)
+node tools/translate.js build            # doldurulanları alır, yer tutucuları denetler, data/i18n_content.js üretir
+npm test
 ```
-Çıktı `data/i18n_content.js` (repoya koy). Çevirileri `tools/i18n-cache/en.json` ve `ru.json` içinde düzeltebilirsin; yeniden çalıştırınca elle düzeltmeler korunur, sadece yeni metinler çevrilir. Rusça ve İngilizce konuşan birine gözden geçirt. Model: `MODEL=...` ile değiştirilebilir. Yeni Türkçe metin eklediğinde komutu tekrar çalıştırman yeter.
+Çeviriyi bir insan (PR), ya da sohbette Claude yapabilir. Çevrilmemiş metin Türkçe görünmeye devam eder, hiçbir şey bozulmaz. Düzeltmek için `tools/i18n-cache/en.json` ve `ru.json` dosyalarını elle düzenleyip `build` çalıştırman yeter. Kelime sözlüğü çevrimdışıdır ve Türkçedir (`data/dict.js`); uygulama hiçbir sunucuya istek göndermez.
 
 ## 7) Sürüm çıkarma
 `package.json` ve `sw.js` içindeki `CACHE` sürümünü artır, `git tag v0.9.1 && git push --tags`.

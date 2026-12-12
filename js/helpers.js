@@ -18,16 +18,10 @@ function showDict(raw,tr,note){
 }
 function hideDict(){const b=$('#dict');if(b)b.classList.remove('show')}
 function speak(){if(!DC||!window.speechSynthesis)return;const u=new SpeechSynthesisUtterance(DC);u.lang='en-US';u.rate=.85;speechSynthesis.cancel();speechSynthesis.speak(u)}
-async function lookup(raw){
+function lookup(raw){
   const k=norm(raw);
   if(dictLang()==='tr'&&DICT[k]){const n=addVocab(k,raw,DICT[k]);showDict(raw,DICT[k],n===1?'Kelime defterine eklendi':`Defterinde (${n}. bakış)`);return}
   if(S.vocab[k]&&(S.vocab[k].l||'tr')===dictLang()){const n=addVocab(k,raw,S.vocab[k].tr);showDict(raw,S.vocab[k].tr,`Defterinde (${n}. bakış)`);return}
-  showDict(raw,'…','Çevriliyor');
-  try{
-    const r=await fetch('https://api.mymemory.translated.net/get?q='+encodeURIComponent(raw)+'&langpair=en|'+dictLang());
-    const j=await r.json();const tr=j&&j.responseData&&j.responseData.translatedText;
-    if(tr&&tr.toLowerCase()!==raw.toLowerCase()&&!/MYMEMORY|INVALID|QUERY LENGTH/i.test(tr)){addVocab(k,raw,tr);showDict(raw,tr,'Çevrimiçi çeviri, her zaman tam doğru olmayabilir. Deftere eklendi.');return}
-  }catch(e){}
   showDict(raw,'Sözlükte bulunamadı',`<a href="https://translate.google.com/?sl=en&tl=${dictLang()}&text=${encodeURIComponent(raw)}" target="_blank" rel="noopener">Google Translate'te aç</a>`);
 }
 document.addEventListener('click',e=>{

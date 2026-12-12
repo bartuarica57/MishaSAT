@@ -139,7 +139,7 @@ function settings(){
   ${prefFields({target:uni().target,exam:S.exam,focus:S.focus},()=>'')}
   <label class="sm">Günlük hedef (XP)</label><select id="gl">${[30,50,80,120].map(g=>`<option ${S.goal===g?'selected':''}>${g}</option>`).join('')}</select>
   <button class="btn" onclick="saveSet()">Kaydet</button></div>
-  <div class="card"><h3>Dil</h3>${langBtns()}<label class="sm" style="display:block;margin-top:12px">Kelime çevirisi dili</label><select onchange="S.dlang=this.value;save()"><option value="tr" ${dictLang()==='tr'?'selected':''}>Türkçe</option><option value="ru" ${dictLang()==='ru'?'selected':''}>Русский</option></select></div>
+  <div class="card"><h3>Dil</h3>${langBtns()}</div>
   <div class="card"><h3>Misha'nın sertliği</h3><p class="sm mt">Sadece üslubu değiştirir. Üst üste kötü dersler yaparsan Misha kendiliğinden bir kademe yumuşar.</p><div class="mt">${toneBtns(S.tone==null?1:S.tone,i=>`S.tone=${i};save();HM=null;render()`)}</div></div>
   <div class="card"><h3>Görünüm ve ses</h3><div class="goals mt" style="grid-template-columns:repeat(3,1fr)">${[['auto','Otomatik'],['light','Açık'],['dark','Koyu']].map(x=>`<button class="${(S.theme||'auto')===x[0]?'on':''}" onclick="S.theme='${x[0]}';save();applyTheme();render()"><b>${x[1]}</b></button>`).join('')}</div>
   <div class="goals mt"><button class="${S.sound!==false?'on':''}" onclick="S.sound=S.sound===false;save();if(S.sound!==false)sfx('ok');render()"><b>Ses</b> <span class="sm">${S.sound!==false?'açık':'kapalı'}</span></button><button class="${S.vibe!==false?'on':''}" onclick="S.vibe=S.vibe===false;save();if(S.vibe!==false)sfx('ok');render()"><b>Titreşim</b> <span class="sm">${S.vibe!==false?'açık':'kapalı'}</span></button></div></div>

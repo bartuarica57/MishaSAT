@@ -1,14 +1,14 @@
 // Çok dilli arayüz (tr / en / ru). Türkçe metin anahtardır: çevirisi yoksa Türkçe görünür.
 // Sözlük: data/i18n.js içinde I18N = [[tr, en, ru], ...]. {0} {1} yer tutucuları kalıp eşleştirir.
 const lang=()=>S.lang||'tr';
-const dictLang=()=>S.dlang||(lang()==='ru'?'ru':'tr');   // kelime çevirisi dili
+const dictLang=()=>'tr';   // kelime sözlüğü çevrimdışı ve Türkçe (data/dict.js)
 const CL=()=>(window.I18N_C||{})[lang()]||{};
 const trC=s=>{if(lang()==='tr'||typeof s!=='string')return s;const v=CL()[s];return v==null?s:v};   // şablon/replik ham metni için
 const trOr=(s,fb)=>lang()==='tr'?s:(CL()[s]!=null?CL()[s]:fb);
 let TRM=null;
 function trBuild(){
   const l=lang(),c=l==='en'?1:2;TRM={l,ex:new Map(),pt:[]};
-  const add=(k,v)=>{if(v==null)return;if(/\{\d+\}/.test(k))TRM.pt.push([new RegExp('^'+k.replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/\{\d+\}/g,'(.+?)')+'$'),v]);else TRM.ex.set(k,v)};
+  const add=(k,v)=>{if(v==null)return;if(/\{\d+\}/.test(k)){const map={};let g=0;k.replace(/\{(\d+)\}/g,(_,d)=>{g++;if(map[d]==null)map[d]=g});TRM.pt.push([new RegExp('^'+k.replace(/[.*+?^$()|[\]\\]/g,'\\$&').replace(/\{\d+\}/g,'(.+?)')+'$'),v,map]);}else TRM.ex.set(k,v)};
   I18N.forEach(r=>add(r[0],r[c]));const C=CL();for(const k in C)if(!TRM.ex.has(k))add(k,C[k]);
 }
 function trStr(s){
@@ -16,7 +16,7 @@ function trStr(s){
   if(!TRM||TRM.l!==lang())trBuild();
   const m=s.match(/^(\s*)([\s\S]*?)(\s*)$/),t=m[2];if(!t)return s;
   let r=TRM.ex.get(t);
-  if(r==null)for(const [re,v] of TRM.pt){const x=t.match(re);if(x){r=v.replace(/\{(\d+)\}/g,(_,i)=>trStr(x[+i+1]));break}}
+  if(r==null)for(const [re,v,mp] of TRM.pt){const x=t.match(re);if(x){r=v.replace(/\{(\d+)\}/g,(_,d)=>mp[d]!=null?trStr(x[mp[d]]):'');break}}
   return r==null?s:m[1]+r+m[3];
 }
 // çizilen ekrandaki metin düğümlerini ve placeholder/aria-label'ları çevirir
