@@ -35,7 +35,7 @@ jobs:
           git config user.email "actions@github.com"
           git tag -f apk-latest
           git push -f origin apk-latest
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         if: github.ref == 'refs/heads/main'
         with:
           tag_name: apk-latest
@@ -43,6 +43,6 @@ jobs:
           body: Latest build of the Android app, signed with the public test key in tools/debug.keystore. Install by opening the file on your phone. Rebuilt on every push to main.
           prerelease: true
           files: Misha-SAT.apk
-      - uses: softprops/action-gh-release@v2
+      - uses: softprops/action-gh-release@v3
         if: startsWith(github.ref, 'refs/tags/v')
         with: { files: Misha-SAT.apk }
