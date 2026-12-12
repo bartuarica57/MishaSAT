@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:r-trans:1:8920",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Heavy snow covered the roads overnight. ___, the school opened two hours late.",
+  "o": [
+   "Consequently",
+   "Moreover",
+   "In contrast",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Consequently” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:16839",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Demand for electric cars increased. ___, manufacturers expanded their factories.",
+  "o": [
+   "Consequently",
+   "Nevertheless",
+   "For example",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Consequently” kurar.",
+  "w": [
+   "",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:24758",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe crew dug, poured, and waited for the concrete to set. ___ the bridge opened to traffic.",
+  "o": [
+   "Finally,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sonuç/son aşama. Doğru geçiş: “Finally,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:32677",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe first film was filmed in Canada. ___ the sequel was also shot there.",
+  "o": [
+   "Similarly,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Similarly,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:40596",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nCities often have excellent public transportation. ___ rural areas may have no bus service at all.",
+  "o": [
+   "By contrast,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “By contrast,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:48515",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe report is concise. ___ it covers the main findings in two pages.",
+  "o": [
+   "In other words,",
+   "However,",
+   "Similarly,",
+   "Meanwhile,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: açıklama. Doğru geçiş: “In other words,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:56434",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe artist sketched the outline in pencil. ___ she filled it in with watercolor.",
+  "o": [
+   "Then,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Then,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:64353",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nCities often have excellent public transportation. ___ rural areas may have no bus service at all.",
+  "o": [
+   "However,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “However,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:72272",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Several inventions began as accidents. ___, penicillin was discovered by chance.",
+  "o": [
+   "For example",
+   "Therefore",
+   "In contrast",
+   "Furthermore"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For example” kurar.",
+  "w": [
+   "",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:80191",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe software update fixed several security flaws. ___ the company reported far fewer data breaches.",
+  "o": [
+   "Therefore,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Therefore,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:88110",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nCats groom themselves several times a day. ___ dogs spend time licking their paws and coats.",
+  "o": [
+   "Likewise,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Likewise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:96029",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe river flooded after three days of heavy rain. ___ the town closed the bridge until repairs could be made.",
+  "o": [
+   "Consequently,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Consequently,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:103948",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "The city has excellent public transport. ___, many residents still prefer to drive.",
+  "o": [
+   "Nevertheless",
+   "Furthermore",
+   "Similarly",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “Nevertheless” kurar.",
+  "w": [
+   "",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:111867",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nTokyo is famous for its trains. ___ Zurich is known for its punctual railways.",
+  "o": [
+   "Similarly,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Similarly,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:119786",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Many animals use camouflage to survive. ___, the chameleon changes color to match its surroundings.",
+  "o": [
+   "For instance",
+   "Nevertheless",
+   "In addition",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For instance” kurar.",
+  "w": [
+   "",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:127705",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nHand-written letters once took weeks to arrive. ___ email arrives in seconds.",
+  "o": [
+   "By contrast,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “By contrast,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:143543",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe patient is asymptomatic. ___ she shows no signs of illness.",
+  "o": [
+   "That is,",
+   "However,",
+   "Similarly,",
+   "Meanwhile,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: açıklama. Doğru geçiş: “That is,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:151462",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe council debated the budget for hours. ___ the public waited outside in the cold.",
+  "o": [
+   "Meanwhile,",
+   "For example,",
+   "Therefore,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: eş zamanlılık. Doğru geçiş: “Meanwhile,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:167300",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe plant is a perennial. ___ it returns every spring without being replanted.",
+  "o": [
+   "That is,",
+   "However,",
+   "Similarly,",
+   "Meanwhile,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: açıklama. Doğru geçiş: “That is,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:175219",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team practiced every morning for a year. ___ it finally won the regional championship.",
+  "o": [
+   "Consequently,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Consequently,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:183138",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe engineers tested the bridge. ___ the crew prepared the next section.",
+  "o": [
+   "Meanwhile,",
+   "For example,",
+   "Therefore,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: eş zamanlılık. Doğru geçiş: “Meanwhile,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:191057",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nFirst, the team collected soil samples from the field. ___ it sent them to the laboratory for analysis.",
+  "o": [
+   "Next,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Next,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:198976",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe bakery doubled its prices last month. ___ many regular customers stopped coming.",
+  "o": [
+   "Consequently,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Consequently,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:206895",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe violin has four strings. ___ the viola has four as well.",
+  "o": [
+   "Likewise,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Likewise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:214814",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe applicants waited through three rounds of interviews. ___ the company announced its final choice.",
+  "o": [
+   "Finally,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sonuç/son aşama. Doğru geçiş: “Finally,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:230652",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nBees pollinate a large share of the crops people eat. ___ a decline in bee populations threatens food supplies.",
+  "o": [
+   "Therefore,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Therefore,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:238571",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe first prototype was heavy and expensive. ___ the latest model is light and affordable.",
+  "o": [
+   "By contrast,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “By contrast,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:246490",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe first prototype was heavy and expensive. ___ the latest model is light and affordable.",
+  "o": [
+   "However,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “However,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:254409",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe first film was filmed in Canada. ___ the sequel was also shot there.",
+  "o": [
+   "Likewise,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Likewise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:262328",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "The river’s water level dropped steadily. ___, the town introduced water-saving rules.",
+  "o": [
+   "Therefore",
+   "Moreover",
+   "Likewise",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Therefore” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:278166",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team tested the prototype for months. ___ it was approved for production.",
+  "o": [
+   "Eventually,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sonuç/son aşama. Doğru geçiş: “Eventually,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:286085",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nFirst, the team collected soil samples from the field. ___ it sent them to the laboratory for analysis.",
+  "o": [
+   "Afterward,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Afterward,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:294004",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Bees communicate through movement. ___, ants use chemical signals to share information.",
+  "o": [
+   "Likewise",
+   "For instance",
+   "Furthermore",
+   "Consequently"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: benzerlik. Bu ilişkiyi “Likewise” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:301923",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe crew laid the foundation in spring. ___ it raised the walls over the summer.",
+  "o": [
+   "Next,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Next,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:317761",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Spain’s coastline depends on summer tourism. ___, Greece’s islands rely on visitors in July and August.",
+  "o": [
+   "Likewise",
+   "Consequently",
+   "In addition",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: benzerlik. Bu ilişkiyi “Likewise” kurar.",
+  "w": [
+   "",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:341518",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe river flooded after three days of heavy rain. ___ the town closed the bridge until repairs could be made.",
+  "o": [
+   "Therefore,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Therefore,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:349437",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nCats groom themselves several times a day. ___ dogs spend time licking their paws and coats.",
+  "o": [
+   "Similarly,",
+   "However,",
+   "As a result,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: benzerlik. Doğru geçiş: “Similarly,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:365275",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe contract is void. ___ it has no legal force.",
+  "o": [
+   "In other words,",
+   "However,",
+   "Similarly,",
+   "Meanwhile,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: açıklama. Doğru geçiş: “In other words,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:381113",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe bakery doubled its prices last month. ___ many regular customers stopped coming.",
+  "o": [
+   "As a result,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “As a result,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:389032",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "The museum’s collection is vast. ___, its building is a landmark of modern design.",
+  "o": [
+   "In addition",
+   "Therefore",
+   "Nevertheless",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “In addition” kurar.",
+  "w": [
+   "",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:396951",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe chef chopped the vegetables. ___ she heated the oil in a large pan.",
+  "o": [
+   "Afterward,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Afterward,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:404870",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nHand-written letters once took weeks to arrive. ___ email arrives in seconds.",
+  "o": [
+   "In contrast,",
+   "For example,",
+   "As a result,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İki cümle birbirine zıt durumları anlatıyor. Zıtlık bağlacı gerekir: “In contrast,”.",
+  "w": [
+   "",
+   "Zıtlık var; örnek verilmiyor.",
+   "İkinci cümle birincinin sonucu değil, zıttı.",
+   "İki cümle birbirine benzemiyor, zıt."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:412789",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team tested the prototype for months. ___ it was approved for production.",
+  "o": [
+   "Finally,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sonuç/son aşama. Doğru geçiş: “Finally,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sonuç/son aşama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:452384",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe chef chopped the vegetables. ___ she heated the oil in a large pan.",
+  "o": [
+   "Next,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Next,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:460303",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Some plants have unusual ways of getting nutrients. ___, the Venus flytrap catches insects.",
+  "o": [
+   "For instance",
+   "Therefore",
+   "In addition",
+   "Similarly"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For instance” kurar.",
+  "w": [
+   "",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:468222",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nApplicants submit an online form. ___ they receive a confirmation email.",
+  "o": [
+   "Next,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: sıralı adımlar. Doğru geçiş: “Next,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: sıralı adımlar."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:484060",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team practiced every morning for a year. ___ it finally won the regional championship.",
+  "o": [
+   "Therefore,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “Therefore,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:515736",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe chef prepared the sauce. ___ the waiter set the tables.",
+  "o": [
+   "Meanwhile,",
+   "For example,",
+   "Therefore,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: eş zamanlılık. Doğru geçiş: “Meanwhile,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: eş zamanlılık."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:523655",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe contract is void. ___ it has no legal force.",
+  "o": [
+   "That is,",
+   "However,",
+   "Similarly,",
+   "Meanwhile,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: açıklama. Doğru geçiş: “That is,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: açıklama."
+  ]
+ },
+ {
+  "id": "g:r-trans:1:531574",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe river flooded after three days of heavy rain. ___ the town closed the bridge until repairs could be made.",
+  "o": [
+   "As a result,",
+   "However,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birincinin sonucu. Neden-sonuç bağlacı gerekir: “As a result,”.",
+  "w": [
+   "",
+   "İkinci cümle birincinin zıttı değil, sonucu.",
+   "İkinci cümle örnek değil, sonuç.",
+   "Benzerlik değil, neden-sonuç ilişkisi var."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:8921",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team lost its best player in May. ___ it still reached the finals.",
+  "o": [
+   "Even so,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Even so,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:16840",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe city’s new park is beautiful. ___ it is far from the busiest neighborhoods.",
+  "o": [
+   "That said,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “That said,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:24759",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe proposal was widely criticized. ___ the council approved it unanimously.",
+  "o": [
+   "Even so,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Even so,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:32678",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The company lost its main supplier. ___, production stopped for a week.",
+  "o": [
+   "Consequently",
+   "In contrast",
+   "Similarly",
+   "In addition"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Consequently” kurar.",
+  "w": [
+   "",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:40597",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe forecast called for heavy rain. ___ the festival drew a large crowd.",
+  "o": [
+   "Nevertheless,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Nevertheless,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:48516",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nSome words in English come from other languages. ___ “piano” comes from Italian.",
+  "o": [
+   "For instance,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For instance,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:56435",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe app tracks daily steps. ___ it records sleep and heart rate.",
+  "o": [
+   "Moreover,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Moreover,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:64354",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe phone has an excellent camera. ___ its battery drains quickly.",
+  "o": [
+   "That said,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “That said,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:72273",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nFamilies can drive to the coast. ___ they can take the train, which is cheaper.",
+  "o": [
+   "Alternatively,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Alternatively,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:80192",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe bill must be paid by the first of the month. ___ a late fee will be added.",
+  "o": [
+   "Otherwise,",
+   "For example,",
+   "Similarly,",
+   "Moreover,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: koşul ve olumsuz sonuç. Doğru geçiş: “Otherwise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:88111",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe city’s new park is beautiful. ___ it is far from the busiest neighborhoods.",
+  "o": [
+   "Still,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “Still,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:111868",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nPlants need regular watering. ___ they will wilt within days.",
+  "o": [
+   "Otherwise,",
+   "For example,",
+   "Similarly,",
+   "Moreover,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: koşul ve olumsuz sonuç. Doğru geçiş: “Otherwise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:119787",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe new library offers free internet access. ___ it provides quiet rooms for studying.",
+  "o": [
+   "In addition,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “In addition,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:135625",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe data show steady gains in reading and math. ___ the new curriculum is working.",
+  "o": [
+   "Overall,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “Overall,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:143544",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The plan seemed too risky to try. ___, it succeeded beyond everyone’s expectations.",
+  "o": [
+   "In contrast",
+   "Consequently",
+   "Furthermore",
+   "Similarly"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “In contrast” kurar.",
+  "w": [
+   "",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:151463",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe new bridge is not just convenient. ___ it has cut commuting times in half.",
+  "o": [
+   "Indeed,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “Indeed,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:159382",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nFamilies can drive to the coast. ___ they can take the train, which is cheaper.",
+  "o": [
+   "Instead,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Instead,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:167301",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe new library offers free internet access. ___ it provides quiet rooms for studying.",
+  "o": [
+   "Moreover,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Moreover,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:175220",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The plan seemed too risky to try. ___, it succeeded beyond everyone’s expectations.",
+  "o": [
+   "Nevertheless",
+   "Likewise",
+   "For example",
+   "Consequently"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “Nevertheless” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:183139",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe festival features local musicians. ___ it includes a market with handmade crafts.",
+  "o": [
+   "Moreover,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Moreover,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:198977",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The new library has thousands of books. ___, it offers free internet and study rooms.",
+  "o": [
+   "Furthermore",
+   "As a result",
+   "For example",
+   "In contrast"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Furthermore” kurar.",
+  "w": [
+   "",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:206896",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe park has miles of walking trails. ___ it has a large playground for children.",
+  "o": [
+   "Moreover,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Moreover,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:222734",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Early reports claimed the drug was safe. ___, later studies found serious side effects.",
+  "o": [
+   "In contrast",
+   "For instance",
+   "Similarly",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “In contrast” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:230653",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team could replace the old server. ___ it could move its data to the cloud.",
+  "o": [
+   "Alternatively,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Alternatively,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:246491",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nSleep improved memory, focus, and mood in every group tested. ___ the benefits of regular sleep are hard to overstate.",
+  "o": [
+   "Overall,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “Overall,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:262329",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe trail was closed for repairs. ___ a few determined hikers found another route to the summit.",
+  "o": [
+   "Even so,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Even so,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:278167",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nMany animals have adapted to extreme cold. ___ the Arctic fox grows a thicker coat each winter.",
+  "o": [
+   "For instance,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For instance,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:286086",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe forecast called for heavy rain. ___ the festival drew a large crowd.",
+  "o": [
+   "Even so,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Even so,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:301924",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe author may publish the book alone. ___ she may sign with an established publisher.",
+  "o": [
+   "Alternatively,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Alternatively,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:309843",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The company lost its main supplier. ___, production stopped for a week.",
+  "o": [
+   "Therefore",
+   "Likewise",
+   "For example",
+   "However"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Therefore” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:341519",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe author may publish the book alone. ___ she may sign with an established publisher.",
+  "o": [
+   "Instead,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Instead,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:365276",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nRenewable energy can come from many sources. ___ wind turbines now power thousands of homes.",
+  "o": [
+   "For example,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For example,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:373195",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe course teaches basic statistics. ___ it introduces students to data visualization.",
+  "o": [
+   "Moreover,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Moreover,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:381114",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe mural is not only colorful. ___ it tells the story of the whole neighborhood.",
+  "o": [
+   "In fact,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “In fact,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:389033",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe data show steady gains in reading and math. ___ the new curriculum is working.",
+  "o": [
+   "In conclusion,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “In conclusion,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:404871",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe course is well taught. ___ the assignments are very demanding.",
+  "o": [
+   "That said,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “That said,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:428628",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe phone has an excellent camera. ___ its battery drains quickly.",
+  "o": [
+   "Still,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “Still,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:436547",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe park has miles of walking trails. ___ it has a large playground for children.",
+  "o": [
+   "In addition,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “In addition,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:444466",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe festival features local musicians. ___ it includes a market with handmade crafts.",
+  "o": [
+   "Furthermore,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Furthermore,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:460304",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nSeveral cities have banned plastic bags. ___ Seattle introduced its ban in 2012.",
+  "o": [
+   "For example,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For example,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:468223",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe school could extend the day. ___ it could add a summer session.",
+  "o": [
+   "Alternatively,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Alternatively,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:491980",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "The app is easy to use. ___, it works without an internet connection.",
+  "o": [
+   "Moreover",
+   "For instance",
+   "Nevertheless",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Moreover” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:523656",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Many animals use camouflage to survive. ___, the chameleon changes color to match its surroundings.",
+  "o": [
+   "For example",
+   "As a result",
+   "However",
+   "Furthermore"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For example” kurar.",
+  "w": [
+   "",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:555332",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe soup was not merely good. ___ it was the best the critic had ever tasted.",
+  "o": [
+   "Indeed,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “Indeed,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:579089",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team lost its best player in May. ___ it still reached the finals.",
+  "o": [
+   "Nevertheless,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Nevertheless,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:602846",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe trail was closed for repairs. ___ a few determined hikers found another route to the summit.",
+  "o": [
+   "Nevertheless,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Nevertheless,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:618684",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe festival features local musicians. ___ it includes a market with handmade crafts.",
+  "o": [
+   "In addition,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “In addition,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:626603",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe mural is not only colorful. ___ it tells the story of the whole neighborhood.",
+  "o": [
+   "Indeed,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “Indeed,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:634522",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nSome words in English come from other languages. ___ “piano” comes from Italian.",
+  "o": [
+   "For example,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For example,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:2:642441",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe treaty is more than a formality. ___ it reshapes trade across the region.",
+  "o": [
+   "In fact,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “In fact,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:16841",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nDrivers must renew their permits every year. ___ they may be fined.",
+  "o": [
+   "Otherwise,",
+   "For example,",
+   "Similarly,",
+   "Moreover,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: koşul ve olumsuz sonuç. Doğru geçiş: “Otherwise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:32679",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Several inventions began as accidents. ___, penicillin was discovered by chance.",
+  "o": [
+   "For instance",
+   "Consequently",
+   "Moreover",
+   "Similarly"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For instance” kurar.",
+  "w": [
+   "",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:40598",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Prices rose sharply last year. ___, wages stayed almost the same.",
+  "o": [
+   "In contrast",
+   "Moreover",
+   "As a result",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “In contrast” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:48517",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe treaty is more than a formality. ___ it reshapes trade across the region.",
+  "o": [
+   "Indeed,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “Indeed,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:80193",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The plan seemed too risky to try. ___, it succeeded beyond everyone’s expectations.",
+  "o": [
+   "However",
+   "Likewise",
+   "In addition",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “However” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:119788",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nStudents should turn in the form by Friday. ___ they will not be enrolled for the spring term.",
+  "o": [
+   "Otherwise,",
+   "For example,",
+   "Similarly,",
+   "Moreover,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: koşul ve olumsuz sonuç. Doğru geçiş: “Otherwise,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: koşul ve olumsuz sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:127707",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Spain’s coastline depends on summer tourism. ___, Greece’s islands rely on visitors in July and August.",
+  "o": [
+   "Similarly",
+   "Furthermore",
+   "As a result",
+   "For instance"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: benzerlik. Bu ilişkiyi “Similarly” kurar.",
+  "w": [
+   "",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:151464",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nMany animals have adapted to extreme cold. ___ the Arctic fox grows a thicker coat each winter.",
+  "o": [
+   "For example,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For example,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:167302",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe course is well taught. ___ the assignments are very demanding.",
+  "o": [
+   "Still,",
+   "Similarly,",
+   "For example,",
+   "As a result,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: çekince/nitelendirme. Doğru geçiş: “Still,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: çekince/nitelendirme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:206897",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe course teaches basic statistics. ___ it introduces students to data visualization.",
+  "o": [
+   "Furthermore,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Furthermore,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:238573",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Demand for electric cars increased. ___, manufacturers expanded their factories.",
+  "o": [
+   "Therefore",
+   "For instance",
+   "Similarly",
+   "In addition"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Therefore” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:286087",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe park has miles of walking trails. ___ it has a large playground for children.",
+  "o": [
+   "Furthermore,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Furthermore,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:317763",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The river’s water level dropped steadily. ___, the town introduced water-saving rules.",
+  "o": [
+   "Consequently",
+   "In addition",
+   "Likewise",
+   "However"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Consequently” kurar.",
+  "w": [
+   "",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:325682",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe proposal was widely criticized. ___ the council approved it unanimously.",
+  "o": [
+   "Nevertheless,",
+   "Therefore,",
+   "For example,",
+   "Similarly,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: ödün (karşıt sonuç). Doğru geçiş: “Nevertheless,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç).",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: ödün (karşıt sonuç)."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:349439",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe new bridge is not just convenient. ___ it has cut commuting times in half.",
+  "o": [
+   "In fact,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “In fact,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:460305",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The bridge was found to be unsafe. ___, engineers closed it immediately.",
+  "o": [
+   "Therefore",
+   "For instance",
+   "However",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Therefore” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:491981",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nRegular exercise has many benefits. ___ it can improve sleep and lower stress.",
+  "o": [
+   "For example,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For example,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:547414",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe soup was not merely good. ___ it was the best the critic had ever tasted.",
+  "o": [
+   "In fact,",
+   "However,",
+   "Meanwhile,",
+   "For instance,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: vurgu. Doğru geçiş: “In fact,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: vurgu."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:610766",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Urban areas face several environmental problems. ___, air pollution is a growing concern.",
+  "o": [
+   "For example",
+   "Nevertheless",
+   "Similarly",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For example” kurar.",
+  "w": [
+   "",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:666199",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Early reports claimed the drug was safe. ___, later studies found serious side effects.",
+  "o": [
+   "However",
+   "As a result",
+   "Moreover",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “However” kurar.",
+  "w": [
+   "",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:674118",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe school could extend the day. ___ it could add a summer session.",
+  "o": [
+   "Instead,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Instead,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:682037",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Some plants have unusual ways of getting nutrients. ___, the Venus flytrap catches insects.",
+  "o": [
+   "For example",
+   "Likewise",
+   "In contrast",
+   "Therefore"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: örnek verme. Bu ilişkiyi “For example” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki örnek verme.",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki örnek verme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:713713",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe app tracks daily steps. ___ it records sleep and heart rate.",
+  "o": [
+   "In addition,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “In addition,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:856255",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Regular exercise strengthens the heart. ___, it improves sleep quality.",
+  "o": [
+   "In addition",
+   "Nevertheless",
+   "For instance",
+   "Consequently"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “In addition” kurar.",
+  "w": [
+   "",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:895850",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Her first novel was praised for its realism. ___, her second won awards for its honest characters.",
+  "o": [
+   "Likewise",
+   "Furthermore",
+   "For example",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: benzerlik. Bu ilişkiyi “Likewise” kurar.",
+  "w": [
+   "",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki benzerlik."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:911688",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Prices rose sharply last year. ___, wages stayed almost the same.",
+  "o": [
+   "However",
+   "Moreover",
+   "For example",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “However” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:967121",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Heavy snow covered the roads overnight. ___, the school opened two hours late.",
+  "o": [
+   "Therefore",
+   "For instance",
+   "In addition",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “Therefore” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:982959",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nSleep improved memory, focus, and mood in every group tested. ___ the benefits of regular sleep are hard to overstate.",
+  "o": [
+   "In conclusion,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “In conclusion,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1022554",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe app tracks daily steps. ___ it records sleep and heart rate.",
+  "o": [
+   "Furthermore,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “Furthermore,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1030473",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nRegular exercise has many benefits. ___ it can improve sleep and lower stress.",
+  "o": [
+   "For instance,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For instance,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1046311",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Heavy snow covered the roads overnight. ___, the school opened two hours late.",
+  "o": [
+   "As a result",
+   "Moreover",
+   "Nevertheless",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “As a result” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1070068",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The river’s water level dropped steadily. ___, the town introduced water-saving rules.",
+  "o": [
+   "As a result",
+   "Moreover",
+   "Similarly",
+   "Nevertheless"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “As a result” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1220529",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe team could replace the old server. ___ it could move its data to the cloud.",
+  "o": [
+   "Instead,",
+   "Similarly,",
+   "Consequently,",
+   "For example,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: seçenek. Doğru geçiş: “Instead,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: seçenek."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1260124",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe program cut costs, raised quality, and shortened wait times. ___ it has been a clear success.",
+  "o": [
+   "Overall,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “Overall,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1268043",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nSeveral cities have banned plastic bags. ___ Seattle introduced its ban in 2012.",
+  "o": [
+   "For instance,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For instance,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1299719",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Regular exercise strengthens the heart. ___, it improves sleep quality.",
+  "o": [
+   "Moreover",
+   "In contrast",
+   "Therefore",
+   "Similarly"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Moreover” kurar.",
+  "w": [
+   "",
+   "“In contrast” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1418504",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nRenewable energy can come from many sources. ___ wind turbines now power thousands of homes.",
+  "o": [
+   "For instance,",
+   "However,",
+   "Therefore,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinci cümledeki genel ifadenin bir örneği. Örnek bağlacı: “For instance,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle bir örnek.",
+   "Sonuç ilişkisi yok; örnek veriliyor.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1537289",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The new library has thousands of books. ___, it offers free internet and study rooms.",
+  "o": [
+   "In addition",
+   "Nevertheless",
+   "For example",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “In addition” kurar.",
+  "w": [
+   "",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1545208",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The museum’s collection is vast. ___, its building is a landmark of modern design.",
+  "o": [
+   "Moreover",
+   "Therefore",
+   "However",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Moreover” kurar.",
+  "w": [
+   "",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:1576884",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The first experiment failed. ___, the team gained useful data from it.",
+  "o": [
+   "However",
+   "Furthermore",
+   "Likewise",
+   "For instance"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “However” kurar.",
+  "w": [
+   "",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2012429",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe program cut costs, raised quality, and shortened wait times. ___ it has been a clear success.",
+  "o": [
+   "In conclusion,",
+   "For instance,",
+   "Meanwhile,",
+   "However,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciyle şu ilişkiyi kuruyor: özet. Doğru geçiş: “In conclusion,”.",
+  "w": [
+   "",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet.",
+   "Cümleler arasındaki ilişkiyi yansıtmıyor: özet."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2059943",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The new library has thousands of books. ___, it offers free internet and study rooms.",
+  "o": [
+   "Moreover",
+   "Likewise",
+   "For example",
+   "Nevertheless"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Moreover” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2162890",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text with the most logical transition?\n\nThe course teaches basic statistics. ___ it introduces students to data visualization.",
+  "o": [
+   "In addition,",
+   "However,",
+   "For example,",
+   "In contrast,"
+  ],
+  "a": 0,
+  "e": "İkinci cümle birinciye yeni bir bilgi ekliyor. Ekleme bağlacı: “In addition,”.",
+  "w": [
+   "",
+   "Zıtlık yok; ikinci cümle ek bilgi veriyor.",
+   "İkinci cümle bir örnek değil, ek bilgi.",
+   "Zıtlık yok."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2186647",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Prices rose sharply last year. ___, wages stayed almost the same.",
+  "o": [
+   "Nevertheless",
+   "Furthermore",
+   "Similarly",
+   "As a result"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “Nevertheless” kurar.",
+  "w": [
+   "",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Similarly” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“As a result” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2321270",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Most birds fly south in winter. ___, the emperor penguin stays in Antarctica.",
+  "o": [
+   "However",
+   "In addition",
+   "Therefore",
+   "Likewise"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “However” kurar.",
+  "w": [
+   "",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2455893",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The first experiment failed. ___, the team gained useful data from it.",
+  "o": [
+   "Nevertheless",
+   "For instance",
+   "Consequently",
+   "Furthermore"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “Nevertheless” kurar.",
+  "w": [
+   "",
+   "“For instance” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Furthermore” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2558840",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Demand for electric cars increased. ___, manufacturers expanded their factories.",
+  "o": [
+   "As a result",
+   "In addition",
+   "Likewise",
+   "Nevertheless"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: neden-sonuç. Bu ilişkiyi “As a result” kurar.",
+  "w": [
+   "",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki neden-sonuç.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki neden-sonuç."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:2725139",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Most birds fly south in winter. ___, the emperor penguin stays in Antarctica.",
+  "o": [
+   "In contrast",
+   "Moreover",
+   "Consequently",
+   "For example"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: zıtlık. Bu ilişkiyi “In contrast” kurar.",
+  "w": [
+   "",
+   "“Moreover” ekleme bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“Consequently” neden-sonuç bildirir; bu iki cümle arasındaki ilişki zıtlık.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki zıtlık."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:3105251",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "The app is easy to use. ___, it works without an internet connection.",
+  "o": [
+   "Furthermore",
+   "Likewise",
+   "Nevertheless",
+   "Therefore"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: ekleme. Bu ilişkiyi “Furthermore” kurar.",
+  "w": [
+   "",
+   "“Likewise” benzerlik bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Nevertheless” zıtlık bildirir; bu iki cümle arasındaki ilişki ekleme.",
+   "“Therefore” neden-sonuç bildirir; bu iki cümle arasındaki ilişki ekleme."
+  ]
+ },
+ {
+  "id": "g:r-trans:3:3160684",
+  "skill": "r-trans",
+  "sec": "RW",
+  "d": 3,
+  "q": "Her first novel was praised for its realism. ___, her second won awards for its honest characters.",
+  "o": [
+   "Similarly",
+   "In addition",
+   "For example",
+   "However"
+  ],
+  "a": 0,
+  "e": "İki cümle arasındaki ilişki: benzerlik. Bu ilişkiyi “Similarly” kurar.",
+  "w": [
+   "",
+   "“In addition” ekleme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“For example” örnek verme bildirir; bu iki cümle arasındaki ilişki benzerlik.",
+   "“However” zıtlık bildirir; bu iki cümle arasındaki ilişki benzerlik."
+  ]
+ }
+]

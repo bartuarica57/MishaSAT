@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-prob:1:8920",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 3 red marbles and 8 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "3/11",
+   "3/8",
+   "8/11",
+   "1/11"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 3/11 = 3/11.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:16839",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 4 red marbles and 8 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "1/3",
+   "1/2",
+   "2/3",
+   "1/12"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 4/12 = 1/3.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:24758",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair coin is flipped 6 times. How many different sequences of heads and tails are possible?",
+  "o": [
+   "64",
+   "12",
+   "37",
+   "10"
+  ],
+  "a": 0,
+  "e": "Her atış 2 sonuç: 2⁶ = 64.",
+  "w": [
+   "",
+   "Üstel artışı çarpma sanmışsın.",
+   "Karesini almışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:32677",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 25 students, 9 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "16/25",
+   "9/25",
+   "16/9",
+   "1/25"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 25 − 9 = 16. Olasılık 16/25.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:40596",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 4 red, 4 blue, and 3 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "4/11",
+   "4/7",
+   "1/2",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 4/11 = 4/11.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Yeşil bilyeleri saymamışsın.",
+   "Renk sayısına göre 1/3 demişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:48515",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 3/8. What is the probability that the bus is not late?",
+  "o": [
+   "5/8",
+   "3/8",
+   "5/3",
+   "1/8"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 3/8 = 5/8.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:56434",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 3?",
+  "o": [
+   "1/2",
+   "2/3",
+   "1",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "Sonucu 3 değerinden büyük olanlar 3 tane. Olasılık: 1/2.",
+  "w": [
+   "",
+   "Sınır değeri de saymışsın.",
+   "Paydayı yanlış almışsın.",
+   "Bir eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:64353",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 4 red, 9 blue, and 3 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "9/16",
+   "9/7",
+   "1/4",
+   "9/13"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 9/16 = 9/16.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Yeşil bilyeleri saymamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:72272",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 6 red marbles and 6 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "1/2",
+   "1",
+   "1/12",
+   "7/12"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 6/12 = 1/2.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Sadece bir bilye olasılığı.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:80191",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 7 red, 9 blue, and 2 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "1/2",
+   "1",
+   "7/18",
+   "9/16"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 9/18 = 1/2.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Yeşil bilyeleri saymamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:88110",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 21 students, 15 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "2/7",
+   "5/7",
+   "2/5",
+   "1/21"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 21 − 15 = 6. Olasılık 2/7.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:96029",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 27. What is the probability that it is a multiple of 3?",
+  "o": [
+   "1/3",
+   "1/9",
+   "10/27",
+   "8/27"
+  ],
+  "a": 0,
+  "e": "1 ile 27 arasında 3 sayısının katlarından 9 tane var. Olasılık: 1/3.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:103948",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 2 red marbles and 5 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "2/7",
+   "2/5",
+   "5/7",
+   "1/7"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 2/7 = 2/7.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:111867",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 3/10. What is the probability that the bus is not late?",
+  "o": [
+   "7/10",
+   "3/10",
+   "7/3",
+   "1/10"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 3/10 = 7/10.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:119786",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 5 red marbles and 3 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "5/8",
+   "5/3",
+   "3/8",
+   "1/8"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 5/8 = 5/8.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:127705",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 6 red, 4 blue, and 4 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "2/7",
+   "2/5",
+   "3/7",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 4/14 = 2/7.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Renk sayısına göre 1/3 demişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:143543",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 7/9. What is the probability that the bus is not late?",
+  "o": [
+   "2/9",
+   "7/9",
+   "2/7",
+   "1/9"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 7/9 = 2/9.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:151462",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 22 students, 15 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "7/22",
+   "15/22",
+   "7/15",
+   "1/22"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 22 − 15 = 7. Olasılık 7/22.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:167300",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 5/6. What is the probability that the bus is not late?",
+  "o": [
+   "1/6",
+   "5/6",
+   "1/5",
+   "1"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 5/6 = 1/6.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Paydayı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:175219",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 29. What is the probability that it is a multiple of 5?",
+  "o": [
+   "5/29",
+   "6/29",
+   "1/5",
+   "4/29"
+  ],
+  "a": 0,
+  "e": "1 ile 29 arasında 5 sayısının katlarından 5 tane var. Olasılık: 5/29.",
+  "w": [
+   "",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:183138",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 29 students, 18 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "11/29",
+   "18/29",
+   "11/18",
+   "1/29"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 29 − 18 = 11. Olasılık 11/29.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:191057",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 1?",
+  "o": [
+   "5/6",
+   "1/6",
+   "1",
+   "5"
+  ],
+  "a": 0,
+  "e": "Sonucu 1 değerinden büyük olanlar 5 tane. Olasılık: 5/6.",
+  "w": [
+   "",
+   "Küçük veya eşit olanları saymışsın.",
+   "Sınır değeri de saymışsın.",
+   "Paydayı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:198976",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 30. What is the probability that it is a multiple of 4?",
+  "o": [
+   "7/30",
+   "2/15",
+   "4/15",
+   "1/4"
+  ],
+  "a": 0,
+  "e": "1 ile 30 arasında 4 sayısının katlarından 7 tane var. Olasılık: 7/30.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:206895",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 8/12. What is the probability that the bus is not late?",
+  "o": [
+   "1/3",
+   "2/3",
+   "1/2",
+   "1/12"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 8/12 = 1/3.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:214814",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair coin is flipped 5 times. How many different sequences of heads and tails are possible?",
+  "o": [
+   "32",
+   "10",
+   "26",
+   "9"
+  ],
+  "a": 0,
+  "e": "Her atış 2 sonuç: 2⁵ = 32.",
+  "w": [
+   "",
+   "Üstel artışı çarpma sanmışsın.",
+   "Karesini almışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:230652",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 38. What is the probability that it is a multiple of 7?",
+  "o": [
+   "5/38",
+   "7/38",
+   "3/19",
+   "1/7"
+  ],
+  "a": 0,
+  "e": "1 ile 38 arasında 7 sayısının katlarından 5 tane var. Olasılık: 5/38.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:238571",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 6 red, 2 blue, and 5 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "2/13",
+   "2/11",
+   "6/13",
+   "1/4"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 2/13 = 2/13.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Yeşil bilyeleri saymamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:246490",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 5 red, 8 blue, and 9 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "4/11",
+   "4/7",
+   "5/22",
+   "8/13"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 8/22 = 4/11.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Yeşil bilyeleri saymamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:254409",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 24 students, 14 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "5/12",
+   "7/12",
+   "5/7",
+   "1/24"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 24 − 14 = 10. Olasılık 5/12.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:262328",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 3 red marbles and 4 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "3/7",
+   "3/4",
+   "4/7",
+   "1/7"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 3/7 = 3/7.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:270247",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 40. What is the probability that it is a multiple of 6?",
+  "o": [
+   "3/20",
+   "7/40",
+   "1/6",
+   "1/8"
+  ],
+  "a": 0,
+  "e": "1 ile 40 arasında 6 sayısının katlarından 6 tane var. Olasılık: 3/20.",
+  "w": [
+   "",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:278166",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair coin is flipped 3 times. How many different sequences of heads and tails are possible?",
+  "o": [
+   "8",
+   "6",
+   "10",
+   "7"
+  ],
+  "a": 0,
+  "e": "Her atış 2 sonuç: 2³ = 8.",
+  "w": [
+   "",
+   "Üstel artışı çarpma sanmışsın.",
+   "Karesini almışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:294004",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 6 red marbles and 8 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "3/7",
+   "3/4",
+   "4/7",
+   "1/14"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 6/14 = 3/7.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:301923",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 4?",
+  "o": [
+   "1/3",
+   "2/3",
+   "1/2",
+   "1/6"
+  ],
+  "a": 0,
+  "e": "Sonucu 4 değerinden büyük olanlar 2 tane. Olasılık: 1/3.",
+  "w": [
+   "",
+   "Küçük veya eşit olanları saymışsın.",
+   "Sınır değeri de saymışsın.",
+   "Bir eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:309842",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A fair six-sided die is rolled once. What is the probability of rolling a number greater than 2?",
+  "o": [
+   "2/3",
+   "1/3",
+   "5/6",
+   "2"
+  ],
+  "a": 0,
+  "e": "Sonucu 2 değerinden büyük olanlar 4 tane. Olasılık: 2/3.",
+  "w": [
+   "",
+   "Küçük veya eşit olanları saymışsın.",
+   "Sınır değeri de saymışsın.",
+   "Paydayı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:325680",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 20 students, 13 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "7/20",
+   "13/20",
+   "7/13",
+   "1/20"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 20 − 13 = 7. Olasılık 7/20.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:333599",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 2/8. What is the probability that the bus is not late?",
+  "o": [
+   "3/4",
+   "1/4",
+   "3",
+   "1/8"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 2/8 = 3/4.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:341518",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 34. What is the probability that it is a multiple of 3?",
+  "o": [
+   "11/34",
+   "3/34",
+   "6/17",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "1 ile 34 arasında 3 sayısının katlarından 11 tane var. Olasılık: 11/34.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:349437",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 2/5. What is the probability that the bus is not late?",
+  "o": [
+   "3/5",
+   "2/5",
+   "3/2",
+   "1/5"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 2/5 = 3/5.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:357356",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 29. What is the probability that it is a multiple of 4?",
+  "o": [
+   "7/29",
+   "4/29",
+   "8/29",
+   "1/4"
+  ],
+  "a": 0,
+  "e": "1 ile 29 arasında 4 sayısının katlarından 7 tane var. Olasılık: 7/29.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:365275",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "The probability that a bus is late is 2/12. What is the probability that the bus is not late?",
+  "o": [
+   "5/6",
+   "1/6",
+   "5",
+   "1/12"
+  ],
+  "a": 0,
+  "e": "Tümleyen olasılığı: 1 − 2/12 = 5/6.",
+  "w": [
+   "",
+   "Geç kalma olasılığını yazmışsın; tümleyeni istenir.",
+   "Olasılık yerine oran kurmuşsun.",
+   "Yalnızca bir sonucu almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:373194",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 20 students, 11 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "9/20",
+   "11/20",
+   "9/11",
+   "1/20"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 20 − 11 = 9. Olasılık 9/20.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:381113",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 24. What is the probability that it is a multiple of 4?",
+  "o": [
+   "1/4",
+   "1/6",
+   "7/24",
+   "5/24"
+  ],
+  "a": 0,
+  "e": "1 ile 24 arasında 4 sayısının katlarından 6 tane var. Olasılık: 1/4.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:389032",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 5 red marbles and 7 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "5/12",
+   "5/7",
+   "7/12",
+   "1/12"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 5/12 = 5/12.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Mavi olasılığını bulmuşsun.",
+   "Sadece bir bilye olasılığı."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:404870",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 7 red, 5 blue, and 3 green marbles. If one marble is chosen at random, what is the probability that it is blue?",
+  "o": [
+   "1/3",
+   "1/2",
+   "7/15",
+   "5/12"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 5/15 = 1/3.",
+  "w": [
+   "",
+   "Mavi olmayanlara oranlamışsın; toplam bilye sayısına bölünmeli.",
+   "Kırmızı sayısını almışsın.",
+   "Yeşil bilyeleri saymamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:428627",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "In a class of 31 students, 25 are girls. If one student is chosen at random, what is the probability that the student is a boy?",
+  "o": [
+   "6/31",
+   "25/31",
+   "6/25",
+   "1/31"
+  ],
+  "a": 0,
+  "e": "Erkek sayısı 31 − 25 = 6. Olasılık 6/31.",
+  "w": [
+   "",
+   "Kızların olasılığını yazmışsın.",
+   "Oran kurmuşsun; olasılık toplama bölünür.",
+   "Tek bir öğrenciyi almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:436546",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 30. What is the probability that it is a multiple of 3?",
+  "o": [
+   "1/3",
+   "1/10",
+   "11/30",
+   "3/10"
+  ],
+  "a": 0,
+  "e": "1 ile 30 arasında 3 sayısının katlarından 10 tane var. Olasılık: 1/3.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:444465",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 39. What is the probability that it is a multiple of 3?",
+  "o": [
+   "1/3",
+   "1/13",
+   "14/39",
+   "4/13"
+  ],
+  "a": 0,
+  "e": "1 ile 39 arasında 3 sayısının katlarından 13 tane var. Olasılık: 1/3.",
+  "w": [
+   "",
+   "Çarpanı pay yapmışsın.",
+   "Bir fazla katı saymışsın.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:460303",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A bag contains 5 red marbles and 5 blue marbles. If one marble is chosen at random, what is the probability that it is red?",
+  "o": [
+   "1/2",
+   "1",
+   "1/10",
+   "3/5"
+  ],
+  "a": 0,
+  "e": "Olasılık = istenen / toplam = 5/10 = 1/2.",
+  "w": [
+   "",
+   "Kırmızı/mavi oranını bulmuşsun; olasılık için toplama bölmelisin.",
+   "Sadece bir bilye olasılığı.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:1:468222",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 1,
+  "q": "A number is chosen at random from the integers 1 through 27. What is the probability that it is a multiple of 5?",
+  "o": [
+   "5/27",
+   "2/9",
+   "1/5",
+   "4/27"
+  ],
+  "a": 0,
+  "e": "1 ile 27 arasında 5 sayısının katlarından 5 tane var. Olasılık: 5/27.",
+  "w": [
+   "",
+   "Bir fazla katı saymışsın.",
+   "Yaklaşık değer vermişsin; kesin sayım gerekir.",
+   "Bir eksik katı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:8921",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.3 and P(B) = 0.4. What is the probability that A or B occurs?",
+  "o": [
+   "0.7",
+   "0.12",
+   "0.1",
+   "0.3"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.7.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Tümleyeni almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:16840",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 2 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/21",
+   "4/49",
+   "2/7",
+   "2/49"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 2/7. İkinci kırmızı 1/6. Çarp: 1/21.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:24759",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.4 and P(B) = 0.4. What is the probability that A or B occurs?",
+  "o": [
+   "0.8",
+   "0.16",
+   "0.2",
+   "0.9"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.8.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Tümleyeni almışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:32678",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 3 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "3/55",
+   "9/121",
+   "3/11",
+   "6/121"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 3/11. İkinci kırmızı 2/10. Çarp: 3/55.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:40597",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.2 and P(B) = 0.3. What is the probability that A or B occurs?",
+  "o": [
+   "0.5",
+   "0.06",
+   "0.1",
+   "0.6"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.5.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:48516",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 26 students, 12 play soccer, 11 play basketball, and 3 play both. How many students play neither sport?",
+  "o": [
+   "6",
+   "3",
+   "23",
+   "20"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 12 + 11 − 3 = 20. Hiçbirini oynamayan: 26 − 20 = 6.",
+  "w": [
+   "",
+   "Her ikisini oynayanı iki kez çıkarmışsın.",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "En az bir sporu oynayanları yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:56435",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 25 students, 13 play soccer, 12 play basketball, and 4 play both. How many students play neither sport?",
+  "o": [
+   "4",
+   "21",
+   "12",
+   "5"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 13 + 12 − 4 = 21. Hiçbirini oynamayan: 25 − 21 = 4.",
+  "w": [
+   "",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "Yalnızca bir sporu çıkarmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:64354",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 4 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "2/7",
+   "16/49",
+   "4/7",
+   "12/49"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 4/7. İkinci kırmızı 3/6. Çarp: 2/7.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:72273",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A spinner has 12 equal sections numbered 1 through 12. What is the probability that it lands on a prime number?",
+  "o": [
+   "5/12",
+   "1/2",
+   "7/12",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "1 ile 12 arasında 5 asal sayı var. Olasılık: 5/12.",
+  "w": [
+   "",
+   "1’i de asal saymışsın; 1 asal değildir.",
+   "Asal olmayanları saymışsın.",
+   "Bir asalı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:80192",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Two fair six-sided dice are rolled. What is the probability that the sum of the two numbers is 11?",
+  "o": [
+   "1/18",
+   "1/36",
+   "1/12",
+   "1/6"
+  ],
+  "a": 0,
+  "e": "Toplamı 11 yapan 2 sonuç var, toplam 36 sonuç. Olasılık 1/18.",
+  "w": [
+   "",
+   "Yalnızca bir sonucu saymışsın.",
+   "Bir sonucu fazla saymışsın.",
+   "Örnek uzayını yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:88111",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 2 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/45",
+   "1/25",
+   "1/5",
+   "1/50"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 2/10. İkinci kırmızı 1/9. Çarp: 1/45.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:96030",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Two fair six-sided dice are rolled. What is the probability that the sum of the two numbers is 8?",
+  "o": [
+   "5/36",
+   "1/36",
+   "1/6",
+   "5/12"
+  ],
+  "a": 0,
+  "e": "Toplamı 8 yapan 5 sonuç var, toplam 36 sonuç. Olasılık 5/36.",
+  "w": [
+   "",
+   "Yalnızca bir sonucu saymışsın.",
+   "Bir sonucu fazla saymışsın.",
+   "Örnek uzayını yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:103949",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 25 students, 13 play soccer, 12 play basketball, and 3 play both. How many students play neither sport?",
+  "o": [
+   "3",
+   "22",
+   "12",
+   "4"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 13 + 12 − 3 = 22. Hiçbirini oynamayan: 25 − 22 = 3.",
+  "w": [
+   "",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "Yalnızca bir sporu çıkarmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:119787",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 67 people surveyed, 27 are under 30. Of those under 30, 8 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "8/27",
+   "8/67",
+   "27/67",
+   "59/67"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 27 kişi. Bunlardan 8 kişi tercih ediyor. Olasılık: 8/27.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:135625",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.4 and P(B) = 0.3. What is the probability that A or B occurs?",
+  "o": [
+   "0.7",
+   "0.12",
+   "−0.1",
+   "0.3"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.7.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Tümleyeni almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:151463",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 86 people surveyed, 27 are under 30. Of those under 30, 18 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "2/3",
+   "9/43",
+   "27/86",
+   "34/43"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 27 kişi. Bunlardan 18 kişi tercih ediyor. Olasılık: 2/3.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:167301",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 81 people surveyed, 24 are under 30. Of those under 30, 11 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "11/24",
+   "11/81",
+   "8/27",
+   "70/81"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 24 kişi. Bunlardan 11 kişi tercih ediyor. Olasılık: 11/24.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:175220",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 2 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/28",
+   "1/16",
+   "1/4",
+   "1/32"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 2/8. İkinci kırmızı 1/7. Çarp: 1/28.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:183139",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 27 students, 9 play soccer, 11 play basketball, and 3 play both. How many students play neither sport?",
+  "o": [
+   "10",
+   "7",
+   "24",
+   "17"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 9 + 11 − 3 = 17. Hiçbirini oynamayan: 27 − 17 = 10.",
+  "w": [
+   "",
+   "Her ikisini oynayanı iki kez çıkarmışsın.",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "En az bir sporu oynayanları yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:191058",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Two fair six-sided dice are rolled. What is the probability that the sum of the two numbers is 10?",
+  "o": [
+   "1/12",
+   "1/36",
+   "1/9",
+   "1/4"
+  ],
+  "a": 0,
+  "e": "Toplamı 10 yapan 3 sonuç var, toplam 36 sonuç. Olasılık 1/12.",
+  "w": [
+   "",
+   "Yalnızca bir sonucu saymışsın.",
+   "Bir sonucu fazla saymışsın.",
+   "Örnek uzayını yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:198977",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 4 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "2/15",
+   "4/25",
+   "2/5",
+   "3/25"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 4/10. İkinci kırmızı 3/9. Çarp: 2/15.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:206896",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 79 people surveyed, 55 are under 30. Of those under 30, 27 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "27/55",
+   "27/79",
+   "55/79",
+   "52/79"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 55 kişi. Bunlardan 27 kişi tercih ediyor. Olasılık: 27/55.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:214815",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 87 people surveyed, 36 are under 30. Of those under 30, 16 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "4/9",
+   "16/87",
+   "12/29",
+   "71/87"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 36 kişi. Bunlardan 16 kişi tercih ediyor. Olasılık: 4/9.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:230653",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A spinner has 10 equal sections numbered 1 through 10. What is the probability that it lands on a prime number?",
+  "o": [
+   "2/5",
+   "1/2",
+   "3/5",
+   "3/10"
+  ],
+  "a": 0,
+  "e": "1 ile 10 arasında 4 asal sayı var. Olasılık: 2/5.",
+  "w": [
+   "",
+   "1’i de asal saymışsın; 1 asal değildir.",
+   "Asal olmayanları saymışsın.",
+   "Bir asalı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:238572",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Two fair six-sided dice are rolled. What is the probability that the sum of the two numbers is 9?",
+  "o": [
+   "1/9",
+   "1/36",
+   "5/36",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "Toplamı 9 yapan 4 sonuç var, toplam 36 sonuç. Olasılık 1/9.",
+  "w": [
+   "",
+   "Yalnızca bir sonucu saymışsın.",
+   "Bir sonucu fazla saymışsın.",
+   "Örnek uzayını yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:246491",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.1 and P(B) = 0.3. What is the probability that A or B occurs?",
+  "o": [
+   "0.4",
+   "0.03",
+   "0.2",
+   "0.6"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.4.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Tümleyeni almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:254410",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 5 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "2/9",
+   "1/4",
+   "1/2",
+   "1/5"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 5/10. İkinci kırmızı 4/9. Çarp: 2/9.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:262329",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.1 and P(B) = 0.4. What is the probability that A or B occurs?",
+  "o": [
+   "0.5",
+   "0.04",
+   "0.3",
+   "0.6"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.5.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:270248",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 90 people surveyed, 31 are under 30. Of those under 30, 14 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "14/31",
+   "7/45",
+   "31/90",
+   "38/45"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 31 kişi. Bunlardan 14 kişi tercih ediyor. Olasılık: 14/31.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:278167",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 30 students, 11 play soccer, 12 play basketball, and 2 play both. How many students play neither sport?",
+  "o": [
+   "9",
+   "7",
+   "28",
+   "21"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 11 + 12 − 2 = 21. Hiçbirini oynamayan: 30 − 21 = 9.",
+  "w": [
+   "",
+   "Her ikisini oynayanı iki kez çıkarmışsın.",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "En az bir sporu oynayanları yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:286086",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.2 and P(B) = 0.5. What is the probability that A or B occurs?",
+  "o": [
+   "0.7",
+   "0.1",
+   "0.3",
+   "0.8"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.7.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:301924",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A spinner has 15 equal sections numbered 1 through 15. What is the probability that it lands on a prime number?",
+  "o": [
+   "2/5",
+   "7/15",
+   "3/5",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "1 ile 15 arasında 6 asal sayı var. Olasılık: 2/5.",
+  "w": [
+   "",
+   "1’i de asal saymışsın; 1 asal değildir.",
+   "Asal olmayanları saymışsın.",
+   "Bir asalı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:309843",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 3 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/7",
+   "9/49",
+   "3/7",
+   "6/49"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 3/7. İkinci kırmızı 2/6. Çarp: 1/7.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:317762",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 4 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/6",
+   "16/81",
+   "4/9",
+   "4/27"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 4/9. İkinci kırmızı 3/8. Çarp: 1/6.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:357357",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.2 and P(B) = 0.4. What is the probability that A or B occurs?",
+  "o": [
+   "0.6",
+   "0.08",
+   "0.2",
+   "0.4"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.6.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Tümleyeni almışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:365276",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 25 students, 12 play soccer, 9 play basketball, and 6 play both. How many students play neither sport?",
+  "o": [
+   "10",
+   "4",
+   "19",
+   "15"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 12 + 9 − 6 = 15. Hiçbirini oynamayan: 25 − 15 = 10.",
+  "w": [
+   "",
+   "Her ikisini oynayanı iki kez çıkarmışsın.",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "En az bir sporu oynayanları yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:373195",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 74 people surveyed, 48 are under 30. Of those under 30, 20 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "5/12",
+   "10/37",
+   "24/37",
+   "27/37"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 48 kişi. Bunlardan 20 kişi tercih ediyor. Olasılık: 5/12.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:381114",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 77 people surveyed, 51 are under 30. Of those under 30, 10 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "10/51",
+   "10/77",
+   "51/77",
+   "67/77"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 51 kişi. Bunlardan 10 kişi tercih ediyor. Olasılık: 10/51.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:404871",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 6 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/3",
+   "9/25",
+   "3/5",
+   "3/10"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 6/10. İkinci kırmızı 5/9. Çarp: 1/3.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:412790",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 2 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "1/10",
+   "4/25",
+   "2/5",
+   "2/25"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 2/5. İkinci kırmızı 1/4. Çarp: 1/10.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:436547",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 74 people surveyed, 52 are under 30. Of those under 30, 8 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "2/13",
+   "4/37",
+   "26/37",
+   "33/37"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 52 kişi. Bunlardan 8 kişi tercih ediyor. Olasılık: 2/13.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:444466",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 77 people surveyed, 31 are under 30. Of those under 30, 25 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "25/31",
+   "25/77",
+   "31/77",
+   "52/77"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 31 kişi. Bunlardan 25 kişi tercih ediyor. Olasılık: 25/31.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:460304",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "In a survey of 25 students, 12 play soccer, 12 play basketball, and 5 play both. How many students play neither sport?",
+  "o": [
+   "6",
+   "1",
+   "20",
+   "19"
+  ],
+  "a": 0,
+  "e": "En az birini oynayan: 12 + 12 − 5 = 19. Hiçbirini oynamayan: 25 − 19 = 6.",
+  "w": [
+   "",
+   "Her ikisini oynayanı iki kez çıkarmışsın.",
+   "Yalnızca her ikisini oynayanı çıkarmışsın.",
+   "En az bir sporu oynayanları yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:468223",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A spinner has 20 equal sections numbered 1 through 20. What is the probability that it lands on a prime number?",
+  "o": [
+   "2/5",
+   "9/20",
+   "3/5",
+   "7/20"
+  ],
+  "a": 0,
+  "e": "1 ile 20 arasında 8 asal sayı var. Olasılık: 2/5.",
+  "w": [
+   "",
+   "1’i de asal saymışsın; 1 asal değildir.",
+   "Asal olmayanları saymışsın.",
+   "Bir asalı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:484061",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 51 people surveyed, 23 are under 30. Of those under 30, 12 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "12/23",
+   "4/17",
+   "23/51",
+   "13/17"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 23 kişi. Bunlardan 12 kişi tercih ediyor. Olasılık: 12/23.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:491980",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 4 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "3/14",
+   "1/4",
+   "1/2",
+   "3/16"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 4/8. İkinci kırmızı 3/7. Çarp: 3/14.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:515737",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 87 people surveyed, 27 are under 30. Of those under 30, 17 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "17/27",
+   "17/87",
+   "9/29",
+   "70/87"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 27 kişi. Bunlardan 17 kişi tercih ediyor. Olasılık: 17/27.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:523656",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "A bag contains 5 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that both are red?",
+  "o": [
+   "2/11",
+   "25/121",
+   "5/11",
+   "20/121"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı 5/11. İkinci kırmızı 4/10. Çarp: 2/11.",
+  "w": [
+   "",
+   "Geri koyarak çekme gibi hesaplamışsın.",
+   "Sadece ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte paydayı 1 azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:539494",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Events A and B cannot happen at the same time. P(A) = 0.4 and P(B) = 0.5. What is the probability that A or B occurs?",
+  "o": [
+   "0.9",
+   "0.2",
+   "0.1",
+   "1"
+  ],
+  "a": 0,
+  "e": "Birlikte olamayan olaylarda P(A veya B) = P(A) + P(B) = 0.9.",
+  "w": [
+   "",
+   "Çarpmışsın; birlikte olamayan olaylarda olasılıklar toplanır.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:2:547413",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 2,
+  "q": "Of 56 people surveyed, 22 are under 30. Of those under 30, 12 prefer streaming. If a person under 30 is chosen at random, what is the probability that this person prefers streaming?",
+  "o": [
+   "6/11",
+   "3/14",
+   "11/28",
+   "11/14"
+  ],
+  "a": 0,
+  "e": "Koşul 30 yaş altı: örnek uzayı 22 kişi. Bunlardan 12 kişi tercih ediyor. Olasılık: 6/11.",
+  "w": [
+   "",
+   "Tüm katılımcılara bölmüşsün; koşul yalnızca 30 yaş altıdır.",
+   "30 yaş altı olma olasılığını yazmışsın.",
+   "Tümleyen olasılığı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:8922",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.5, P(B) = 0.3, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.7",
+   "0.8",
+   "0.15",
+   "0.9"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.7.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:16841",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 4 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "19/33",
+   "14/33",
+   "1/11",
+   "2/3"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 14/33 = 19/33.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:24760",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.3, P(B) = 0.4, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.6",
+   "0.7",
+   "0.12",
+   "0.8"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.6.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:32679",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 6 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "11/12",
+   "1/12",
+   "5/12",
+   "4/3"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 1/12 = 11/12.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:40598",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 3 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "27/55",
+   "28/55",
+   "3/55",
+   "6/11"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 28/55 = 27/55.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:48517",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.2 and P(B) = 0.5. What is the probability that both events occur?",
+  "o": [
+   "0.1",
+   "0.7",
+   "0.6",
+   "0.4"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.2 · 0.5 = 0.1.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:56436",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.4, P(B) = 0.5, and P(A and B) = 0.2. What is P(A or B)?",
+  "o": [
+   "0.7",
+   "0.9",
+   "0.2",
+   "1.1"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.7.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:64355",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 4 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "2/3",
+   "1/3",
+   "2/15",
+   "4/5"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 1/3 = 2/3.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:72274",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 4 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "6/7",
+   "1/7",
+   "2/7",
+   "8/7"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 1/7 = 6/7.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:80193",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 2 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "3/5",
+   "2/5",
+   "1/15",
+   "2/3"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 2/5 = 3/5.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:88112",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 2 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "11/21",
+   "10/21",
+   "1/21",
+   "4/7"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 10/21 = 11/21.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:96031",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.4 and P(B) = 0.5. What is the probability that both events occur?",
+  "o": [
+   "0.2",
+   "0.9",
+   "0.7",
+   "0.8"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.4 · 0.5 = 0.2.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:119788",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 3 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "4/5",
+   "1/5",
+   "1",
+   "5/6"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 1/5 = 4/5.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:135626",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 3 red pens and 3 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "1/5",
+   "1/4",
+   "1/2",
+   "3/5"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 3/6. İkinci kırmızı: 2/5. Çarpım: 1/5.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:143545",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.4, P(B) = 0.5, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.8",
+   "0.9",
+   "0.2",
+   "1"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.8.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:151464",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 3 red pens and 2 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "3/10",
+   "9/25",
+   "3/5",
+   "3/4"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 3/5. İkinci kırmızı: 2/4. Çarpım: 3/10.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:159383",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 4 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "11/14",
+   "3/14",
+   "1",
+   "45/56"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 3/14 = 11/14.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:167302",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 6 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "17/22",
+   "5/22",
+   "1",
+   "103/132"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 5/22 = 17/22.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:175221",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.6 and P(B) = 0.3. What is the probability that both events occur?",
+  "o": [
+   "0.18",
+   "0.9",
+   "0.72",
+   "2"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.6 · 0.3 = 0.18.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:183140",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.4, P(B) = 0.3, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.6",
+   "0.7",
+   "0.12",
+   "0.8"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.6.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:191059",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 4 red pens and 3 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "2/7",
+   "16/49",
+   "4/7",
+   "2/3"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 4/7. İkinci kırmızı: 3/6. Çarpım: 2/7.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:206897",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 6 red pens and 5 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "3/11",
+   "36/121",
+   "6/11",
+   "3/5"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 6/11. İkinci kırmızı: 5/10. Çarpım: 3/11.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:214816",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.3, P(B) = 0.3, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.5",
+   "0.6",
+   "0.09",
+   "0.7"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.5.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:222735",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.6, P(B) = 0.4, and P(A and B) = 0.2. What is P(A or B)?",
+  "o": [
+   "0.8",
+   "1",
+   "0.24",
+   "1.2"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.8.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:246492",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 3 red pens and 4 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "1/7",
+   "9/49",
+   "3/7",
+   "1/2"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 3/7. İkinci kırmızı: 2/6. Çarpım: 1/7.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:254411",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.3, P(B) = 0.3, and P(A and B) = 0.2. What is P(A or B)?",
+  "o": [
+   "0.4",
+   "0.6",
+   "0.09",
+   "0.8"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.4.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:262330",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.6, P(B) = 0.5, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "1",
+   "1.1",
+   "0.3",
+   "1.2"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 1.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:278168",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 5 red marbles and 4 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "5/6",
+   "1/6",
+   "5/18",
+   "10/9"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 1/6 = 5/6.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:286087",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 7 red pens and 5 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "7/22",
+   "49/144",
+   "7/12",
+   "7/11"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 7/12. İkinci kırmızı: 6/11. Çarpım: 7/22.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:309844",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 3 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "9/14",
+   "5/14",
+   "3/28",
+   "3/4"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 5/14 = 9/14.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:325682",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.6, P(B) = 0.4, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.9",
+   "1",
+   "0.24",
+   "1.1"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.9.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:341520",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 3 red marbles and 7 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "8/15",
+   "7/15",
+   "1/15",
+   "3/5"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 7/15 = 8/15.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:349439",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.2 and P(B) = 0.3. What is the probability that both events occur?",
+  "o": [
+   "0.06",
+   "0.5",
+   "0.44",
+   "0.67"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.2 · 0.3 = 0.06.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:357358",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 3 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "7/12",
+   "5/12",
+   "1/12",
+   "2/3"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 5/12 = 7/12.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:373196",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 7 red pens and 6 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "7/26",
+   "49/169",
+   "7/13",
+   "7/12"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 7/13. İkinci kırmızı: 6/12. Çarpım: 7/26.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:381115",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 6 red marbles and 7 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "19/26",
+   "7/26",
+   "5/26",
+   "12/13"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 7/26 = 19/26.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:389034",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 5 red marbles and 5 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "7/9",
+   "2/9",
+   "1",
+   "71/90"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 2/9 = 7/9.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:396953",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 7 red pens and 3 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "7/15",
+   "49/100",
+   "7/10",
+   "7/9"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 7/10. İkinci kırmızı: 6/9. Çarpım: 7/15.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:404872",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 5 red marbles and 6 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "8/11",
+   "3/11",
+   "2/11",
+   "10/11"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 3/11 = 8/11.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:412791",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 6 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "9/13",
+   "4/13",
+   "15/91",
+   "6/7"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 4/13 = 9/13.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:436548",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.5, P(B) = 0.4, and P(A and B) = 0.1. What is P(A or B)?",
+  "o": [
+   "0.8",
+   "0.9",
+   "0.2",
+   "1"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.8.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:452386",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.5 and P(B) = 0.8. What is the probability that both events occur?",
+  "o": [
+   "0.4",
+   "1.3",
+   "0.9",
+   "0.63"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.5 · 0.8 = 0.4.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:484062",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "P(A) = 0.5, P(B) = 0.4, and P(A and B) = 0.2. What is P(A or B)?",
+  "o": [
+   "0.7",
+   "0.9",
+   "0.2",
+   "1.1"
+  ],
+  "a": 0,
+  "e": "P(A veya B) = P(A) + P(B) − P(A ve B) = 0.7.",
+  "w": [
+   "",
+   "Kesişimi çıkarmamışsın.",
+   "Çarpma yapmışsın.",
+   "Kesişimi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:491981",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A box contains 5 red pens and 2 blue pens. Two pens are chosen at random without replacement. What is the probability that both are red?",
+  "o": [
+   "10/21",
+   "25/49",
+   "5/7",
+   "5/6"
+  ],
+  "a": 0,
+  "e": "İlk kırmızı: 5/7. İkinci kırmızı: 4/6. Çarpım: 10/21.",
+  "w": [
+   "",
+   "Yerine koyma varmış gibi hesaplamışsın.",
+   "Yalnızca ilk çekilişi hesaplamışsın.",
+   "İkinci çekilişte payı azaltmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:499900",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 5 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "25/39",
+   "14/39",
+   "5/39",
+   "10/13"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 14/39 = 25/39.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:507819",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 5 red marbles and 3 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "25/28",
+   "3/28",
+   "5/14",
+   "5/4"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 3/28 = 25/28.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:539495",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.5 and P(B) = 0.3. What is the probability that both events occur?",
+  "o": [
+   "0.15",
+   "0.8",
+   "0.65",
+   "1.67"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.5 · 0.3 = 0.15.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:547414",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.4 and P(B) = 0.3. What is the probability that both events occur?",
+  "o": [
+   "0.12",
+   "0.7",
+   "0.58",
+   "1.33"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.4 · 0.3 = 0.12.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:579090",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "A bag contains 2 red marbles and 8 blue marbles. Two marbles are chosen without replacement. What is the probability that at least one is red?",
+  "o": [
+   "17/45",
+   "28/45",
+   "1/45",
+   "2/5"
+  ],
+  "a": 0,
+  "e": "\"En az bir kırmızı\" = 1 − P(ikisi de mavi) = 1 − 28/45 = 17/45.",
+  "w": [
+   "",
+   "İkisi de mavi olma olasılığını bulmuşsun.",
+   "İkisi de kırmızı olma olasılığını bulmuşsun.",
+   "Olasılıkları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-prob:3:587009",
+  "skill": "m-prob",
+  "sec": "M",
+  "d": 3,
+  "q": "Events A and B are independent. P(A) = 0.6 and P(B) = 0.8. What is the probability that both events occur?",
+  "o": [
+   "0.48",
+   "1.4",
+   "0.92",
+   "0.75"
+  ],
+  "a": 0,
+  "e": "Bağımsız olaylarda P(A ve B) = P(A) · P(B) = 0.6 · 0.8 = 0.48.",
+  "w": [
+   "",
+   "Olasılıkları toplamışsın; bağımsız olaylarda çarpılır.",
+   "En az birinin olma olasılığını hesaplamışsın.",
+   "Bölme yapmışsın."
+  ]
+ }
+]

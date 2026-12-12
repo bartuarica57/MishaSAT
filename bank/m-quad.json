@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-quad:1:8920",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 4x − 12 = 0?",
+  "o": [
+   "4",
+   "−12",
+   "−4",
+   "8"
+  ],
+  "a": 0,
+  "e": "(x + 2)(x − 6) = 0, kökler −2 ve 6. Toplam 4.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:16839",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 9x + 14 = 0?",
+  "o": [
+   "9",
+   "14",
+   "−9",
+   "10"
+  ],
+  "a": 0,
+  "e": "(x − 2)(x − 7) = 0, kökler 2 ve 7. Toplam 9.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:24758",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 1x − 6 = 0?",
+  "o": [
+   "1",
+   "−6",
+   "−1",
+   "5"
+  ],
+  "a": 0,
+  "e": "(x − 3)(x + 2) = 0, kökler 3 ve −2. Toplam 1.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:32677",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 25?",
+  "o": [
+   "(x − 5)(x + 5)",
+   "(x − 5)²",
+   "(x + 5)²",
+   "(x − 25)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 25 = (x − 5)(x + 5).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:40596",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 2)(x − 3) = 0?",
+  "o": [
+   "2 and 3",
+   "−2 and −3",
+   "2 and −3",
+   "−2 and 3"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 2 = 0 → x = 2; x − 3 = 0 → x = 3.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:48515",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 36?",
+  "o": [
+   "±6",
+   "6",
+   "±36",
+   "±12"
+  ],
+  "a": 0,
+  "e": "x² = 36 → x = ±6.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:56434",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 100?",
+  "o": [
+   "10",
+   "100",
+   "20",
+   "50"
+  ],
+  "a": 0,
+  "e": "x² = 100 → x = ±10. Pozitif çözüm 10.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:64353",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 4)(x + 8) = 0?",
+  "o": [
+   "4 and −8",
+   "−4 and 8",
+   "4 and 8",
+   "−4 and −8"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 4 = 0 → x = 4; x + 8 = 0 → x = −8.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:72272",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 6x + 8 = 0?",
+  "o": [
+   "6",
+   "8",
+   "−6",
+   "7"
+  ],
+  "a": 0,
+  "e": "(x − 4)(x − 2) = 0, kökler 4 ve 2. Toplam 6.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:80191",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x + 3)(x + 7) = 0?",
+  "o": [
+   "−3 and −7",
+   "3 and 7",
+   "−3 and 7",
+   "3 and −7"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x + 3 = 0 → x = −3; x + 7 = 0 → x = −7.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:88110",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 9?",
+  "o": [
+   "(x − 3)(x + 3)",
+   "(x − 3)²",
+   "(x + 3)²",
+   "(x − 9)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 9 = (x − 3)(x + 3).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:96029",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 8)(x − 2) = 0?",
+  "o": [
+   "8 and 2",
+   "−8 and −2",
+   "8 and −2",
+   "−8 and 2"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 8 = 0 → x = 8; x − 2 = 0 → x = 2.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:103948",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² + 1x − 12 = 0?",
+  "o": [
+   "−1",
+   "−12",
+   "1",
+   "7"
+  ],
+  "a": 0,
+  "e": "(x + 4)(x − 3) = 0, kökler −4 ve 3. Toplam −1.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:111867",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 81?",
+  "o": [
+   "±9",
+   "9",
+   "±81",
+   "±18"
+  ],
+  "a": 0,
+  "e": "x² = 81 → x = ±9.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:127705",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x + 2)(x − 4) = 0?",
+  "o": [
+   "−2 and 4",
+   "2 and −4",
+   "−2 and −4",
+   "2 and 4"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x + 2 = 0 → x = −2; x − 4 = 0 → x = 4.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:143543",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 64?",
+  "o": [
+   "±8",
+   "8",
+   "±64",
+   "±16"
+  ],
+  "a": 0,
+  "e": "x² = 64 → x = ±8.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:159381",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 1x − 20 = 0?",
+  "o": [
+   "1",
+   "−20",
+   "−1",
+   "9"
+  ],
+  "a": 0,
+  "e": "(x − 5)(x + 4) = 0, kökler 5 ve −4. Toplam 1.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:167300",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 9?",
+  "o": [
+   "±3",
+   "3",
+   "±9",
+   "±6"
+  ],
+  "a": 0,
+  "e": "x² = 9 → x = ±3.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:175219",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 64?",
+  "o": [
+   "8",
+   "64",
+   "16",
+   "32"
+  ],
+  "a": 0,
+  "e": "x² = 64 → x = ±8. Pozitif çözüm 8.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:183138",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 49?",
+  "o": [
+   "(x − 7)(x + 7)",
+   "(x − 7)²",
+   "(x + 7)²",
+   "(x − 49)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 49 = (x − 7)(x + 7).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:191057",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 16?",
+  "o": [
+   "4",
+   "16",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "x² = 16 → x = ±4. Pozitif çözüm 4.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:198976",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 36?",
+  "o": [
+   "6",
+   "36",
+   "12",
+   "18"
+  ],
+  "a": 0,
+  "e": "x² = 36 → x = ±6. Pozitif çözüm 6.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:206895",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 144?",
+  "o": [
+   "±12",
+   "12",
+   "±144",
+   "±24"
+  ],
+  "a": 0,
+  "e": "x² = 144 → x = ±12.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:214814",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² + 5x + 4 = 0?",
+  "o": [
+   "−5",
+   "4",
+   "5",
+   "−4"
+  ],
+  "a": 0,
+  "e": "(x + 1)(x + 4) = 0, kökler −1 ve −4. Toplam −5.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:222733",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 3x − 10 = 0?",
+  "o": [
+   "3",
+   "−10",
+   "−3",
+   "7"
+  ],
+  "a": 0,
+  "e": "(x − 5)(x + 2) = 0, kökler 5 ve −2. Toplam 3.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:230652",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 196?",
+  "o": [
+   "14",
+   "196",
+   "28",
+   "98"
+  ],
+  "a": 0,
+  "e": "x² = 196 → x = ±14. Pozitif çözüm 14.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:238571",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x + 1)(x − 8) = 0?",
+  "o": [
+   "−1 and 8",
+   "1 and −8",
+   "−1 and −8",
+   "1 and 8"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x + 1 = 0 → x = −1; x − 8 = 0 → x = 8.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:246490",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 1)(x + 6) = 0?",
+  "o": [
+   "1 and −6",
+   "−1 and 6",
+   "1 and 6",
+   "−1 and −6"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 1 = 0 → x = 1; x + 6 = 0 → x = −6.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:254409",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 16?",
+  "o": [
+   "(x − 4)(x + 4)",
+   "(x − 4)²",
+   "(x + 4)²",
+   "(x − 16)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 16 = (x − 4)(x + 4).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:262328",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 144?",
+  "o": [
+   "12",
+   "144",
+   "24",
+   "72"
+  ],
+  "a": 0,
+  "e": "x² = 144 → x = ±12. Pozitif çözüm 12.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:270247",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 121?",
+  "o": [
+   "11",
+   "121",
+   "22",
+   "121/2"
+  ],
+  "a": 0,
+  "e": "x² = 121 → x = ±11. Pozitif çözüm 11.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:278166",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 4x − 21 = 0?",
+  "o": [
+   "4",
+   "−21",
+   "−4",
+   "10"
+  ],
+  "a": 0,
+  "e": "(x + 3)(x − 7) = 0, kökler −3 ve 7. Toplam 4.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:286085",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 9?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "9/2"
+  ],
+  "a": 0,
+  "e": "x² = 9 → x = ±3. Pozitif çözüm 3.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:294004",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 11x + 30 = 0?",
+  "o": [
+   "11",
+   "30",
+   "−11",
+   "12"
+  ],
+  "a": 0,
+  "e": "(x − 5)(x − 6) = 0, kökler 5 ve 6. Toplam 11.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:301923",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 169?",
+  "o": [
+   "13",
+   "169",
+   "26",
+   "169/2"
+  ],
+  "a": 0,
+  "e": "x² = 169 → x = ±13. Pozitif çözüm 13.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:317761",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 4)(x − 7) = 0?",
+  "o": [
+   "4 and 7",
+   "−4 and −7",
+   "4 and −7",
+   "−4 and 7"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 4 = 0 → x = 4; x − 7 = 0 → x = 7.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:325680",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 4?",
+  "o": [
+   "(x − 2)(x + 2)",
+   "(x − 2)²",
+   "(x + 2)²",
+   "(x − 4)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 4 = (x − 2)(x + 2).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:357356",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 4)(x − 1) = 0?",
+  "o": [
+   "4 and 1",
+   "−4 and −1",
+   "4 and −1",
+   "−4 and 1"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 4 = 0 → x = 4; x − 1 = 0 → x = 1.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:365275",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions of x² = 121?",
+  "o": [
+   "±11",
+   "11",
+   "±121",
+   "±22"
+  ],
+  "a": 0,
+  "e": "x² = 121 → x = ±11.",
+  "w": [
+   "",
+   "Yalnızca pozitif kökü yazmışsın; negatif kök de var.",
+   "Karekök almamışsın.",
+   "Kareyi 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:381113",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 3)(x − 5) = 0?",
+  "o": [
+   "3 and 5",
+   "−3 and −5",
+   "3 and −5",
+   "−3 and 5"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 3 = 0 → x = 3; x − 5 = 0 → x = 5.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:389032",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 8x + 15 = 0?",
+  "o": [
+   "8",
+   "15",
+   "−8",
+   "9"
+  ],
+  "a": 0,
+  "e": "(x − 3)(x − 5) = 0, kökler 3 ve 5. Toplam 8.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:396951",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is a positive solution of x² = 25?",
+  "o": [
+   "5",
+   "25",
+   "10",
+   "25/2"
+  ],
+  "a": 0,
+  "e": "x² = 25 → x = ±5. Pozitif çözüm 5.",
+  "w": [
+   "",
+   "Karesini yazmışsın; karekök alınmalı.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Karekök yerine 2’ye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:404870",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x + 3)(x − 1) = 0?",
+  "o": [
+   "−3 and 1",
+   "3 and −1",
+   "−3 and −1",
+   "3 and 1"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x + 3 = 0 → x = −3; x − 1 = 0 → x = 1.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:412789",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² + 4x − 5 = 0?",
+  "o": [
+   "−4",
+   "−5",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "(x + 5)(x − 1) = 0, kökler −5 ve 1. Toplam −4.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:420708",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 4x + 3 = 0?",
+  "o": [
+   "4",
+   "3",
+   "−4",
+   "5"
+  ],
+  "a": 0,
+  "e": "(x − 1)(x − 3) = 0, kökler 1 ve 3. Toplam 4.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:428627",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to x² − 64?",
+  "o": [
+   "(x − 8)(x + 8)",
+   "(x − 8)²",
+   "(x + 8)²",
+   "(x − 64)(x + 1)"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: x² − 64 = (x − 8)(x + 8).",
+  "w": [
+   "",
+   "İki kare farkını tam kare sanmışsın.",
+   "İki kare farkını tam kare sanmışsın.",
+   "Çarpanlara yanlış ayırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:444465",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 5)(x + 7) = 0?",
+  "o": [
+   "5 and −7",
+   "−5 and 7",
+   "5 and 7",
+   "−5 and −7"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 5 = 0 → x = 5; x + 7 = 0 → x = −7.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:484060",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x + 1)(x + 5) = 0?",
+  "o": [
+   "−1 and −5",
+   "1 and 5",
+   "−1 and 5",
+   "1 and −5"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x + 1 = 0 → x = −1; x + 5 = 0 → x = −5.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:491979",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What are the solutions to (x − 2)(x + 6) = 0?",
+  "o": [
+   "2 and −6",
+   "−2 and 6",
+   "2 and 6",
+   "−2 and −6"
+  ],
+  "a": 0,
+  "e": "Çarpımın sıfır olması için çarpanlardan biri sıfır olmalı: x − 2 = 0 → x = 2; x + 6 = 0 → x = −6.",
+  "w": [
+   "",
+   "Çarpanların işaretini çözümde ters çevirmemişsin.",
+   "İkinci çarpanın işaretini ters çevirmemişsin.",
+   "İlk çarpanın işaretini ters çevirmemişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:1:507817",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation x² − 2x − 8 = 0?",
+  "o": [
+   "2",
+   "−8",
+   "−2",
+   "6"
+  ],
+  "a": 0,
+  "e": "(x − 4)(x + 2) = 0, kökler 4 ve −2. Toplam 2.",
+  "w": [
+   "",
+   "Köklerin çarpımını bulmuşsun (c/a).",
+   "İşaret hatası; toplam −b/a.",
+   "Mutlak değerleri toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:8921",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² + x = 0?",
+  "o": [
+   "0 and −1",
+   "0 and 1",
+   "0 only",
+   "−1 only"
+  ],
+  "a": 0,
+  "e": "x(x + 1) = 0. x = 0 veya x = −1.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:16840",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 4x + 5?",
+  "o": [
+   "1",
+   "2",
+   "5",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 2)² + 1. Kare terim en az 0 olur, minimum 1.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:24759",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² + 9x = 0?",
+  "o": [
+   "0 and −9",
+   "0 and 9",
+   "0 only",
+   "−9 only"
+  ],
+  "a": 0,
+  "e": "x(x + 9) = 0. x = 0 veya x = −9.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:32678",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 6x + 6?",
+  "o": [
+   "−3",
+   "3",
+   "6",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 3)² − 3. Kare terim en az 0 olur, minimum −3.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:40597",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² − 2x = 0?",
+  "o": [
+   "0 and 2",
+   "0 and −2",
+   "0 only",
+   "2 only"
+  ],
+  "a": 0,
+  "e": "x(x − 2) = 0. x = 0 veya x = 2.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:48516",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² − 2x − 3 = 0?",
+  "o": [
+   "2",
+   "−2",
+   "−3",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Kökler −1 ve 3. Toplamları 2. (Kökler toplamı −b/a = 2.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:56435",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² − 5x + 6 = 0?",
+  "o": [
+   "5",
+   "−5",
+   "6",
+   "11"
+  ],
+  "a": 0,
+  "e": "Kökler 2 ve 3. Toplamları 5. (Kökler toplamı −b/a = 5.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:64354",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 10x + 31?",
+  "o": [
+   "6",
+   "5",
+   "31",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 5)² + 6. Kare terim en az 0 olur, minimum 6.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:72273",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² + 8x + 23?",
+  "o": [
+   "−4",
+   "4",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = −8/2 = −4.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:80192",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the equation of the axis of symmetry of the parabola y = x² − 14x + 5?",
+  "o": [
+   "x = 7",
+   "x = −7",
+   "x = −14",
+   "y = 7"
+  ],
+  "a": 0,
+  "e": "Simetri ekseni x = −b/(2a) = 14/2 = 7.",
+  "w": [
+   "",
+   "−b/2 işaretini ters almışsın.",
+   "Katsayıyı doğrudan yazmışsın.",
+   "Simetri ekseni dikey bir doğrudur."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:88111",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² + 8x + 22?",
+  "o": [
+   "6",
+   "−4",
+   "22",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x + 4)² + 6. Kare terim en az 0 olur, minimum 6.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:96030",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the equation of the axis of symmetry of the parabola y = x² − 6x + 7?",
+  "o": [
+   "x = 3",
+   "x = −3",
+   "x = −6",
+   "y = 3"
+  ],
+  "a": 0,
+  "e": "Simetri ekseni x = −b/(2a) = 6/2 = 3.",
+  "w": [
+   "",
+   "−b/2 işaretini ters almışsın.",
+   "Katsayıyı doğrudan yazmışsın.",
+   "Simetri ekseni dikey bir doğrudur."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:103949",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² − 3x − 10 = 0?",
+  "o": [
+   "3",
+   "−3",
+   "−10",
+   "−7"
+  ],
+  "a": 0,
+  "e": "Kökler −2 ve 5. Toplamları 3. (Kökler toplamı −b/a = 3.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:111868",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the equation of the axis of symmetry of the parabola y = x² − 6x + 6?",
+  "o": [
+   "x = 3",
+   "x = −3",
+   "x = −6",
+   "y = 3"
+  ],
+  "a": 0,
+  "e": "Simetri ekseni x = −b/(2a) = 6/2 = 3.",
+  "w": [
+   "",
+   "−b/2 işaretini ters almışsın.",
+   "Katsayıyı doğrudan yazmışsın.",
+   "Simetri ekseni dikey bir doğrudur."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:119787",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 4x + 3 = 0?",
+  "o": [
+   "3",
+   "1",
+   "−3",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² − 4x + 3 = (x − 1)(x − 3). Kökler 1 ve 3; büyük olan 3.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:127706",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 4x?",
+  "o": [
+   "−4",
+   "2",
+   "4",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 2)² − 4. Kare terim en az 0 olur, minimum −4.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:143544",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 6x + 13?",
+  "o": [
+   "4",
+   "3",
+   "13",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 3)² + 4. Kare terim en az 0 olur, minimum 4.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:151463",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − x − 20 = 0?",
+  "o": [
+   "5",
+   "−4",
+   "−5",
+   "1"
+  ],
+  "a": 0,
+  "e": "x² − x − 20 = (x + 4)(x − 5). Kökler −4 ve 5; büyük olan 5.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:159382",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 8x + 22?",
+  "o": [
+   "4",
+   "−4",
+   "8",
+   "−8"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 8/2 = 4.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:167301",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 2x − 48 = 0?",
+  "o": [
+   "8",
+   "−6",
+   "−8",
+   "2"
+  ],
+  "a": 0,
+  "e": "x² − 2x − 48 = (x + 6)(x − 8). Kökler −6 ve 8; büyük olan 8.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:175220",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 3?",
+  "o": [
+   "−3",
+   "3",
+   "−2",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 0)² − 3. Kare terim en az 0 olur, minimum −3.",
+  "w": [
+   "",
+   "İşaret hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:183139",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² + 4x + 3 = 0?",
+  "o": [
+   "−4",
+   "4",
+   "3",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Kökler −3 ve −1. Toplamları −4. (Kökler toplamı −b/a = −4.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:191058",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the equation of the axis of symmetry of the parabola y = x² − 12x + 7?",
+  "o": [
+   "x = 6",
+   "x = −6",
+   "x = −12",
+   "y = 6"
+  ],
+  "a": 0,
+  "e": "Simetri ekseni x = −b/(2a) = 12/2 = 6.",
+  "w": [
+   "",
+   "−b/2 işaretini ters almışsın.",
+   "Katsayıyı doğrudan yazmışsın.",
+   "Simetri ekseni dikey bir doğrudur."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:198977",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 6x + 1?",
+  "o": [
+   "−8",
+   "3",
+   "1",
+   "8"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 3)² − 8. Kare terim en az 0 olur, minimum −8.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:206896",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 8x + 7 = 0?",
+  "o": [
+   "7",
+   "1",
+   "−7",
+   "8"
+  ],
+  "a": 0,
+  "e": "x² − 8x + 7 = (x − 7)(x − 1). Kökler 7 ve 1; büyük olan 7.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:214815",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 4x − 5 = 0?",
+  "o": [
+   "5",
+   "−1",
+   "−5",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² − 4x − 5 = (x + 1)(x − 5). Kökler −1 ve 5; büyük olan 5.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:222734",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² + 2x − 5?",
+  "o": [
+   "−6",
+   "−1",
+   "−5",
+   "6"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x + 1)² − 6. Kare terim en az 0 olur, minimum −6.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:230653",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² + 8x + 14?",
+  "o": [
+   "−4",
+   "4",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = −8/2 = −4.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:238572",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the equation of the axis of symmetry of the parabola y = x² − 10x + 8?",
+  "o": [
+   "x = 5",
+   "x = −5",
+   "x = −10",
+   "y = 5"
+  ],
+  "a": 0,
+  "e": "Simetri ekseni x = −b/(2a) = 10/2 = 5.",
+  "w": [
+   "",
+   "−b/2 işaretini ters almışsın.",
+   "Katsayıyı doğrudan yazmışsın.",
+   "Simetri ekseni dikey bir doğrudur."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:246491",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² − 6x = 0?",
+  "o": [
+   "0 and 6",
+   "0 and −6",
+   "0 only",
+   "6 only"
+  ],
+  "a": 0,
+  "e": "x(x − 6) = 0. x = 0 veya x = 6.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:254410",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 8x + 20?",
+  "o": [
+   "4",
+   "20",
+   "−4",
+   "8"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 4)² + 4. Kare terim en az 0 olur, minimum 4.",
+  "w": [
+   "",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:262329",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² − 8x = 0?",
+  "o": [
+   "0 and 8",
+   "0 and −8",
+   "0 only",
+   "8 only"
+  ],
+  "a": 0,
+  "e": "x(x − 8) = 0. x = 0 veya x = 8.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:270248",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 6x − 27 = 0?",
+  "o": [
+   "9",
+   "−3",
+   "−9",
+   "6"
+  ],
+  "a": 0,
+  "e": "x² − 6x − 27 = (x + 3)(x − 9). Kökler −3 ve 9; büyük olan 9.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:278167",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² + x − 20 = 0?",
+  "o": [
+   "−1",
+   "1",
+   "−20",
+   "−21"
+  ],
+  "a": 0,
+  "e": "Kökler −5 ve 4. Toplamları −1. (Kökler toplamı −b/a = −1.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:286086",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² − 4x = 0?",
+  "o": [
+   "0 and 4",
+   "0 and −4",
+   "0 only",
+   "4 only"
+  ],
+  "a": 0,
+  "e": "x(x − 4) = 0. x = 0 veya x = 4.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:294005",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² + 2x + 8?",
+  "o": [
+   "−1",
+   "1",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = −2/2 = −1.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:301924",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 6x + 5?",
+  "o": [
+   "3",
+   "−3",
+   "6",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 6/2 = 3.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:309843",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² + 2x − 4?",
+  "o": [
+   "−5",
+   "−1",
+   "−4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x + 1)² − 5. Kare terim en az 0 olur, minimum −5.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:317762",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 6x + 3?",
+  "o": [
+   "−6",
+   "3",
+   "6",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 3)² − 6. Kare terim en az 0 olur, minimum −6.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:325681",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 10x + 20?",
+  "o": [
+   "5",
+   "−5",
+   "10",
+   "−10"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 10/2 = 5.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:333600",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 16x + 66?",
+  "o": [
+   "8",
+   "−8",
+   "16",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 16/2 = 8.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:341519",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 4x + 8?",
+  "o": [
+   "2",
+   "−2",
+   "4",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 4/2 = 2.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:349438",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² + 8x + 9?",
+  "o": [
+   "−4",
+   "4",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = −8/2 = −4.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:365276",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of x² − 7x − 8 = 0?",
+  "o": [
+   "7",
+   "−7",
+   "−8",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Kökler 8 ve −1. Toplamları 7. (Kökler toplamı −b/a = 7.)",
+  "w": [
+   "",
+   "Katsayıyı işaretiyle yazmışsın; kökler toplamı −b’dir.",
+   "Çarpımı yazmışsın.",
+   "İşlemleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:373195",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² − 3x − 4 = 0?",
+  "o": [
+   "4",
+   "−1",
+   "−4",
+   "3"
+  ],
+  "a": 0,
+  "e": "x² − 3x − 4 = (x − 4)(x + 1). Kökler 4 ve −1; büyük olan 4.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:381114",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greater solution of x² + 12x + 35 = 0?",
+  "o": [
+   "−5",
+   "−7",
+   "5",
+   "−12"
+  ],
+  "a": 0,
+  "e": "x² + 12x + 35 = (x + 5)(x + 7). Kökler −5 ve −7; büyük olan −5.",
+  "w": [
+   "",
+   "Küçük kökü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Kökler toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:389033",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What are the solutions of x² + 7x = 0?",
+  "o": [
+   "0 and −7",
+   "0 and 7",
+   "0 only",
+   "−7 only"
+  ],
+  "a": 0,
+  "e": "x(x + 7) = 0. x = 0 veya x = −7.",
+  "w": [
+   "",
+   "x çarpanını çıkarınca işareti ters almışsın.",
+   "Sıfır dışındaki çözümü kaçırmışsın.",
+   "Sıfır çözümünü kaçırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:396952",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-coordinate of the vertex of the parabola y = x² − 10x + 22?",
+  "o": [
+   "5",
+   "−5",
+   "10",
+   "−10"
+  ],
+  "a": 0,
+  "e": "Köşenin x koordinatı −b/(2a) = 10/2 = 5.",
+  "w": [
+   "",
+   "Köşe formülündeki −b/2 işaretini ters almışsın.",
+   "2 ile çarpmışsın; −b/2 almalısın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:404871",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 10x + 28?",
+  "o": [
+   "3",
+   "5",
+   "28",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 5)² + 3. Kare terim en az 0 olur, minimum 3.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:2:412790",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the minimum value of the function f(x) = x² − 2x + 3?",
+  "o": [
+   "2",
+   "1",
+   "3",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 1)² + 2. Kare terim en az 0 olur, minimum 2.",
+  "w": [
+   "",
+   "Tepe noktasının x değerini bulmuşsun; minimum değer y'dir.",
+   "f(0) değerini bulmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:8922",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 3(x + 2)² − 6 is (p, q). What is the value of p + q?",
+  "o": [
+   "−8",
+   "−4",
+   "4",
+   "−12"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−2, −6). Toplam −8.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:16841",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 6x − 7 = 0, what is the value of p² + q²?",
+  "o": [
+   "50",
+   "36",
+   "22",
+   "43"
+  ],
+  "a": 0,
+  "e": "p + q = 6, pq = −7. p² + q² = (p+q)² − 2pq = 36 − (−14) = 50.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:24760",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = −6 and x = −1?",
+  "o": [
+   "x² + 7x + 6 = 0",
+   "x² − 7x + 6 = 0",
+   "x² + 7x − 6 = 0",
+   "x² + 6x + 7 = 0"
+  ],
+  "a": 0,
+  "e": "(x + 6)(x + 1) = x² + 7x + 6 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:32679",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 16 = 0, what is the value of p² + q²?",
+  "o": [
+   "32",
+   "−32",
+   "16",
+   "34"
+  ],
+  "a": 0,
+  "e": "p + q = 0, pq = −16. p² + q² = (p+q)² − 2pq = 0 − (−32) = 32.",
+  "w": [
+   "",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:40598",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 4x − 12 = 0, what is the value of p² + q²?",
+  "o": [
+   "40",
+   "16",
+   "−8",
+   "28"
+  ],
+  "a": 0,
+  "e": "p + q = 4, pq = −12. p² + q² = (p+q)² − 2pq = 16 − (−24) = 40.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:48517",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² + 4x + 5 can be written as (x + 2)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "1",
+   "5",
+   "4",
+   "−1"
+  ],
+  "a": 0,
+  "e": "(x + 2)² = x² + 4x + 4. Buradan k = 5 − 4 = 1.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:56436",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 3(x − 4)² + 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "7",
+   "−1",
+   "1",
+   "15"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (4, 3). Toplam 7.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:64355",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 4x + 3 = 0, what is the value of p² + q²?",
+  "o": [
+   "10",
+   "16",
+   "22",
+   "13"
+  ],
+  "a": 0,
+  "e": "p + q = 4, pq = 3. p² + q² = (p+q)² − 2pq = 16 − (6) = 10.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:72274",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² + 3x − 4 = 0, what is the value of p² + q²?",
+  "o": [
+   "17",
+   "9",
+   "1",
+   "13"
+  ],
+  "a": 0,
+  "e": "p + q = −3, pq = −4. p² + q² = (p+q)² − 2pq = 9 − (−8) = 17.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:80193",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² + 7x + 10 = 0, what is the value of p² + q²?",
+  "o": [
+   "29",
+   "49",
+   "69",
+   "39"
+  ],
+  "a": 0,
+  "e": "p + q = −7, pq = 10. p² + q² = (p+q)² − 2pq = 49 − (20) = 29.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:88112",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² + 4x − 5 = 0, what is the value of p² + q²?",
+  "o": [
+   "26",
+   "16",
+   "6",
+   "21"
+  ],
+  "a": 0,
+  "e": "p + q = −4, pq = −5. p² + q² = (p+q)² − 2pq = 16 − (−10) = 26.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:96031",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² − 2x + 4 can be written as (x − 1)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "3",
+   "4",
+   "1",
+   "−3"
+  ],
+  "a": 0,
+  "e": "(x − 1)² = x² − 2x + 1. Buradan k = 4 − 1 = 3.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:103950",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 5x − 14 = 0, what is the value of p² + q²?",
+  "o": [
+   "53",
+   "25",
+   "−3",
+   "39"
+  ],
+  "a": 0,
+  "e": "p + q = 5, pq = −14. p² + q² = (p+q)² − 2pq = 25 − (−28) = 53.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:111869",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² − 8x + 19 can be written as (x − 4)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "3",
+   "19",
+   "16",
+   "−3"
+  ],
+  "a": 0,
+  "e": "(x − 4)² = x² − 8x + 16. Buradan k = 19 − 16 = 3.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:119788",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² + 7x + 12 = 0, what is the value of p² + q²?",
+  "o": [
+   "25",
+   "49",
+   "73",
+   "37"
+  ],
+  "a": 0,
+  "e": "p + q = −7, pq = 12. p² + q² = (p+q)² − 2pq = 49 − (24) = 25.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:127707",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 2x − 24 = 0, what is the value of p² + q²?",
+  "o": [
+   "52",
+   "4",
+   "−44",
+   "28"
+  ],
+  "a": 0,
+  "e": "p + q = 2, pq = −24. p² + q² = (p+q)² − 2pq = 4 − (−48) = 52.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:135626",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² − 12x + 31 can be written as (x − 6)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "−5",
+   "31",
+   "36",
+   "5"
+  ],
+  "a": 0,
+  "e": "(x − 6)² = x² − 12x + 36. Buradan k = 31 − 36 = −5.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:143545",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 4(x − 2)² + 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "5",
+   "1",
+   "−1",
+   "11"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (2, 3). Toplam 5.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:151464",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the minimum value of y = x² + 10x + 17?",
+  "o": [
+   "−8",
+   "−5",
+   "17",
+   "8"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: y = (x + 5)² − 8. Minimum değer −8 (x = −5 iken).",
+  "w": [
+   "",
+   "Köşenin x koordinatını yazmışsın; y değeri istenir.",
+   "x = 0 iken y değerini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:159383",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² + 1x − 2 = 0, what is the value of p² + q²?",
+  "o": [
+   "5",
+   "1",
+   "−3",
+   "3"
+  ],
+  "a": 0,
+  "e": "p + q = −1, pq = −2. p² + q² = (p+q)² − 2pq = 1 − (−4) = 5.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:167302",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 8x + 12 = 0, what is the value of p² + q²?",
+  "o": [
+   "40",
+   "64",
+   "88",
+   "52"
+  ],
+  "a": 0,
+  "e": "p + q = 8, pq = 12. p² + q² = (p+q)² − 2pq = 64 − (24) = 40.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:175221",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = 6 and x = −4?",
+  "o": [
+   "x² − 2x − 24 = 0",
+   "x² + 2x − 24 = 0",
+   "x² − 2x + 24 = 0",
+   "x² − 24x − 2 = 0"
+  ],
+  "a": 0,
+  "e": "(x − 6)(x + 4) = x² − 2x − 24 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:183140",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 2(x + 3)² + 6 is (p, q). What is the value of p + q?",
+  "o": [
+   "3",
+   "9",
+   "−9",
+   "4"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−3, 6). Toplam 3.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:191059",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the minimum value of y = x² + 6x + 4?",
+  "o": [
+   "−5",
+   "−3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: y = (x + 3)² − 5. Minimum değer −5 (x = −3 iken).",
+  "w": [
+   "",
+   "Köşenin x koordinatını yazmışsın; y değeri istenir.",
+   "x = 0 iken y değerini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:198978",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 7x + 12 = 0, what is the value of p² + q²?",
+  "o": [
+   "25",
+   "49",
+   "73",
+   "37"
+  ],
+  "a": 0,
+  "e": "p + q = 7, pq = 12. p² + q² = (p+q)² − 2pq = 49 − (24) = 25.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:206897",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² + 6x + 13 can be written as (x + 3)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "4",
+   "13",
+   "9",
+   "−4"
+  ],
+  "a": 0,
+  "e": "(x + 3)² = x² + 6x + 9. Buradan k = 13 − 9 = 4.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:214816",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = −4 and x = −2?",
+  "o": [
+   "x² + 6x + 8 = 0",
+   "x² − 6x + 8 = 0",
+   "x² + 6x − 8 = 0",
+   "x² + 8x + 6 = 0"
+  ],
+  "a": 0,
+  "e": "(x + 4)(x + 2) = x² + 6x + 8 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:222735",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = 5 and x = −2?",
+  "o": [
+   "x² − 3x − 10 = 0",
+   "x² + 3x − 10 = 0",
+   "x² − 3x + 10 = 0",
+   "x² − 10x − 3 = 0"
+  ],
+  "a": 0,
+  "e": "(x − 5)(x + 2) = x² − 3x − 10 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:238573",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 4 = 0, what is the value of p² + q²?",
+  "o": [
+   "8",
+   "−8",
+   "4",
+   "10"
+  ],
+  "a": 0,
+  "e": "p + q = 0, pq = −4. p² + q² = (p+q)² − 2pq = 0 − (−8) = 8.",
+  "w": [
+   "",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:246492",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the minimum value of y = x² + 8x + 15?",
+  "o": [
+   "−1",
+   "−4",
+   "15",
+   "1"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: y = (x + 4)² − 1. Minimum değer −1 (x = −4 iken).",
+  "w": [
+   "",
+   "Köşenin x koordinatını yazmışsın; y değeri istenir.",
+   "x = 0 iken y değerini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:254411",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 2(x + 3)² + 1 is (p, q). What is the value of p + q?",
+  "o": [
+   "−2",
+   "4",
+   "−4",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−3, 1). Toplam −2.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:262330",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = −1 and x = −4?",
+  "o": [
+   "x² + 5x + 4 = 0",
+   "x² − 5x + 4 = 0",
+   "x² + 5x − 4 = 0",
+   "x² + 4x + 5 = 0"
+  ],
+  "a": 0,
+  "e": "(x + 1)(x + 4) = x² + 5x + 4 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:270249",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 4(x − 1)² − 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "−2",
+   "−4",
+   "4",
+   "1"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (1, −3). Toplam −2.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:286087",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the minimum value of y = x² − 16x + 70?",
+  "o": [
+   "6",
+   "8",
+   "70",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: y = (x − 8)² + 6. Minimum değer 6 (x = 8 iken).",
+  "w": [
+   "",
+   "Köşenin x koordinatını yazmışsın; y değeri istenir.",
+   "x = 0 iken y değerini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:294006",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = 7 and x = −2?",
+  "o": [
+   "x² − 5x − 14 = 0",
+   "x² + 5x − 14 = 0",
+   "x² − 5x + 14 = 0",
+   "x² − 14x − 5 = 0"
+  ],
+  "a": 0,
+  "e": "(x − 7)(x + 2) = x² − 5x − 14 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:301925",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 2(x + 1)² − 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "−4",
+   "−2",
+   "2",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−1, −3). Toplam −4.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:309844",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 1x − 6 = 0, what is the value of p² + q²?",
+  "o": [
+   "13",
+   "1",
+   "−11",
+   "7"
+  ],
+  "a": 0,
+  "e": "p + q = 1, pq = −6. p² + q² = (p+q)² − 2pq = 1 − (−12) = 13.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:317763",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 5x − 6 = 0, what is the value of p² + q²?",
+  "o": [
+   "37",
+   "25",
+   "13",
+   "31"
+  ],
+  "a": 0,
+  "e": "p + q = 5, pq = −6. p² + q² = (p+q)² − 2pq = 25 − (−12) = 37.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:325682",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 3(x − 1)² − 6 is (p, q). What is the value of p + q?",
+  "o": [
+   "−5",
+   "−7",
+   "7",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (1, −6). Toplam −5.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:333601",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 1 = 0, what is the value of p² + q²?",
+  "o": [
+   "2",
+   "−2",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "p + q = 0, pq = −1. p² + q² = (p+q)² − 2pq = 0 − (−2) = 2.",
+  "w": [
+   "",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:341520",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 3x − 10 = 0, what is the value of p² + q²?",
+  "o": [
+   "29",
+   "9",
+   "−11",
+   "19"
+  ],
+  "a": 0,
+  "e": "p + q = 3, pq = −10. p² + q² = (p+q)² − 2pq = 9 − (−20) = 29.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:349439",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² − 12x + 33 can be written as (x − 6)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "−3",
+   "33",
+   "36",
+   "3"
+  ],
+  "a": 0,
+  "e": "(x − 6)² = x² − 12x + 36. Buradan k = 33 − 36 = −3.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:373196",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The expression x² + 10x + 33 can be written as (x + 5)² + k, where k is a constant. What is the value of k?",
+  "o": [
+   "8",
+   "33",
+   "25",
+   "−8"
+  ],
+  "a": 0,
+  "e": "(x + 5)² = x² + 10x + 25. Buradan k = 33 − 25 = 8.",
+  "w": [
+   "",
+   "Sabiti olduğu gibi yazmışsın.",
+   "Tamamlanan karenin sabitini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:381115",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 10x + 24 = 0, what is the value of p² + q²?",
+  "o": [
+   "52",
+   "100",
+   "148",
+   "76"
+  ],
+  "a": 0,
+  "e": "p + q = 10, pq = 24. p² + q² = (p+q)² − 2pq = 100 − (48) = 52.",
+  "w": [
+   "",
+   "(p + q)² değerini bulmuşsun; 2pq'yu çıkarmalısın.",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:396953",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the minimum value of y = x² − 12x + 31?",
+  "o": [
+   "−5",
+   "6",
+   "31",
+   "5"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: y = (x − 6)² − 5. Minimum değer −5 (x = 6 iken).",
+  "w": [
+   "",
+   "Köşenin x koordinatını yazmışsın; y değeri istenir.",
+   "x = 0 iken y değerini yazmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:404872",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 2(x + 5)² + 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "−2",
+   "8",
+   "−8",
+   "−7"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−5, 3). Toplam −2.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:412791",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 4(x − 5)² + 3 is (p, q). What is the value of p + q?",
+  "o": [
+   "8",
+   "−2",
+   "2",
+   "23"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (5, 3). Toplam 8.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:420710",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "The vertex of the parabola y = 4(x + 1)² − 2 is (p, q). What is the value of p + q?",
+  "o": [
+   "−3",
+   "−1",
+   "1",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Köşe (h, k) = (−1, −2). Toplam −3.",
+  "w": [
+   "",
+   "Parantezdeki işareti ters almışsın.",
+   "q’nun işaretini ters almışsın.",
+   "Katsayıyı da kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:428629",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "If p and q are the solutions of x² − 9 = 0, what is the value of p² + q²?",
+  "o": [
+   "18",
+   "−18",
+   "9",
+   "20"
+  ],
+  "a": 0,
+  "e": "p + q = 0, pq = −9. p² + q² = (p+q)² − 2pq = 0 − (−18) = 18.",
+  "w": [
+   "",
+   "2pq'yu çıkarmak yerine eklemişsin.",
+   "2 ile çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-quad:3:436548",
+  "skill": "m-quad",
+  "sec": "M",
+  "d": 3,
+  "q": "Which equation has solutions x = 4 and x = 3?",
+  "o": [
+   "x² − 7x + 12 = 0",
+   "x² + 7x + 12 = 0",
+   "x² − 7x − 12 = 0",
+   "x² + 12x − 7 = 0"
+  ],
+  "a": 0,
+  "e": "(x − 4)(x − 3) = x² − 7x + 12 = 0.",
+  "w": [
+   "",
+   "Kökler toplamının işaretini ters almışsın.",
+   "Çarpımın işaretini ters almışsın.",
+   "Katsayıları yer değiştirmişsin."
+  ]
+ }
+]

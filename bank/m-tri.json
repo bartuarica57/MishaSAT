@@ -1,0 +1,2375 @@
+[
+ {
+  "id": "g:m-tri:1:8920",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 15 and 36. What is the length of its hypotenuse?",
+  "o": [
+   "39",
+   "51",
+   "1521",
+   "40"
+  ],
+  "a": 0,
+  "e": "15² + 36² = 1521. Hipotenüs = 39.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:24758",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has sides of length 3, 4, and 5. What is its perimeter?",
+  "o": [
+   "12",
+   "6",
+   "7",
+   "15"
+  ],
+  "a": 0,
+  "e": "Çevre = 3 + 4 + 5 = 12.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Hipotenüsü eklememişsin.",
+   "Üç kenarı da en uzun kenar sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:32677",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 51° and 37°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "92",
+   "272",
+   "2",
+   "88"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 51 − 37 = 92°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:40596",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has legs of length 5 and 12. What is the length of its hypotenuse?",
+  "o": [
+   "13",
+   "17",
+   "7",
+   "15"
+  ],
+  "a": 0,
+  "e": "5² + 12² = 169 = 13². Hipotenüs 13.",
+  "w": [
+   "",
+   "Katetleri toplamışsın; Pisagor teoremi kareleri toplar.",
+   "Katetleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:48515",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 38°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "52",
+   "142",
+   "38",
+   "128"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 52°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:56434",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A 10-foot ladder leans against a vertical wall. The base of the ladder is 6 feet from the wall. How many feet up the wall does the ladder reach?",
+  "o": [
+   "8",
+   "4",
+   "14",
+   "10"
+  ],
+  "a": 0,
+  "e": "Merdiven hipotenüs. Duvar yüksekliği = √(10² − 6²) = √64 = 8.",
+  "w": [
+   "",
+   "Merdiven uzunluğundan mesafeyi çıkarmışsın.",
+   "Kenarları toplamışsın.",
+   "Merdivenin boyunu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:72272",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 12 and 16. What is the length of its hypotenuse?",
+  "o": [
+   "20",
+   "28",
+   "400",
+   "21"
+  ],
+  "a": 0,
+  "e": "12² + 16² = 400. Hipotenüs = 20.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:80191",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has legs of length 6 and 8. What is the length of its hypotenuse?",
+  "o": [
+   "10",
+   "14",
+   "2",
+   "12"
+  ],
+  "a": 0,
+  "e": "6² + 8² = 100 = 10². Hipotenüs 10.",
+  "w": [
+   "",
+   "Katetleri toplamışsın; Pisagor teoremi kareleri toplar.",
+   "Katetleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:88110",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 37° and 76°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "67",
+   "247",
+   "−23",
+   "113"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 37 − 76 = 67°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:96029",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The hypotenuse of a right triangle is 5 and one leg is 3. What is the length of the other leg?",
+  "o": [
+   "4",
+   "2",
+   "8",
+   "3"
+  ],
+  "a": 0,
+  "e": "5² − 3² = 16 = 4². Diğer kenar 4.",
+  "w": [
+   "",
+   "Hipotenüsten katet çıkarmışsın; Pisagor teoremi kareleri çıkarır.",
+   "Toplama yapmışsın.",
+   "Verilen kateti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:103948",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 6 and 8. What is the length of its hypotenuse?",
+  "o": [
+   "10",
+   "14",
+   "100",
+   "11"
+  ],
+  "a": 0,
+  "e": "6² + 8² = 100. Hipotenüs = 10.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:111867",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 58°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "32",
+   "122",
+   "58",
+   "148"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 32°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:119786",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 8 and 15. What is the length of its hypotenuse?",
+  "o": [
+   "17",
+   "23",
+   "289",
+   "18"
+  ],
+  "a": 0,
+  "e": "8² + 15² = 289. Hipotenüs = 17.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:143543",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 51°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "39",
+   "129",
+   "51",
+   "141"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 39°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:151462",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 37° and 73°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "70",
+   "250",
+   "−20",
+   "110"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 37 − 73 = 70°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:159381",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has sides of length 9, 12, and 15. What is its perimeter?",
+  "o": [
+   "36",
+   "54",
+   "21",
+   "45"
+  ],
+  "a": 0,
+  "e": "Çevre = 9 + 12 + 15 = 36.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Hipotenüsü eklememişsin.",
+   "Üç kenarı da en uzun kenar sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:167300",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 24°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "66",
+   "156",
+   "24",
+   "114"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 66°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:175219",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The hypotenuse of a right triangle is 17 and one leg is 8. What is the length of the other leg?",
+  "o": [
+   "15",
+   "9",
+   "25",
+   "8"
+  ],
+  "a": 0,
+  "e": "17² − 8² = 225 = 15². Diğer kenar 15.",
+  "w": [
+   "",
+   "Hipotenüsten katet çıkarmışsın; Pisagor teoremi kareleri çıkarır.",
+   "Toplama yapmışsın.",
+   "Verilen kateti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:183138",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 66° and 63°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "51",
+   "231",
+   "−39",
+   "129"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 66 − 63 = 51°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:191057",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A 5-foot ladder leans against a vertical wall. The base of the ladder is 3 feet from the wall. How many feet up the wall does the ladder reach?",
+  "o": [
+   "4",
+   "2",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "Merdiven hipotenüs. Duvar yüksekliği = √(5² − 3²) = √16 = 4.",
+  "w": [
+   "",
+   "Merdiven uzunluğundan mesafeyi çıkarmışsın.",
+   "Kenarları toplamışsın.",
+   "Merdivenin boyunu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:198976",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The hypotenuse of a right triangle is 13 and one leg is 5. What is the length of the other leg?",
+  "o": [
+   "12",
+   "8",
+   "18",
+   "5"
+  ],
+  "a": 0,
+  "e": "13² − 5² = 144 = 12². Diğer kenar 12.",
+  "w": [
+   "",
+   "Hipotenüsten katet çıkarmışsın; Pisagor teoremi kareleri çıkarır.",
+   "Toplama yapmışsın.",
+   "Verilen kateti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:206895",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 75°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "15",
+   "105",
+   "75",
+   "165"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 15°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:214814",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has sides of length 8, 15, and 17. What is its perimeter?",
+  "o": [
+   "40",
+   "60",
+   "23",
+   "51"
+  ],
+  "a": 0,
+  "e": "Çevre = 8 + 15 + 17 = 40.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Hipotenüsü eklememişsin.",
+   "Üç kenarı da en uzun kenar sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:230652",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The hypotenuse of a right triangle is 15 and one leg is 9. What is the length of the other leg?",
+  "o": [
+   "12",
+   "6",
+   "24",
+   "9"
+  ],
+  "a": 0,
+  "e": "15² − 9² = 144 = 12². Diğer kenar 12.",
+  "w": [
+   "",
+   "Hipotenüsten katet çıkarmışsın; Pisagor teoremi kareleri çıkarır.",
+   "Toplama yapmışsın.",
+   "Verilen kateti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:238571",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has legs of length 8 and 15. What is the length of its hypotenuse?",
+  "o": [
+   "17",
+   "23",
+   "7",
+   "19"
+  ],
+  "a": 0,
+  "e": "8² + 15² = 289 = 17². Hipotenüs 17.",
+  "w": [
+   "",
+   "Katetleri toplamışsın; Pisagor teoremi kareleri toplar.",
+   "Katetleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:254409",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 47° and 61°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "72",
+   "252",
+   "−18",
+   "108"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 47 − 61 = 72°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:262328",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 5 and 12. What is the length of its hypotenuse?",
+  "o": [
+   "13",
+   "17",
+   "169",
+   "14"
+  ],
+  "a": 0,
+  "e": "5² + 12² = 169. Hipotenüs = 13.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:270247",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The hypotenuse of a right triangle is 10 and one leg is 6. What is the length of the other leg?",
+  "o": [
+   "8",
+   "4",
+   "16",
+   "6"
+  ],
+  "a": 0,
+  "e": "10² − 6² = 64 = 8². Diğer kenar 8.",
+  "w": [
+   "",
+   "Hipotenüsten katet çıkarmışsın; Pisagor teoremi kareleri çıkarır.",
+   "Toplama yapmışsın.",
+   "Verilen kateti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:294004",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 18 and 24. What is the length of its hypotenuse?",
+  "o": [
+   "30",
+   "42",
+   "900",
+   "31"
+  ],
+  "a": 0,
+  "e": "18² + 24² = 900. Hipotenüs = 30.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:301923",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A 15-foot ladder leans against a vertical wall. The base of the ladder is 9 feet from the wall. How many feet up the wall does the ladder reach?",
+  "o": [
+   "12",
+   "6",
+   "21",
+   "15"
+  ],
+  "a": 0,
+  "e": "Merdiven hipotenüs. Duvar yüksekliği = √(15² − 9²) = √144 = 12.",
+  "w": [
+   "",
+   "Merdiven uzunluğundan mesafeyi çıkarmışsın.",
+   "Kenarları toplamışsın.",
+   "Merdivenin boyunu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:309842",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A 13-foot ladder leans against a vertical wall. The base of the ladder is 5 feet from the wall. How many feet up the wall does the ladder reach?",
+  "o": [
+   "12",
+   "8",
+   "17",
+   "13"
+  ],
+  "a": 0,
+  "e": "Merdiven hipotenüs. Duvar yüksekliği = √(13² − 5²) = √144 = 12.",
+  "w": [
+   "",
+   "Merdiven uzunluğundan mesafeyi çıkarmışsın.",
+   "Kenarları toplamışsın.",
+   "Merdivenin boyunu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:325680",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 32° and 69°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "79",
+   "259",
+   "−11",
+   "101"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 32 − 69 = 79°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:333599",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 39°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "51",
+   "141",
+   "39",
+   "129"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 51°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:349437",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 21°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "69",
+   "159",
+   "21",
+   "111"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 69°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:365275",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 69°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "21",
+   "111",
+   "69",
+   "159"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 21°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:373194",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 30° and 58°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "92",
+   "272",
+   "2",
+   "88"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 30 − 58 = 92°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:389032",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 24 and 45. What is the length of its hypotenuse?",
+  "o": [
+   "51",
+   "69",
+   "2601",
+   "52"
+  ],
+  "a": 0,
+  "e": "24² + 45² = 2601. Hipotenüs = 51.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:428627",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 37° and 41°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "102",
+   "282",
+   "12",
+   "78"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 37 − 41 = 102°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:460303",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "The legs of a right triangle have lengths 16 and 30. What is the length of its hypotenuse?",
+  "o": [
+   "34",
+   "46",
+   "1156",
+   "35"
+  ],
+  "a": 0,
+  "e": "16² + 30² = 1156. Hipotenüs = 34.",
+  "w": [
+   "",
+   "Kenarları toplamışsın; kareleri toplayıp kök almalısın.",
+   "Karekök almayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:499898",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 50°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "40",
+   "130",
+   "50",
+   "140"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 40°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:515736",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 57° and 30°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "93",
+   "273",
+   "3",
+   "87"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 57 − 30 = 93°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:523655",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 64°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "26",
+   "116",
+   "64",
+   "154"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 26°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:563250",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 50° and 44°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "86",
+   "266",
+   "−4",
+   "94"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 50 − 44 = 86°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:602845",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 49° and 30°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "101",
+   "281",
+   "11",
+   "79"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 49 − 30 = 101°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:618683",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 50° and 65°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "65",
+   "245",
+   "−25",
+   "115"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 50 − 65 = 65°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:626602",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 23°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "67",
+   "157",
+   "23",
+   "113"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 67°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:674116",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 48°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "42",
+   "132",
+   "48",
+   "138"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 42°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:682035",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "Two angles of a triangle measure 45° and 50°. What is the measure of the third angle, in degrees?",
+  "o": [
+   "85",
+   "265",
+   "−5",
+   "95"
+  ],
+  "a": 0,
+  "e": "Açılar toplamı 180°. Üçüncü açı 180 − 45 − 50 = 85°.",
+  "w": [
+   "",
+   "360 kullanmışsın; üçgende toplam 180°.",
+   "90 kullanmışsın; yalnızca dik üçgende kalan açılar 90’a tamamlanır.",
+   "Verilen açıların toplamını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:705792",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "One acute angle of a right triangle measures 54°. What is the measure of the other acute angle, in degrees?",
+  "o": [
+   "36",
+   "126",
+   "54",
+   "144"
+  ],
+  "a": 0,
+  "e": "Dik üçgende iki dar açının toplamı 90°. Diğer açı 36°.",
+  "w": [
+   "",
+   "Bütünleyen açıyı almışsın; dik üçgende kalan iki açı 90°’ye tamamlar.",
+   "Verilen açıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:1:729549",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 1,
+  "q": "A right triangle has legs of length 9 and 12. What is the length of its hypotenuse?",
+  "o": [
+   "15",
+   "21",
+   "3",
+   "17"
+  ],
+  "a": 0,
+  "e": "9² + 12² = 225 = 15². Hipotenüs 15.",
+  "w": [
+   "",
+   "Katetleri toplamışsın; Pisagor teoremi kareleri toplar.",
+   "Katetleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:8921",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 4, DE = 16, and BC = 8. What is the length of EF?",
+  "o": [
+   "32",
+   "12",
+   "36",
+   "16"
+  ],
+  "a": 0,
+  "e": "Oran 16/4 = 4. EF = 8 · 4 = 32.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:16840",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:2. The area of the smaller triangle is 7. What is the area of the larger triangle?",
+  "o": [
+   "28",
+   "14",
+   "9",
+   "56"
+  ],
+  "a": 0,
+  "e": "Alan oranı 2² = 4. Büyük üçgenin alanı 7 · 4 = 28.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:24759",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 6, DE = 18, and BC = 9. What is the length of EF?",
+  "o": [
+   "27",
+   "12",
+   "33",
+   "18"
+  ],
+  "a": 0,
+  "e": "Oran 18/6 = 3. EF = 9 · 3 = 27.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:32678",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 39 and one leg of length 15. What is the length of the other leg?",
+  "o": [
+   "36",
+   "24",
+   "54",
+   "37"
+  ],
+  "a": 0,
+  "e": "39² − 15² = 1296. Diğer kenar √1296 = 36.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:40597",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 3, DE = 9, and BC = 5. What is the length of EF?",
+  "o": [
+   "15",
+   "8",
+   "18",
+   "9"
+  ],
+  "a": 0,
+  "e": "Oran 9/3 = 3. EF = 5 · 3 = 15.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:48516",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 13, BC = 5, and AC = 12. What is the value of sin A?",
+  "o": [
+   "5/13",
+   "12/13",
+   "5/12",
+   "13/5"
+  ],
+  "a": 0,
+  "e": "sin A = karşı / hipotenüs = BC/AB = 5/13 = 5/13.",
+  "w": [
+   "",
+   "Kosinüsü hesaplamışsın.",
+   "Tanjantı hesaplamışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:56435",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 17, BC = 8, and AC = 15. What is the value of sin A?",
+  "o": [
+   "8/17",
+   "15/17",
+   "8/15",
+   "17/8"
+  ],
+  "a": 0,
+  "e": "sin A = karşı / hipotenüs = BC/AB = 8/17 = 8/17.",
+  "w": [
+   "",
+   "Kosinüsü hesaplamışsın.",
+   "Tanjantı hesaplamışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:64354",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 17 and one leg of length 8. What is the length of the other leg?",
+  "o": [
+   "15",
+   "9",
+   "25",
+   "16"
+  ],
+  "a": 0,
+  "e": "17² − 8² = 225. Diğer kenar √225 = 15.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:72273",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 5. What is the length of its hypotenuse?",
+  "o": [
+   "5√2",
+   "5√3",
+   "10",
+   "25√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 5√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:80192",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:4. The area of the smaller triangle is 8. What is the area of the larger triangle?",
+  "o": [
+   "128",
+   "32",
+   "12",
+   "512"
+  ],
+  "a": 0,
+  "e": "Alan oranı 4² = 16. Büyük üçgenin alanı 8 · 16 = 128.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:88111",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:2. The area of the smaller triangle is 11. What is the area of the larger triangle?",
+  "o": [
+   "44",
+   "22",
+   "13",
+   "88"
+  ],
+  "a": 0,
+  "e": "Alan oranı 2² = 4. Büyük üçgenin alanı 11 · 4 = 44.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:96030",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 2, DE = 4, and BC = 7. What is the length of EF?",
+  "o": [
+   "14",
+   "9",
+   "16",
+   "4"
+  ],
+  "a": 0,
+  "e": "Oran 4/2 = 2. EF = 7 · 2 = 14.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:111868",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:3. The area of the smaller triangle is 10. What is the area of the larger triangle?",
+  "o": [
+   "90",
+   "30",
+   "13",
+   "270"
+  ],
+  "a": 0,
+  "e": "Alan oranı 3² = 9. Büyük üçgenin alanı 10 · 9 = 90.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:119787",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 5, BC = 3, and AC = 4. What is the value of tan A?",
+  "o": [
+   "3/4",
+   "4/3",
+   "3/5",
+   "4/5"
+  ],
+  "a": 0,
+  "e": "tan A = karşı / komşu = BC/AC = 3/4.",
+  "w": [
+   "",
+   "Oranı ters yazmışsın.",
+   "Sinüsü hesaplamışsın.",
+   "Kosinüsü hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:127706",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 10 and one leg of length 6. What is the length of the other leg?",
+  "o": [
+   "8",
+   "4",
+   "16",
+   "9"
+  ],
+  "a": 0,
+  "e": "10² − 6² = 64. Diğer kenar √64 = 8.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:135625",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 12. What is the length of the hypotenuse?",
+  "o": [
+   "24",
+   "12√3",
+   "12√2",
+   "36"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 12 = 24.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:143544",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 15 and one leg of length 9. What is the length of the other leg?",
+  "o": [
+   "12",
+   "6",
+   "24",
+   "13"
+  ],
+  "a": 0,
+  "e": "15² − 9² = 144. Diğer kenar √144 = 12.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:191058",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 6, DE = 18, and BC = 8. What is the length of EF?",
+  "o": [
+   "24",
+   "11",
+   "30",
+   "18"
+  ],
+  "a": 0,
+  "e": "Oran 18/6 = 3. EF = 8 · 3 = 24.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:198977",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 34 and one leg of length 16. What is the length of the other leg?",
+  "o": [
+   "30",
+   "18",
+   "50",
+   "31"
+  ],
+  "a": 0,
+  "e": "34² − 16² = 900. Diğer kenar √900 = 30.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:206896",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 10, BC = 6, and AC = 8. What is the value of tan A?",
+  "o": [
+   "3/4",
+   "4/3",
+   "3/5",
+   "4/5"
+  ],
+  "a": 0,
+  "e": "tan A = karşı / komşu = BC/AC = 6/8.",
+  "w": [
+   "",
+   "Oranı ters yazmışsın.",
+   "Sinüsü hesaplamışsın.",
+   "Kosinüsü hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:214815",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 13, BC = 5, and AC = 12. What is the value of tan A?",
+  "o": [
+   "5/12",
+   "12/5",
+   "5/13",
+   "12/13"
+  ],
+  "a": 0,
+  "e": "tan A = karşı / komşu = BC/AC = 5/12.",
+  "w": [
+   "",
+   "Oranı ters yazmışsın.",
+   "Sinüsü hesaplamışsın.",
+   "Kosinüsü hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:230653",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 3. What is the length of the hypotenuse?",
+  "o": [
+   "6",
+   "3√3",
+   "3√2",
+   "9"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 3 = 6.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:238572",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:4. The area of the smaller triangle is 11. What is the area of the larger triangle?",
+  "o": [
+   "176",
+   "44",
+   "15",
+   "704"
+  ],
+  "a": 0,
+  "e": "Alan oranı 4² = 16. Büyük üçgenin alanı 11 · 16 = 176.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:246491",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 4. What is the length of the hypotenuse?",
+  "o": [
+   "8",
+   "4√3",
+   "4√2",
+   "12"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 4 = 8.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:254410",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 20 and one leg of length 12. What is the length of the other leg?",
+  "o": [
+   "16",
+   "8",
+   "32",
+   "17"
+  ],
+  "a": 0,
+  "e": "20² − 12² = 256. Diğer kenar √256 = 16.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:278167",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 5, BC = 3, and AC = 4. What is the value of sin A?",
+  "o": [
+   "3/5",
+   "4/5",
+   "3/4",
+   "5/3"
+  ],
+  "a": 0,
+  "e": "sin A = karşı / hipotenüs = BC/AB = 3/5 = 3/5.",
+  "w": [
+   "",
+   "Kosinüsü hesaplamışsın.",
+   "Tanjantı hesaplamışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:286086",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 3, DE = 9, and BC = 8. What is the length of EF?",
+  "o": [
+   "24",
+   "11",
+   "27",
+   "9"
+  ],
+  "a": 0,
+  "e": "Oran 9/3 = 3. EF = 8 · 3 = 24.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:294005",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 5. What is the length of the hypotenuse?",
+  "o": [
+   "10",
+   "5√3",
+   "5√2",
+   "15"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 5 = 10.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:301924",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 6. What is the length of its hypotenuse?",
+  "o": [
+   "6√2",
+   "6√3",
+   "12",
+   "36√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 6√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:309843",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 13 and one leg of length 5. What is the length of the other leg?",
+  "o": [
+   "12",
+   "8",
+   "18",
+   "13"
+  ],
+  "a": 0,
+  "e": "13² − 5² = 144. Diğer kenar √144 = 12.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:317762",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 26 and one leg of length 10. What is the length of the other leg?",
+  "o": [
+   "24",
+   "16",
+   "36",
+   "25"
+  ],
+  "a": 0,
+  "e": "26² − 10² = 576. Diğer kenar √576 = 24.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:333600",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 6. What is the length of the hypotenuse?",
+  "o": [
+   "12",
+   "6√3",
+   "6√2",
+   "18"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 6 = 12.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:349438",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 2. What is the length of its hypotenuse?",
+  "o": [
+   "2√2",
+   "2√3",
+   "4",
+   "4√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 2√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:357357",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 4, DE = 8, and BC = 8. What is the length of EF?",
+  "o": [
+   "16",
+   "10",
+   "20",
+   "8"
+  ],
+  "a": 0,
+  "e": "Oran 8/4 = 2. EF = 8 · 2 = 16.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:365276",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 10, BC = 6, and AC = 8. What is the value of sin A?",
+  "o": [
+   "3/5",
+   "4/5",
+   "3/4",
+   "5/3"
+  ],
+  "a": 0,
+  "e": "sin A = karşı / hipotenüs = BC/AB = 6/10 = 3/5.",
+  "w": [
+   "",
+   "Kosinüsü hesaplamışsın.",
+   "Tanjantı hesaplamışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:373195",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In right triangle ABC, the right angle is at C. AB = 17, BC = 8, and AC = 15. What is the value of tan A?",
+  "o": [
+   "8/15",
+   "15/8",
+   "8/17",
+   "15/17"
+  ],
+  "a": 0,
+  "e": "tan A = karşı / komşu = BC/AC = 8/15.",
+  "w": [
+   "",
+   "Oranı ters yazmışsın.",
+   "Sinüsü hesaplamışsın.",
+   "Kosinüsü hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:389033",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 11. What is the length of the hypotenuse?",
+  "o": [
+   "22",
+   "11√3",
+   "11√2",
+   "33"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 11 = 22.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:396952",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 7. What is the length of its hypotenuse?",
+  "o": [
+   "7√2",
+   "7√3",
+   "14",
+   "49√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 7√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:404871",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:4. The area of the smaller triangle is 5. What is the area of the larger triangle?",
+  "o": [
+   "80",
+   "20",
+   "9",
+   "320"
+  ],
+  "a": 0,
+  "e": "Alan oranı 4² = 16. Büyük üçgenin alanı 5 · 16 = 80.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:412790",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "A right triangle has a hypotenuse of length 5 and one leg of length 3. What is the length of the other leg?",
+  "o": [
+   "4",
+   "2",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "5² − 3² = 16. Diğer kenar √16 = 4.",
+  "w": [
+   "",
+   "Çıkarma ile bulmuşsun; kareleri çıkarmalısın.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:468223",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 8. What is the length of its hypotenuse?",
+  "o": [
+   "8√2",
+   "8√3",
+   "16",
+   "64√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 8√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:476142",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 6, DE = 24, and BC = 7. What is the length of EF?",
+  "o": [
+   "28",
+   "11",
+   "34",
+   "24"
+  ],
+  "a": 0,
+  "e": "Oran 24/6 = 4. EF = 7 · 4 = 28.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:531575",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 3, DE = 12, and BC = 7. What is the length of EF?",
+  "o": [
+   "28",
+   "11",
+   "31",
+   "12"
+  ],
+  "a": 0,
+  "e": "Oran 12/3 = 4. EF = 7 · 4 = 28.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:539494",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 6, DE = 12, and BC = 9. What is the length of EF?",
+  "o": [
+   "18",
+   "11",
+   "24",
+   "12"
+  ],
+  "a": 0,
+  "e": "Oran 12/6 = 2. EF = 9 · 2 = 18.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:571170",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:3. The area of the smaller triangle is 11. What is the area of the larger triangle?",
+  "o": [
+   "99",
+   "33",
+   "14",
+   "297"
+  ],
+  "a": 0,
+  "e": "Alan oranı 3² = 9. Büyük üçgenin alanı 11 · 9 = 99.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:579089",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Triangle ABC is similar to triangle DEF. AB = 5, DE = 20, and BC = 6. What is the length of EF?",
+  "o": [
+   "24",
+   "10",
+   "29",
+   "20"
+  ],
+  "a": 0,
+  "e": "Oran 20/5 = 4. EF = 6 · 4 = 24.",
+  "w": [
+   "",
+   "Toplama yapmışsın; benzerlik oranı çarpandır.",
+   "Karışık işlem yapmışsın.",
+   "AB’nin karşılığını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:594927",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:2. The area of the smaller triangle is 4. What is the area of the larger triangle?",
+  "o": [
+   "16",
+   "8",
+   "6",
+   "32"
+  ],
+  "a": 0,
+  "e": "Alan oranı 2² = 4. Büyük üçgenin alanı 4 · 4 = 16.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:674117",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "In a 30°–60°–90° triangle, the shorter leg has length 7. What is the length of the hypotenuse?",
+  "o": [
+   "14",
+   "7√3",
+   "7√2",
+   "21"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs = 2 · 7 = 14.",
+  "w": [
+   "",
+   "Uzun kenarı yazmışsın.",
+   "45-45-90 oranını kullanmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:682036",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "An isosceles right triangle has legs of length 4. What is the length of its hypotenuse?",
+  "o": [
+   "4√2",
+   "4√3",
+   "8",
+   "16√2"
+  ],
+  "a": 0,
+  "e": "Hipotenüs = leg · √2 = 4√2.",
+  "w": [
+   "",
+   "30-60-90 üçgeninin oranını kullanmışsın.",
+   "Katetleri toplamışsın.",
+   "Katetin karesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:2:705793",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 2,
+  "q": "Two similar triangles have corresponding sides in the ratio 1:4. The area of the smaller triangle is 6. What is the area of the larger triangle?",
+  "o": [
+   "96",
+   "24",
+   "10",
+   "384"
+  ],
+  "a": 0,
+  "e": "Alan oranı 4² = 16. Büyük üçgenin alanı 6 · 16 = 96.",
+  "w": [
+   "",
+   "Alan oranı kenar oranının karesidir.",
+   "Toplama yapmışsın.",
+   "Küpünü almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:8922",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 4. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "2√3",
+   "2√2",
+   "2",
+   "4√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 4 ise x = 2, 60° karşısı 2√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:16841",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 6. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "3√3",
+   "3√2",
+   "3",
+   "6√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 6 ise x = 3, 60° karşısı 3√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:40598",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 16. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "8√3",
+   "8√2",
+   "8",
+   "16√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 16 ise x = 8, 60° karşısı 8√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:48517",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "The hypotenuse of a right triangle is 10 and one leg is 6. What is the area of the triangle?",
+  "o": [
+   "24",
+   "48",
+   "30",
+   "40"
+  ],
+  "a": 0,
+  "e": "Diğer kenar 8 (Pisagor). Alan = ½ · 6 · 8 = 24.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Hipotenüsü yükseklik gibi kullanmışsın.",
+   "Hipotenüsü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:64355",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 12. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "6√3",
+   "6√2",
+   "6",
+   "12√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 12 ise x = 6, 60° karşısı 6√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:72274",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 14. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "7√3",
+   "7√2",
+   "7",
+   "14√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 14 ise x = 7, 60° karşısı 7√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:96031",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "The hypotenuse of a right triangle is 13 and one leg is 5. What is the area of the triangle?",
+  "o": [
+   "30",
+   "60",
+   "32.5",
+   "78"
+  ],
+  "a": 0,
+  "e": "Diğer kenar 12 (Pisagor). Alan = ½ · 5 · 12 = 30.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Hipotenüsü yükseklik gibi kullanmışsın.",
+   "Hipotenüsü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:119788",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 18. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "9√3",
+   "9√2",
+   "9",
+   "18√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 18 ise x = 9, 60° karşısı 9√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:135626",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "The hypotenuse of a right triangle is 5 and one leg is 3. What is the area of the triangle?",
+  "o": [
+   "6",
+   "12",
+   "7.5",
+   "10"
+  ],
+  "a": 0,
+  "e": "Diğer kenar 4 (Pisagor). Alan = ½ · 3 · 4 = 6.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Hipotenüsü yükseklik gibi kullanmışsın.",
+   "Hipotenüsü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:183140",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 10. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "5√3",
+   "5√2",
+   "5",
+   "10√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 10 ise x = 5, 60° karşısı 5√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:278168",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "In a 30°-60°-90° triangle, the hypotenuse has length 8. What is the length of the side opposite the 60° angle?",
+  "o": [
+   "4√3",
+   "4√2",
+   "4",
+   "8√3"
+  ],
+  "a": 0,
+  "e": "30-60-90 üçgeninde kenarlar x, x√3, 2x. Hipotenüs 8 ise x = 4, 60° karşısı 4√3.",
+  "w": [
+   "",
+   "√2 oranı 45-45-90 üçgenindedir.",
+   "Bu kısa kenar (30° karşısı).",
+   "Hipotenüsü √3 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:286087",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "The hypotenuse of a right triangle is 15 and one leg is 9. What is the area of the triangle?",
+  "o": [
+   "54",
+   "108",
+   "67.5",
+   "90"
+  ],
+  "a": 0,
+  "e": "Diğer kenar 12 (Pisagor). Alan = ½ · 9 · 12 = 54.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Hipotenüsü yükseklik gibi kullanmışsın.",
+   "Hipotenüsü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tri:3:452386",
+  "skill": "m-tri",
+  "sec": "M",
+  "d": 3,
+  "q": "The hypotenuse of a right triangle is 17 and one leg is 8. What is the area of the triangle?",
+  "o": [
+   "60",
+   "120",
+   "68",
+   "127.5"
+  ],
+  "a": 0,
+  "e": "Diğer kenar 15 (Pisagor). Alan = ½ · 8 · 15 = 60.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Hipotenüsü yükseklik gibi kullanmışsın.",
+   "Hipotenüsü kullanmışsın."
+  ]
+ }
+]

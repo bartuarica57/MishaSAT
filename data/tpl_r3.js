@@ -1,0 +1,140 @@
+// Şablonlar: Reading & Writing ek gramer paketi. Her kalıp tek bir kuralı sınar; çeldiriciler o kuralı bozar.
+(function(){
+const T=window.T,PL=window.TPOOL;
+const STD='Which choice completes the text so that it conforms to the conventions of Standard English?\n\n';
+const TR='Which choice completes the text with the most logical transition?\n\n';
+const G=(s,d,stem,v,a,w,why,e)=>T({s,d,q:STD+stem,v,a,w:w.map(x=>typeof x==='string'?[x,why]:x),e});
+Object.assign(PL,{
+ sgn:['manager','driver','pilot','contractor','editor','translator'],
+ pln:['applicants','visitors','volunteers','students','engineers','candidates','players'],
+ coll:['committee','jury','board','council'],
+ fld:['Physics','Chemistry','Mathematics','Statistics','Genetics'],
+ role:['author','editor','publisher','illustrator'],
+ plthing:['tickets','textbooks','apartments','supplies'],
+ th:['price','cost','average','level'],
+ timeamt:['Three hours','Forty minutes','Two hours','Ninety minutes'],
+ relsg:[['The runner who ___ first receives a medal.','finishes','finish','finishing','to finish'],['The student who ___ first gets a prize.','answers','answer','answering','to answer'],['The player who ___ first wins the game.','scores','score','scoring','to score'],['The team that ___ first advances.','qualifies','qualify','qualifying','to qualify']],
+ relpl:[['The runners who ___ first receive medals.','finish','finishes','finishing','to finish'],['The students who ___ first get prizes.','answer','answers','answering','to answer'],['The players who ___ first win the game.','score','scores','scoring','to score'],['The teams that ___ first advance.','qualify','qualifies','qualifying','to qualify']],
+ act:[['waters','watered','watered','watering','water','the garden'],['walks','walked','walked','walking','walk','to school'],['checks','checked','checked','checking','check','the weather forecast'],['feeds','fed','fed','feeding','feed','the cat'],['paints','painted','painted','painting','paint','the fence'],['cleans','cleaned','cleaned','cleaning','clean','the kitchen']],
+ hist:[['In the 1990s, the club ___ every summer at the lake.','gathered','gathers','will gather','has gathered'],['In 1985, the town ___ its first public library.','opened','opens','will open','has opened'],['During the 1960s, the company ___ radios in a small factory.','built','builds','will build','has built'],['In the early 2000s, the school ___ a new science wing.','added','adds','will add','has added']],
+ museum:[['opened','opens','has opened','will open'],['was founded','is founded','has been founded','will be founded'],['began','begins','has begun','will begin']],
+ prep:['trained','practiced','prepared','studied'],
+ coach:['coach','mentor','teacher','manager'],
+ an:['cat','dog','bear','rabbit'],
+ rel:['brother','cousin','friend','neighbor'],
+ sur:['Lee','Okafor','Patel','Garcia'],
+ obj:['painting','sculpture','clock','mural'],
+ sis:['sisters','actresses','aunts','girls'],
+ grp:['engineers','students','volunteers','apprentices'],
+ conj2:[['The printer was old','it still worked well','but'],['The path was steep','the hikers kept going','but'],['The recipe was simple','it tasted wonderful','and'],['The tickets sold quickly','the concert filled the hall','and'],['Maya was tired','she finished the project','yet']],
+ appos:[['Marie Curie','a physicist and chemist','won two Nobel Prizes.'],['Jupiter','the largest planet in our solar system','has dozens of moons.'],['Mount Everest','the tallest mountain above sea level','sits on the border of Nepal and China.'],['Toni Morrison','an American novelist','won the Nobel Prize in Literature in 1993.'],['The Amazon','the world’s largest rainforest','spans nine countries.'],['Leonardo da Vinci','a painter and inventor','filled notebooks with sketches.']],
+ units:[['week','weeks'],['month','months'],['day','days'],['year','years']],
+ how:[['However','The first test failed.','the second test succeeded.'],['Nevertheless','The trail was closed.','a few hikers found another route.'],['Meanwhile','The council debated the budget.','the public waited outside.'],['Instead','Maya did not take the bus.','she walked to school.']],
+ pairs2:[['Maya loves astronomy','her brother prefers geology.'],['The museum opens at nine','it closes at five.'],['Some students walk to school','others ride the bus.'],['The first novel is a mystery','the second is a romance.']],
+ because:[['The commuters took the ferry','the bridge was closed.'],['The game was delayed','the field was flooded.'],['The library closed early','the power went out.'],['The team celebrated','it had won the title.']],
+ adv2:['for example','in fact','as a result','on the other hand'],
+ pairs3:[['The experiment failed twice','the team tried a third approach','nevertheless'],['The road was closed for repairs','traffic backed up for miles','as a result'],['Many animals hibernate in winter','bears sleep through most of the season','for example'],['The first plan was expensive','the second was affordable','by contrast'],['The museum was crowded all morning','the afternoon was much quieter','by contrast'],['Heavy snow fell overnight','schools closed for the day','as a result']],
+ follow:[['The recipe requires the following','flour, sugar, and eggs.'],['The kit contains the following','a map, a compass, and a flashlight.'],['Please bring the following','a pencil, a calculator, and an ID.']]
+});
+
+/* ---------- r-sv ---------- */
+G('r-sv',2,'The number of {pn} in the waiting room ___ growing.',{pn:'$pln'},"'is'",["'are'","'were'","'have been'"],'“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.','“The number of …” tekil bir öznedir: “is growing”.');
+G('r-sv',2,'A number of {pn} ___ waiting in the lobby.',{pn:'$pln'},"'are'",["'is'","'was'","'has been'"],'“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.','“A number of …” çoğul çekimlenir: “are waiting”.');
+G('r-sv',2,'The {co} ___ meeting on Thursday to vote on the proposal.',{co:'$coll'},"'is'",["'are'","'were'","'have been'"],'Topluluk adı tek bir birim olarak tekil çekimlenir.','“The {co}” tek bir topluluk olarak tekil: “is meeting”.');
+G('r-sv',2,'Neither of the {pn} ___ finished the application.',{pn:'$pln'},"'has'",["'have'","'having'","'are'"],'“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.','“Neither” tekil: “has finished”.');
+G('r-sv',3,'Either the {a} or the {b} ___ responsible for the delay.',{a:'$sgn',b:'$sgn'},"'is'",["'are'","'were'","'have been'"],'“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.','En yakın özne “{b}” tekil: “is”.');
+T({s:'r-sv',d:3,q:STD+'Either the {a} or the {pn} ___ expected to attend the meeting.',v:{a:'$sgn',pn:'$pln'},ok:'true',a:"'are'",w:[["'is'",'“Either … or” yapısında fiil en yakın özneye uyar: “{pn}” çoğul.'],["'was'",'En yakın özne çoğul; ayrıca zaman uyuşmuyor.'],["'has been'",'En yakın özne çoğul; tekil fiil uymaz.']],e:'En yakın özne “{pn}” çoğul: “are expected”.'});
+G('r-sv',1,'The {a} and the {b} ___ scheduled to arrive at noon.',{a:'$sgn',b:'$sgn'},"'are'",["'is'","'was'","'has been'"],'“And” ile bağlanan iki özne çoğul çekimlenir.','İki özne “and” ile bağlı: çoğul “are”.');
+G('r-sv',1,'Everyone in the {pl} ___ invited to the ceremony.',{pl:'$place2'},"'is'",["'are'","'were'","'have been'"],'“Everyone” tekil bir zamirdir.','“Everyone” tekil: “is invited”.');
+G('r-sv',2,'{f} ___ a required course for all science majors.',{f:'$fld'},"'is'",["'are'","'were'","'have been'"],'-s ile biten alan adları tekildir.','“{f}” bir ders adıdır ve tekil çekimlenir: “is”.');
+G('r-sv',1,'The {r} of the {n} novels ___ visiting the school today.',{r:'$role',n:['two','three','four']},"'is'",["'are'","'were'","'have been'"],'Özne “{r}” tekil; “of the … novels” yalnızca ek bilgi.','Özne “the {r}” tekil: “is”.');
+G('r-sv',1,'Several of the {pn} ___ already submitted their forms.',{pn:'$pln'},"'have'",["'has'","'having'","'is'"],'“Several” çoğul bir zamirdir.','“Several” çoğul: “have submitted”.');
+G('r-sv',2,'One of the {pn} ___ lost the key to the supply room.',{pn:'$pln'},"'has'",["'have'","'having'","'are'"],'“One” tekil özne; “of the …” ek bilgidir.','Özne “one” tekil: “has lost”.');
+T({s:'r-sv',d:2,q:STD+'{e[0]}',v:{e:'$relsg'},a:'e[1]',w:[['e[2]','Öncül “{e[1]}” tekil bir özneye bağlı; çoğul fiil uymaz.'],['e[3]','Çekimli fiil gerekir.'],['e[4]','Çekimli fiil gerekir.']],e:'Yan cümlenin özneyi tekil olan öncüle bağlı: “{e[1]}”.'});
+T({s:'r-sv',d:2,q:STD+'{e[0]}',v:{e:'$relpl'},a:'e[1]',w:[['e[2]','Öncül çoğul; tekil fiil uymaz.'],['e[3]','Çekimli fiil gerekir.'],['e[4]','Çekimli fiil gerekir.']],e:'Yan cümlenin öncülü çoğul: “{e[1]}”.'});
+G('r-sv',3,'{t} ___ not enough time to finish the exam.',{t:'$timeamt'},"'is'",["'are'","'were'","'have been'"],'Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.','“{t}” tek bir süre olarak tekil: “is”.');
+G('r-sv',1,'The {th} of the {pt} ___ higher than expected.',{th:'$th',pt:'$plthing'},"'is'",["'are'","'were'","'have been'"],'Özne “{th}” tekil; “of the …” ek bilgidir.','Özne “the {th}” tekil: “is”.');
+
+/* ---------- r-tense ---------- */
+T({s:'r-tense',d:1,q:STD+'Every morning, {n} ___ {a[5]}.',v:{n:'$name',a:'$act'},a:'a[0]',w:[['a[1]','“Every morning” alışkanlığı anlatır; geçmiş zaman uymaz.'],["'will '+a[4]",'Alışkanlık için gelecek zaman kullanılmaz.'],['a[3]','Çekimli fiil gerekir.']],e:'“Every morning” düzenli bir alışkanlık: simple present → “{a[0]}”.'});
+T({s:'r-tense',d:1,q:STD+'Yesterday, {n} ___ {a[5]}.',v:{n:'$name',a:'$act'},a:'a[1]',w:[['a[0]','“Yesterday” geçmişi gösterir; şimdiki zaman uymaz.'],["'will '+a[4]",'“Yesterday” geçmiş; gelecek zaman uymaz.'],["'has '+a[2]",'Belirli bir geçmiş zamanla present perfect kullanılmaz.']],e:'“Yesterday” belirli bir geçmiş zaman: simple past → “{a[1]}”.'});
+T({s:'r-tense',d:2,q:STD+'Right now, {n} ___ {a[5]}.',v:{n:'$name',a:'$act'},a:"'is '+a[3]",w:[['a[1]','“Right now” şu anı gösterir; geçmiş zaman uymaz.'],["'will '+a[4]",'“Right now” gelecek değil, şimdiyi gösterir.'],['a[0]','Şu an devam eden eylem için present continuous gerekir.']],e:'“Right now” süren eylem: present continuous → “is {a[3]}”.'});
+T({s:'r-tense',d:2,q:STD+'By the time the guests arrived, {n} ___ {a[5]}.',v:{n:'$name',a:'$act'},a:"'had '+a[2]",w:[["'having '+a[2]",'Çekimli fiil gerekir; “having + V3” tek başına yüklem olamaz.'],["'has '+a[2]",'Geçmişteki bir an için present perfect uymaz.'],["'will '+a[4]",'“Arrived” geçmiş; gelecek zaman uymaz.']],e:'Misafirler gelmeden önce biten eylem: past perfect → “had {a[2]}”.'});
+T({s:'r-tense',d:2,q:STD+'Next week, {n} ___ {a[5]}.',v:{n:'$name',a:'$act'},a:"'will '+a[4]",w:[['a[1]','“Next week” gelecek; geçmiş zaman uymaz.'],["'has '+a[2]",'“Next week” ile present perfect uymaz.'],["'had '+a[2]",'Past perfect geçmişi anlatır.']],e:'“Next week” gelecek zaman: “will {a[4]}”.'});
+T({s:'r-tense',d:2,q:STD+'So far this month, {n} ___ {a[5]} three times.',v:{n:'$name',a:'$act'},a:"'has '+a[2]",w:[['a[1]','“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.'],["'will '+a[4]",'“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.'],['a[0]','“So far” ile present perfect gerekir.']],e:'“So far this month” şu ana kadarki dönem: present perfect → “has {a[2]}”.'});
+G('r-tense',3,'I wish I ___ more time to prepare for the exam.',{},"'had'",["'have'","'has'","'will have'"],'“Wish” ile gerçek olmayan durum için geçmiş biçim kullanılır.','“I wish I had …”: gerçek dışı dilek için past biçim.');
+G('r-tense',3,'If I ___ in your position, I would ask for help.',{},"'were'",["'was'","'am'","'be'"],'Gerçek dışı koşulda “were” kullanılır.','Gerçek dışı koşul: “If I were …”.');
+T({s:'r-tense',d:2,q:STD+'{e[0]}',v:{e:'$hist'},a:'e[1]',w:[['e[2]','Geçmiş bir dönem belirtiliyor; şimdiki zaman uymaz.'],['e[3]','Geçmiş bir dönem belirtiliyor; gelecek zaman uymaz.'],['e[4]','Belirli geçmiş dönemle present perfect kullanılmaz.']],e:'Cümledeki zaman ifadesi geçmişi gösteriyor: simple past → “{e[1]}”.'});
+T({s:'r-tense',d:3,q:STD+'Had the team ___ earlier, it would have won the championship.',v:{p:'$prep',pb:"p=='trained'?'train':(p=='practiced'?'practice':(p=='prepared'?'prepare':'study'))"},a:'p',w:[['pb','“Had … + V3” kalıbında geçmiş ortaç gerekir.'],["'will '+pb",'Geçmişte gerçekleşmemiş koşulda gelecek zaman kullanılmaz.'],["pb+'s'",'“Had” sonrasında V3 gelir.']],e:'Üçüncü tip koşulun ters çevrilmiş hâli: “Had + özne + V3” → “had {p}”.'});
+T({s:'r-tense',d:2,q:STD+'The museum, which ___ in 1920, now houses ten thousand objects.',v:{m:'$museum'},a:'m[0]',w:[['m[1]','“In 1920” geçmiştir; şimdiki zaman uymaz.'],['m[2]','Belirli geçmiş tarihle present perfect kullanılmaz.'],['m[3]','Tarih geçmiş; gelecek zaman uymaz.']],e:'“In 1920” belirli geçmiş tarih: “{m[0]}”.'});
+
+/* ---------- r-pron ---------- */
+G('r-pron',1,'{n} and ___ went to the museum on Saturday.',{n:'$name'},"'I'",["'me'","'myself'","'mine'"],'Cümlenin öznesi olduğu için özne zamiri gerekir.','Özne konumu: “{n} and I”. İpucu: “I went” denir, “me went” denmez.');
+G('r-pron',1,'This invitation is for ___ and {n}.',{n:'$name'},"'me'",["'I'","'myself'","'mine'"],'Edattan sonra nesne zamiri gelir.','“For” edatından sonra nesne hali: “for me”.');
+G('r-pron',1,'The coach praised the players, ___ had practiced all week.',{},"'who'",["'whom'","'which'","'whose'"],'Kişiler için ve öznesi olan cümlecikte “who” kullanılır.','Yan cümlenin öznesi eksik ve kişi: “who”.');
+G('r-pron',1,'The {o}, ___ is displayed in the lobby, was donated last year.',{o:'$obj'},"'which'",["'who'","'whom'","'whose'"],'Nesneler için “which” kullanılır.','Nesne için ek bilgi cümleciği: “which”.');
+G('r-pron',2,'The runner ___ the crowd cheered for won the race.',{},"'whom'",["'who'","'whose'","'which'"],'Burada kişi cümleciğin nesnesi; nesne halinde “whom” gerekir.','“The crowd cheered for him” → nesne hali: “whom”.');
+G('r-pron',2,'The {g} argued among ___ about the schedule.',{g:'$grp'},"'themselves'",["'them'","'theirs'","'they'"],'Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.','Kendi aralarında tartışmak: dönüşlü zamir “themselves”.');
+G('r-pron',1,'The {a} licked ___ paws.',{a:'$an'},"'its'",["'it’s'","'their'","'its’'"],'Sahiplik için kesme işareti olmayan “its” kullanılır.','Sahiplik: “its” (“it’s” = “it is”).');
+G('r-pron',1,'My {r} and ___ built the shed last summer.',{r:'$rel'},"'I'",["'me'","'myself'","'mine'"],'Cümlenin öznesi olduğu için özne zamiri gerekir.','Özne konumu: “my {r} and I”.');
+G('r-pron',1,'Please send the report to Dr. {s} or ___.',{s:'$sur'},"'me'",["'I'","'myself'","'mine'"],'“To” edatından sonra nesne zamiri gelir.','“To” edatından sonra nesne hali: “to me”.');
+G('r-pron',2,'This is the house in ___ I grew up.',{},"'which'",["'that'","'who'","'whom'"],'Edattan hemen sonra nesne için “which” kullanılır; “that” edatın ardından gelemez.','Edat + nesne: “in which”.');
+
+/* ---------- r-punc1 ---------- */
+T({s:'r-punc1',d:1,q:STD+'{p[0]} ___ {p[2]} {p[1]}.',v:{p:'$conj2'},a:"','",w:[["';'",'Noktalı virgül bağlaçla birlikte kullanılmaz.'],["':'",'İki nokta burada kullanılmaz.'],["'(noktalama yok)'",'İki bağımsız cümleyi bağlaçla birleştirirken bağlaçtan önce virgül konur.']],e:'İki bağımsız cümle “{p[2]}” bağlacıyla birleşiyor: bağlaçtan önce virgül.'});
+T({s:'r-punc1',d:2,q:STD+'{p[0]} ___ {p[2]}',v:{p:'$appos'},a:"', '+p[1]+','",w:[["p[1]+','",'Eşdeğer açıklayıcı ifadenin başında da virgül gerekir.'],["', '+p[1]",'Eşdeğer açıklayıcı ifadenin sonunda da virgül gerekir.'],["p[1]",'Ek bilgi veren ifade iki virgül arasına alınır.']],e:'“{p[1]}” ismi niteleyen ek bilgi. İki virgül arasına alınır.'});
+T({s:'r-punc1',d:2,q:STD+'After a ___ vacation, Maya felt rested.',v:{u:'$units'},a:"u[0]+'’s'",w:[['u[1]','Sahiplik için kesme işareti gerekir.'],["u[1]+'’'",'“A” tekil bir süre gösteriyor; çoğul sahiplik uymaz.'],["u[0]+'’'",'Tekil sahiplik “’s” ile yapılır.']],e:'“A {u[0]}” tekil: “{u[0]}’s vacation”.'});
+T({s:'r-punc1',d:2,q:STD+'After two ___ vacation, Maya felt rested.',v:{u:'$units'},a:"u[1]+'’'",w:[["u[0]+'’s'",'“Two” çoğul bir süre gösteriyor; tekil sahiplik uymaz.'],['u[1]','Sahiplik için kesme işareti gerekir.'],["u[1]+'’s'",'-s ile biten çoğul isimde sahiplik yalnızca kesme işaretiyle yapılır.']],e:'“Two {u[1]}” çoğul ve -s ile bitiyor: “{u[1]}’ vacation”.'});
+G('r-punc1',1,'___ meet at the library after class.',{},"'Let’s'",["'Lets'","'Lets’'","'Let’s’'"],'“Let us” kısaltması “Let’s” biçimindedir.','“Let us” → “Let’s”.');
+G('r-punc1',1,'___ going to the concert tonight.',{},"'They’re'",["'Their'","'There'","'Theyre'"],'Boşluğa “they are” anlamı gerekiyor.','“They are” → “They’re”.');
+G('r-punc1',1,'Please put the boxes over ___.',{},"'there'",["'their'","'they’re'","'theyre'"],'Yer bildiren sözcük gerekiyor.','Yer: “there”.');
+G('r-punc1',1,'___ welcome to join us for dinner.',{},"'You’re'",["'Your'","'Youre'","'Yours'"],'Boşluğa “you are” anlamı gerekiyor.','“You are” → “You’re”.');
+G('r-punc1',1,'Please bring ___ essay to class.',{},"'your'",["'you’re'","'youre'","'yours'"],'Sahiplik gerekiyor.','Sahiplik: “your”.');
+T({s:'r-punc1',d:1,q:STD+'{h[1]} ___ {h[2]}',v:{h:'$how'},a:"h[0]+','",w:[["h[0]+';'",'Noktalı virgül bu noktada kullanılmaz; sonraki cümle ile bağlayıcı arasında virgül gerekir.'],["h[0]+':'",'İki nokta burada kullanılmaz.'],['h[0]','Bağlayıcı ifadeden sonra virgül konur.']],e:'“{h[0]}” gibi bağlayıcı ifadelerden sonra virgül gelir.'});
+
+/* ---------- r-punc2 ---------- */
+T({s:'r-punc2',d:2,q:STD+'{p[0]} ___ {p[1]}',v:{p:'$pairs2'},a:"';'",w:[["','",'İki bağımsız cümleyi virgül tek başına birleştiremez.'],["':'",'İkinci cümle birincinin açıklaması değil.'],["'(noktalama yok)'",'Noktalama olmadan iki bağımsız cümle birleşir (run-on).']],e:'İki ilişkili bağımsız cümle, bağlaç olmadan noktalı virgülle ayrılır.'});
+T({s:'r-punc2',d:2,q:STD+'{p[0]} ___ {p[1]}.',v:{p:'$pairs3'},a:"'; '+p[2]+','",w:[["', '+p[2]+','",'Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).'],["' '+p[2]+','",'Noktalama olmadan iki bağımsız cümle birleşir.'],["': '+p[2]+','",'İki nokta bağlayıcı ifade için kullanılmaz.']],e:'“{p[2]}” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.'});
+T({s:'r-punc2',d:2,q:STD+'{f[0]} ___ {f[1]}',v:{f:'$follow'},a:"':'",w:[["';'",'Noktalı virgülden sonra bağımsız cümle gerekir.'],["','",'Listeyi tanıtmak için virgül yetmez.'],["'(noktalama yok)'",'“The following” ifadesinden sonra liste iki nokta ile tanıtılır.']],e:'Tam cümleden sonra liste gelirse iki nokta kullanılır.'});
+
+/* ---------- r-trans ---------- */
+const mkTr=(d,pairs,rights,wrongs,rel)=>T({s:'r-trans',d,q:TR+'{p[0]} ___ {p[1]}',v:{p:pairs,r:'pick('+JSON.stringify(rights)+')'},a:'r',w:wrongs.map(x=>["'"+x+"'",'Cümleler arasındaki ilişkiyi yansıtmıyor: '+rel+'.']),e:'İkinci cümle birinciyle şu ilişkiyi kuruyor: '+rel+'. Doğru geçiş: “{r}”.'});
+mkTr(1,[['First, the team collected soil samples from the field.','it sent them to the laboratory for analysis.'],['The chef chopped the vegetables.','she heated the oil in a large pan.'],['Applicants submit an online form.','they receive a confirmation email.'],['The artist sketched the outline in pencil.','she filled it in with watercolor.'],['The crew laid the foundation in spring.','it raised the walls over the summer.']],['Next,','Then,','Afterward,'],['However,','For example,','In contrast,'],'sıralı adımlar');
+mkTr(2,[['The new bridge is not just convenient.','it has cut commuting times in half.'],['The soup was not merely good.','it was the best the critic had ever tasted.'],['The treaty is more than a formality.','it reshapes trade across the region.'],['The mural is not only colorful.','it tells the story of the whole neighborhood.']],['In fact,','Indeed,'],['However,','Meanwhile,','For instance,'],'vurgu');
+mkTr(2,[['The team could replace the old server.','it could move its data to the cloud.'],['Families can drive to the coast.','they can take the train, which is cheaper.'],['The author may publish the book alone.','she may sign with an established publisher.'],['The school could extend the day.','it could add a summer session.']],['Alternatively,','Instead,'],['Similarly,','Consequently,','For example,'],'seçenek');
+mkTr(1,[['The plant is a perennial.','it returns every spring without being replanted.'],['The report is concise.','it covers the main findings in two pages.'],['The patient is asymptomatic.','she shows no signs of illness.'],['The contract is void.','it has no legal force.']],['In other words,','That is,'],['However,','Similarly,','Meanwhile,'],'açıklama');
+mkTr(2,[['Sleep improved memory, focus, and mood in every group tested.','the benefits of regular sleep are hard to overstate.'],['The program cut costs, raised quality, and shortened wait times.','it has been a clear success.'],['The data show steady gains in reading and math.','the new curriculum is working.']],['Overall,','In conclusion,'],['For instance,','Meanwhile,','However,'],'özet');
+mkTr(1,[['Cats groom themselves several times a day.','dogs spend time licking their paws and coats.'],['The first film was filmed in Canada.','the sequel was also shot there.'],['Tokyo is famous for its trains.','Zurich is known for its punctual railways.'],['The violin has four strings.','the viola has four as well.']],['Similarly,','Likewise,'],['However,','As a result,','In contrast,'],'benzerlik');
+mkTr(2,[['The trail was closed for repairs.','a few determined hikers found another route to the summit.'],['The forecast called for heavy rain.','the festival drew a large crowd.'],['The team lost its best player in May.','it still reached the finals.'],['The proposal was widely criticized.','the council approved it unanimously.']],['Nevertheless,','Even so,'],['Therefore,','For example,','Similarly,'],'ödün (karşıt sonuç)');
+mkTr(2,[['Students should turn in the form by Friday.','they will not be enrolled for the spring term.'],['Drivers must renew their permits every year.','they may be fined.'],['Plants need regular watering.','they will wilt within days.'],['The bill must be paid by the first of the month.','a late fee will be added.']],['Otherwise,'],['For example,','Similarly,','Moreover,'],'koşul ve olumsuz sonuç');
+mkTr(1,[['The council debated the budget for hours.','the public waited outside in the cold.'],['The chef prepared the sauce.','the waiter set the tables.'],['The engineers tested the bridge.','the crew prepared the next section.']],['Meanwhile,'],['For example,','Therefore,','Similarly,'],'eş zamanlılık');
+
+/* ---------- r-parallel ---------- */
+PL.cmp=[['Walking to school is healthier than ___ there.','driving',['to drive','drive','drove']],['Reading a book is more relaxing than ___ television.','watching',['to watch','watch','watched']],['Saving money is easier than ___ it.','earning',['to earn','earn','earned']],['Cooking at home costs less than ___ out.','eating',['to eat','eat','ate']],['Building a boat takes longer than ___ a raft.','making',['to make','make','made']]];
+PL.bothg=[['Maya enjoys both painting and ___.','sculpting',['to sculpt','sculpt','sculpted']],['The club likes both hiking and ___.','camping',['to camp','camp','camped']],['He is good at both writing and ___.','editing',['to edit','edit','edited']],['They love both singing and ___.','dancing',['to dance','dance','danced']]];
+PL.eith=[['The club will either raise its fees or ___ its budget.','cut',['cutting','to cut','cuts']],['The company will either hire new staff or ___ the deadline.','extend',['extending','to extend','extends']],['Students can either submit the form online or ___ it in person.','deliver',['delivering','to deliver','delivers']]];
+PL.pref=[['She prefers hiking to ___.','camping',['camp','to camp','camped']],['He prefers reading to ___ television.','watching',['watch','to watch','watched']],['They prefer swimming to ___.','running',['run','to run','ran']]];
+PL.hows=[['The manual explains how to install the software, how to update it, and ___.','how to remove it',['removal of it','to remove it','removing it']],['The guide describes where to park, where to eat, and ___.','where to stay',['hotels to stay in','staying places','a place for staying']],['The course teaches students how to research, how to write, and ___.','how to revise',['revision','to revise','revising them']]];
+PL.adjs=[['The new phone is cheaper, lighter, and ___.','faster',['it is faster','has more speed','speedier than before']],['The report was clear, accurate, and ___.','concise',['it was concise','conciseness','written concisely']],['The hotel is clean, quiet, and ___.','affordable',['it is affordable','costs little','an affordable price']]];
+PL.dang2=[
+ ['Driving along the coast,','Maya noticed the cliffs glowing in the evening sun.',['the cliffs glowed in the evening sun.','a beautiful view appeared.','the sunset was spectacular.']],
+ ['Unable to find a parking space,','the driver circled the block twice.',['the block was circled twice.','two circles were made.','a second trip seemed necessary.']],
+ ['Having finished the exam,','the students left the room quietly.',['the room was left quietly.','the exam seemed easy.','leaving quietly was expected.']],
+ ['Surprised by the news,','Omar called his sister right away.',['a phone call was made right away.','the news seemed unbelievable.','calling his sister was the first step.']]
+];
+const GP=(d,pool)=>T({s:'r-parallel',d,q:STD+'{e[0]}',v:{e:pool},a:'e[1]',w:[['e[2][0]','Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).'],['e[2][1]','Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).'],['e[2][2]','Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).']],e:'Paralel yapı gerekir: “{e[1]}”.'});
+GP(2,'$cmp');GP(1,'$bothg');GP(2,'$eith');GP(1,'$pref');GP(3,'$hows');GP(2,'$adjs');
+T({s:'r-parallel',d:3,q:STD+'{e[0]} ___',v:{e:'$dang2'},a:'e[1]',w:[['e[2][0]','Giriş ifadesinin öznesi yanlış (dangling modifier).'],['e[2][1]','Giriş ifadesinin öznesi yanlış (dangling modifier).'],['e[2][2]','Giriş ifadesinin öznesi yanlış (dangling modifier).']],e:'“{e[0]}” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli.'});
+
+/* ---------- r-concise ---------- */
+const CQ='Which choice most effectively completes the text with concise wording while keeping the meaning?\n\n';
+const GC=(d,stem,v,a,w,e)=>T({s:'r-concise',d,q:CQ+stem,v,a,w:w.map(x=>[x,'Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.']),e});
+GC(2,'The team met ___ the plan on Monday.',{vb:['discuss','review','finalize','approve']},"'to '+vb",["'in order to '+vb","'for the purpose of '+vb+'ing'","'with the intention of '+vb+'ing'"],'“To + fiil” aynı anlamı kısa verir.');
+GC(2,'The museum is ___ closed for renovation.',{},"'currently'",["'at this point in time'","'at the present moment in time'","'right now at present'"],'“Currently” aynı anlamı tek sözcükle verir.');
+GC(1,'The coach praised ___ player after the game.',{},"'every'",["'each and every'","'each and every single'","'every single and individual'"],'“Every” yeterlidir; diğerleri aynı fikri tekrarlıyor.');
+GC(1,'The project is ___.',{},"'finished'",["'completely finished'","'totally finished and complete'","'finished and completed'"],'“Finished” zaten bitmiş demektir.');
+GC(2,'Her ___ in teaching helped her lead the workshop.',{},"'experience'",["'past experience'","'previous past experience'","'prior experience in the past'"],'“Experience” zaten geçmişe ait birikimdir.');
+GC(2,'The software will ___ to its default settings.',{},"'revert'",["'revert back'","'go back and revert'","'return back'"],'“Revert” zaten geri dönmek demektir.');
+GC(2,'This is ___ the bridge closed.',{},"'why'",["'the reason why'","'the reason that why'","'the reason for the fact that'"],'“Why” tek başına nedeni belirtir.');
+GC(1,'The store sells ___ kinds of tea.',{},"'various'",["'various different'","'several different various'","'a variety of different'"],'“Various” çeşitlilik anlamını zaten taşır.');
+})();

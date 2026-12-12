@@ -1,0 +1,2378 @@
+[
+ {
+  "id": "g:r-infer:1:8920",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 20 bottles in 6 minutes. At this rate, it will fill ___ bottles in 24 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "80",
+   "24",
+   "120",
+   "86"
+  ],
+  "a": 0,
+  "e": "Süre 4 katına çıkıyor, şişe sayısı da: 20 · 4 = 80.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 4 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:16839",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 24 bottles in 6 minutes. At this rate, it will fill ___ bottles in 18 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "72",
+   "27",
+   "144",
+   "78"
+  ],
+  "a": 0,
+  "e": "Süre 3 katına çıkıyor, şişe sayısı da: 24 · 3 = 72.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 3 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:24758",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 2400 pounds of paper. This year it collected 2100 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "2400 ve 2100 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:32677",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1700 pounds of paper. This year it collected 1400 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1700 ve 1400 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:40596",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 25 cm, and plants grown in unfertilized soil had reached an average height of 31 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in unfertilized soil.",
+   "bean plants grew taller in fertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in fertilized soil."
+  ],
+  "a": 0,
+  "e": "31 cm > 25 cm. Daha uzun büyüme unfertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:48515",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 3 times as many parts per hour as Machine B. In one hour, Machine B produced 22 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "66",
+   "22",
+   "25",
+   "19"
+  ],
+  "a": 0,
+  "e": "3 katı: 3 · 22 = 66.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:56434",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 4 times as many parts per hour as Machine B. In one hour, Machine B produced 29 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "116",
+   "29",
+   "33",
+   "25"
+  ],
+  "a": 0,
+  "e": "4 katı: 4 · 29 = 116.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:64353",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 39 cm, and plants grown in unfertilized soil had reached an average height of 34 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in fertilized soil.",
+   "bean plants grew taller in unfertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in unfertilized soil."
+  ],
+  "a": 0,
+  "e": "39 cm > 34 cm. Daha uzun büyüme fertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:72272",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 35 bottles in 4 minutes. At this rate, it will fill ___ bottles in 20 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "175",
+   "40",
+   "140",
+   "179"
+  ],
+  "a": 0,
+  "e": "Süre 5 katına çıkıyor, şişe sayısı da: 35 · 5 = 175.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 5 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:80191",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in daily watering had reached an average height of 39 cm, and plants grown in weekly watering had reached an average height of 35 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in daily watering.",
+   "bean plants grew taller in weekly watering.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in weekly watering."
+  ],
+  "a": 0,
+  "e": "39 cm > 35 cm. Daha uzun büyüme daily watering koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:88110",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1100 pounds of paper. This year it collected 200 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1100 ve 200 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:96029",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in direct sunlight had reached an average height of 26 cm, and plants grown in shade had reached an average height of 14 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in direct sunlight.",
+   "bean plants grew taller in shade.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in shade."
+  ],
+  "a": 0,
+  "e": "26 cm > 14 cm. Daha uzun büyüme direct sunlight koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:103948",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 16 bottles in 3 minutes. At this rate, it will fill ___ bottles in 6 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "32",
+   "18",
+   "48",
+   "35"
+  ],
+  "a": 0,
+  "e": "Süre 2 katına çıkıyor, şişe sayısı da: 16 · 2 = 32.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 2 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:111867",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 4 times as many parts per hour as Machine B. In one hour, Machine B produced 20 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "80",
+   "20",
+   "24",
+   "16"
+  ],
+  "a": 0,
+  "e": "4 katı: 4 · 20 = 80.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:119786",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 33 bottles in 2 minutes. At this rate, it will fill ___ bottles in 10 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "165",
+   "38",
+   "66",
+   "167"
+  ],
+  "a": 0,
+  "e": "Süre 5 katına çıkıyor, şişe sayısı da: 33 · 5 = 165.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 5 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:127705",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in daily watering had reached an average height of 24 cm, and plants grown in weekly watering had reached an average height of 30 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in weekly watering.",
+   "bean plants grew taller in daily watering.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in daily watering."
+  ],
+  "a": 0,
+  "e": "30 cm > 24 cm. Daha uzun büyüme weekly watering koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:135624",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 20 bottles in 6 minutes. At this rate, it will fill ___ bottles in 18 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "60",
+   "23",
+   "120",
+   "66"
+  ],
+  "a": 0,
+  "e": "Süre 3 katına çıkıyor, şişe sayısı da: 20 · 3 = 60.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 3 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:143543",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 4 times as many parts per hour as Machine B. In one hour, Machine B produced 35 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "140",
+   "35",
+   "39",
+   "31"
+  ],
+  "a": 0,
+  "e": "4 katı: 4 · 35 = 140.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:151462",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1100 pounds of paper. This year it collected 300 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1100 ve 300 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:159381",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 2800 pounds of paper. This year it collected 3000 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected more paper this year than last year.",
+   "the program collected less paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "2800 ve 3000 karşılaştırılınca bu yıl more kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:167300",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 2 times as many parts per hour as Machine B. In one hour, Machine B produced 39 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "78",
+   "39",
+   "41",
+   "37"
+  ],
+  "a": 0,
+  "e": "2 katı: 2 · 39 = 78.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:175219",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 28 cm, and plants grown in unfertilized soil had reached an average height of 39 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in unfertilized soil.",
+   "bean plants grew taller in fertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in fertilized soil."
+  ],
+  "a": 0,
+  "e": "39 cm > 28 cm. Daha uzun büyüme unfertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:183138",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 2400 pounds of paper. This year it collected 1700 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "2400 ve 1700 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:191057",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 2 times as many parts per hour as Machine B. In one hour, Machine B produced 16 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "32",
+   "16",
+   "18",
+   "14"
+  ],
+  "a": 0,
+  "e": "2 katı: 2 · 16 = 32.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:198976",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 29 cm, and plants grown in unfertilized soil had reached an average height of 38 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in unfertilized soil.",
+   "bean plants grew taller in fertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in fertilized soil."
+  ],
+  "a": 0,
+  "e": "38 cm > 29 cm. Daha uzun büyüme unfertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:206895",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 5 times as many parts per hour as Machine B. In one hour, Machine B produced 32 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "160",
+   "32",
+   "37",
+   "27"
+  ],
+  "a": 0,
+  "e": "5 katı: 5 · 32 = 160.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:214814",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1700 pounds of paper. This year it collected 1900 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected more paper this year than last year.",
+   "the program collected less paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1700 ve 1900 karşılaştırılınca bu yıl more kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:222733",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 2700 pounds of paper. This year it collected 2400 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "2700 ve 2400 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:230652",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in warm rooms had reached an average height of 38 cm, and plants grown in cool rooms had reached an average height of 49 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in cool rooms.",
+   "bean plants grew taller in warm rooms.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in warm rooms."
+  ],
+  "a": 0,
+  "e": "49 cm > 38 cm. Daha uzun büyüme cool rooms koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:238571",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in daily watering had reached an average height of 18 cm, and plants grown in weekly watering had reached an average height of 25 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in weekly watering.",
+   "bean plants grew taller in daily watering.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in daily watering."
+  ],
+  "a": 0,
+  "e": "25 cm > 18 cm. Daha uzun büyüme weekly watering koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:246490",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 37 cm, and plants grown in unfertilized soil had reached an average height of 49 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in unfertilized soil.",
+   "bean plants grew taller in fertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in fertilized soil."
+  ],
+  "a": 0,
+  "e": "49 cm > 37 cm. Daha uzun büyüme unfertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:254409",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1500 pounds of paper. This year it collected 2100 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected more paper this year than last year.",
+   "the program collected less paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1500 ve 2100 karşılaştırılınca bu yıl more kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:262328",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 23 bottles in 3 minutes. At this rate, it will fill ___ bottles in 6 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "46",
+   "25",
+   "69",
+   "49"
+  ],
+  "a": 0,
+  "e": "Süre 2 katına çıkıyor, şişe sayısı da: 23 · 2 = 46.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 2 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:270247",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in daily watering had reached an average height of 40 cm, and plants grown in weekly watering had reached an average height of 29 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in daily watering.",
+   "bean plants grew taller in weekly watering.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in weekly watering."
+  ],
+  "a": 0,
+  "e": "40 cm > 29 cm. Daha uzun büyüme daily watering koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:278166",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 1300 pounds of paper. This year it collected 2200 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected more paper this year than last year.",
+   "the program collected less paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "1300 ve 2200 karşılaştırılınca bu yıl more kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:286085",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 2 times as many parts per hour as Machine B. In one hour, Machine B produced 36 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "72",
+   "36",
+   "38",
+   "34"
+  ],
+  "a": 0,
+  "e": "2 katı: 2 · 36 = 72.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:294004",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 37 bottles in 6 minutes. At this rate, it will fill ___ bottles in 12 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "74",
+   "39",
+   "222",
+   "80"
+  ],
+  "a": 0,
+  "e": "Süre 2 katına çıkıyor, şişe sayısı da: 37 · 2 = 74.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 2 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:301923",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 5 times as many parts per hour as Machine B. In one hour, Machine B produced 19 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "95",
+   "19",
+   "24",
+   "14"
+  ],
+  "a": 0,
+  "e": "5 katı: 5 · 19 = 95.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:309842",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 3 times as many parts per hour as Machine B. In one hour, Machine B produced 23 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "69",
+   "23",
+   "26",
+   "20"
+  ],
+  "a": 0,
+  "e": "3 katı: 3 · 23 = 69.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:317761",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 40 bottles in 6 minutes. At this rate, it will fill ___ bottles in 12 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "80",
+   "42",
+   "240",
+   "86"
+  ],
+  "a": 0,
+  "e": "Süre 2 katına çıkıyor, şişe sayısı da: 40 · 2 = 80.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 2 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:325680",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 900 pounds of paper. This year it collected 100 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected less paper this year than last year.",
+   "the program collected more paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "900 ve 100 karşılaştırılınca bu yıl less kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:333599",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 3 times as many parts per hour as Machine B. In one hour, Machine B produced 16 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "48",
+   "16",
+   "19",
+   "13"
+  ],
+  "a": 0,
+  "e": "3 katı: 3 · 16 = 48.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:341518",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in direct sunlight had reached an average height of 33 cm, and plants grown in shade had reached an average height of 37 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in shade.",
+   "bean plants grew taller in direct sunlight.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in direct sunlight."
+  ],
+  "a": 0,
+  "e": "37 cm > 33 cm. Daha uzun büyüme shade koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:349437",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 2 times as many parts per hour as Machine B. In one hour, Machine B produced 25 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "50",
+   "25",
+   "27",
+   "23"
+  ],
+  "a": 0,
+  "e": "2 katı: 2 · 25 = 50.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:357356",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 28 cm, and plants grown in unfertilized soil had reached an average height of 17 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in fertilized soil.",
+   "bean plants grew taller in unfertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in unfertilized soil."
+  ],
+  "a": 0,
+  "e": "28 cm > 17 cm. Daha uzun büyüme fertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:365275",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 5 times as many parts per hour as Machine B. In one hour, Machine B produced 15 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "75",
+   "15",
+   "20",
+   "10"
+  ],
+  "a": 0,
+  "e": "5 katı: 5 · 15 = 75.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:373194",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Last year, the school’s recycling program collected 800 pounds of paper. This year it collected 1400 pounds. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the program collected more paper this year than last year.",
+   "the program collected less paper this year than last year.",
+   "the program collected the same amount of paper in both years.",
+   "the program will collect more paper next year."
+  ],
+  "a": 0,
+  "e": "800 ve 1400 karşılaştırılınca bu yıl more kâğıt toplanmış.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "İki yılın miktarı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:381113",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Researchers grew bean plants under two conditions. After four weeks, plants grown in fertilized soil had reached an average height of 22 cm, and plants grown in unfertilized soil had reached an average height of 10 cm. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "bean plants grew taller in fertilized soil.",
+   "bean plants grew taller in unfertilized soil.",
+   "the two conditions had identical effects on growth.",
+   "bean plants cannot grow in unfertilized soil."
+  ],
+  "a": 0,
+  "e": "22 cm > 10 cm. Daha uzun büyüme fertilized soil koşulunda.",
+  "w": [
+   "",
+   "Sayılar tam tersini gösteriyor.",
+   "Ortalama yükseklikler farklı; etkiler aynı değil.",
+   "Metin bitkilerin büyüyemediğini söylemiyor; sadece daha az büyüdüklerini gösteriyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:389032",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "A machine fills 31 bottles in 5 minutes. At this rate, it will fill ___ bottles in 20 minutes.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "124",
+   "35",
+   "155",
+   "129"
+  ],
+  "a": 0,
+  "e": "Süre 4 katına çıkıyor, şişe sayısı da: 31 · 4 = 124.",
+  "w": [
+   "",
+   "Toplama yapmışsın; süre 4 katına çıkıyor.",
+   "Dakika sayısıyla çarpmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:r-infer:1:396951",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 1,
+  "p": "Machine A produces 3 times as many parts per hour as Machine B. In one hour, Machine B produced 38 parts. Therefore, Machine A produced ___ parts in that hour.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "114",
+   "38",
+   "41",
+   "35"
+  ],
+  "a": 0,
+  "e": "3 katı: 3 · 38 = 114.",
+  "w": [
+   "",
+   "Machine B’nin değerini yazmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:8921",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "No plant in the greenhouse grows in direct sunlight. The fern is in the greenhouse. Thus, the fern ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "does not grow in direct sunlight.",
+   "grows best in sunlight.",
+   "is the only plant there.",
+   "is a rare species."
+  ],
+  "a": 0,
+  "e": "Kural serradaki hiçbir bitki için geçerli; eğrelti otu serada.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:16840",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Seeds planted in sandy soil sprouted in four days, while seeds planted in clay soil took nine. Both groups received the same water and sunlight. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "soil type can affect how quickly seeds sprout.",
+   "water has no effect on sprouting.",
+   "clay is better than sand for all plants.",
+   "sunlight slows sprouting."
+  ],
+  "a": 0,
+  "e": "Su ve güneş aynıydı; fark toprak türünden gelmiş olabilir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:24759",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "All trains on the Blue Line stop at Central Station. The 9:15 train is on the Blue Line. It follows that the 9:15 train ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "stops at Central Station.",
+   "is the fastest train.",
+   "skips Central Station.",
+   "runs every hour."
+  ],
+  "a": 0,
+  "e": "Kural Blue Line’daki tüm trenler için geçerli.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:40597",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Every member of the robotics team has completed safety training. Dana is a member of the robotics team. Therefore, Dana ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "has completed safety training.",
+   "is the team captain.",
+   "has built a robot.",
+   "has not completed safety training."
+  ],
+  "a": 0,
+  "e": "Kural tüm üyeler için geçerli; Dana üye.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:48516",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 357,000 to 500,000, while City B’s population grew from 238,000 to 283,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:56435",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 375,000 to 473,000, while City B’s population grew from 358,000 to 405,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:64354",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Students who reviewed their notes the night before the test scored higher than students who reviewed them an hour before. All students studied the same material. These results suggest that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "spacing study sessions apart may improve performance.",
+   "cramming is always the best method.",
+   "notes are unnecessary for studying.",
+   "the test difficulty was unequal."
+  ],
+  "a": 0,
+  "e": "Aynı materyal; fark çalışma zamanlamasından gelmiş olabilir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:80192",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Bridges in the northern region rust faster than those in the southern region, even though both are made of the same steel. Engineers noted that the northern roads are salted heavily each winter. This suggests that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "road salt may speed up the rusting of steel bridges.",
+   "southern steel is stronger.",
+   "northern bridges are older.",
+   "salt prevents rust."
+  ],
+  "a": 0,
+  "e": "Aynı çelik; fark kışın atılan tuzdan gelmiş olabilir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:103949",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 290,000 to 377,000, while City B’s population grew from 404,000 to 448,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:119787",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 258,000 to 286,000, while City B’s population grew from 348,000 to 421,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:151463",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 268,000 to 343,000, while City B’s population grew from 385,000 to 424,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:167301",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 234,000 to 281,000, while City B’s population grew from 472,000 to 500,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:183139",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 278,000 to 331,000, while City B’s population grew from 353,000 to 491,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:206896",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 239,000 to 330,000, while City B’s population grew from 216,000 to 276,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:214815",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 320,000 to 381,000, while City B’s population grew from 428,000 to 471,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:230653",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "All of the museum’s oil paintings were created before 1900. The painting in Room 4 is one of the museum’s oil paintings. It follows that the painting in Room 4 ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "was created before 1900.",
+   "was created after 1900.",
+   "is the museum’s oldest painting.",
+   "was painted by a famous artist."
+  ],
+  "a": 0,
+  "e": "Genel kural bütün yağlıboya tablolar için geçerli; Room 4’teki tablo bunlardan biri.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:270248",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 285,000 to 342,000, while City B’s population grew from 489,000 to 621,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:278167",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 248,000 to 317,000, while City B’s population grew from 427,000 to 576,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:325681",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 321,000 to 421,000, while City B’s population grew from 254,000 to 315,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:365276",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 480,000 to 566,000, while City B’s population grew from 207,000 to 286,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:373195",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 406,000 to 483,000, while City B’s population grew from 247,000 to 259,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:381114",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 363,000 to 428,000, while City B’s population grew from 406,000 to 552,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:420709",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 395,000 to 450,000, while City B’s population grew from 294,000 to 394,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:436547",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 440,000 to 471,000, while City B’s population grew from 215,000 to 267,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:444466",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 341,000 to 402,000, while City B’s population grew from 269,000 to 288,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:460304",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 397,000 to 524,000, while City B’s population grew from 246,000 to 280,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:468223",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 433,000 to 489,000, while City B’s population grew from 259,000 to 316,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:484061",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 228,000 to 283,000, while City B’s population grew from 262,000 to 293,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:515737",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 213,000 to 273,000, while City B’s population grew from 399,000 to 427,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:547413",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 219,000 to 274,000, while City B’s population grew from 306,000 to 355,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:555332",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 281,000 to 368,000, while City B’s population grew from 462,000 to 545,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:610765",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 401,000 to 453,000, while City B’s population grew from 308,000 to 385,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:618684",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 305,000 to 323,000, while City B’s population grew from 269,000 to 325,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:626603",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 453,000 to 557,000, while City B’s population grew from 297,000 to 389,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:634522",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 300,000 to 339,000, while City B’s population grew from 202,000 to 267,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:642441",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 419,000 to 457,000, while City B’s population grew from 350,000 to 455,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:658279",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 493,000 to 567,000, while City B’s population grew from 388,000 to 469,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:666198",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 345,000 to 480,000, while City B’s population grew from 457,000 to 567,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:682036",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 297,000 to 398,000, while City B’s population grew from 408,000 to 457,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:689955",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 424,000 to 458,000, while City B’s population grew from 466,000 to 652,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:713712",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 345,000 to 393,000, while City B’s population grew from 474,000 to 645,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:745388",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 441,000 to 534,000, while City B’s population grew from 424,000 to 458,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:784983",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 393,000 to 542,000, while City B’s population grew from 340,000 to 435,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:872092",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 409,000 to 560,000, while City B’s population grew from 454,000 to 513,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:880011",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 475,000 to 627,000, while City B’s population grew from 313,000 to 351,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:935444",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 257,000 to 314,000, while City B’s population grew from 345,000 to 473,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:943363",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 320,000 to 346,000, while City B’s population grew from 249,000 to 294,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:959201",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 304,000 to 416,000, while City B’s population grew from 378,000 to 488,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City A grew at a faster rate than City B.",
+   "City B grew at a faster rate than City A.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City A daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:990877",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 280,000 to 311,000, while City B’s population grew from 470,000 to 597,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:2:1006715",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 2,
+  "p": "Between 2010 and 2020, City A’s population grew from 335,000 to 392,000, while City B’s population grew from 398,000 to 545,000. Based on these figures, ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "City B grew at a faster rate than City A.",
+   "City A grew at a faster rate than City B.",
+   "City A and City B grew at the same rate.",
+   "The population of City B will exceed that of City A by 2030."
+  ],
+  "a": 0,
+  "e": "Büyüme oranı = artış ÷ başlangıç. City B daha yüksek oranda büyümüş.",
+  "w": [
+   "",
+   "Büyüme oranları tersini gösteriyor.",
+   "İki şehrin büyüme oranı farklı.",
+   "Gelecek tahmini verilen verilerden çıkarılamaz."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:8922",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "Students who own more books score higher on reading tests. A parent concludes that buying books will raise a child’s scores. The conclusion may be flawed because ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "families that own more books may also differ in other ways, such as time spent reading together.",
+   "reading tests are always unreliable.",
+   "students who score high never need books.",
+   "books cannot affect reading."
+  ],
+  "a": 0,
+  "e": "İlişki, tek başına kitap sayısından değil başka farklardan da gelebilir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:16841",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "Researchers found that people who drink coffee regularly tend to live longer. They cautioned, however, that coffee drinkers in the study also tended to exercise more and smoke less. Given this caution, the researchers would most likely say that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the study does not prove that coffee itself extends life.",
+   "coffee clearly extends life.",
+   "exercise has no effect on longevity.",
+   "people should drink more coffee."
+  ],
+  "a": 0,
+  "e": "Araştırmacılar kahve dışındaki farklara dikkat çekiyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:24760",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "Cities with more ice cream shops tend to have higher rates of sunburn. A researcher concludes that eating ice cream causes sunburn. A more likely explanation is that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "both ice cream sales and sunburns rise when the weather is hot and sunny.",
+   "ice cream contains ingredients that damage the skin.",
+   "sunburns make ice cream taste sweeter.",
+   "people with sunburn avoid ice cream."
+  ],
+  "a": 0,
+  "e": "Üçüncü bir etken (sıcak hava) iki durumu da artırıyor; nedensellik yok.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:32679",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "A town doubled its police patrols, and burglaries fell by 20 percent. In the same year, a new neighborhood watch program began and the local economy improved. A careful analyst would conclude that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "the drop in burglaries cannot be attributed to patrols alone.",
+   "patrols had no effect.",
+   "the economy caused all of the drop.",
+   "neighborhood watches are ineffective."
+  ],
+  "a": 0,
+  "e": "Aynı yıl başka değişiklikler de oldu; azalış yalnızca devriyelere bağlanamaz.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:48517",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "Ancient sailors in the Pacific crossed hundreds of miles of open water without instruments. Navigators memorized the rising and setting points of stars, the patterns of ocean swells, and the flight paths of birds. These practices suggest that Pacific navigation relied on ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "detailed knowledge that was memorized and passed down rather than on written charts.",
+   "written maps stored on each canoe.",
+   "luck rather than careful observation.",
+   "the use of metal compasses."
+  ],
+  "a": 0,
+  "e": "Metin, ezberlenen gözlem bilgisine dayalı bir seyrüseferi anlatıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:96031",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "A bakery tracked daily sales for a month. On days when it posted its menu online before 8 a.m., average sales were $1,900; on days when it did not, average sales were $1,300. The owner can reasonably conclude only that ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "sales were higher, on average, on days when the menu was posted early.",
+   "posting the menu early caused sales to rise.",
+   "the bakery should post its menu earlier every day.",
+   "customers prefer reading menus online to visiting."
+  ],
+  "a": 0,
+  "e": "Veriler yalnızca bir ilişkiyi gösteriyor, nedensellik kanıtlamıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:111869",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "Surveyors counted bird species in two forest plots over the same week. Plot A, a mature forest with trees of many ages, hosted 41 species. Plot B, a young plantation where all trees were planted in one year, hosted 17 species. The researchers concluded that structural variety in forests tends to support ___",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "a greater diversity of bird species.",
+   "a smaller number of bird species.",
+   "faster tree growth.",
+   "higher temperatures."
+  ],
+  "a": 0,
+  "e": "Çeşitli yapıdaki orman daha çok kuş türüne ev sahipliği yapmış.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-infer:3:286087",
+  "skill": "r-infer",
+  "sec": "RW",
+  "d": 3,
+  "p": "In an experiment, students who took handwritten notes scored higher on a conceptual quiz than students who typed notes word for word. The researchers suggested that handwriting forces students to summarize, since writing by hand is slower. If this explanation is correct, typists who ___ should perform comparably to the handwriters.",
+  "q": "Which choice most logically completes the text?",
+  "o": [
+   "paraphrase the lecture rather than copying it",
+   "type as fast as possible",
+   "copy slides word for word",
+   "skip note-taking altogether"
+  ],
+  "a": 0,
+  "e": "Açıklama özetlemenin faydalı olduğunu söylüyor; yazanlar da özetlerse benzer sonuç beklenir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ }
+]

@@ -1,0 +1,376 @@
+[
+ {
+  "id": "g:r-tone:1:8920",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 1,
+  "p": "I can’t believe it. After eight months of practice, I finally landed the jump! I’m still shaking, and I can’t stop smiling.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Elated and excited.",
+   "Resigned and tired.",
+   "Skeptical and cold.",
+   "Confused and puzzled."
+  ],
+  "a": 0,
+  "e": "Coşku ve sevinç.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:1:24758",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 1,
+  "p": "The report notes that water levels dropped by two meters over the decade. It recommends further monitoring and does not attribute the decline to any single cause.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Measured and objective.",
+   "Outraged and accusatory.",
+   "Playful and joking.",
+   "Nostalgic and sentimental."
+  ],
+  "a": 0,
+  "e": "Tarafsız, temkinli anlatım.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:1:72272",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 1,
+  "p": "Nobody told her the party had been canceled. She stood on the porch, holding a gift, while the windows stayed dark.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Poignant and sympathetic.",
+   "Cheerful and festive.",
+   "Hostile and threatening.",
+   "Clinical and detached."
+  ],
+  "a": 0,
+  "e": "Yürek burkan, empatik bir sahne.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:1:88110",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 1,
+  "p": "The bakery on Maple Street opens at six each morning. By seven, there is usually a line out the door, and the smell of fresh bread drifts down the block.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Warm and appreciative.",
+   "Angry and bitter.",
+   "Fearful and anxious.",
+   "Bored and indifferent."
+  ],
+  "a": 0,
+  "e": "Sıcak, hoşlanma dolu betimleme.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:8921",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "Every morning the subway is packed, every afternoon it rains, and every evening the rent seems to have gone up again. I keep telling myself it is worth it, though lately I am less convinced.",
+  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "o": [
+   "Weary and doubtful.",
+   "Joyful and carefree.",
+   "Proud and boastful.",
+   "Curious and eager."
+  ],
+  "a": 0,
+  "e": "Yorgun ve kararsız bir ton.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:16840",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "Every citizen should learn basic first aid. A person who knows how to stop bleeding or perform CPR can save a life in the minutes before an ambulance arrives. Schools and workplaces should offer free courses.",
+  "q": "Which choice best describes the author’s purpose?",
+  "o": [
+   "To persuade readers that first-aid training should be widely available.",
+   "To describe the history of first aid.",
+   "To compare first-aid courses.",
+   "To entertain readers with a story."
+  ],
+  "a": 0,
+  "e": "“Should” ifadeleri ikna etmeyi gösteriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:40597",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "I have lived in this city for thirty years and still discover a new street almost every week. The noise, the crowds, the endless construction: I would not trade any of it.",
+  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "o": [
+   "Affectionate and appreciative.",
+   "Resentful and critical.",
+   "Indifferent and bored.",
+   "Fearful and uneasy."
+  ],
+  "a": 0,
+  "e": "Anlatıcı kusurlarına rağmen şehri seviyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:48516",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "We stood in the empty stadium long after the final whistle, no one speaking. The scoreboard still glowed with the numbers none of us wanted to read, and the seats, so loud an hour earlier, now seemed to hold their breath.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Somber and reflective.",
+   "Cheerful and lighthearted.",
+   "Hostile and accusatory.",
+   "Indifferent and detached."
+  ],
+  "a": 0,
+  "e": "Sessizlik, istenmeyen skor ve “nefes tutan koltuklar” hüzünlü, düşünceli bir hava veriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:56435",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "The committee will review applications in the order they are received. Applicants should submit all required documents by March 1. Late submissions will not be considered.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Formal and directive.",
+   "Playful and teasing.",
+   "Reluctant and apologetic.",
+   "Nostalgic and sentimental."
+  ],
+  "a": 0,
+  "e": "Resmî bir dil ve yönlendirici ifadeler kullanılıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:64354",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "The loggerhead sea turtle nests on warm beaches, laying about one hundred eggs per nest. After about two months, the hatchlings dig out and head for the sea, guided by the light on the horizon.",
+  "q": "Which choice best describes the author’s purpose?",
+  "o": [
+   "To inform readers about the nesting cycle of a species.",
+   "To argue for a ban on beach lighting.",
+   "To criticize turtle researchers.",
+   "To entertain readers with a fictional story."
+  ],
+  "a": 0,
+  "e": "Metin bilgi veriyor, bir görüş savunmuyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:119787",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "Honestly, the new cafeteria menu is a triumph of ambition over taste. The “gourmet” grilled cheese arrived with the confidence of a five-star dish and the texture of a coaster.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Sarcastic and critical.",
+   "Admiring and sincere.",
+   "Neutral and technical.",
+   "Nostalgic and wistful."
+  ],
+  "a": 0,
+  "e": "“Ambition over taste” ve “texture of a coaster” alaycı bir eleştiri.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:206896",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "When Dr. Alvarez first proposed the experiment, colleagues smiled politely and changed the subject. Two years and forty trials later, the same colleagues were asking for her data.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Quietly triumphant, with a touch of irony.",
+   "Resentful and bitter.",
+   "Confused and uncertain.",
+   "Dismissive of the experiment."
+  ],
+  "a": 0,
+  "e": "Yazar, meslektaşların tavrındaki değişimi ince bir ironiyle ve gizli bir zaferle anlatıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:3:8922",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 3,
+  "p": "The software update promised to make the app “faster and simpler.” It now takes four extra taps to do anything, which is certainly simple in the sense that no one can figure out how to do it.",
+  "q": "Which choice best describes the tone of the last sentence?",
+  "o": [
+   "Sarcastic.",
+   "Admiring.",
+   "Neutral.",
+   "Anxious."
+  ],
+  "a": 0,
+  "e": "“Simple” sözcüğü alaycı kullanılıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:3:16841",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 3,
+  "p": "The meeting was scheduled for nine, began at ten, and ended without a decision. Everyone agreed that it had been a productive use of time.",
+  "q": "Which choice best describes the tone of the last sentence?",
+  "o": [
+   "Ironic.",
+   "Sincerely approving.",
+   "Angry.",
+   "Confused."
+  ],
+  "a": 0,
+  "e": "Karar çıkmayan toplantıyı “verimli” demek ironidir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:3:24760",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 3,
+  "p": "The brochure promises “an unforgettable escape.” What it delivers is a three-hour wait for a bus, a room with a view of a parking lot, and a breakfast that is, to be generous, memorable.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Wryly critical.",
+   "Enthusiastically promotional.",
+   "Neutrally descriptive.",
+   "Deeply sorrowful."
+  ],
+  "a": 0,
+  "e": "İroni: vaat edilenle gerçek arasındaki fark alaycı biçimde veriliyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:3:48517",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 3,
+  "p": "Professor Hale did not so much teach the course as survive it, reading his notes aloud in a voice that suggested he, too, wished to be elsewhere.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Gently mocking.",
+   "Reverent and admiring.",
+   "Alarmed and urgent.",
+   "Matter-of-fact and technical."
+  ],
+  "a": 0,
+  "e": "Hafif alaycı bir tasvir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:3:175221",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 3,
+  "p": "When the results arrived, no one cheered. The team simply nodded, the way people do when they have waited so long for something that relief has taken the place of joy.",
+  "q": "Which choice best describes the tone of the text?",
+  "o": [
+   "Quietly reflective.",
+   "Boisterous and celebratory.",
+   "Contemptuous and sharp.",
+   "Puzzled and uncertain."
+  ],
+  "a": 0,
+  "e": "Sakin, düşünceli bir rahatlama.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ }
+]

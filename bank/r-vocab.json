@@ -1,0 +1,1432 @@
+[
+ {
+  "id": "g:r-vocab:1:8920",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "Her ___ response surprised us; we expected an argument, but she agreed immediately.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "cooperative",
+   "hostile",
+   "delayed",
+   "confused"
+  ],
+  "a": 0,
+  "e": "Hemen kabul etmesi işbirlikçi bir tutumu gösterir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:16839",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The scientist was ___ about the results, double-checking every measurement before sharing them.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "cautious",
+   "careless",
+   "boastful",
+   "indifferent"
+  ],
+  "a": 0,
+  "e": "Her ölçümü iki kez kontrol etmek temkinli olmaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:24758",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "After months of practice, her piano playing became noticeably more ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "polished",
+   "clumsy",
+   "hesitant",
+   "noisy"
+  ],
+  "a": 0,
+  "e": "Pratikle gelişen, cilalanmış bir performans.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:56434",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The desert plants survive on very little water, a trait that makes them ___ to drought.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "resistant",
+   "vulnerable",
+   "attracted",
+   "sensitive"
+  ],
+  "a": 0,
+  "e": "Az suyla yaşamak kuraklığa dayanıklılıktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:64353",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The mayor made a ___ effort to improve the city’s parks, working on the project for several years.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "sustained",
+   "brief",
+   "accidental",
+   "reluctant"
+  ],
+  "a": 0,
+  "e": "“Birkaç yıl çalıştı”: kesintisiz, sürekli bir çaba.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:72272",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The museum’s collection is ___; it includes art from every continent.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "diverse",
+   "narrow",
+   "identical",
+   "fragile"
+  ],
+  "a": 0,
+  "e": "Her kıtadan eser: çeşitli.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:88110",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "Because the instructions were ___, nobody could follow them.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "confusing",
+   "helpful",
+   "thorough",
+   "cheerful"
+  ],
+  "a": 0,
+  "e": "Kimse takip edemediyse talimatlar karışıktı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:96029",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The hikers were ___ by the steep climb, so they stopped to rest.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "exhausted",
+   "energized",
+   "amused",
+   "inspired"
+  ],
+  "a": 0,
+  "e": "“Dinlenmek için durdular”: yorgunluğu gösterir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:143543",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "The new rule is ___ for all students; no one is exempt.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "mandatory",
+   "optional",
+   "temporary",
+   "confusing"
+  ],
+  "a": 0,
+  "e": "“Kimse muaf değil”: zorunlu.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:1:206895",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 1,
+  "p": "Rather than argue, the two neighbors chose to ___ and agreed to share the cost of the fence.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "compromise",
+   "retreat",
+   "protest",
+   "boast"
+  ],
+  "a": 0,
+  "e": "Maliyeti paylaşmak uzlaşmadır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:8921",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The river rose ___ during the storm, flooding the road within an hour.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "rapidly",
+   "slowly",
+   "barely",
+   "predictably"
+  ],
+  "a": 0,
+  "e": "Bir saatte taştıysa hızlı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:16840",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The volcano has been ___ for centuries, with no eruption since 1700.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "dormant",
+   "erupting",
+   "expanding",
+   "famous"
+  ],
+  "a": 0,
+  "e": "Yüzyıllardır patlamayan yanardağ uykudadır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:24759",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "He ___ checked every figure, determined not to repeat the earlier mistake.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "carefully",
+   "carelessly",
+   "rarely",
+   "briefly"
+  ],
+  "a": 0,
+  "e": "Önceki hatayı tekrarlamamak için dikkatle.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:32678",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The tour guide was young but surprisingly ___, answering every question in detail.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "knowledgeable",
+   "inexperienced",
+   "hesitant",
+   "uninformed"
+  ],
+  "a": 0,
+  "e": "Her soruyu ayrıntılı yanıtlamak bilgili olmaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:40597",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "She ___ declined the invitation, explaining that she had a prior commitment.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "politely",
+   "rudely",
+   "eagerly",
+   "secretly"
+  ],
+  "a": 0,
+  "e": "Açıklama yaparak reddetmek nezaketli.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:48516",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The committee’s ___ approach, reviewing every document twice, delayed the decision but prevented errors.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "meticulous",
+   "haphazard",
+   "impulsive",
+   "secretive"
+  ],
+  "a": 0,
+  "e": "Her belgeyi iki kez incelemek titizliktir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:56435",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "While critics found the film ___, audiences loved its charm.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "tedious",
+   "delightful",
+   "engaging",
+   "brilliant"
+  ],
+  "a": 0,
+  "e": "“While” zıtlık kurar: izleyiciler sevdi, eleştirmenler sıkıcı buldu.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:64354",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The reform was ___, passed by both parties with almost no opposition.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "uncontroversial",
+   "contentious",
+   "divisive",
+   "fleeting"
+  ],
+  "a": 0,
+  "e": "Muhalefet olmadan geçen reform tartışmasızdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:72273",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The new law will ___ small businesses by lowering their taxes.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "benefit",
+   "harm",
+   "confuse",
+   "ignore"
+  ],
+  "a": 0,
+  "e": "Vergileri düşürmek fayda sağlar.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:80192",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The chemist added the acid ___ to avoid a sudden reaction.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "gradually",
+   "abruptly",
+   "carelessly",
+   "repeatedly"
+  ],
+  "a": 0,
+  "e": "Ani tepkimeyi önlemek için yavaş yavaş.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:96030",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The company hopes to run the program for another five years.",
+  "q": "As used in the text, “run” most nearly means",
+  "o": [
+   "operate",
+   "sprint",
+   "dissolve",
+   "escape"
+  ],
+  "a": 0,
+  "e": "Programı yürütmek.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:103949",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Although the town was small, its influence on regional trade was ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "considerable",
+   "negligible",
+   "temporary",
+   "accidental"
+  ],
+  "a": 0,
+  "e": "“Although” küçüklükle zıt bir durum bekler: büyük etki.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:119787",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Because the instructions were so ___, even experts needed help assembling the desk.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "convoluted",
+   "lucid",
+   "straightforward",
+   "concise"
+  ],
+  "a": 0,
+  "e": "Uzmanlar bile zorlandıysa talimatlar karmaşıktı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:127706",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The treaty brought a period of ___ between the two nations, and trade flourished.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "stability",
+   "conflict",
+   "suspicion",
+   "isolation"
+  ],
+  "a": 0,
+  "e": "Ticaretin gelişmesi istikrarı gösterir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:135625",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The ___ of the ancient manuscript was confirmed by carbon dating.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "authenticity",
+   "color",
+   "title",
+   "length"
+  ],
+  "a": 0,
+  "e": "Karbon tarihlemesi gerçekliği doğrular.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:143544",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The instructions seemed simple, yet the task proved ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "difficult",
+   "trivial",
+   "pleasant",
+   "brief"
+  ],
+  "a": 0,
+  "e": "“Yet” zıtlık: basit görünen iş zor çıktı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:167301",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The long drought left the reservoir nearly ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "empty",
+   "overflowing",
+   "pristine",
+   "frozen"
+  ],
+  "a": 0,
+  "e": "Kuraklığın sonucu: neredeyse boş.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:183139",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Unlike her ___ brother, Lena rarely spoke at family gatherings.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "talkative",
+   "quiet",
+   "shy",
+   "reserved"
+  ],
+  "a": 0,
+  "e": "“Unlike” zıtlık kurar: Lena nadiren konuşuyor, kardeşi konuşkan.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:191058",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "She was struck by how little the village had changed.",
+  "q": "As used in the text, “struck” most nearly means",
+  "o": [
+   "surprised",
+   "hit",
+   "punished",
+   "canceled"
+  ],
+  "a": 0,
+  "e": "Köyün az değişmesi onu şaşırttı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:198977",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "He was ___ by his friend’s generosity and could barely find words to thank her.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "overwhelmed",
+   "annoyed",
+   "bored",
+   "unaffected"
+  ],
+  "a": 0,
+  "e": "Söz bulamamak duygu yoğunluğunu gösterir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:206896",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Whereas the first study was ___, the second used a carefully chosen sample.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "haphazard",
+   "rigorous",
+   "meticulous",
+   "systematic"
+  ],
+  "a": 0,
+  "e": "“Whereas” zıtlık: ikinci çalışma titiz, birincisi gelişigüzel.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:230653",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The lawyer tried to ___ the jury that her client was innocent.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "convince",
+   "deny",
+   "ignore",
+   "forget"
+  ],
+  "a": 0,
+  "e": "Jüriyi ikna etmeye çalışır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:246491",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The scientist’s ___ to detail ensured that no error went unnoticed.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "attention",
+   "indifference",
+   "aversion",
+   "blindness"
+  ],
+  "a": 0,
+  "e": "Hataları kaçırmamak dikkatten gelir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:254410",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The soup looked plain; nevertheless, its flavor was ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "rich",
+   "bland",
+   "weak",
+   "watery"
+  ],
+  "a": 0,
+  "e": "“Nevertheless” zıtlık: sade görünüp lezzetli.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:262329",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The team ___ accepted the offer, signing the contract the same afternoon.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "promptly",
+   "reluctantly",
+   "eventually",
+   "rarely"
+  ],
+  "a": 0,
+  "e": "Aynı öğleden sonra imzaladılar: çabuk.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:278167",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The novelist’s style is ___, conveying emotion through carefully chosen details rather than long explanations.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "restrained",
+   "flamboyant",
+   "careless",
+   "repetitive"
+  ],
+  "a": 0,
+  "e": "Uzun açıklamalar yerine seçilmiş ayrıntılar: ölçülü, kontrollü.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:294005",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Heavy rain can ___ the soil, carrying away the nutrients plants need.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "erode",
+   "enrich",
+   "harden",
+   "color"
+  ],
+  "a": 0,
+  "e": "Besinleri taşıyıp götürmek aşındırmaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:301924",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Scientists ___ the sample under a microscope to identify the bacteria.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "examined",
+   "ignored",
+   "sold",
+   "forgot"
+  ],
+  "a": 0,
+  "e": "Bakteriyi tanımak için mikroskopla incelenir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:317762",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Historians consider the diary a ___ source because it was written at the time of the events.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "primary",
+   "secondary",
+   "imaginary",
+   "popular"
+  ],
+  "a": 0,
+  "e": "Olay anında yazılan kaynak birincil kaynaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:325681",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The festival offers ___ entertainment: jugglers, singers, painters, and magicians.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "diverse",
+   "monotonous",
+   "scarce",
+   "solitary"
+  ],
+  "a": 0,
+  "e": "Farklı gösteriler sayılıyor: çeşitli.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:365276",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "To keep the budget ___, the director avoided any unnecessary purchases.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "balanced",
+   "expanding",
+   "secret",
+   "delayed"
+  ],
+  "a": 0,
+  "e": "Gereksiz harcamalardan kaçınmak bütçeyi dengede tutar.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:373195",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Far from being ___, the new manager greeted every employee warmly.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "aloof",
+   "friendly",
+   "gracious",
+   "welcoming"
+  ],
+  "a": 0,
+  "e": "“Far from” zıt bir özellik bekler: sıcak karşılayan biri mesafeli değildir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:381114",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Years of constant use had left the carpet ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "threadbare",
+   "plush",
+   "spotless",
+   "vibrant"
+  ],
+  "a": 0,
+  "e": "Sürekli kullanım halıyı yıpratır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:396952",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The speaker’s humor helped to ___ the tension in the room.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "ease",
+   "increase",
+   "ignore",
+   "record"
+  ],
+  "a": 0,
+  "e": "Mizah gerginliği hafifletir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:420709",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Her ___ nature, always ready to help with any task, made her a favorite coworker.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "obliging",
+   "selfish",
+   "distant",
+   "indifferent"
+  ],
+  "a": 0,
+  "e": "Her işe yardıma hazır olmak yardımseverliktir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:452385",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The film was long, but its pacing made it feel ___.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "brisk",
+   "endless",
+   "sluggish",
+   "tedious"
+  ],
+  "a": 0,
+  "e": "“But” zıtlık: uzun ama tempolu.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:460304",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The scientist’s findings were ___ by later studies, which reached the same conclusions using different methods.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "corroborated",
+   "contradicted",
+   "ignored",
+   "delayed"
+  ],
+  "a": 0,
+  "e": "Aynı sonuca ulaşmak bulguları doğrulamaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:571170",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The fossil record is ___, with many gaps where no remains were preserved.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "incomplete",
+   "exhaustive",
+   "unnecessary",
+   "flawless"
+  ],
+  "a": 0,
+  "e": "Boşluklar eksik olduğunu gösterir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:587008",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The ___ population of the island, fewer than a hundred people, relied on fishing.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "sparse",
+   "dense",
+   "teeming",
+   "booming"
+  ],
+  "a": 0,
+  "e": "Yüzden az kişi: seyrek nüfus.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:626603",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The company’s ___ spending drained its savings within a year.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "reckless",
+   "prudent",
+   "modest",
+   "thrifty"
+  ],
+  "a": 0,
+  "e": "Birikimi bir yılda tüketen harcama pervasızdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:674117",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The hikers faced a serious ___ when their map was lost in the storm.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "predicament",
+   "celebration",
+   "advantage",
+   "tradition"
+  ],
+  "a": 0,
+  "e": "Haritayı kaybetmek zor bir durumdur.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:682036",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Many nocturnal animals, such as owls and bats, are ___ during the day.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "inactive",
+   "hunting",
+   "migrating",
+   "singing"
+  ],
+  "a": 0,
+  "e": "Gece aktif olanlar gündüz hareketsizdir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:705793",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The new policy bears no relation to the earlier proposal.",
+  "q": "As used in the text, “bears” most nearly means",
+  "o": [
+   "has",
+   "delivers",
+   "tolerates",
+   "endures"
+  ],
+  "a": 0,
+  "e": "“Bears no relation” = ilişkisi yok.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:737469",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The author’s argument is sound, resting on evidence that other researchers have repeatedly confirmed.",
+  "q": "As used in the text, “sound” most nearly means",
+  "o": [
+   "reliable",
+   "noisy",
+   "healthy",
+   "cheerful"
+  ],
+  "a": 0,
+  "e": "Doğrulanmış kanıtlara dayanan sağlam, güvenilir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:777064",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "She felt ___ about the exam, having studied every night for a month.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "confident",
+   "anxious",
+   "indifferent",
+   "surprised"
+  ],
+  "a": 0,
+  "e": "Bir ay çalışan kişi kendinden emindir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:848335",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "Her ___ for the arts began when she attended a concert at age ten.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "passion",
+   "disdain",
+   "fear",
+   "indifference"
+  ],
+  "a": 0,
+  "e": "Konserle başlayan ilgi tutkudur.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:864173",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The committee will table the proposal until its next meeting, when more members can attend.",
+  "q": "As used in the text, “table” most nearly means",
+  "o": [
+   "postpone",
+   "display",
+   "chart",
+   "remove"
+  ],
+  "a": 0,
+  "e": "Daha çok üye gelene kadar ertelemek.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:880011",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The sudden storm made the road ___, so drivers slowed to a crawl.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "treacherous",
+   "inviting",
+   "pleasant",
+   "predictable"
+  ],
+  "a": 0,
+  "e": "Sürücüler yavaşladıysa yol tehlikeliydi.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:935444",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The museum’s collection is ___, including pottery, textiles, tools, and jewelry from many cultures.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "varied",
+   "uniform",
+   "limited",
+   "narrow"
+  ],
+  "a": 0,
+  "e": "Birçok kültürden farklı eserler: çeşitli.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:2:1006715",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 2,
+  "p": "The athlete’s ___ training schedule left her little time for anything else.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "grueling",
+   "relaxed",
+   "flexible",
+   "occasional"
+  ],
+  "a": 0,
+  "e": "Başka şeye zaman bırakmayan program yorucudur.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:3:8922",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 3,
+  "p": "The ___ landscape, bare and windswept, offered no shelter.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "desolate",
+   "lush",
+   "crowded",
+   "verdant"
+  ],
+  "a": 0,
+  "e": "Çıplak, rüzgârlı ve sığınaksız: ıssız.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:3:16841",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 3,
+  "p": "The detective’s ___ questioning exposed every inconsistency in the story.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "relentless",
+   "casual",
+   "hesitant",
+   "careless"
+  ],
+  "a": 0,
+  "e": "Her tutarsızlığı ortaya çıkaran sorgu amansızdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:3:24760",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 3,
+  "p": "The senator’s tone was ___, offering neither praise nor criticism of the proposal.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "neutral",
+   "scornful",
+   "fervent",
+   "jubilant"
+  ],
+  "a": 0,
+  "e": "Ne övgü ne eleştiri: tarafsız.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:3:32679",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 3,
+  "p": "The architect’s ___ design, bold and unconventional, divided the city.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "audacious",
+   "conventional",
+   "timid",
+   "ordinary"
+  ],
+  "a": 0,
+  "e": "Cesur ve alışılmadık tasarım cüretkârdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-vocab:3:40598",
+  "skill": "r-vocab",
+  "sec": "RW",
+  "d": 3,
+  "p": "Her ___ praise made the team feel truly valued.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "sincere",
+   "perfunctory",
+   "grudging",
+   "mocking"
+  ],
+  "a": 0,
+  "e": "Değerli hissettiren övgü içtendir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ }
+]

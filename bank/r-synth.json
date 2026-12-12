@@ -1,0 +1,2400 @@
+[
+ {
+  "id": "g:r-synth:1:8920",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1984, the town had 7700 residents.\n• In 2013, the town had 12600 residents.\n• The town opened a new factory in 1993.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1984 and 2013, the town’s population grew from 7700 to 12600.",
+   "The town had 7700 residents in 1984.",
+   "The town opened a new factory in 1993.",
+   "Between 1984 and 2013, the town’s population shrank from 12600 to 7700."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:16839",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1987, the town had 6000 residents.\n• In 2017, the town had 14400 residents.\n• The town opened a new factory in 1995.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1987 and 2017, the town’s population grew from 6000 to 14400.",
+   "The town had 6000 residents in 1987.",
+   "The town opened a new factory in 1995.",
+   "Between 1987 and 2017, the town’s population shrank from 14400 to 6000."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:24758",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $26.\n• Method B takes 2 hours and costs $43.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($26) but slower (4 hours) than Method B ($43, 2 hours).",
+   "Method A takes 4 hours and costs $26.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:32677",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 3 hours and costs $24.\n• Method B takes 1 hour and costs $48.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($24) but slower (3 hours) than Method B ($48, 1 hour).",
+   "Method A takes 3 hours and costs $24.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:40596",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 109 books.\n• South Library has 65 books.\n• North Library opened in 1999.\n• South Library opened in 2016.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 109 books, North Library has far more than South Library, which has 65.",
+   "In 1999, North Library opened, and in 2016, South Library opened.",
+   "South Library has 65 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (109 ve 65).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:48515",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 100 books.\n• South Library has 100 books.\n• North Library is in Oak Ridge.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 100 books.",
+   "North Library is in Oak Ridge, and South Library is in Brookside.",
+   "South Library has 100 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 100 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:56434",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 138 students.\n• Ridge High has 138 students.\n• Harbor High is in Lakeview.\n• Ridge High is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 138 students.",
+   "Harbor High is in Lakeview, and Ridge High is in Fairhaven.",
+   "Ridge High has 138 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 138 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:64353",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 156 books.\n• South Library has 116 books.\n• North Library opened in 1995.\n• South Library opened in 2012.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 156 books, North Library has far more than South Library, which has 116.",
+   "In 1995, North Library opened, and in 2012, South Library opened.",
+   "South Library has 116 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (156 ve 116).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:72272",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1993, the town had 8000 residents.\n• In 2018, the town had 13900 residents.\n• The town opened a new factory in 2004.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1993 and 2018, the town’s population grew from 8000 to 13900.",
+   "The town had 8000 residents in 1993.",
+   "The town opened a new factory in 2004.",
+   "Between 1993 and 2018, the town’s population shrank from 13900 to 8000."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:80191",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 148 students.\n• Ridge High has 114 students.\n• Harbor High opened in 1991.\n• Ridge High opened in 2010.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 148 students, Harbor High has far more than Ridge High, which has 114.",
+   "In 1991, Harbor High opened, and in 2010, Ridge High opened.",
+   "Ridge High has 114 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (148 ve 114).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:88110",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $19.\n• Method B takes 1 hour and costs $49.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($19) but slower (5 hours) than Method B ($49, 1 hour).",
+   "Method A takes 5 hours and costs $19.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:96029",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 156 trees.\n• Maple Park has 69 trees.\n• Cedar Park opened in 1996.\n• Maple Park opened in 2006.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 156 trees, Cedar Park has far more than Maple Park, which has 69.",
+   "In 1996, Cedar Park opened, and in 2006, Maple Park opened.",
+   "Maple Park has 69 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (156 ve 69).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:103948",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1982, the town had 7600 residents.\n• In 2006, the town had 11700 residents.\n• The town opened a new factory in 1988.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1982 and 2006, the town’s population grew from 7600 to 11700.",
+   "The town had 7600 residents in 1982.",
+   "The town opened a new factory in 1988.",
+   "Between 1982 and 2006, the town’s population shrank from 11700 to 7600."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:111867",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 85 students.\n• Ridge High has 85 students.\n• Harbor High is in Oak Ridge.\n• Ridge High is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 85 students.",
+   "Harbor High is in Oak Ridge, and Ridge High is in Fairhaven.",
+   "Ridge High has 85 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 85 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:119786",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1991, the town had 5700 residents.\n• In 2011, the town had 12300 residents.\n• The town opened a new factory in 2002.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1991 and 2011, the town’s population grew from 5700 to 12300.",
+   "The town had 5700 residents in 1991.",
+   "The town opened a new factory in 2002.",
+   "Between 1991 and 2011, the town’s population shrank from 12300 to 5700."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:127705",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 109 students.\n• Ridge High has 61 students.\n• Harbor High opened in 1999.\n• Ridge High opened in 2013.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 109 students, Harbor High has far more than Ridge High, which has 61.",
+   "In 1999, Harbor High opened, and in 2013, Ridge High opened.",
+   "Ridge High has 61 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (109 ve 61).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:135624",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1984, the town had 5100 residents.\n• In 2013, the town had 9300 residents.\n• The town opened a new factory in 1992.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1984 and 2013, the town’s population grew from 5100 to 9300.",
+   "The town had 5100 residents in 1984.",
+   "The town opened a new factory in 1992.",
+   "Between 1984 and 2013, the town’s population shrank from 9300 to 5100."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:143543",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 170 students.\n• Ridge High has 170 students.\n• Harbor High is in Oak Ridge.\n• Ridge High is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 170 students.",
+   "Harbor High is in Oak Ridge, and Ridge High is in Brookside.",
+   "Ridge High has 170 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 170 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:151462",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $19.\n• Method B takes 1 hour and costs $40.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($19) but slower (5 hours) than Method B ($40, 1 hour).",
+   "Method A takes 5 hours and costs $19.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:159381",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $32.\n• Method B takes 2 hours and costs $58.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($32) but slower (4 hours) than Method B ($58, 2 hours).",
+   "Method A takes 4 hours and costs $32.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:167300",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 192 trees.\n• Maple Park has 192 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 192 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Fairhaven.",
+   "Maple Park has 192 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 192 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:175219",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 158 books.\n• South Library has 77 books.\n• North Library opened in 2002.\n• South Library opened in 2012.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 158 books, North Library has far more than South Library, which has 77.",
+   "In 2002, North Library opened, and in 2012, South Library opened.",
+   "South Library has 77 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (158 ve 77).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:183138",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $34.\n• Method B takes 2 hours and costs $50.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($34) but slower (5 hours) than Method B ($50, 2 hours).",
+   "Method A takes 5 hours and costs $34.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:191057",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 62 trees.\n• Maple Park has 62 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 62 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Fairhaven.",
+   "Maple Park has 62 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 62 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:198976",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 145 books.\n• South Library has 81 books.\n• North Library opened in 1998.\n• South Library opened in 2007.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 145 books, North Library has far more than South Library, which has 81.",
+   "In 1998, North Library opened, and in 2007, South Library opened.",
+   "South Library has 81 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (145 ve 81).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:206895",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 151 vendors.\n• Hill Market has 151 vendors.\n• Pier Market is in Oak Ridge.\n• Hill Market is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Pier Market and Hill Market have 151 vendors.",
+   "Pier Market is in Oak Ridge, and Hill Market is in Fairhaven.",
+   "Hill Market has 151 vendors.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 151 vendors var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:214814",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 3 hours and costs $21.\n• Method B takes 1 hour and costs $51.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($21) but slower (3 hours) than Method B ($51, 1 hour).",
+   "Method A takes 3 hours and costs $21.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:222733",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $17.\n• Method B takes 2 hours and costs $40.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($17) but slower (4 hours) than Method B ($40, 2 hours).",
+   "Method A takes 4 hours and costs $17.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:230652",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 196 vendors.\n• Hill Market has 113 vendors.\n• Pier Market opened in 2000.\n• Hill Market opened in 2016.",
+  "q": "The student wants to emphasize the difference in vendors between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 196 vendors, Pier Market has far more than Hill Market, which has 113.",
+   "In 2000, Pier Market opened, and in 2016, Hill Market opened.",
+   "Hill Market has 113 vendors.",
+   "Pier Market and Hill Market both have vendors."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (196 ve 113).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:238571",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 97 students.\n• Ridge High has 41 students.\n• Harbor High opened in 2001.\n• Ridge High opened in 2017.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 97 students, Harbor High has far more than Ridge High, which has 41.",
+   "In 2001, Harbor High opened, and in 2017, Ridge High opened.",
+   "Ridge High has 41 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (97 ve 41).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:246490",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 195 books.\n• South Library has 109 books.\n• North Library opened in 2002.\n• South Library opened in 2012.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 195 books, North Library has far more than South Library, which has 109.",
+   "In 2002, North Library opened, and in 2012, South Library opened.",
+   "South Library has 109 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (195 ve 109).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:254409",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $34.\n• Method B takes 1 hour and costs $59.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($34) but slower (4 hours) than Method B ($59, 1 hour).",
+   "Method A takes 4 hours and costs $34.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:262328",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1986, the town had 6900 residents.\n• In 2009, the town had 13200 residents.\n• The town opened a new factory in 1992.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1986 and 2009, the town’s population grew from 6900 to 13200.",
+   "The town had 6900 residents in 1986.",
+   "The town opened a new factory in 1992.",
+   "Between 1986 and 2009, the town’s population shrank from 13200 to 6900."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:270247",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 196 students.\n• Ridge High has 118 students.\n• Harbor High opened in 1995.\n• Ridge High opened in 2018.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 196 students, Harbor High has far more than Ridge High, which has 118.",
+   "In 1995, Harbor High opened, and in 2018, Ridge High opened.",
+   "Ridge High has 118 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (196 ve 118).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:278166",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $29.\n• Method B takes 1 hour and costs $59.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($29) but slower (5 hours) than Method B ($59, 1 hour).",
+   "Method A takes 5 hours and costs $29.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:286085",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 175 trees.\n• Maple Park has 175 trees.\n• Cedar Park is in Lakeview.\n• Maple Park is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 175 trees.",
+   "Cedar Park is in Lakeview, and Maple Park is in Brookside.",
+   "Maple Park has 175 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 175 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:294004",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1994, the town had 5600 residents.\n• In 2024, the town had 13400 residents.\n• The town opened a new factory in 1999.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1994 and 2024, the town’s population grew from 5600 to 13400.",
+   "The town had 5600 residents in 1994.",
+   "The town opened a new factory in 1999.",
+   "Between 1994 and 2024, the town’s population shrank from 13400 to 5600."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:301923",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 84 vendors.\n• Hill Market has 84 vendors.\n• Pier Market is in Lakeview.\n• Hill Market is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Pier Market and Hill Market have 84 vendors.",
+   "Pier Market is in Lakeview, and Hill Market is in Fairhaven.",
+   "Hill Market has 84 vendors.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 84 vendors var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:309842",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 105 books.\n• South Library has 105 books.\n• North Library is in Lakeview.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 105 books.",
+   "North Library is in Lakeview, and South Library is in Brookside.",
+   "South Library has 105 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 105 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:317761",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1995, the town had 4300 residents.\n• In 2024, the town had 8600 residents.\n• The town opened a new factory in 2000.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1995 and 2024, the town’s population grew from 4300 to 8600.",
+   "The town had 4300 residents in 1995.",
+   "The town opened a new factory in 2000.",
+   "Between 1995 and 2024, the town’s population shrank from 8600 to 4300."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:325680",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $23.\n• Method B takes 1 hour and costs $47.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($23) but slower (5 hours) than Method B ($47, 1 hour).",
+   "Method A takes 5 hours and costs $23.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:333599",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 63 books.\n• South Library has 63 books.\n• North Library is in Oak Ridge.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 63 books.",
+   "North Library is in Oak Ridge, and South Library is in Brookside.",
+   "South Library has 63 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 63 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:341518",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 131 trees.\n• Maple Park has 95 trees.\n• Cedar Park opened in 2002.\n• Maple Park opened in 2017.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 131 trees, Cedar Park has far more than Maple Park, which has 95.",
+   "In 2002, Cedar Park opened, and in 2017, Maple Park opened.",
+   "Maple Park has 95 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (131 ve 95).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:349437",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 112 trees.\n• Maple Park has 112 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 112 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Fairhaven.",
+   "Maple Park has 112 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 112 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:357356",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 154 books.\n• South Library has 76 books.\n• North Library opened in 1994.\n• South Library opened in 2017.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 154 books, North Library has far more than South Library, which has 76.",
+   "In 1994, North Library opened, and in 2017, South Library opened.",
+   "South Library has 76 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (154 ve 76).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:365275",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 61 vendors.\n• Hill Market has 61 vendors.\n• Pier Market is in Oak Ridge.\n• Hill Market is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Pier Market and Hill Market have 61 vendors.",
+   "Pier Market is in Oak Ridge, and Hill Market is in Brookside.",
+   "Hill Market has 61 vendors.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 61 vendors var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:373194",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $26.\n• Method B takes 1 hour and costs $56.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($26) but slower (4 hours) than Method B ($56, 1 hour).",
+   "Method A takes 4 hours and costs $26.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:381113",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 144 books.\n• South Library has 56 books.\n• North Library opened in 1997.\n• South Library opened in 2007.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 144 books, North Library has far more than South Library, which has 56.",
+   "In 1997, North Library opened, and in 2007, South Library opened.",
+   "South Library has 56 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (144 ve 56).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:389032",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1990, the town had 7000 residents.\n• In 2018, the town had 11500 residents.\n• The town opened a new factory in 1999.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1990 and 2018, the town’s population grew from 7000 to 11500.",
+   "The town had 7000 residents in 1990.",
+   "The town opened a new factory in 1999.",
+   "Between 1990 and 2018, the town’s population shrank from 11500 to 7000."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:1:396951",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 1,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 185 books.\n• South Library has 185 books.\n• North Library is in Lakeview.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 185 books.",
+   "North Library is in Lakeview, and South Library is in Brookside.",
+   "South Library has 185 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 185 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:8921",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 6 hours and costs $38.\n• Method B takes 2 hours and costs $59.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($38) but slower (6 hours) than Method B ($59, 2 hours).",
+   "Method A takes 6 hours and costs $38.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:16840",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $29.\n• Method B takes 1 hour and costs $53.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($29) but slower (4 hours) than Method B ($53, 1 hour).",
+   "Method A takes 4 hours and costs $29.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:24759",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $16.\n• Method B takes 2 hours and costs $45.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($16) but slower (5 hours) than Method B ($45, 2 hours).",
+   "Method A takes 5 hours and costs $16.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:32678",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1985, the town had 4700 residents.\n• In 2015, the town had 11200 residents.\n• The town opened a new factory in 1995.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1985 and 2015, the town’s population grew from 4700 to 11200.",
+   "The town had 4700 residents in 1985.",
+   "The town opened a new factory in 1995.",
+   "Between 1985 and 2015, the town’s population shrank from 11200 to 4700."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:40597",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 4 hours and costs $21.\n• Method B takes 1 hour and costs $51.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($21) but slower (4 hours) than Method B ($51, 1 hour).",
+   "Method A takes 4 hours and costs $21.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:48516",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 154 books.\n• South Library has 89 books.\n• North Library opened in 1998.\n• South Library opened in 2012.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 154 books, North Library has far more than South Library, which has 89.",
+   "In 1998, North Library opened, and in 2012, South Library opened.",
+   "South Library has 89 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (154 ve 89).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:56435",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 151 students.\n• Ridge High has 89 students.\n• Harbor High opened in 1993.\n• Ridge High opened in 2015.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 151 students, Harbor High has far more than Ridge High, which has 89.",
+   "In 1993, Harbor High opened, and in 2015, Ridge High opened.",
+   "Ridge High has 89 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (151 ve 89).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:64354",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1988, the town had 7200 residents.\n• In 2008, the town had 13800 residents.\n• The town opened a new factory in 2000.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1988 and 2008, the town’s population grew from 7200 to 13800.",
+   "The town had 7200 residents in 1988.",
+   "The town opened a new factory in 2000.",
+   "Between 1988 and 2008, the town’s population shrank from 13800 to 7200."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:72273",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 59 books.\n• South Library has 59 books.\n• North Library is in Lakeview.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 59 books.",
+   "North Library is in Lakeview, and South Library is in Brookside.",
+   "South Library has 59 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 59 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:80192",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $18.\n• Method B takes 2 hours and costs $42.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($18) but slower (5 hours) than Method B ($42, 2 hours).",
+   "Method A takes 5 hours and costs $18.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:88111",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $15.\n• Method B takes 1 hour and costs $42.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($15) but slower (5 hours) than Method B ($42, 1 hour).",
+   "Method A takes 5 hours and costs $15.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:96030",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 6 hours and costs $25.\n• Method B takes 2 hours and costs $40.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($25) but slower (6 hours) than Method B ($40, 2 hours).",
+   "Method A takes 6 hours and costs $25.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:103949",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 168 books.\n• South Library has 97 books.\n• North Library opened in 1992.\n• South Library opened in 2014.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 168 books, North Library has far more than South Library, which has 97.",
+   "In 1992, North Library opened, and in 2014, South Library opened.",
+   "South Library has 97 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (168 ve 97).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:111868",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 6 hours and costs $14.\n• Method B takes 2 hours and costs $40.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($14) but slower (6 hours) than Method B ($40, 2 hours).",
+   "Method A takes 6 hours and costs $14.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:119787",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 115 trees.\n• Maple Park has 55 trees.\n• Cedar Park opened in 1997.\n• Maple Park opened in 2013.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 115 trees, Cedar Park has far more than Maple Park, which has 55.",
+   "In 1997, Cedar Park opened, and in 2013, Maple Park opened.",
+   "Maple Park has 55 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (115 ve 55).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:127706",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1982, the town had 4400 residents.\n• In 2006, the town had 10100 residents.\n• The town opened a new factory in 1992.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1982 and 2006, the town’s population grew from 4400 to 10100.",
+   "The town had 4400 residents in 1982.",
+   "The town opened a new factory in 1992.",
+   "Between 1982 and 2006, the town’s population shrank from 10100 to 4400."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:135625",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 94 vendors.\n• Hill Market has 94 vendors.\n• Pier Market is in Lakeview.\n• Hill Market is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Pier Market and Hill Market have 94 vendors.",
+   "Pier Market is in Lakeview, and Hill Market is in Fairhaven.",
+   "Hill Market has 94 vendors.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 94 vendors var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:143544",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1980, the town had 6600 residents.\n• In 2010, the town had 13800 residents.\n• The town opened a new factory in 1990.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1980 and 2010, the town’s population grew from 6600 to 13800.",
+   "The town had 6600 residents in 1980.",
+   "The town opened a new factory in 1990.",
+   "Between 1980 and 2010, the town’s population shrank from 13800 to 6600."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:151463",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 189 trees.\n• Maple Park has 101 trees.\n• Cedar Park opened in 2004.\n• Maple Park opened in 2008.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 189 trees, Cedar Park has far more than Maple Park, which has 101.",
+   "In 2004, Cedar Park opened, and in 2008, Maple Park opened.",
+   "Maple Park has 101 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (189 ve 101).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:159382",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 148 books.\n• South Library has 148 books.\n• North Library is in Lakeview.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 148 books.",
+   "North Library is in Lakeview, and South Library is in Brookside.",
+   "South Library has 148 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 148 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:167301",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 159 trees.\n• Maple Park has 74 trees.\n• Cedar Park opened in 1990.\n• Maple Park opened in 2017.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 159 trees, Cedar Park has far more than Maple Park, which has 74.",
+   "In 1990, Cedar Park opened, and in 2017, Maple Park opened.",
+   "Maple Park has 74 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (159 ve 74).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:175220",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1980, the town had 4600 residents.\n• In 2006, the town had 9500 residents.\n• The town opened a new factory in 1988.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1980 and 2006, the town’s population grew from 4600 to 9500.",
+   "The town had 4600 residents in 1980.",
+   "The town opened a new factory in 1988.",
+   "Between 1980 and 2006, the town’s population shrank from 9500 to 4600."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:183139",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 133 books.\n• South Library has 72 books.\n• North Library opened in 2005.\n• South Library opened in 2014.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 133 books, North Library has far more than South Library, which has 72.",
+   "In 2005, North Library opened, and in 2014, South Library opened.",
+   "South Library has 72 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (133 ve 72).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:191058",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 6 hours and costs $32.\n• Method B takes 2 hours and costs $48.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($32) but slower (6 hours) than Method B ($48, 2 hours).",
+   "Method A takes 6 hours and costs $32.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:198977",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1988, the town had 3200 residents.\n• In 2013, the town had 9400 residents.\n• The town opened a new factory in 1999.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1988 and 2013, the town’s population grew from 3200 to 9400.",
+   "The town had 3200 residents in 1988.",
+   "The town opened a new factory in 1999.",
+   "Between 1988 and 2013, the town’s population shrank from 9400 to 3200."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:206896",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 117 vendors.\n• Hill Market has 80 vendors.\n• Pier Market opened in 1996.\n• Hill Market opened in 2007.",
+  "q": "The student wants to emphasize the difference in vendors between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 117 vendors, Pier Market has far more than Hill Market, which has 80.",
+   "In 1996, Pier Market opened, and in 2007, Hill Market opened.",
+   "Hill Market has 80 vendors.",
+   "Pier Market and Hill Market both have vendors."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (117 ve 80).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:214815",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 149 books.\n• South Library has 73 books.\n• North Library opened in 1992.\n• South Library opened in 2008.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 149 books, North Library has far more than South Library, which has 73.",
+   "In 1992, North Library opened, and in 2008, South Library opened.",
+   "South Library has 73 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (149 ve 73).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:222734",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1981, the town had 4000 residents.\n• In 2011, the town had 11100 residents.\n• The town opened a new factory in 1988.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1981 and 2011, the town’s population grew from 4000 to 11100.",
+   "The town had 4000 residents in 1981.",
+   "The town opened a new factory in 1988.",
+   "Between 1981 and 2011, the town’s population shrank from 11100 to 4000."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:230653",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 100 trees.\n• Maple Park has 100 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 100 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Brookside.",
+   "Maple Park has 100 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 100 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:238572",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 6 hours and costs $36.\n• Method B takes 2 hours and costs $52.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($36) but slower (6 hours) than Method B ($52, 2 hours).",
+   "Method A takes 6 hours and costs $36.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:246491",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 118 trees.\n• Maple Park has 118 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 118 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Fairhaven.",
+   "Maple Park has 118 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 118 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:254410",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1992, the town had 6700 residents.\n• In 2016, the town had 11900 residents.\n• The town opened a new factory in 2003.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1992 and 2016, the town’s population grew from 6700 to 11900.",
+   "The town had 6700 residents in 1992.",
+   "The town opened a new factory in 2003.",
+   "Between 1992 and 2016, the town’s population shrank from 11900 to 6700."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:262329",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $14.\n• Method B takes 1 hour and costs $42.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($14) but slower (5 hours) than Method B ($42, 1 hour).",
+   "Method A takes 5 hours and costs $14.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:270248",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 163 books.\n• South Library has 75 books.\n• North Library opened in 2000.\n• South Library opened in 2006.",
+  "q": "The student wants to emphasize the difference in books between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 163 books, North Library has far more than South Library, which has 75.",
+   "In 2000, North Library opened, and in 2006, South Library opened.",
+   "South Library has 75 books.",
+   "North Library and South Library both have books."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (163 ve 75).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:278167",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 169 trees.\n• Maple Park has 93 trees.\n• Cedar Park opened in 2003.\n• Maple Park opened in 2013.",
+  "q": "The student wants to emphasize the difference in trees between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 169 trees, Cedar Park has far more than Maple Park, which has 93.",
+   "In 2003, Cedar Park opened, and in 2013, Maple Park opened.",
+   "Maple Park has 93 trees.",
+   "Cedar Park and Maple Park both have trees."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (169 ve 93).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:286086",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $33.\n• Method B takes 1 hour and costs $53.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($33) but slower (5 hours) than Method B ($53, 1 hour).",
+   "Method A takes 5 hours and costs $33.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:294005",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 185 books.\n• South Library has 185 books.\n• North Library is in Oak Ridge.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 185 books.",
+   "North Library is in Oak Ridge, and South Library is in Brookside.",
+   "South Library has 185 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 185 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:301924",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 85 students.\n• Ridge High has 85 students.\n• Harbor High is in Oak Ridge.\n• Ridge High is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 85 students.",
+   "Harbor High is in Oak Ridge, and Ridge High is in Brookside.",
+   "Ridge High has 85 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 85 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:309843",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1985, the town had 4200 residents.\n• In 2008, the town had 10600 residents.\n• The town opened a new factory in 1992.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1985 and 2008, the town’s population grew from 4200 to 10600.",
+   "The town had 4200 residents in 1985.",
+   "The town opened a new factory in 1992.",
+   "Between 1985 and 2008, the town’s population shrank from 10600 to 4200."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:317762",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• In 1987, the town had 3800 residents.\n• In 2010, the town had 10900 residents.\n• The town opened a new factory in 1997.",
+  "q": "The student wants to emphasize the growth of the town. Which choice most effectively does this?",
+  "o": [
+   "Between 1987 and 2010, the town’s population grew from 3800 to 10900.",
+   "The town had 3800 residents in 1987.",
+   "The town opened a new factory in 1997.",
+   "Between 1987 and 2010, the town’s population shrank from 10900 to 3800."
+  ],
+  "a": 0,
+  "e": "Büyüme vurgulanacak: iki yılın nüfusunu birlikte veren cümle.",
+  "w": [
+   "",
+   "Yalnızca bir yılı anlatıyor; büyüme görünmüyor.",
+   "Nüfus artışını vurgulamıyor.",
+   "Artışı azalış olarak yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:325681",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 160 books.\n• South Library has 160 books.\n• North Library is in Oak Ridge.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 160 books.",
+   "North Library is in Oak Ridge, and South Library is in Brookside.",
+   "South Library has 160 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 160 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:333600",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• North Library has 103 books.\n• South Library has 103 books.\n• North Library is in Lakeview.\n• South Library is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both North Library and South Library have 103 books.",
+   "North Library is in Lakeview, and South Library is in Brookside.",
+   "South Library has 103 books.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 103 books var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:341519",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 160 students.\n• Ridge High has 160 students.\n• Harbor High is in Oak Ridge.\n• Ridge High is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 160 students.",
+   "Harbor High is in Oak Ridge, and Ridge High is in Brookside.",
+   "Ridge High has 160 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 160 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:349438",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Cedar Park has 56 trees.\n• Maple Park has 56 trees.\n• Cedar Park is in Oak Ridge.\n• Maple Park is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Cedar Park and Maple Park have 56 trees.",
+   "Cedar Park is in Oak Ridge, and Maple Park is in Brookside.",
+   "Maple Park has 56 trees.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 56 trees var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:357357",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Method A takes 5 hours and costs $32.\n• Method B takes 1 hour and costs $54.\n• Both methods remove 95 percent of the dye.",
+  "q": "The student wants to emphasize the trade-off between the two methods. Which choice most effectively does this?",
+  "o": [
+   "Method A is cheaper ($32) but slower (5 hours) than Method B ($54, 1 hour).",
+   "Method A takes 5 hours and costs $32.",
+   "Both methods remove 95 percent of the dye.",
+   "Method B is cheaper but slower than Method A."
+  ],
+  "a": 0,
+  "e": "Ödünleşim: A daha ucuz ama daha yavaş, B daha pahalı ama daha hızlı.",
+  "w": [
+   "",
+   "Yalnızca bir yöntemi anlatıyor; karşılaştırma yok.",
+   "Ortak özelliği anlatıyor; ödünleşim değil.",
+   "Yöntemleri ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:365276",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 100 vendors.\n• Hill Market has 69 vendors.\n• Pier Market opened in 2004.\n• Hill Market opened in 2009.",
+  "q": "The student wants to emphasize the difference in vendors between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 100 vendors, Pier Market has far more than Hill Market, which has 69.",
+   "In 2004, Pier Market opened, and in 2009, Hill Market opened.",
+   "Hill Market has 69 vendors.",
+   "Pier Market and Hill Market both have vendors."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (100 ve 69).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:373195",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 111 students.\n• Ridge High has 72 students.\n• Harbor High opened in 1990.\n• Ridge High opened in 2010.",
+  "q": "The student wants to emphasize the difference in students between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 111 students, Harbor High has far more than Ridge High, which has 72.",
+   "In 1990, Harbor High opened, and in 2010, Ridge High opened.",
+   "Ridge High has 72 students.",
+   "Harbor High and Ridge High both have students."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (111 ve 72).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:381114",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 88 vendors.\n• Hill Market has 49 vendors.\n• Pier Market opened in 1990.\n• Hill Market opened in 2013.",
+  "q": "The student wants to emphasize the difference in vendors between the two places. Which choice most effectively does this?",
+  "o": [
+   "With 88 vendors, Pier Market has far more than Hill Market, which has 49.",
+   "In 1990, Pier Market opened, and in 2013, Hill Market opened.",
+   "Hill Market has 49 vendors.",
+   "Pier Market and Hill Market both have vendors."
+  ],
+  "a": 0,
+  "e": "Fark vurgulanacak: iki sayıyı birlikte karşılaştıran cümle (88 ve 49).",
+  "w": [
+   "",
+   "Açılış yıllarını anlatıyor; sorulan fark sayılarda.",
+   "Yalnızca bir yeri anlatıyor; karşılaştırma yok.",
+   "Benzerliği anlatıyor; fark vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:389033",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Pier Market has 152 vendors.\n• Hill Market has 152 vendors.\n• Pier Market is in Lakeview.\n• Hill Market is in Brookside.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Pier Market and Hill Market have 152 vendors.",
+   "Pier Market is in Lakeview, and Hill Market is in Brookside.",
+   "Hill Market has 152 vendors.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 152 vendors var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:2:396952",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 2,
+  "p": "While researching a topic, a student has taken the following notes:\n• Harbor High has 90 students.\n• Ridge High has 90 students.\n• Harbor High is in Oak Ridge.\n• Ridge High is in Fairhaven.",
+  "q": "The student wants to emphasize that the two places are alike. Which choice most effectively does this?",
+  "o": [
+   "Both Harbor High and Ridge High have 90 students.",
+   "Harbor High is in Oak Ridge, and Ridge High is in Fairhaven.",
+   "Ridge High has 90 students.",
+   "The two places are in different cities."
+  ],
+  "a": 0,
+  "e": "Benzerlik: ikisinde de 90 students var.",
+  "w": [
+   "",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor.",
+   "Yalnızca bir yeri anlatıyor.",
+   "Farkı anlatıyor; benzerlik vurgulanmıyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:8922",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Nikola Tesla was born in 1856.\n• He worked on alternating current electrical systems.\n• He moved to the United States in 1884.\n• He held about 300 patents.",
+  "q": "The student wants to introduce Nikola Tesla to readers unfamiliar with him. Which choice most effectively does this?",
+  "o": [
+   "Nikola Tesla, who moved to the United States in 1884, developed alternating current systems and held about 300 patents.",
+   "Nikola Tesla was born in 1856.",
+   "Tesla held patents.",
+   "Alternating current is a type of electricity."
+  ],
+  "a": 0,
+  "e": "Tanıtım, kim olduğunu ve katkısını birlikte vermeli.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:16841",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Wangari Maathai was born in Kenya in 1940.\n• She founded the Green Belt Movement in 1977.\n• The movement has planted tens of millions of trees.\n• In 2004 she won the Nobel Peace Prize.",
+  "q": "The student wants to introduce Wangari Maathai to readers unfamiliar with her. Which choice most effectively does this?",
+  "o": [
+   "Wangari Maathai, who founded the Green Belt Movement in 1977, won the Nobel Peace Prize in 2004.",
+   "Wangari Maathai was born in Kenya in 1940.",
+   "The Green Belt Movement has planted tens of millions of trees.",
+   "In 2004, someone won a prize."
+  ],
+  "a": 0,
+  "e": "Tanıtım, kim olduğunu ve önemini birlikte vermeli.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:24760",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Bees pollinate many fruit and vegetable crops.\n• In some regions, bee populations have fallen sharply.\n• Farmers in those regions now hire workers to pollinate flowers by hand.\n• Hand pollination is slow and expensive.",
+  "q": "The student wants to explain a consequence. Which choice most effectively does this?",
+  "o": [
+   "Because bee populations have fallen in some regions, farmers there must pay workers to pollinate crops by hand, a slow and expensive process.",
+   "Bees pollinate many fruit and vegetable crops.",
+   "Hand pollination is slow and expensive.",
+   "Some regions have fewer bees."
+  ],
+  "a": 0,
+  "e": "Sonuç isteniyor: neden ve sonucu birlikte anlatan cümle.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:32679",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Trees absorb carbon dioxide as they grow.\n• Forests cover about 30 percent of Earth’s land.\n• Clearing forests releases stored carbon.\n• Carbon dioxide traps heat in the atmosphere.",
+  "q": "The student wants to explain why clearing forests affects the climate. Which choice most effectively does this?",
+  "o": [
+   "Because trees store carbon, clearing forests releases carbon dioxide that traps heat in the atmosphere.",
+   "Forests cover about 30 percent of Earth’s land.",
+   "Trees absorb carbon dioxide as they grow.",
+   "Carbon dioxide is a gas."
+  ],
+  "a": 0,
+  "e": "Neden-sonuç zinciri isteniyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:40598",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Ice reflects most sunlight back into space.\n• Arctic sea ice has been shrinking.\n• Dark ocean water absorbs more sunlight than ice.\n• Warmer water melts more ice.",
+  "q": "The student wants to explain how shrinking sea ice can speed up further melting. Which choice most effectively does this?",
+  "o": [
+   "As Arctic sea ice shrinks, darker ocean water absorbs more sunlight, which warms the water and melts still more ice.",
+   "Ice reflects most sunlight back into space.",
+   "Arctic sea ice has been shrinking.",
+   "Dark ocean water absorbs sunlight."
+  ],
+  "a": 0,
+  "e": "Neden-sonuç zinciri isteniyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:48517",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Sea otters eat sea urchins.\n• Sea urchins eat kelp.\n• Where otters were hunted nearly to extinction, urchin numbers exploded.\n• Kelp forests in those areas were devoured.",
+  "q": "The student wants to explain a consequence. Which choice most effectively does this?",
+  "o": [
+   "When sea otters were nearly hunted out, the sea urchins they eat multiplied and devoured the kelp forests.",
+   "Sea otters eat sea urchins.",
+   "Sea urchins eat kelp.",
+   "Kelp forests are underwater habitats."
+  ],
+  "a": 0,
+  "e": "Sonuç zinciri: su samurları → denizkestaneleri → kelp ormanları.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:111869",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• The Silk Road was a network of trade routes linking China and the Mediterranean.\n• It operated for more than 1,500 years.\n• Goods such as silk, spices, and paper traveled along it.\n• Ideas and religions also spread along its routes.",
+  "q": "The student wants to emphasize that the Silk Road carried more than goods. Which choice most effectively does this?",
+  "o": [
+   "Along with goods such as silk and spices, the Silk Road, which linked China and the Mediterranean, carried ideas and religions.",
+   "The Silk Road operated for more than 1,500 years.",
+   "Silk, spices, and paper traveled along the Silk Road.",
+   "The Silk Road linked China and the Mediterranean."
+  ],
+  "a": 0,
+  "e": "Vurgu “mal ötesi”: seçenek malları ve fikir/dinleri birlikte anlatıyor.",
+  "w": [
+   "",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; çok genel ya da eksik."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:206897",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Dr. Rao studies glaciers in the Himalayas.\n• She has measured ice thickness at 14 sites.\n• Her data show that glaciers there are thinning.\n• The thinning is fastest at lower elevations.",
+  "q": "The student wants to introduce Dr. Rao’s work to readers unfamiliar with her. Which choice most effectively does this?",
+  "o": [
+   "Dr. Rao, who studies Himalayan glaciers, has found through measurements at 14 sites that the ice there is thinning.",
+   "The thinning is fastest at lower elevations.",
+   "Dr. Rao has measured ice thickness.",
+   "Glaciers are made of ice."
+  ],
+  "a": 0,
+  "e": "Tanıtım hem kim olduğunu hem ana bulguyu içermeli.",
+  "w": [
+   "",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; çok genel ya da eksik."
+  ]
+ },
+ {
+  "id": "g:r-synth:3:452386",
+  "skill": "r-synth",
+  "sec": "RW",
+  "d": 3,
+  "p": "While researching a topic, a student has taken the following notes:\n• Octopuses have three hearts.\n• Two hearts pump blood to the gills.\n• The third pumps blood to the rest of the body.\n• Octopus blood is blue because it contains copper-based hemocyanin.",
+  "q": "The student wants to explain the function of an octopus’s hearts. Which choice most effectively does this?",
+  "o": [
+   "Of an octopus’s three hearts, two pump blood to the gills and one pumps it to the rest of the body.",
+   "Octopus blood is blue because it contains copper-based hemocyanin.",
+   "Octopuses have three hearts.",
+   "An octopus has hearts and blood."
+  ],
+  "a": 0,
+  "e": "Kalplerin işlevi isteniyor: hangisi ne yapıyor.",
+  "w": [
+   "",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; tek bir ayrıntıyı veriyor.",
+   "Hedefi karşılamıyor; çok genel ya da eksik."
+  ]
+ }
+]

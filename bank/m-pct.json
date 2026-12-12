@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-pct:1:8920",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 15% of 300?",
+  "o": [
+   "45",
+   "4500",
+   "255",
+   "20"
+  ],
+  "a": 0,
+  "e": "15/100 · 300 = 45.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:16839",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 20% of 300?",
+  "o": [
+   "60",
+   "6000",
+   "240",
+   "15"
+  ],
+  "a": 0,
+  "e": "20/100 · 300 = 60.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:24758",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 300?",
+  "o": [
+   "30",
+   "3000",
+   "3",
+   "290"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 300 ÷ 10 = 30.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:32677",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 30% of 60?",
+  "o": [
+   "18",
+   "90",
+   "30",
+   "180"
+  ],
+  "a": 0,
+  "e": "30% = 30/100. 60 · 30/100 = 18.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:40596",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 25% of 120?",
+  "o": [
+   "30",
+   "145",
+   "4.8",
+   "300"
+  ],
+  "a": 0,
+  "e": "25% = 25/100. 120 · 25/100 = 30.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:48515",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "20 is 20% of what number?",
+  "o": [
+   "100",
+   "4",
+   "40",
+   "400"
+  ],
+  "a": 0,
+  "e": "20 = 20% · n. n = 20 · 100/20 = 100.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:56434",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $180. It is on sale for 30% off. What is the sale price, in dollars?",
+  "o": [
+   "126",
+   "54",
+   "150",
+   "234"
+  ],
+  "a": 0,
+  "e": "İndirim: 180 · 30/100 = $54. Satış fiyatı: 180 − 54 = $126.",
+  "w": [
+   "",
+   "İndirim miktarını vermişsin; satış fiyatı için bunu çıkarmalısın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:72272",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 30% of 120?",
+  "o": [
+   "36",
+   "3600",
+   "84",
+   "4"
+  ],
+  "a": 0,
+  "e": "30/100 · 120 = 36.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:80191",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 50% of 280?",
+  "o": [
+   "140",
+   "330",
+   "5.6",
+   "1400"
+  ],
+  "a": 0,
+  "e": "50% = 50/100. 280 · 50/100 = 140.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:88110",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 5% of 220?",
+  "o": [
+   "11",
+   "225",
+   "215",
+   "110"
+  ],
+  "a": 0,
+  "e": "5% = 5/100. 220 · 5/100 = 11.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:96029",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "10 is what percent of 100?",
+  "o": [
+   "10",
+   "90",
+   "20",
+   "11"
+  ],
+  "a": 0,
+  "e": "(10 ÷ 100) · 100 = 10%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:103948",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 80?",
+  "o": [
+   "8",
+   "800",
+   "72",
+   "18"
+  ],
+  "a": 0,
+  "e": "10/100 · 80 = 8.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:111867",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "32 is 40% of what number?",
+  "o": [
+   "80",
+   "12.8",
+   "72",
+   "1280"
+  ],
+  "a": 0,
+  "e": "32 = 40% · n. n = 32 · 100/40 = 80.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:119786",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 30% of 40?",
+  "o": [
+   "12",
+   "1200",
+   "28",
+   "42"
+  ],
+  "a": 0,
+  "e": "30/100 · 40 = 12.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:127705",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 50% of 100?",
+  "o": [
+   "50",
+   "150",
+   "2",
+   "500"
+  ],
+  "a": 0,
+  "e": "50% = 50/100. 100 · 50/100 = 50.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:143543",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "45 is 25% of what number?",
+  "o": [
+   "180",
+   "11.25",
+   "70",
+   "1125"
+  ],
+  "a": 0,
+  "e": "45 = 25% · n. n = 45 · 100/25 = 180.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:159381",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 360?",
+  "o": [
+   "36",
+   "3600",
+   "3.6",
+   "350"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 360 ÷ 10 = 36.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:167300",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "20 is 10% of what number?",
+  "o": [
+   "200",
+   "2",
+   "30",
+   "210"
+  ],
+  "a": 0,
+  "e": "20 = 10% · n. n = 20 · 100/10 = 200.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:175219",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "48 is what percent of 120?",
+  "o": [
+   "40",
+   "60",
+   "50",
+   "30"
+  ],
+  "a": 0,
+  "e": "(48 ÷ 120) · 100 = 40%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:183138",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 45% of 180?",
+  "o": [
+   "81",
+   "225",
+   "135",
+   "810"
+  ],
+  "a": 0,
+  "e": "45% = 45/100. 180 · 45/100 = 81.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:191057",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $80. It is on sale for 10% off. What is the sale price, in dollars?",
+  "o": [
+   "72",
+   "8",
+   "70",
+   "88"
+  ],
+  "a": 0,
+  "e": "İndirim: 80 · 10/100 = $8. Satış fiyatı: 80 − 8 = $72.",
+  "w": [
+   "",
+   "İndirim miktarını vermişsin; satış fiyatı için bunu çıkarmalısın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:198976",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "30 is what percent of 120?",
+  "o": [
+   "25",
+   "75",
+   "35",
+   "15"
+  ],
+  "a": 0,
+  "e": "(30 ÷ 120) · 100 = 25%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:206895",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "80 is 50% of what number?",
+  "o": [
+   "160",
+   "40",
+   "130",
+   "4000"
+  ],
+  "a": 0,
+  "e": "80 = 50% · n. n = 80 · 100/50 = 160.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:214814",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 180?",
+  "o": [
+   "18",
+   "1800",
+   "1.8",
+   "170"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 180 ÷ 10 = 18.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:222733",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 350?",
+  "o": [
+   "35",
+   "3500",
+   "3.5",
+   "340"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 350 ÷ 10 = 35.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:230652",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "160 is what percent of 200?",
+  "o": [
+   "80",
+   "20",
+   "90",
+   "70"
+  ],
+  "a": 0,
+  "e": "(160 ÷ 200) · 100 = 80%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:238571",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 50% of 40?",
+  "o": [
+   "20",
+   "90",
+   "0.8",
+   "200"
+  ],
+  "a": 0,
+  "e": "50% = 50/100. 40 · 50/100 = 20.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:246490",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 40% of 260?",
+  "o": [
+   "104",
+   "300",
+   "6.5",
+   "1040"
+  ],
+  "a": 0,
+  "e": "40% = 40/100. 260 · 40/100 = 104.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:254409",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 30% of 160?",
+  "o": [
+   "48",
+   "190",
+   "130",
+   "480"
+  ],
+  "a": 0,
+  "e": "30% = 30/100. 160 · 30/100 = 48.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:262328",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 20% of 60?",
+  "o": [
+   "12",
+   "1200",
+   "48",
+   "3"
+  ],
+  "a": 0,
+  "e": "20/100 · 60 = 12.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:270247",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "120 is what percent of 200?",
+  "o": [
+   "60",
+   "40",
+   "70",
+   "50"
+  ],
+  "a": 0,
+  "e": "(120 ÷ 200) · 100 = 60%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:278166",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 120?",
+  "o": [
+   "12",
+   "1200",
+   "1.2",
+   "110"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 120 ÷ 10 = 12.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:286085",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $80. It is on sale for 50% off. What is the sale price, in dollars?",
+  "o": [
+   "40",
+   "30",
+   "120",
+   "400"
+  ],
+  "a": 0,
+  "e": "İndirim: 80 · 50/100 = $40. Satış fiyatı: 80 − 40 = $40.",
+  "w": [
+   "",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:294004",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 40% of 300?",
+  "o": [
+   "120",
+   "12000",
+   "180",
+   "7.5"
+  ],
+  "a": 0,
+  "e": "40/100 · 300 = 120.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:301923",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $220. It is on sale for 20% off. What is the sale price, in dollars?",
+  "o": [
+   "176",
+   "44",
+   "200",
+   "264"
+  ],
+  "a": 0,
+  "e": "İndirim: 220 · 20/100 = $44. Satış fiyatı: 220 − 44 = $176.",
+  "w": [
+   "",
+   "İndirim miktarını vermişsin; satış fiyatı için bunu çıkarmalısın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:309842",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $120. It is on sale for 25% off. What is the sale price, in dollars?",
+  "o": [
+   "90",
+   "30",
+   "95",
+   "150"
+  ],
+  "a": 0,
+  "e": "İndirim: 120 · 25/100 = $30. Satış fiyatı: 120 − 30 = $90.",
+  "w": [
+   "",
+   "İndirim miktarını vermişsin; satış fiyatı için bunu çıkarmalısın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:325680",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 5% of 200?",
+  "o": [
+   "10",
+   "205",
+   "195",
+   "100"
+  ],
+  "a": 0,
+  "e": "5% = 5/100. 200 · 5/100 = 10.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:333599",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "15 is 25% of what number?",
+  "o": [
+   "60",
+   "3.75",
+   "40",
+   "375"
+  ],
+  "a": 0,
+  "e": "15 = 25% · n. n = 15 · 100/25 = 60.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:341518",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "32 is what percent of 160?",
+  "o": [
+   "20",
+   "80",
+   "30",
+   "10"
+  ],
+  "a": 0,
+  "e": "(32 ÷ 160) · 100 = 20%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:349437",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "12 is 10% of what number?",
+  "o": [
+   "120",
+   "1.2",
+   "22",
+   "130"
+  ],
+  "a": 0,
+  "e": "12 = 10% · n. n = 12 · 100/10 = 120.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:365275",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "30 is 50% of what number?",
+  "o": [
+   "60",
+   "15",
+   "80",
+   "1500"
+  ],
+  "a": 0,
+  "e": "30 = 50% · n. n = 30 · 100/50 = 60.",
+  "w": [
+   "",
+   "Yüzdeyle çarpmışsın; bölme gerekir.",
+   "Toplama yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:373194",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 5% of 160?",
+  "o": [
+   "8",
+   "165",
+   "155",
+   "80"
+  ],
+  "a": 0,
+  "e": "5% = 5/100. 160 · 5/100 = 8.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:381113",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "15 is what percent of 60?",
+  "o": [
+   "25",
+   "75",
+   "35",
+   "15"
+  ],
+  "a": 0,
+  "e": "(15 ÷ 60) · 100 = 25%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:389032",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 30% of 200?",
+  "o": [
+   "60",
+   "6000",
+   "140",
+   "90"
+  ],
+  "a": 0,
+  "e": "30/100 · 200 = 60.",
+  "w": [
+   "",
+   "Yüzdeyi 100'e bölmeyi unutmuşsun.",
+   "Yüzdeyi çıkarmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:396951",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "A jacket costs $220. It is on sale for 40% off. What is the sale price, in dollars?",
+  "o": [
+   "132",
+   "88",
+   "180",
+   "308"
+  ],
+  "a": 0,
+  "e": "İndirim: 220 · 40/100 = $88. Satış fiyatı: 220 − 88 = $132.",
+  "w": [
+   "",
+   "İndirim miktarını vermişsin; satış fiyatı için bunu çıkarmalısın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "İndirim yerine zam eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:404870",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 50% of 160?",
+  "o": [
+   "80",
+   "210",
+   "3.2",
+   "800"
+  ],
+  "a": 0,
+  "e": "50% = 50/100. 160 · 50/100 = 80.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Bölme yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün; 100’e bölünmeli."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:412789",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 50?",
+  "o": [
+   "5",
+   "500",
+   "0.5",
+   "40"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 50 ÷ 10 = 5.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:420708",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 10% of 220?",
+  "o": [
+   "22",
+   "2200",
+   "2.2",
+   "210"
+  ],
+  "a": 0,
+  "e": "%10 = 1/10. 220 ÷ 10 = 22.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Bir basamak fazla kaydırmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:428627",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 90% of 240?",
+  "o": [
+   "216",
+   "330",
+   "150",
+   "2160"
+  ],
+  "a": 0,
+  "e": "90% = 90/100. 240 · 90/100 = 216.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Yüzdeyi 10’a bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-pct:1:436546",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 1,
+  "q": "12 is what percent of 120?",
+  "o": [
+   "10",
+   "90",
+   "20",
+   "12"
+  ],
+  "a": 0,
+  "e": "(12 ÷ 120) · 100 = 10%.",
+  "w": [
+   "",
+   "Tümleyen yüzdeyi vermişsin.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yüzde yerine miktarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:8921",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $120. A 20% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "144",
+   "24",
+   "140",
+   "96"
+  ],
+  "a": 0,
+  "e": "Vergi: 120 · 20/100 = 24. Toplam: 120 + 24 = 144.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:16840",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $50. It is increased by 25%, and then the new price is decreased by 20%. What is the final price?",
+  "o": [
+   "50",
+   "52.50",
+   "62.50",
+   "40"
+  ],
+  "a": 0,
+  "e": "50·1.25 = 62.5, sonra ·0.8 = 50.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:24759",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $200. A 15% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "230",
+   "30",
+   "215",
+   "170"
+  ],
+  "a": 0,
+  "e": "Vergi: 200 · 15/100 = 30. Toplam: 200 + 30 = 230.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:32678",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $80. It is increased by 40%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "84",
+   "92",
+   "112",
+   "60"
+  ],
+  "a": 0,
+  "e": "80·1.4 = 112, sonra ·0.75 = 84.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:40597",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $100. A 10% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "110",
+   "10",
+   "90",
+   "1100"
+  ],
+  "a": 0,
+  "e": "Vergi: 100 · 10/100 = 10. Toplam: 100 + 10 = 110.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Vergiyi eklemek yerine çıkarmışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:48516",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Omar’s weekly pay increased from $180 to $225. By what percent did it increase?",
+  "o": [
+   "25",
+   "45",
+   "125",
+   "30"
+  ],
+  "a": 0,
+  "e": "Artış: 45. Yüzde artış: 45 ÷ 180 · 100 = 25%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:56435",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Elena’s weekly pay increased from $180 to $225. By what percent did it increase?",
+  "o": [
+   "25",
+   "45",
+   "125",
+   "30"
+  ],
+  "a": 0,
+  "e": "Artış: 45. Yüzde artış: 45 ÷ 180 · 100 = 25%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:64354",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $120. It is increased by 20%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "108",
+   "114",
+   "144",
+   "90"
+  ],
+  "a": 0,
+  "e": "120·1.2 = 144, sonra ·0.75 = 108.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:72273",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 50% and then decreased by 20%. If the original price is $100, what is the final price, in dollars?",
+  "o": [
+   "120",
+   "130",
+   "80",
+   "150"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 150/100 ve 80/100. Son fiyat = 100 · 1.5 · 0.8 = 120.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:80192",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a jacket was reduced from $160 to $144. By what percent was the price reduced?",
+  "o": [
+   "10",
+   "90",
+   "16",
+   "15"
+  ],
+  "a": 0,
+  "e": "İndirim 16. 16 ÷ 160 · 100 = 10%.",
+  "w": [
+   "",
+   "Yeni fiyatın eskiye oranını indirim sanmışsın.",
+   "Dolar farkını yüzde sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:88111",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $50. It is increased by 40%, and then the new price is decreased by 10%. What is the final price?",
+  "o": [
+   "63",
+   "65",
+   "70",
+   "45"
+  ],
+  "a": 0,
+  "e": "50·1.4 = 70, sonra ·0.9 = 63.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:96030",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a jacket was reduced from $200 to $120. By what percent was the price reduced?",
+  "o": [
+   "40",
+   "60",
+   "80",
+   "45"
+  ],
+  "a": 0,
+  "e": "İndirim 80. 80 ÷ 200 · 100 = 40%.",
+  "w": [
+   "",
+   "Yeni fiyatın eskiye oranını indirim sanmışsın.",
+   "Dolar farkını yüzde sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:103949",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Priya’s weekly pay increased from $200 to $250. By what percent did it increase?",
+  "o": [
+   "25",
+   "50",
+   "125",
+   "30"
+  ],
+  "a": 0,
+  "e": "Artış: 50. Yüzde artış: 50 ÷ 200 · 100 = 25%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:119787",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 20% increase, the price of a bus is $96. What was the original price, in dollars?",
+  "o": [
+   "80",
+   "76.8",
+   "76",
+   "116"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 20)/100 = 96. x = 96 · 100/120 = 80.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:135625",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $200. A 10% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "220",
+   "20",
+   "210",
+   "180"
+  ],
+  "a": 0,
+  "e": "Vergi: 200 · 10/100 = 20. Toplam: 200 + 20 = 220.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:143544",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $50. It is increased by 40%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "52.50",
+   "57.50",
+   "70",
+   "37.50"
+  ],
+  "a": 0,
+  "e": "50·1.4 = 70, sonra ·0.75 = 52.5.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:151463",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 50% increase, the price of a bus is $300. What was the original price, in dollars?",
+  "o": [
+   "200",
+   "150",
+   "250",
+   "350"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 50)/100 = 300. x = 300 · 100/150 = 200.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:159382",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 50% and then decreased by 20%. If the original price is $600, what is the final price, in dollars?",
+  "o": [
+   "720",
+   "780",
+   "480",
+   "900"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 150/100 ve 80/100. Son fiyat = 600 · 1.5 · 0.8 = 720.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:167301",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 50% increase, the price of a car is $210. What was the original price, in dollars?",
+  "o": [
+   "140",
+   "105",
+   "160",
+   "260"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 50)/100 = 210. x = 210 · 100/150 = 140.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:183139",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Priya’s weekly pay increased from $120 to $150. By what percent did it increase?",
+  "o": [
+   "25",
+   "30",
+   "125",
+   "20"
+  ],
+  "a": 0,
+  "e": "Artış: 30. Yüzde artış: 30 ÷ 120 · 100 = 25%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:191058",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a jacket was reduced from $80 to $64. By what percent was the price reduced?",
+  "o": [
+   "20",
+   "80",
+   "16",
+   "25"
+  ],
+  "a": 0,
+  "e": "İndirim 16. 16 ÷ 80 · 100 = 20%.",
+  "w": [
+   "",
+   "Yeni fiyatın eskiye oranını indirim sanmışsın.",
+   "Dolar farkını yüzde sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:198977",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $120. It is increased by 25%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "112.50",
+   "120",
+   "150",
+   "90"
+  ],
+  "a": 0,
+  "e": "120·1.25 = 150, sonra ·0.75 = 112.5.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:206896",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 10% increase, the price of a truck is $154. What was the original price, in dollars?",
+  "o": [
+   "140",
+   "138.6",
+   "144",
+   "164"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 10)/100 = 154. x = 154 · 100/110 = 140.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:214815",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 50% increase, the price of a train is $210. What was the original price, in dollars?",
+  "o": [
+   "140",
+   "105",
+   "160",
+   "260"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 50)/100 = 210. x = 210 · 100/150 = 140.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:230653",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 20% and then decreased by 25%. If the original price is $400, what is the final price, in dollars?",
+  "o": [
+   "360",
+   "380",
+   "300",
+   "480"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 120/100 ve 75/100. Son fiyat = 400 · 1.2 · 0.75 = 360.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:238572",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a jacket was reduced from $220 to $132. By what percent was the price reduced?",
+  "o": [
+   "40",
+   "60",
+   "88",
+   "45"
+  ],
+  "a": 0,
+  "e": "İndirim 88. 88 ÷ 220 · 100 = 40%.",
+  "w": [
+   "",
+   "Yeni fiyatın eskiye oranını indirim sanmışsın.",
+   "Dolar farkını yüzde sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:246491",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $60. A 15% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "69",
+   "9",
+   "75",
+   "51"
+  ],
+  "a": 0,
+  "e": "Vergi: 60 · 15/100 = 9. Toplam: 60 + 9 = 69.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:254410",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $200. It is increased by 25%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "187.50",
+   "200",
+   "250",
+   "150"
+  ],
+  "a": 0,
+  "e": "200·1.25 = 250, sonra ·0.75 = 187.5.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:262329",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $40. A 20% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "48",
+   "8",
+   "60",
+   "32"
+  ],
+  "a": 0,
+  "e": "Vergi: 40 · 20/100 = 8. Toplam: 40 + 8 = 48.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:270248",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 50% increase, the price of a bus is $210. What was the original price, in dollars?",
+  "o": [
+   "140",
+   "105",
+   "160",
+   "260"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 50)/100 = 210. x = 210 · 100/150 = 140.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:278167",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Leo’s weekly pay increased from $180 to $270. By what percent did it increase?",
+  "o": [
+   "50",
+   "90",
+   "150",
+   "55"
+  ],
+  "a": 0,
+  "e": "Artış: 90. Yüzde artış: 90 ÷ 180 · 100 = 50%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:286086",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $80. A 25% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "100",
+   "20",
+   "105",
+   "60"
+  ],
+  "a": 0,
+  "e": "Vergi: 80 · 25/100 = 20. Toplam: 80 + 20 = 100.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:294005",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 50% and then decreased by 20%. If the original price is $800, what is the final price, in dollars?",
+  "o": [
+   "960",
+   "1040",
+   "640",
+   "1200"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 150/100 ve 80/100. Son fiyat = 800 · 1.5 · 0.8 = 960.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:301924",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 10% and then decreased by 10%. If the original price is $300, what is the final price, in dollars?",
+  "o": [
+   "297",
+   "300",
+   "270",
+   "330"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 110/100 ve 90/100. Son fiyat = 300 · 1.1 · 0.9 = 297.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:309843",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $80. It is increased by 20%, and then the new price is decreased by 20%. What is the final price?",
+  "o": [
+   "76.80",
+   "80",
+   "96",
+   "64"
+  ],
+  "a": 0,
+  "e": "80·1.2 = 96, sonra ·0.8 = 76.80000000000001.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:317762",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $80. It is increased by 25%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "75",
+   "80",
+   "100",
+   "60"
+  ],
+  "a": 0,
+  "e": "80·1.25 = 100, sonra ·0.75 = 75.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:325681",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 10% and then decreased by 10%. If the original price is $600, what is the final price, in dollars?",
+  "o": [
+   "594",
+   "600",
+   "540",
+   "660"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 110/100 ve 90/100. Son fiyat = 600 · 1.1 · 0.9 = 594.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:333600",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 50% and then decreased by 20%. If the original price is $400, what is the final price, in dollars?",
+  "o": [
+   "480",
+   "520",
+   "320",
+   "600"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 150/100 ve 80/100. Son fiyat = 400 · 1.5 · 0.8 = 480.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:349438",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 20% and then decreased by 25%. If the original price is $100, what is the final price, in dollars?",
+  "o": [
+   "90",
+   "95",
+   "75",
+   "120"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 120/100 ve 75/100. Son fiyat = 100 · 1.2 · 0.75 = 90.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:357357",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $80. A 20% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "96",
+   "16",
+   "100",
+   "64"
+  ],
+  "a": 0,
+  "e": "Vergi: 80 · 20/100 = 16. Toplam: 80 + 16 = 96.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:365276",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Diego’s weekly pay increased from $120 to $132. By what percent did it increase?",
+  "o": [
+   "10",
+   "12",
+   "110",
+   "15"
+  ],
+  "a": 0,
+  "e": "Artış: 12. Yüzde artış: 12 ÷ 120 · 100 = 10%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:373195",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 10% increase, the price of a boat is $132. What was the original price, in dollars?",
+  "o": [
+   "120",
+   "118.8",
+   "122",
+   "142"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 10)/100 = 132. x = 132 · 100/110 = 120.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:381114",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 10% increase, the price of a boat is $88. What was the original price, in dollars?",
+  "o": [
+   "80",
+   "79.2",
+   "78",
+   "98"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 10)/100 = 88. x = 88 · 100/110 = 80.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:389033",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "A meal costs $180. A 20% sales tax is added. What is the total cost, in dollars?",
+  "o": [
+   "216",
+   "36",
+   "200",
+   "144"
+  ],
+  "a": 0,
+  "e": "Vergi: 180 · 20/100 = 36. Toplam: 180 + 36 = 216.",
+  "w": [
+   "",
+   "Yalnızca vergiyi yazmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin.",
+   "Vergiyi eklemek yerine çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:396952",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of a bike is increased by 25% and then decreased by 20%. If the original price is $300, what is the final price, in dollars?",
+  "o": [
+   "300",
+   "315",
+   "240",
+   "375"
+  ],
+  "a": 0,
+  "e": "Çarpanlar: 125/100 ve 80/100. Son fiyat = 300 · 1.25 · 0.8 = 300.",
+  "w": [
+   "",
+   "Yüzdeleri toplayıp çıkarmışsın; ardışık değişimler çarpılır.",
+   "Yalnızca ikinci değişimi uygulamışsın.",
+   "Yalnızca ilk değişimi uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:404871",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $200. It is increased by 20%, and then the new price is decreased by 25%. What is the final price?",
+  "o": [
+   "180",
+   "190",
+   "240",
+   "150"
+  ],
+  "a": 0,
+  "e": "200·1.2 = 240, sonra ·0.75 = 180.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:412790",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "The price of an item is $50. It is increased by 20%, and then the new price is decreased by 20%. What is the final price?",
+  "o": [
+   "48",
+   "50",
+   "60",
+   "40"
+  ],
+  "a": 0,
+  "e": "50·1.2 = 60, sonra ·0.8 = 48.",
+  "w": [
+   "",
+   "Yüzdeleri çıkarmışsın; art arda yüzdeler çarpılır.",
+   "İndirimi uygulamamışsın.",
+   "Zammı uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:436547",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 10% increase, the price of a boat is $66. What was the original price, in dollars?",
+  "o": [
+   "60",
+   "59.4",
+   "56",
+   "76"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 10)/100 = 66. x = 66 · 100/110 = 60.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:444466",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "After a 25% increase, the price of a bus is $300. What was the original price, in dollars?",
+  "o": [
+   "240",
+   "225",
+   "275",
+   "325"
+  ],
+  "a": 0,
+  "e": "Orijinal fiyat x ise x · (100 + 25)/100 = 300. x = 300 · 100/125 = 240.",
+  "w": [
+   "",
+   "Yeni fiyattan aynı yüzdeyi çıkarmışsın; orijinal fiyat bölmeyle bulunur.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Yüzdeyi dolar gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:2:460304",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 2,
+  "q": "Jamal’s weekly pay increased from $140 to $168. By what percent did it increase?",
+  "o": [
+   "20",
+   "28",
+   "120",
+   "25"
+  ],
+  "a": 0,
+  "e": "Artış: 28. Yüzde artış: 28 ÷ 140 · 100 = 20%.",
+  "w": [
+   "",
+   "Dolar farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını yüzde artış sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:8922",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "If x is 20% greater than y, then x is equal to what number times y?",
+  "o": [
+   "1.2",
+   "0.2",
+   "0.8",
+   "21"
+  ],
+  "a": 0,
+  "e": "x = y + 20% · y = y · 1.2.",
+  "w": [
+   "",
+   "Artışı çarpan sanmışsın; 1 eklenmeli.",
+   "Azalış gibi hesaplamışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:16841",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 40% discount, a jacket costs $48. What was the original price?",
+  "o": [
+   "80",
+   "67.2",
+   "88",
+   "34"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.6. Orijinal = 48/0.6 = 80.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:24760",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "If x is 10% greater than y, then x is equal to what number times y?",
+  "o": [
+   "1.1",
+   "0.1",
+   "0.9",
+   "11"
+  ],
+  "a": 0,
+  "e": "x = y + 10% · y = y · 1.1.",
+  "w": [
+   "",
+   "Artışı çarpan sanmışsın; 1 eklenmeli.",
+   "Azalış gibi hesaplamışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:32679",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $120. What was the original price?",
+  "o": [
+   "150",
+   "144",
+   "140",
+   "100"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 120/0.8 = 150.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:40598",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 40% discount, a jacket costs $36. What was the original price?",
+  "o": [
+   "60",
+   "50.4",
+   "76",
+   "26"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.6. Orijinal = 36/0.6 = 60.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:48517",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "40% of 40 is equal to 20% of what number?",
+  "o": [
+   "80",
+   "20",
+   "16",
+   "60"
+  ],
+  "a": 0,
+  "e": "40% of 40 = 16. Bu değer 20% olan sayı: 16 ÷ (20/100) = 80.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:64355",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $70. What was the original price?",
+  "o": [
+   "100",
+   "91",
+   "54",
+   "110"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 70/0.7 = 100.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yanlış çarpan kullanmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:72274",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $80. What was the original price?",
+  "o": [
+   "100",
+   "96",
+   "67",
+   "110"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 80/0.8 = 100.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yanlış çarpan kullanmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:80193",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $32. What was the original price?",
+  "o": [
+   "40",
+   "38.4",
+   "52",
+   "27"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 32/0.8 = 40.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:88112",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 25% discount, a jacket costs $30. What was the original price?",
+  "o": [
+   "40",
+   "37.5",
+   "55",
+   "24"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.75. Orijinal = 30/0.75 = 40.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:96031",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "10% of 140 is equal to 25% of what number?",
+  "o": [
+   "56",
+   "350",
+   "14",
+   "125"
+  ],
+  "a": 0,
+  "e": "10% of 140 = 14. Bu değer 25% olan sayı: 14 ÷ (25/100) = 56.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:111869",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "10% of 60 is equal to 25% of what number?",
+  "o": [
+   "24",
+   "150",
+   "6",
+   "45"
+  ],
+  "a": 0,
+  "e": "10% of 60 = 6. Bu değer 25% olan sayı: 6 ÷ (25/100) = 24.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:119788",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $48. What was the original price?",
+  "o": [
+   "60",
+   "57.6",
+   "68",
+   "40"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 48/0.8 = 60.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:127707",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $160. What was the original price?",
+  "o": [
+   "200",
+   "192",
+   "180",
+   "133"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 160/0.8 = 200.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:135626",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 100 increases by 10% each year. What is the population after 2 years?",
+  "o": [
+   "121",
+   "120",
+   "110",
+   "1210"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.1. İki yıl sonra 100 · 1.1² = 121.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:143545",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "If x is 25% greater than y, then x is equal to what number times y?",
+  "o": [
+   "1.25",
+   "0.25",
+   "0.75",
+   "26"
+  ],
+  "a": 0,
+  "e": "x = y + 25% · y = y · 1.25.",
+  "w": [
+   "",
+   "Artışı çarpan sanmışsın; 1 eklenmeli.",
+   "Azalış gibi hesaplamışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:167302",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $140. What was the original price?",
+  "o": [
+   "200",
+   "182",
+   "170",
+   "108"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 140/0.7 = 200.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:175221",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "50% of 180 is equal to 5% of what number?",
+  "o": [
+   "1800",
+   "18",
+   "90",
+   "225"
+  ],
+  "a": 0,
+  "e": "50% of 180 = 90. Bu değer 5% olan sayı: 90 ÷ (5/100) = 1800.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:191059",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 200 increases by 10% each year. What is the population after 2 years?",
+  "o": [
+   "242",
+   "240",
+   "220",
+   "2420"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.1. İki yıl sonra 200 · 1.1² = 242.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:198978",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $105. What was the original price?",
+  "o": [
+   "150",
+   "136.5",
+   "135",
+   "81"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 105/0.7 = 150.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:206897",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 700 increases by 50% each year. What is the population after 2 years?",
+  "o": [
+   "1575",
+   "1400",
+   "1050",
+   "800"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.5. İki yıl sonra 700 · 1.5² = 1575.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:238573",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $64. What was the original price?",
+  "o": [
+   "80",
+   "76.8",
+   "84",
+   "53"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 64/0.8 = 80.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:246492",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 200 increases by 20% each year. What is the population after 2 years?",
+  "o": [
+   "288",
+   "280",
+   "240",
+   "2880"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.2. İki yıl sonra 200 · 1.2² = 288.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:278168",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 20% discount, a jacket costs $96. What was the original price?",
+  "o": [
+   "120",
+   "115.2",
+   "116",
+   "80"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.8. Orijinal = 96/0.8 = 120.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:286087",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 900 increases by 50% each year. What is the population after 2 years?",
+  "o": [
+   "2025",
+   "1800",
+   "1350",
+   "1000"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.5. İki yıl sonra 900 · 1.5² = 2025.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:294006",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "50% of 80 is equal to 10% of what number?",
+  "o": [
+   "400",
+   "16",
+   "40",
+   "120"
+  ],
+  "a": 0,
+  "e": "50% of 80 = 40. Bu değer 10% olan sayı: 40 ÷ (10/100) = 400.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:309844",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 25% discount, a jacket costs $60. What was the original price?",
+  "o": [
+   "80",
+   "75",
+   "85",
+   "48"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.75. Orijinal = 60/0.75 = 80.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:349439",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "20% of 180 is equal to 5% of what number?",
+  "o": [
+   "720",
+   "45",
+   "36",
+   "195"
+  ],
+  "a": 0,
+  "e": "20% of 180 = 36. Bu değer 5% olan sayı: 36 ÷ (5/100) = 720.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:357358",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $56. What was the original price?",
+  "o": [
+   "80",
+   "72.8",
+   "86",
+   "43"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 56/0.7 = 80.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:389034",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 500 increases by 50% each year. What is the population after 2 years?",
+  "o": [
+   "1125",
+   "1000",
+   "750",
+   "600"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.5. İki yıl sonra 500 · 1.5² = 1125.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:396953",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 800 increases by 10% each year. What is the population after 2 years?",
+  "o": [
+   "968",
+   "960",
+   "880",
+   "820"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.1. İki yıl sonra 800 · 1.1² = 968.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:404872",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $84. What was the original price?",
+  "o": [
+   "120",
+   "109.2",
+   "114",
+   "65"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 84/0.7 = 120.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:412791",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 40% discount, a jacket costs $90. What was the original price?",
+  "o": [
+   "150",
+   "126",
+   "130",
+   "64"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.6. Orijinal = 90/0.6 = 150.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:420710",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "40% of 140 is equal to 10% of what number?",
+  "o": [
+   "560",
+   "35",
+   "56",
+   "170"
+  ],
+  "a": 0,
+  "e": "40% of 140 = 56. Bu değer 10% olan sayı: 56 ÷ (10/100) = 560.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:428629",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 25% discount, a jacket costs $45. What was the original price?",
+  "o": [
+   "60",
+   "56.25",
+   "70",
+   "36"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.75. Orijinal = 45/0.75 = 60.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:452386",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "25% of 100 is equal to 5% of what number?",
+  "o": [
+   "500",
+   "20",
+   "25",
+   "120"
+  ],
+  "a": 0,
+  "e": "25% of 100 = 25. Bu değer 5% olan sayı: 25 ÷ (5/100) = 500.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:468224",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "50% of 140 is equal to 5% of what number?",
+  "o": [
+   "1400",
+   "14",
+   "70",
+   "185"
+  ],
+  "a": 0,
+  "e": "50% of 140 = 70. Bu değer 5% olan sayı: 70 ÷ (5/100) = 1400.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:476143",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "10% of 160 is equal to 5% of what number?",
+  "o": [
+   "320",
+   "80",
+   "16",
+   "165"
+  ],
+  "a": 0,
+  "e": "10% of 160 = 16. Bu değer 5% olan sayı: 16 ÷ (5/100) = 320.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:491981",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 500 increases by 10% each year. What is the population after 2 years?",
+  "o": [
+   "605",
+   "600",
+   "550",
+   "520"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.1. İki yıl sonra 500 · 1.1² = 605.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:531576",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "A population of 400 increases by 10% each year. What is the population after 2 years?",
+  "o": [
+   "484",
+   "480",
+   "440",
+   "420"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 1.1. İki yıl sonra 400 · 1.1² = 484.",
+  "w": [
+   "",
+   "Basit artış uygulamışsın; her yıl yeni değer üzerinden artar.",
+   "Yalnızca bir yıllık artışı almışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:539495",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "25% of 60 is equal to 10% of what number?",
+  "o": [
+   "150",
+   "24",
+   "15",
+   "75"
+  ],
+  "a": 0,
+  "e": "25% of 60 = 15. Bu değer 10% olan sayı: 15 ÷ (10/100) = 150.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:547414",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "20% of 120 is equal to 10% of what number?",
+  "o": [
+   "240",
+   "60",
+   "24",
+   "130"
+  ],
+  "a": 0,
+  "e": "20% of 120 = 24. Bu değer 10% olan sayı: 24 ÷ (10/100) = 240.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:563252",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 30% discount, a jacket costs $42. What was the original price?",
+  "o": [
+   "60",
+   "54.6",
+   "72",
+   "32"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.7. Orijinal = 42/0.7 = 60.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:587009",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "50% of 120 is equal to 20% of what number?",
+  "o": [
+   "300",
+   "48",
+   "60",
+   "150"
+  ],
+  "a": 0,
+  "e": "50% of 120 = 60. Bu değer 20% olan sayı: 60 ÷ (20/100) = 300.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:594928",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "After a 40% discount, a jacket costs $72. What was the original price?",
+  "o": [
+   "120",
+   "100.8",
+   "112",
+   "51"
+  ],
+  "a": 0,
+  "e": "İndirimli fiyat = orijinal·0.6. Orijinal = 72/0.6 = 120.",
+  "w": [
+   "",
+   "İndirimli fiyata zam eklemişsin; asıl fiyat bölme ile bulunur.",
+   "Yüzdeyi TL gibi toplamışsın.",
+   "Yanlış çarpan kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:626604",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "If x is 75% greater than y, then x is equal to what number times y?",
+  "o": [
+   "1.75",
+   "0.75",
+   "0.25",
+   "76"
+  ],
+  "a": 0,
+  "e": "x = y + 75% · y = y · 1.75.",
+  "w": [
+   "",
+   "Artışı çarpan sanmışsın; 1 eklenmeli.",
+   "Azalış gibi hesaplamışsın.",
+   "Yüzdeyi sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:634523",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "20% of 80 is equal to 25% of what number?",
+  "o": [
+   "64",
+   "100",
+   "16",
+   "75"
+  ],
+  "a": 0,
+  "e": "20% of 80 = 16. Bu değer 25% olan sayı: 16 ÷ (25/100) = 64.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:674118",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "50% of 100 is equal to 20% of what number?",
+  "o": [
+   "250",
+   "40",
+   "50",
+   "130"
+  ],
+  "a": 0,
+  "e": "50% of 100 = 50. Bu değer 20% olan sayı: 50 ÷ (20/100) = 250.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:689956",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "40% of 100 is equal to 5% of what number?",
+  "o": [
+   "800",
+   "12.5",
+   "40",
+   "135"
+  ],
+  "a": 0,
+  "e": "40% of 100 = 40. Bu değer 5% olan sayı: 40 ÷ (5/100) = 800.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-pct:3:697875",
+  "skill": "m-pct",
+  "sec": "M",
+  "d": 3,
+  "q": "20% of 140 is equal to 25% of what number?",
+  "o": [
+   "112",
+   "175",
+   "28",
+   "135"
+  ],
+  "a": 0,
+  "e": "20% of 140 = 28. Bu değer 25% olan sayı: 28 ÷ (25/100) = 112.",
+  "w": [
+   "",
+   "Oranı ters kurmuşsun.",
+   "Ortak değeri vermişsin; sorulan sayıyı değil.",
+   "Yüzdeleri sayı gibi eklemişsin."
+  ]
+ }
+]

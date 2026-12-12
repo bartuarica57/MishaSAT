@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-exp:1:8920",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2^(x + 2) = 32, what is the value of x?",
+  "o": [
+   "3",
+   "5",
+   "7",
+   "30"
+  ],
+  "a": 0,
+  "e": "32 = 2^5. Tabanlar eşit olduğundan x + 2 = 5, x = 3.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:16839",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3^(x + 2) = 243, what is the value of x?",
+  "o": [
+   "3",
+   "5",
+   "7",
+   "241"
+  ],
+  "a": 0,
+  "e": "243 = 3^5. Tabanlar eşit olduğundan x + 2 = 5, x = 3.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:24758",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5ˣ = 25, what is the value of x?",
+  "o": [
+   "2",
+   "25",
+   "10",
+   "3"
+  ],
+  "a": 0,
+  "e": "25 = 5². Üsler eşit: x = 2.",
+  "w": [
+   "",
+   "Sağ taraftaki sayıyı yazmışsın.",
+   "Çarpma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:32677",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5⁰?",
+  "o": [
+   "1",
+   "0",
+   "5",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:40596",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3²?",
+  "o": [
+   "9",
+   "6",
+   "5",
+   "8"
+  ],
+  "a": 0,
+  "e": "3² = 3 sayısını 2 kez çarp = 9.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Taban ile üssü yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:56434",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁶ · x⁶ = xᵏ, what is the value of k?",
+  "o": [
+   "12",
+   "36",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 6 + 6 = 12.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:64353",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3⁴?",
+  "o": [
+   "81",
+   "12",
+   "7",
+   "64"
+  ],
+  "a": 0,
+  "e": "3⁴ = 3 sayısını 4 kez çarp = 81.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Taban ile üssü yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:72272",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 3) = 625, what is the value of x?",
+  "o": [
+   "1",
+   "4",
+   "7",
+   "622"
+  ],
+  "a": 0,
+  "e": "625 = 5^4. Tabanlar eşit olduğundan x + 3 = 4, x = 1.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:88110",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3⁰?",
+  "o": [
+   "1",
+   "0",
+   "3",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:96029",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x² · x⁴ = xᵏ, what is the value of k?",
+  "o": [
+   "6",
+   "8",
+   "2",
+   "7"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 2 + 4 = 6.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:103948",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2^(x + 1) = 8, what is the value of x?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "7"
+  ],
+  "a": 0,
+  "e": "8 = 2^3. Tabanlar eşit olduğundan x + 1 = 3, x = 2.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:111867",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7⁰?",
+  "o": [
+   "1",
+   "0",
+   "7",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:119786",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 3) = 25, what is the value of x?",
+  "o": [
+   "−1",
+   "2",
+   "5",
+   "22"
+  ],
+  "a": 0,
+  "e": "25 = 5^2. Tabanlar eşit olduğundan x + 3 = 2, x = -1.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:127705",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4²?",
+  "o": [
+   "16",
+   "8",
+   "6",
+   "20"
+  ],
+  "a": 0,
+  "e": "4² = 4 sayısını 2 kez çarp = 16.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:143543",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x¹⁰ ÷ x⁴ = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "6",
+   "14",
+   "40",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 10 − 4 = 6.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:151462",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2ˣ = 32, what is the value of x?",
+  "o": [
+   "5",
+   "32",
+   "10",
+   "6"
+  ],
+  "a": 0,
+  "e": "32 = 2⁵. Üsler eşit: x = 5.",
+  "w": [
+   "",
+   "Sağ taraftaki sayıyı yazmışsın.",
+   "Çarpma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:167300",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁸ ÷ x² = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "6",
+   "10",
+   "16",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 8 − 2 = 6.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:175219",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁵ · x⁵ = xᵏ, what is the value of k?",
+  "o": [
+   "10",
+   "25",
+   "11",
+   "9"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 5 + 5 = 10.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:183138",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5ˣ = 625, what is the value of x?",
+  "o": [
+   "4",
+   "625",
+   "20",
+   "5"
+  ],
+  "a": 0,
+  "e": "625 = 5⁴. Üsler eşit: x = 4.",
+  "w": [
+   "",
+   "Sağ taraftaki sayıyı yazmışsın.",
+   "Çarpma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:191057",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁴ ÷ x² = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "2",
+   "6",
+   "8",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 4 − 2 = 2.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:198976",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁴ · x⁶ = xᵏ, what is the value of k?",
+  "o": [
+   "10",
+   "24",
+   "2",
+   "11"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 4 + 6 = 10.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:206895",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 9⁰?",
+  "o": [
+   "1",
+   "0",
+   "9",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:214814",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3ˣ = 9, what is the value of x?",
+  "o": [
+   "2",
+   "9",
+   "6",
+   "3"
+  ],
+  "a": 0,
+  "e": "9 = 3². Üsler eşit: x = 2.",
+  "w": [
+   "",
+   "Sağ taraftaki sayıyı yazmışsın.",
+   "Çarpma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:230652",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁹ · x⁹ = xᵏ, what is the value of k?",
+  "o": [
+   "18",
+   "81",
+   "19",
+   "17"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 9 + 9 = 18.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:254409",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4⁰?",
+  "o": [
+   "1",
+   "0",
+   "4",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:262328",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3^(x + 1) = 27, what is the value of x?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "26"
+  ],
+  "a": 0,
+  "e": "27 = 3^3. Tabanlar eşit olduğundan x + 1 = 3, x = 2.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:270247",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁷ · x⁹ = xᵏ, what is the value of k?",
+  "o": [
+   "16",
+   "63",
+   "2",
+   "17"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 7 + 9 = 16.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:286085",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x³ · x⁸ = xᵏ, what is the value of k?",
+  "o": [
+   "11",
+   "24",
+   "5",
+   "12"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 3 + 8 = 11.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:294004",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 1) = 3125, what is the value of x?",
+  "o": [
+   "4",
+   "5",
+   "6",
+   "3124"
+  ],
+  "a": 0,
+  "e": "3125 = 5^5. Tabanlar eşit olduğundan x + 1 = 5, x = 4.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:301923",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁸ · x⁴ = xᵏ, what is the value of k?",
+  "o": [
+   "12",
+   "32",
+   "4",
+   "13"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 8 + 4 = 12.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:309842",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁷ ÷ x³ = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "4",
+   "10",
+   "21",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 7 − 3 = 4.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:325680",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 2⁰?",
+  "o": [
+   "1",
+   "0",
+   "2",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:333599",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁵ ÷ x³ = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "2",
+   "8",
+   "15",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 5 − 3 = 2.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:341518",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x³ · x⁷ = xᵏ, what is the value of k?",
+  "o": [
+   "10",
+   "21",
+   "4",
+   "11"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 3 + 7 = 10.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:357356",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5²?",
+  "o": [
+   "25",
+   "10",
+   "7",
+   "32"
+  ],
+  "a": 0,
+  "e": "5² = 5 sayısını 2 kez çarp = 25.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Taban ile üssü yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:365275",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁷ ÷ x⁵ = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "2",
+   "12",
+   "35",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 7 − 5 = 2.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:381113",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁴ · x³ = xᵏ, what is the value of k?",
+  "o": [
+   "7",
+   "12",
+   "1",
+   "8"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 4 + 3 = 7.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:389032",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 2) = 3125, what is the value of x?",
+  "o": [
+   "3",
+   "5",
+   "7",
+   "3123"
+  ],
+  "a": 0,
+  "e": "3125 = 5^5. Tabanlar eşit olduğundan x + 2 = 5, x = 3.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:396951",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁴ · x⁹ = xᵏ, what is the value of k?",
+  "o": [
+   "13",
+   "36",
+   "5",
+   "14"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 4 + 9 = 13.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:404870",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4³?",
+  "o": [
+   "64",
+   "12",
+   "7",
+   "81"
+  ],
+  "a": 0,
+  "e": "4³ = 4 sayısını 3 kez çarp = 64.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Taban ile üssü yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:412789",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2^(x + 3) = 8, what is the value of x?",
+  "o": [
+   "0",
+   "3",
+   "6",
+   "5"
+  ],
+  "a": 0,
+  "e": "8 = 2^3. Tabanlar eşit olduğundan x + 3 = 3, x = 0.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:420708",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3^(x + 2) = 27, what is the value of x?",
+  "o": [
+   "1",
+   "3",
+   "5",
+   "25"
+  ],
+  "a": 0,
+  "e": "27 = 3^3. Tabanlar eşit olduğundan x + 2 = 3, x = 1.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:428627",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5ˣ = 3125, what is the value of x?",
+  "o": [
+   "5",
+   "3125",
+   "25",
+   "6"
+  ],
+  "a": 0,
+  "e": "3125 = 5⁵. Üsler eşit: x = 5.",
+  "w": [
+   "",
+   "Sağ taraftaki sayıyı yazmışsın.",
+   "Çarpma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:436546",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x² · x⁶ = xᵏ, what is the value of k?",
+  "o": [
+   "8",
+   "12",
+   "4",
+   "9"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 2 + 6 = 8.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:444465",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 2⁴?",
+  "o": [
+   "16",
+   "8",
+   "6",
+   "18"
+  ],
+  "a": 0,
+  "e": "2⁴ = 2 sayısını 4 kez çarp = 16.",
+  "w": [
+   "",
+   "Üs yerine çarpma yapmışsın.",
+   "Üs yerine toplama yapmışsın.",
+   "Fazladan eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:460303",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 1) = 125, what is the value of x?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "124"
+  ],
+  "a": 0,
+  "e": "125 = 5^3. Tabanlar eşit olduğundan x + 1 = 3, x = 2.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:468222",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁵ · x⁴ = xᵏ, what is the value of k?",
+  "o": [
+   "9",
+   "20",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı çarpımda üsler toplanır: 5 + 4 = 9.",
+  "w": [
+   "",
+   "Üsleri çarpmışsın; aynı tabanlarda üsler toplanır.",
+   "Üsleri çıkarmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:499898",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 6⁰?",
+  "o": [
+   "1",
+   "0",
+   "6",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Sıfır olmayan her sayının sıfırıncı kuvveti 1’dir.",
+  "w": [
+   "",
+   "Sıfırıncı kuvvet sıfır değildir.",
+   "Tabanı yazmışsın.",
+   "Negatif sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:507817",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5^(x + 2) = 25, what is the value of x?",
+  "o": [
+   "0",
+   "2",
+   "4",
+   "23"
+  ],
+  "a": 0,
+  "e": "25 = 5^2. Tabanlar eşit olduğundan x + 2 = 2, x = 0.",
+  "w": [
+   "",
+   "Üsleri eşitledikten sonra k'yi çıkarmayı unutmuşsun.",
+   "k'yi çıkarmak yerine eklemişsin.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:1:523655",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 1,
+  "q": "If x⁹ ÷ x⁵ = xᵏ and x ≠ 0, what is the value of k?",
+  "o": [
+   "4",
+   "14",
+   "45",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Aynı tabanlı bölmede üsler çıkarılır: 9 − 5 = 4.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; bölmede üsler çıkarılır.",
+   "Üsleri çarpmışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:8921",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 4 days, 10 grams remain. How many grams were there at the start?",
+  "o": [
+   "160",
+   "80",
+   "40",
+   "14"
+  ],
+  "a": 0,
+  "e": "4 günde miktar 2⁴ = 16 kat azaldı. Başlangıç: 10 · 16 = 160.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:16840",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10²)(3 × 10⁴) written in scientific notation?",
+  "o": [
+   "6 × 10⁶",
+   "5 × 10⁶",
+   "6 × 10⁸",
+   "6 × 10⁷"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 2 + 4 = 6.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:24759",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 5 days, 8 grams remain. How many grams were there at the start?",
+  "o": [
+   "256",
+   "80",
+   "40",
+   "13"
+  ],
+  "a": 0,
+  "e": "5 günde miktar 2⁵ = 32 kat azaldı. Başlangıç: 8 · 32 = 256.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:32678",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2^(x − 3) = 32, what is the value of x?",
+  "o": [
+   "8",
+   "5",
+   "2",
+   "35"
+  ],
+  "a": 0,
+  "e": "32 = 2^5. x − 3 = 5, x = 8.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:40597",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 3 days, 6 grams remain. How many grams were there at the start?",
+  "o": [
+   "48",
+   "36",
+   "18",
+   "9"
+  ],
+  "a": 0,
+  "e": "3 günde miktar 2³ = 8 kat azaldı. Başlangıç: 6 · 8 = 48.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:48516",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x³)⁴ = xᵏ, what is the value of k?",
+  "o": [
+   "12",
+   "7",
+   "81",
+   "1"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 3 · 4 = 12.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:56435",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x⁴)² = xᵏ, what is the value of k?",
+  "o": [
+   "8",
+   "6",
+   "16",
+   "2"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 4 · 2 = 8.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:64354",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3^(x − 3) = 27, what is the value of x?",
+  "o": [
+   "6",
+   "3",
+   "30",
+   "7"
+  ],
+  "a": 0,
+  "e": "27 = 3^3. x − 3 = 3, x = 6.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "Üssü değil sayıyı kullanmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:72273",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 900 bacteria, how many bacteria will there be after 6 hours?",
+  "o": [
+   "3600",
+   "57600",
+   "904",
+   "1800"
+  ],
+  "a": 0,
+  "e": "6 saat = 2 katlama. Sayı: 900 · 2² = 3600.",
+  "w": [
+   "",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın.",
+   "Katlama sayısını çarpan sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:80192",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10⁶)(3 × 10⁴) written in scientific notation?",
+  "o": [
+   "6 × 10¹⁰",
+   "5 × 10¹⁰",
+   "6 × 10²⁴",
+   "6 × 10¹¹"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 6 + 4 = 10.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:88111",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10²)(3 × 10⁶) written in scientific notation?",
+  "o": [
+   "6 × 10⁸",
+   "5 × 10⁸",
+   "6 × 10¹²",
+   "6 × 10⁹"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 2 + 6 = 8.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:111868",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10⁵)(3 × 10⁵) written in scientific notation?",
+  "o": [
+   "6 × 10¹⁰",
+   "5 × 10¹⁰",
+   "6 × 10²⁵",
+   "6 × 10¹¹"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 5 + 5 = 10.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:119787",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2⁻²?",
+  "o": [
+   "1/4",
+   "4",
+   "−1/4",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 2⁻² = 1/2² = 1/4.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Negatif üssü eksi işaret sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:127706",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2^(x − 2) = 16, what is the value of x?",
+  "o": [
+   "6",
+   "4",
+   "2",
+   "18"
+  ],
+  "a": 0,
+  "e": "16 = 2^4. x − 2 = 4, x = 6.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:135625",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 5 · 3ˣ. What is the value of f(3)?",
+  "o": [
+   "135",
+   "3375",
+   "45",
+   "32"
+  ],
+  "a": 0,
+  "e": "f(3) = 5 · 3³ = 5 · 27 = 135.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:151463",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2⁻³?",
+  "o": [
+   "1/8",
+   "8",
+   "−1/8",
+   "1/6"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 2⁻³ = 1/2³ = 1/8.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Üssü çarpan olarak kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:159382",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 800 bacteria, how many bacteria will there be after 12 hours?",
+  "o": [
+   "12800",
+   "6400",
+   "3276800",
+   "808"
+  ],
+  "a": 0,
+  "e": "12 saat = 4 katlama. Sayı: 800 · 2⁴ = 12800.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:183139",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x⁴)⁵ = xᵏ, what is the value of k?",
+  "o": [
+   "20",
+   "9",
+   "1024",
+   "1"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 4 · 5 = 20.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:191058",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 5 days, 11 grams remain. How many grams were there at the start?",
+  "o": [
+   "352",
+   "110",
+   "55",
+   "16"
+  ],
+  "a": 0,
+  "e": "5 günde miktar 2⁵ = 32 kat azaldı. Başlangıç: 11 · 32 = 352.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:198977",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3^(x − 3) = 81, what is the value of x?",
+  "o": [
+   "7",
+   "4",
+   "1",
+   "84"
+  ],
+  "a": 0,
+  "e": "81 = 3^4. x − 3 = 4, x = 7.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:206896",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 5⁻²?",
+  "o": [
+   "1/25",
+   "25",
+   "−1/25",
+   "1/10"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 5⁻² = 1/5² = 1/25.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Üssü çarpan olarak kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:214815",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 3⁻²?",
+  "o": [
+   "1/9",
+   "9",
+   "−1/9",
+   "1/6"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 3⁻² = 1/3² = 1/9.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Üssü çarpan olarak kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:222734",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2^(x − 1) = 32, what is the value of x?",
+  "o": [
+   "6",
+   "5",
+   "4",
+   "33"
+  ],
+  "a": 0,
+  "e": "32 = 2^5. x − 1 = 5, x = 6.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:230653",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 2 · 3ˣ. What is the value of f(3)?",
+  "o": [
+   "54",
+   "216",
+   "18",
+   "29"
+  ],
+  "a": 0,
+  "e": "f(3) = 2 · 3³ = 2 · 27 = 54.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:238572",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10⁵)(3 × 10⁶) written in scientific notation?",
+  "o": [
+   "6 × 10¹¹",
+   "5 × 10¹¹",
+   "6 × 10³⁰",
+   "6 × 10¹²"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 5 + 6 = 11.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:246491",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 2 · 3ˣ. What is the value of f(2)?",
+  "o": [
+   "18",
+   "36",
+   "12",
+   "11"
+  ],
+  "a": 0,
+  "e": "f(2) = 2 · 3² = 2 · 9 = 18.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:254410",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4^(x − 3) = 256, what is the value of x?",
+  "o": [
+   "7",
+   "4",
+   "1",
+   "259"
+  ],
+  "a": 0,
+  "e": "256 = 4^4. x − 3 = 4, x = 7.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:262329",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 2 days, 10 grams remain. How many grams were there at the start?",
+  "o": [
+   "40",
+   "20",
+   "12",
+   "2.5"
+  ],
+  "a": 0,
+  "e": "2 günde miktar 2² = 4 kat azaldı. Başlangıç: 10 · 4 = 40.",
+  "w": [
+   "",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Yarılanmayı ters yönde uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:278167",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x²)⁴ = xᵏ, what is the value of k?",
+  "o": [
+   "8",
+   "6",
+   "16",
+   "2"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 2 · 4 = 8.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:286086",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 3 days, 11 grams remain. How many grams were there at the start?",
+  "o": [
+   "88",
+   "66",
+   "33",
+   "14"
+  ],
+  "a": 0,
+  "e": "3 günde miktar 2³ = 8 kat azaldı. Başlangıç: 11 · 8 = 88.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:294005",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 3 · 4ˣ. What is the value of f(2)?",
+  "o": [
+   "48",
+   "144",
+   "24",
+   "19"
+  ],
+  "a": 0,
+  "e": "f(2) = 3 · 4² = 3 · 16 = 48.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:301924",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 200 bacteria, how many bacteria will there be after 9 hours?",
+  "o": [
+   "1600",
+   "1200",
+   "102400",
+   "206"
+  ],
+  "a": 0,
+  "e": "9 saat = 3 katlama. Sayı: 200 · 2³ = 1600.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:309843",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2^(x − 2) = 8, what is the value of x?",
+  "o": [
+   "5",
+   "3",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "8 = 2^3. x − 2 = 3, x = 5.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:325681",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 200 bacteria, how many bacteria will there be after 12 hours?",
+  "o": [
+   "3200",
+   "1600",
+   "819200",
+   "208"
+  ],
+  "a": 0,
+  "e": "12 saat = 4 katlama. Sayı: 200 · 2⁴ = 3200.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:333600",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 3 · 3ˣ. What is the value of f(4)?",
+  "o": [
+   "243",
+   "6561",
+   "36",
+   "84"
+  ],
+  "a": 0,
+  "e": "f(4) = 3 · 3⁴ = 3 · 81 = 243.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:341519",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 300 bacteria, how many bacteria will there be after 12 hours?",
+  "o": [
+   "4800",
+   "2400",
+   "1228800",
+   "308"
+  ],
+  "a": 0,
+  "e": "12 saat = 4 katlama. Sayı: 300 · 2⁴ = 4800.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:349438",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 2 hours. If the culture starts with 400 bacteria, how many bacteria will there be after 4 hours?",
+  "o": [
+   "1600",
+   "6400",
+   "404",
+   "800"
+  ],
+  "a": 0,
+  "e": "4 saat = 2 katlama. Sayı: 400 · 2² = 1600.",
+  "w": [
+   "",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın.",
+   "Katlama sayısını çarpan sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:357357",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 3 days, 10 grams remain. How many grams were there at the start?",
+  "o": [
+   "80",
+   "60",
+   "30",
+   "13"
+  ],
+  "a": 0,
+  "e": "3 günde miktar 2³ = 8 kat azaldı. Başlangıç: 10 · 8 = 80.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:365276",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x⁶)³ = xᵏ, what is the value of k?",
+  "o": [
+   "18",
+   "9",
+   "216",
+   "3"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 6 · 3 = 18.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:373195",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 4⁻²?",
+  "o": [
+   "1/16",
+   "16",
+   "−1/16",
+   "1/8"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 4⁻² = 1/4² = 1/16.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Üssü çarpan olarak kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:389033",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is defined by f(x) = 5 · 4ˣ. What is the value of f(4)?",
+  "o": [
+   "1280",
+   "160000",
+   "80",
+   "261"
+  ],
+  "a": 0,
+  "e": "f(4) = 5 · 4⁴ = 5 · 256 = 1280.",
+  "w": [
+   "",
+   "Çarpanı da üsse katmışsın.",
+   "Üssü çarpma sanmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:396952",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 4 hours. If the culture starts with 500 bacteria, how many bacteria will there be after 12 hours?",
+  "o": [
+   "4000",
+   "3000",
+   "2048000",
+   "506"
+  ],
+  "a": 0,
+  "e": "12 saat = 3 katlama. Sayı: 500 · 2³ = 4000.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:404871",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 × 10⁶)(3 × 10³) written in scientific notation?",
+  "o": [
+   "6 × 10⁹",
+   "5 × 10⁹",
+   "6 × 10¹⁸",
+   "6 × 10¹⁰"
+  ],
+  "a": 0,
+  "e": "Katsayılar: 2 · 3 = 6. Üsler toplanır: 6 + 3 = 9.",
+  "w": [
+   "",
+   "Katsayıları çarpmak yerine toplamışsın.",
+   "Üsleri çarpmışsın; aynı tabanda üsler toplanır.",
+   "Üsleri yanlış toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:420709",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 3 hours. If the culture starts with 300 bacteria, how many bacteria will there be after 9 hours?",
+  "o": [
+   "2400",
+   "1800",
+   "153600",
+   "306"
+  ],
+  "a": 0,
+  "e": "9 saat = 3 katlama. Sayı: 300 · 2³ = 2400.",
+  "w": [
+   "",
+   "Üstel artış yerine doğrusal artış uygulamışsın.",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:428628",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3^(x − 3) = 243, what is the value of x?",
+  "o": [
+   "8",
+   "5",
+   "2",
+   "246"
+  ],
+  "a": 0,
+  "e": "243 = 3^5. x − 3 = 5, x = 8.",
+  "w": [
+   "",
+   "Eksilen k'yi karşıya atmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Üssü değil sayıyı kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:444466",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 3⁻³?",
+  "o": [
+   "1/27",
+   "27",
+   "−1/27",
+   "1/9"
+  ],
+  "a": 0,
+  "e": "Negatif üs, tersini alır: 3⁻³ = 1/3³ = 1/27.",
+  "w": [
+   "",
+   "Negatif üssü pozitif almışsın; tersini almak gerekir.",
+   "Negatif üssü eksi işaretli sayı sanmışsın.",
+   "Üssü çarpan olarak kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:460304",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x⁵)³ = xᵏ, what is the value of k?",
+  "o": [
+   "15",
+   "8",
+   "125",
+   "2"
+  ],
+  "a": 0,
+  "e": "Üssün üssü: üsler çarpılır. 5 · 3 = 15.",
+  "w": [
+   "",
+   "Üsleri toplamışsın; üssün üssünde çarpılır.",
+   "Üssü üs almışsın.",
+   "Üsleri çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:468223",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A bacteria culture doubles every 4 hours. If the culture starts with 200 bacteria, how many bacteria will there be after 8 hours?",
+  "o": [
+   "800",
+   "51200",
+   "204",
+   "400"
+  ],
+  "a": 0,
+  "e": "8 saat = 2 katlama. Sayı: 200 · 2² = 800.",
+  "w": [
+   "",
+   "Süreyi periyot sayısına çevirmemişsin.",
+   "Toplama yapmışsın.",
+   "Katlama sayısını çarpan sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:476142",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 5 days, 9 grams remain. How many grams were there at the start?",
+  "o": [
+   "288",
+   "90",
+   "45",
+   "14"
+  ],
+  "a": 0,
+  "e": "5 günde miktar 2⁵ = 32 kat azaldı. Başlangıç: 9 · 32 = 288.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:2:531575",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 2,
+  "q": "A substance decays so that its amount is halved every day. After 3 days, 9 grams remain. How many grams were there at the start?",
+  "o": [
+   "72",
+   "54",
+   "27",
+   "12"
+  ],
+  "a": 0,
+  "e": "3 günde miktar 2³ = 8 kat azaldı. Başlangıç: 9 · 8 = 72.",
+  "w": [
+   "",
+   "Doğrusal artış uygulamışsın; yarılanma üstel.",
+   "Gün sayısıyla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:8922",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 100 now, what will it be after 6 years?",
+  "o": [
+   "2700",
+   "900",
+   "72900",
+   "109"
+  ],
+  "a": 0,
+  "e": "6 yıl = 3 dönem. 100·3^3 = 2700.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:16841",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 4 years. If the population is 100 now, what will it be after 16 years?",
+  "o": [
+   "1600",
+   "800",
+   "6553600",
+   "108"
+  ],
+  "a": 0,
+  "e": "16 yıl = 4 dönem. 100·2^4 = 1600.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:24760",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 1) = 128, what is the value of x?",
+  "o": [
+   "6",
+   "8",
+   "7",
+   "−6"
+  ],
+  "a": 0,
+  "e": "128 = 2⁷. x + 1 = 7, x = 6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:32679",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 100 now, what will it be after 4 years?",
+  "o": [
+   "900",
+   "600",
+   "8100",
+   "106"
+  ],
+  "a": 0,
+  "e": "4 yıl = 2 dönem. 100·3^2 = 900.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:40598",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 4 years. If the population is 500 now, what will it be after 16 years?",
+  "o": [
+   "8000",
+   "4000",
+   "32768000",
+   "508"
+  ],
+  "a": 0,
+  "e": "16 yıl = 4 dönem. 500·2^4 = 8000.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:48517",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 3) = 128, what is the value of x?",
+  "o": [
+   "4",
+   "10",
+   "7",
+   "−4"
+  ],
+  "a": 0,
+  "e": "128 = 2⁷. x + 3 = 7, x = 4.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:56436",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 4 years. If the population is 500 now, what will it be after 8 years?",
+  "o": [
+   "2000",
+   "128000",
+   "504",
+   "2500"
+  ],
+  "a": 0,
+  "e": "8 yıl = 2 dönem. 500·2^2 = 2000.",
+  "w": [
+   "",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:64355",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 3 years. If the population is 200 now, what will it be after 9 years?",
+  "o": [
+   "5400",
+   "1800",
+   "3936600",
+   "209"
+  ],
+  "a": 0,
+  "e": "9 yıl = 3 dönem. 200·3^3 = 5400.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:72274",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 500 now, what will it be after 8 years?",
+  "o": [
+   "40500",
+   "6000",
+   "3280500",
+   "512"
+  ],
+  "a": 0,
+  "e": "8 yıl = 4 dönem. 500·3^4 = 40500.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:80193",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 100 now, what will it be after 8 years?",
+  "o": [
+   "1600",
+   "800",
+   "25600",
+   "108"
+  ],
+  "a": 0,
+  "e": "8 yıl = 4 dönem. 100·2^4 = 1600.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:88112",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 3 years. If the population is 100 now, what will it be after 12 years?",
+  "o": [
+   "1600",
+   "800",
+   "409600",
+   "108"
+  ],
+  "a": 0,
+  "e": "12 yıl = 4 dönem. 100·2^4 = 1600.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:96031",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 2) = 256, what is the value of x?",
+  "o": [
+   "6",
+   "10",
+   "8",
+   "−6"
+  ],
+  "a": 0,
+  "e": "256 = 2⁸. x + 2 = 8, x = 6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:103950",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 4 years. If the population is 500 now, what will it be after 12 years?",
+  "o": [
+   "4000",
+   "3000",
+   "2048000",
+   "506"
+  ],
+  "a": 0,
+  "e": "12 yıl = 3 dönem. 500·2^3 = 4000.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:111869",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 20% each year. If the car is worth $300 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "192",
+   "180",
+   "240",
+   "260"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.8. İki yıl: 300 · 0.8² = 192.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:119788",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 500 now, what will it be after 6 years?",
+  "o": [
+   "4000",
+   "3000",
+   "32000",
+   "506"
+  ],
+  "a": 0,
+  "e": "6 yıl = 3 dönem. 500·2^3 = 4000.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:135626",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $100 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "81",
+   "80",
+   "90",
+   "810"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 100 · 0.9² = 81.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:167302",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 3 years. If the population is 200 now, what will it be after 6 years?",
+  "o": [
+   "1800",
+   "1200",
+   "145800",
+   "206"
+  ],
+  "a": 0,
+  "e": "6 yıl = 2 dönem. 200·3^2 = 1800.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:175221",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 4) = 32, what is the value of x?",
+  "o": [
+   "1",
+   "9",
+   "5",
+   "−1"
+  ],
+  "a": 0,
+  "e": "32 = 2⁵. x + 4 = 5, x = 1.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:183140",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 200 now, what will it be after 8 years?",
+  "o": [
+   "3200",
+   "1600",
+   "51200",
+   "208"
+  ],
+  "a": 0,
+  "e": "8 yıl = 4 dönem. 200·2^4 = 3200.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:191059",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $200 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "162",
+   "160",
+   "180",
+   "1620"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 200 · 0.9² = 162.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:198978",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 3 years. If the population is 100 now, what will it be after 6 years?",
+  "o": [
+   "900",
+   "600",
+   "72900",
+   "106"
+  ],
+  "a": 0,
+  "e": "6 yıl = 2 dönem. 100·3^2 = 900.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:206897",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 50% each year. If the car is worth $700 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "175",
+   "350",
+   "600",
+   "1750"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.5. İki yıl: 700 · 0.5² = 175.",
+  "w": [
+   "",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:214816",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 1) = 64, what is the value of x?",
+  "o": [
+   "5",
+   "7",
+   "6",
+   "−5"
+  ],
+  "a": 0,
+  "e": "64 = 2⁶. x + 1 = 6, x = 5.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:222735",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 4) = 64, what is the value of x?",
+  "o": [
+   "2",
+   "10",
+   "6",
+   "−2"
+  ],
+  "a": 0,
+  "e": "64 = 2⁶. x + 4 = 6, x = 2.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:230654",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 200 now, what will it be after 8 years?",
+  "o": [
+   "16200",
+   "2400",
+   "1312200",
+   "212"
+  ],
+  "a": 0,
+  "e": "8 yıl = 4 dönem. 200·3^4 = 16200.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:238573",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 100 now, what will it be after 6 years?",
+  "o": [
+   "800",
+   "600",
+   "6400",
+   "106"
+  ],
+  "a": 0,
+  "e": "6 yıl = 3 dönem. 100·2^3 = 800.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:246492",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 20% each year. If the car is worth $200 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "128",
+   "120",
+   "160",
+   "1280"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.8. İki yıl: 200 · 0.8² = 128.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:254411",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 200 now, what will it be after 6 years?",
+  "o": [
+   "1600",
+   "1200",
+   "12800",
+   "206"
+  ],
+  "a": 0,
+  "e": "6 yıl = 3 dönem. 200·2^3 = 1600.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:262330",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 4) = 256, what is the value of x?",
+  "o": [
+   "4",
+   "12",
+   "8",
+   "−4"
+  ],
+  "a": 0,
+  "e": "256 = 2⁸. x + 4 = 8, x = 4.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:278168",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 200 now, what will it be after 4 years?",
+  "o": [
+   "1800",
+   "1200",
+   "16200",
+   "206"
+  ],
+  "a": 0,
+  "e": "4 yıl = 2 dönem. 200·3^2 = 1800.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:286087",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 50% each year. If the car is worth $900 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "225",
+   "450",
+   "800",
+   "2250"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.5. İki yıl: 900 · 0.5² = 225.",
+  "w": [
+   "",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:309844",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 3 years. If the population is 200 now, what will it be after 12 years?",
+  "o": [
+   "3200",
+   "1600",
+   "819200",
+   "208"
+  ],
+  "a": 0,
+  "e": "12 yıl = 4 dönem. 200·2^4 = 3200.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:333601",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 3 years. If the population is 500 now, what will it be after 12 years?",
+  "o": [
+   "8000",
+   "4000",
+   "2048000",
+   "508"
+  ],
+  "a": 0,
+  "e": "12 yıl = 4 dönem. 500·2^4 = 8000.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:341520",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 4 years. If the population is 200 now, what will it be after 8 years?",
+  "o": [
+   "800",
+   "51200",
+   "204",
+   "1000"
+  ],
+  "a": 0,
+  "e": "8 yıl = 2 dönem. 200·2^2 = 800.",
+  "w": [
+   "",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:357358",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 3 years. If the population is 200 now, what will it be after 9 years?",
+  "o": [
+   "1600",
+   "1200",
+   "102400",
+   "206"
+  ],
+  "a": 0,
+  "e": "9 yıl = 3 dönem. 200·2^3 = 1600.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:381115",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 4 years. If the population is 200 now, what will it be after 12 years?",
+  "o": [
+   "5400",
+   "1800",
+   "106288200",
+   "209"
+  ],
+  "a": 0,
+  "e": "12 yıl = 3 dönem. 200·3^3 = 5400.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:389034",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 3 years. If the population is 100 now, what will it be after 9 years?",
+  "o": [
+   "2700",
+   "900",
+   "1968300",
+   "109"
+  ],
+  "a": 0,
+  "e": "9 yıl = 3 dönem. 100·3^3 = 2700.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:396953",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $800 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "648",
+   "640",
+   "720",
+   "780"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 800 · 0.9² = 648.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:404872",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 3 years. If the population is 500 now, what will it be after 6 years?",
+  "o": [
+   "4500",
+   "3000",
+   "364500",
+   "506"
+  ],
+  "a": 0,
+  "e": "6 yıl = 2 dönem. 500·3^2 = 4500.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:412791",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 4 years. If the population is 500 now, what will it be after 16 years?",
+  "o": [
+   "40500",
+   "6000",
+   "21523360500",
+   "512"
+  ],
+  "a": 0,
+  "e": "16 yıl = 4 dönem. 500·3^4 = 40500.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:428629",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 3 years. If the population is 500 now, what will it be after 9 years?",
+  "o": [
+   "4000",
+   "3000",
+   "256000",
+   "506"
+  ],
+  "a": 0,
+  "e": "9 yıl = 3 dönem. 500·2^3 = 4000.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:436548",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 3) = 256, what is the value of x?",
+  "o": [
+   "5",
+   "11",
+   "8",
+   "−5"
+  ],
+  "a": 0,
+  "e": "256 = 2⁸. x + 3 = 8, x = 5.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:452386",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 50% each year. If the car is worth $500 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "125",
+   "250",
+   "400",
+   "1250"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.5. İki yıl: 500 · 0.5² = 125.",
+  "w": [
+   "",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın.",
+   "Ondalığı yanlış kaydırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:491981",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $500 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "405",
+   "400",
+   "450",
+   "480"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 500 · 0.9² = 405.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:499900",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 4 years. If the population is 100 now, what will it be after 16 years?",
+  "o": [
+   "8100",
+   "1200",
+   "4304672100",
+   "112"
+  ],
+  "a": 0,
+  "e": "16 yıl = 4 dönem. 100·3^4 = 8100.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:507819",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 3 every 2 years. If the population is 500 now, what will it be after 6 years?",
+  "o": [
+   "13500",
+   "4500",
+   "364500",
+   "509"
+  ],
+  "a": 0,
+  "e": "6 yıl = 3 dönem. 500·3^3 = 13500.",
+  "w": [
+   "",
+   "Üstel büyümeyi doğrusal gibi hesaplamışsın.",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:515738",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A population grows by a factor of 2 every 2 years. If the population is 200 now, what will it be after 4 years?",
+  "o": [
+   "800",
+   "3200",
+   "204",
+   "1000"
+  ],
+  "a": 0,
+  "e": "4 yıl = 2 dönem. 200·2^2 = 800.",
+  "w": [
+   "",
+   "Dönem sayısını (t/T) değil yılı üs yapmışsın.",
+   "Toplama yapmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:531576",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $400 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "324",
+   "320",
+   "360",
+   "380"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 400 · 0.9² = 324.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:539495",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2^(x + 3) = 64, what is the value of x?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "−3"
+  ],
+  "a": 0,
+  "e": "64 = 2⁶. x + 3 = 6, x = 3.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Sabiti hesaba katmamışsın.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-exp:3:547414",
+  "skill": "m-exp",
+  "sec": "M",
+  "d": 3,
+  "q": "A car’s value decreases by 10% each year. If the car is worth $300 now, what will it be worth, in dollars, after 2 years?",
+  "o": [
+   "243",
+   "240",
+   "270",
+   "280"
+  ],
+  "a": 0,
+  "e": "Her yıl çarpan 0.9. İki yıl: 300 · 0.9² = 243.",
+  "w": [
+   "",
+   "Basit azalış uygulamışsın; her yıl yeni değer üzerinden azalır.",
+   "Yalnızca bir yıl uygulamışsın.",
+   "Yüzdeyi dolar gibi çıkarmışsın."
+  ]
+ }
+]

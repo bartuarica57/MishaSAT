@@ -1,0 +1,10 @@
+{
+  "appId": "com.mishasat.app",
+  "appName": "Misha SAT",
+  "webDir": "www",
+  "backgroundColor": "#000000",
+  "plugins": {
+    "SplashScreen": { "launchAutoHide": true, "backgroundColor": "#000000" },
+    "LocalNotifications": { "iconColor": "#7C3AED" }
+  }
+}

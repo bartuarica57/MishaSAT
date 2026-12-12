@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:r-pron:1:8920",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe newspaper announced that ___ new proposal would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “newspaper” ile sayıca uyuşmalı. Newspaper tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The newspaper” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:16839",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe newspaper announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “newspaper” ile sayıca uyuşmalı. Newspaper tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The newspaper” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:24758",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy friend and ___ built the shed last summer.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “my friend and I”.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:32677",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe dog licked ___ paws.",
+  "o": [
+   "its",
+   "it’s",
+   "their",
+   "its’"
+  ],
+  "a": 0,
+  "e": "Sahiplik: “its” (“it’s” = “it is”).",
+  "w": [
+   "",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:40596",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Priya and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Priya and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:48515",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe sculpture, ___ is displayed in the lobby, was donated last year.",
+  "o": [
+   "which",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 0,
+  "e": "Nesne için ek bilgi cümleciği: “which”.",
+  "w": [
+   "",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:56434",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Elena.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:72272",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Volunteers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“volunteers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:80191",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nJamal and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Jamal and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:88110",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe cat licked ___ paws.",
+  "o": [
+   "its",
+   "it’s",
+   "their",
+   "its’"
+  ],
+  "a": 0,
+  "e": "Sahiplik: “its” (“it’s” = “it is”).",
+  "w": [
+   "",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:96029",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaya and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Maya and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:103948",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bank announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “bank” ile sayıca uyuşmalı. Bank tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The bank” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:111867",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe clock, ___ is displayed in the lobby, was donated last year.",
+  "o": [
+   "which",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 0,
+  "e": "Nesne için ek bilgi cümleciği: “which”.",
+  "w": [
+   "",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:119786",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Engineers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“engineers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:127705",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Elena and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Elena and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:135624",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe hospital announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “hospital” ile sayıca uyuşmalı. Hospital tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The hospital” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:151462",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother and ___ built the shed last summer.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “my brother and I”.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:159381",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy neighbor and ___ built the shed last summer.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “my neighbor and I”.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:167300",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe painting, ___ is displayed in the lobby, was donated last year.",
+  "o": [
+   "which",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 0,
+  "e": "Nesne için ek bilgi cümleciği: “which”.",
+  "w": [
+   "",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:175219",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOmar and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Omar and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:183138",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bear licked ___ paws.",
+  "o": [
+   "its",
+   "it’s",
+   "their",
+   "its’"
+  ],
+  "a": 0,
+  "e": "Sahiplik: “its” (“it’s” = “it is”).",
+  "w": [
+   "",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:191057",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach praised the players, ___ had practiced all week.",
+  "o": [
+   "who",
+   "whom",
+   "which",
+   "whose"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin öznesi eksik ve kişi: “who”.",
+  "w": [
+   "",
+   "Kişiler için ve öznesi olan cümlecikte “who” kullanılır.",
+   "Kişiler için ve öznesi olan cümlecikte “who” kullanılır.",
+   "Kişiler için ve öznesi olan cümlecikte “who” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:198976",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPriya and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Priya and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:206895",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe mural, ___ is displayed in the lobby, was donated last year.",
+  "o": [
+   "which",
+   "who",
+   "whom",
+   "whose"
+  ],
+  "a": 0,
+  "e": "Nesne için ek bilgi cümleciği: “which”.",
+  "w": [
+   "",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır.",
+   "Nesneler için “which” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:214814",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy cousin and ___ built the shed last summer.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “my cousin and I”.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:230652",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Diego.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:246490",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Omar and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Omar and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:262328",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe university announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “university” ile sayıca uyuşmalı. University tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The university” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:286085",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Leo.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:294004",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe designers submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Designers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“designers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:301923",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Mei.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:341518",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nLeo and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Leo and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:389032",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teachers submitted ___ proposal before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Teachers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“teachers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:396951",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Priya.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:404870",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Jamal and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Jamal and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:412789",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPlease send the report to Dr. Lee or ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“To” edatından sonra nesne hali: “to me”.",
+  "w": [
+   "",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:420708",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPlease send the report to Dr. Patel or ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“To” edatından sonra nesne hali: “to me”.",
+  "w": [
+   "",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:428627",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe rabbit licked ___ paws.",
+  "o": [
+   "its",
+   "it’s",
+   "their",
+   "its’"
+  ],
+  "a": 0,
+  "e": "Sahiplik: “its” (“it’s” = “it is”).",
+  "w": [
+   "",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır.",
+   "Sahiplik için kesme işareti olmayan “its” kullanılır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:460303",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientists submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Scientists” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“scientists” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:468222",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis invitation is for ___ and Omar.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“For” edatından sonra nesne hali: “for me”.",
+  "w": [
+   "",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir.",
+   "Edattan sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:484060",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nElena and ___ went to the museum on Saturday.",
+  "o": [
+   "I",
+   "me",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "Özne konumu: “Elena and I”. İpucu: “I went” denir, “me went” denmez.",
+  "w": [
+   "",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir.",
+   "Cümlenin öznesi olduğu için özne zamiri gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:507817",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students submitted ___ proposal before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Students” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“students” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:571169",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Leo and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Leo and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:579088",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe farmers submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Farmers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“farmers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:587007",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe university announced that ___ new policy would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “university” ile sayıca uyuşmalı. University tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The university” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:594926",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe hospital announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “hospital” ile sayıca uyuşmalı. Hospital tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The hospital” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:642440",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPlease send the report to Dr. Garcia or ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“To” edatından sonra nesne hali: “to me”.",
+  "w": [
+   "",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:650359",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPlease send the report to Dr. Okafor or ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“To” edatından sonra nesne hali: “to me”.",
+  "w": [
+   "",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir.",
+   "“To” edatından sonra nesne zamiri gelir."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:713711",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Volunteers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“volunteers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:1:729549",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe prize was shared by Mei and ___.",
+  "o": [
+   "me",
+   "I",
+   "myself",
+   "mine"
+  ],
+  "a": 0,
+  "e": "“By” bir edattır, ardından nesne hali gelir: “by Mei and me”. İpucu: “by me” de doğru olur, “by I” olmaz.",
+  "w": [
+   "",
+   "“By” edatından sonra nesne hali gerekir; “I” özne halidir.",
+   "Dönüşlü zamir yalnızca özneye geri dönen eylemlerde kullanılır.",
+   "“Mine” sahiplik bildirir; burada kişinin kendisi gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:8921",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThis is the house in ___ I grew up.",
+  "o": [
+   "which",
+   "that",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "Edat + nesne: “in which”.",
+  "w": [
+   "",
+   "Edattan hemen sonra nesne için “which” kullanılır; “that” edatın ardından gelemez.",
+   "Edattan hemen sonra nesne için “which” kullanılır; “that” edatın ardından gelemez.",
+   "Edattan hemen sonra nesne için “which” kullanılır; “that” edatın ardından gelemez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:16840",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither Maria nor Lena brought ___ calculator.",
+  "o": [
+   "her",
+   "their",
+   "his",
+   "its"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” tekil özneler: “her calculator”.",
+  "w": [
+   "",
+   "İki özne de tekil ve dişil; zamir de tekil dişil olmalı.",
+   "İki özne de tekil ve dişil; zamir de tekil dişil olmalı.",
+   "İki özne de tekil ve dişil; zamir de tekil dişil olmalı."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:32678",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe designers submitted ___ proposal before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Designers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“designers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:40597",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe committee announced ___ decision on Friday.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Topluluk adı tekil: “its decision”.",
+  "w": [
+   "",
+   "“The committee” tek bir birim olarak tekildir; zamir de tekil olmalı.",
+   "“The committee” tek bir birim olarak tekildir; zamir de tekil olmalı.",
+   "“The committee” tek bir birim olarak tekildir; zamir de tekil olmalı."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:48516",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students built the prototype by ___.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Eylemi yapanlar ve eylemin nesnesi aynı kişiler: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapan ile nesne aynı kişiler; dönüşlü zamir gerekir.",
+   "“Theirs” sahiplik bildirir.",
+   "“By” edatından sonra özne zamiri kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:56435",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers built the prototype by ___.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Eylemi yapanlar ve eylemin nesnesi aynı kişiler: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapan ile nesne aynı kişiler; dönüşlü zamir gerekir.",
+   "“Theirs” sahiplik bildirir.",
+   "“By” edatından sonra özne zamiri kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:72273",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students argued among ___ about the schedule.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Kendi aralarında tartışmak: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:119787",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ novel was praised by critics has won several awards.",
+  "o": [
+   "whose",
+   "who’s",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "“The author’s novel” anlamı gerekiyor: sahiplik zamiri “whose”. “Who’s” ise “who is”.",
+  "w": [
+   "",
+   "“Who’s” = “who is / who has”; burada sahiplik gerekiyor.",
+   "“Who” özne halidir; burada “novel” sahibi belirtiliyor.",
+   "“Whom” nesne halidir; sahiplik bildirmez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:127706",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe university announced that ___ new proposal would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “university” ile sayıca uyuşmalı. University tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The university” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:135625",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe apprentices argued among ___ about the schedule.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Kendi aralarında tartışmak: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:143544",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe newspaper announced that ___ new budget would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “newspaper” ile sayıca uyuşmalı. Newspaper tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The newspaper” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:175220",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe library announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “library” ile sayıca uyuşmalı. Library tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The library” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:183139",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ design was praised by critics has won several awards.",
+  "o": [
+   "whose",
+   "who’s",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "“The architect’s design” anlamı gerekiyor: sahiplik zamiri “whose”. “Who’s” ise “who is”.",
+  "w": [
+   "",
+   "“Who’s” = “who is / who has”; burada sahiplik gerekiyor.",
+   "“Who” özne halidir; burada “design” sahibi belirtiliyor.",
+   "“Whom” nesne halidir; sahiplik bildirmez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:198977",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:206896",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe director ___ film was praised by critics has won several awards.",
+  "o": [
+   "whose",
+   "who’s",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "“The director’s film” anlamı gerekiyor: sahiplik zamiri “whose”. “Who’s” ise “who is”.",
+  "w": [
+   "",
+   "“Who’s” = “who is / who has”; burada sahiplik gerekiyor.",
+   "“Who” özne halidir; burada “film” sahibi belirtiliyor.",
+   "“Whom” nesne halidir; sahiplik bildirmez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:222734",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe newspaper announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “newspaper” ile sayıca uyuşmalı. Newspaper tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The newspaper” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:230653",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers argued among ___ about the schedule.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Kendi aralarında tartışmak: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:254410",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineer ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:278167",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers built the prototype by ___.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Eylemi yapanlar ve eylemin nesnesi aynı kişiler: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapan ile nesne aynı kişiler; dönüşlü zamir gerekir.",
+   "“Theirs” sahiplik bildirir.",
+   "“By” edatından sonra özne zamiri kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:301924",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers argued among ___ about the schedule.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Kendi aralarında tartışmak: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir.",
+   "Eylemi yapanlar ve alıcılar aynı kişiler; dönüşlü zamir gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:309843",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe farmers submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Farmers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“farmers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:325681",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe runner ___ the crowd cheered for won the race.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“The crowd cheered for him” → nesne hali: “whom”.",
+  "w": [
+   "",
+   "Burada kişi cümleciğin nesnesi; nesne halinde “whom” gerekir.",
+   "Burada kişi cümleciğin nesnesi; nesne halinde “whom” gerekir.",
+   "Burada kişi cümleciğin nesnesi; nesne halinde “whom” gerekir."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:365276",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe mechanics built the prototype by ___.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Eylemi yapanlar ve eylemin nesnesi aynı kişiler: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapan ile nesne aynı kişiler; dönüşlü zamir gerekir.",
+   "“Theirs” sahiplik bildirir.",
+   "“By” edatından sonra özne zamiri kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:373195",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe composer ___ symphony was praised by critics has won several awards.",
+  "o": [
+   "whose",
+   "who’s",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "“The composer’s symphony” anlamı gerekiyor: sahiplik zamiri “whose”. “Who’s” ise “who is”.",
+  "w": [
+   "",
+   "“Who’s” = “who is / who has”; burada sahiplik gerekiyor.",
+   "“Who” özne halidir; burada “symphony” sahibi belirtiliyor.",
+   "“Whom” nesne halidir; sahiplik bildirmez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:428628",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe designers submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Designers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“designers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:452385",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineer ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:460304",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe apprentices built the prototype by ___.",
+  "o": [
+   "themselves",
+   "them",
+   "theirs",
+   "they"
+  ],
+  "a": 0,
+  "e": "Eylemi yapanlar ve eylemin nesnesi aynı kişiler: dönüşlü zamir “themselves”.",
+  "w": [
+   "",
+   "Eylemi yapan ile nesne aynı kişiler; dönüşlü zamir gerekir.",
+   "“Theirs” sahiplik bildirir.",
+   "“By” edatından sonra özne zamiri kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:491980",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:650360",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architects submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Architects” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“architects” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:697874",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “museum” ile sayıca uyuşmalı. Museum tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The museum” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:753307",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ the students admired will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the students admired” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the students admired” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:777064",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bank announced that ___ new proposal would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “bank” ile sayıca uyuşmalı. Bank tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The bank” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:792902",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineer ___ wrote the final report was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (wrote). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:816659",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:856254",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:880011",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe chef ___ recipe was praised by critics has won several awards.",
+  "o": [
+   "whose",
+   "who’s",
+   "who",
+   "whom"
+  ],
+  "a": 0,
+  "e": "“The chef’s recipe” anlamı gerekiyor: sahiplik zamiri “whose”. “Who’s” ise “who is”.",
+  "w": [
+   "",
+   "“Who’s” = “who is / who has”; burada sahiplik gerekiyor.",
+   "“Who” özne halidir; burada “recipe” sahibi belirtiliyor.",
+   "“Whom” nesne halidir; sahiplik bildirmez."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:903768",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “museum” ile sayıca uyuşmalı. Museum tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The museum” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:951282",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe nurse ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:975039",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientist ___ wrote the final report was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (wrote). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:998796",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1141338",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe nurse ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1291799",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ the director trusted will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the director trusted” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the director trusted” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1355151",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1410584",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe nurse ___ the director trusted will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the director trusted” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the director trusted” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1434341",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1458098",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientist ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1466017",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientists submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Scientists” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“scientists” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1600640",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Students” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“students” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1695668",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe airline announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “airline” ile sayıca uyuşmalı. Airline tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The airline” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:2:1711506",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:32679",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe nurse ___ the committee selected will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the committee selected” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the committee selected” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:40598",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teachers submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Teachers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“teachers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:80193",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum announced that ___ new policy would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “museum” ile sayıca uyuşmalı. Museum tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The museum” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:167302",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ the director trusted will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the director trusted” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the director trusted” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:238573",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Students” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“students” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:381115",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ the students admired will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the students admired” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the students admired” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:389034",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ the committee selected will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the committee selected” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the committee selected” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:499900",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ wrote the final report was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (wrote). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:507819",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe nurse ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:594928",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientist ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:610766",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ the director trusted will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the director trusted” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the director trusted” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:642442",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers submitted ___ proposal before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Engineers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“engineers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:666199",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe company announced that ___ new proposal would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “company” ile sayıca uyuşmalı. Company tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The company” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:682037",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:705794",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:895850",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ the committee selected will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the committee selected” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the committee selected” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:911688",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Students” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“students” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:951283",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architects submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Architects” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“architects” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:998797",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Engineers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“engineers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1070068",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers submitted ___ proposal before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Volunteers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“volunteers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1157177",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1188853",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teacher ___ the students admired will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the students admired” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the students admired” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1481856",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bank announced that ___ new mission statement would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “bank” ile sayıca uyuşmalı. Bank tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The bank” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1537289",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ organized the festival was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (organized). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1576884",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe company announced that ___ new policy would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “company” ile sayıca uyuşmalı. Company tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The company” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1616479",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineer ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1648155",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architects submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Architects” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“architects” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1687750",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe company announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “company” ile sayıca uyuşmalı. Company tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The company” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1806535",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ the director trusted will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the director trusted” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the director trusted” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1933239",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientist ___ the readers praised will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the readers praised” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the readers praised” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:1941158",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe company announced that ___ new report would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “company” ile sayıca uyuşmalı. Company tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The company” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2036186",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe scientist ___ led the expedition was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (led). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2083700",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teachers submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Teachers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“teachers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2186647",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe library announced that ___ new budget would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “library” ile sayıca uyuşmalı. Library tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The library” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2321270",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum announced that ___ new proposal would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “museum” ile sayıca uyuşmalı. Museum tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The museum” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2447974",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ the committee selected will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the committee selected” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the committee selected” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2511326",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach ___ wrote the final report was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (wrote). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2519245",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe architect ___ wrote the final report was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (wrote). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2725139",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe newspaper announced that ___ new mission statement would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “newspaper” ile sayıca uyuşmalı. Newspaper tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The newspaper” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2828086",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe airline announced that ___ new policy would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “airline” ile sayıca uyuşmalı. Airline tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The airline” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:2938952",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3002304",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe airline announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “airline” ile sayıca uyuşmalı. Airline tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The airline” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3065656",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineers submitted ___ report before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Engineers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“engineers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3097332",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe hospital announced that ___ new mission statement would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “hospital” ile sayıca uyuşmalı. Hospital tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The hospital” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3160684",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe engineer ___ the students admired will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the students admired” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the students admired” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3192360",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers submitted ___ findings before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Volunteers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“volunteers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3485363",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ designed the new bridge was honored at the ceremony.",
+  "o": [
+   "who",
+   "whom",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "Boşluktan sonra doğrudan fiil geliyor (designed). Fiilin öznesi gerekir: “who”.",
+  "w": [
+   "",
+   "“whom” nesne halidir; burada boşluk fiilin öznesi.",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3627905",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe pilot ___ the committee selected will lead the new project.",
+  "o": [
+   "whom",
+   "who",
+   "whose",
+   "which"
+  ],
+  "a": 0,
+  "e": "“the committee selected” içinde özne ve fiil zaten var; boşluk nesne. Nesne hali: “whom”. İpucu: him/her ile değiştirip bak.",
+  "w": [
+   "",
+   "“who” özne halidir; burada boşluk fiilin nesnesi (“the committee selected” cümlesinde özne zaten var).",
+   "“whose” sahiplik bildirir; burada sahiplik yok.",
+   "“which” kişiler için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3762528",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe university announced that ___ new schedule would take effect in May.",
+  "o": [
+   "its",
+   "their",
+   "it’s",
+   "theirs"
+  ],
+  "a": 0,
+  "e": "Zamir “university” ile sayıca uyuşmalı. University tekil; sahiplik zamiri “its”.",
+  "w": [
+   "",
+   "“The university” tekil bir varlıktır; zamir de tekil olmalı (its).",
+   "“it’s”, “it is / it has” kısaltmasıdır; sahiplik bildirmez.",
+   "“theirs” bağımsız bir zamirdir, isimden önce kullanılamaz."
+  ]
+ },
+ {
+  "id": "g:r-pron:3:3905070",
+  "skill": "r-pron",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe farmers submitted ___ results before the deadline.",
+  "o": [
+   "their",
+   "its",
+   "there",
+   "they’re"
+  ],
+  "a": 0,
+  "e": "“Farmers” çoğul; sahiplik zamiri “their”. “There” ve “they’re” ses benzeri ama anlamca farklı.",
+  "w": [
+   "",
+   "“farmers” çoğul; tekil “its” uyuşmaz.",
+   "“there” yer belirtir; sahiplik bildirmez.",
+   "“they’re”, “they are” kısaltmasıdır."
+  ]
+ }
+]

@@ -1,0 +1,1498 @@
+[
+ {
+  "id": "g:r-main:1:8920",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The town’s bridge was closed in March because inspectors found cracks in two support beams. Repairs are expected to take until June, and drivers must use a detour through the next town.",
+  "q": "According to the text, why was the bridge closed?",
+  "o": [
+   "Inspectors found cracks in support beams.",
+   "A flood damaged the road.",
+   "Drivers complained about traffic.",
+   "The detour was shorter."
+  ],
+  "a": 0,
+  "e": "Metin nedeni açıkça belirtiyor: destek kirişlerinde çatlaklar.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:1:16839",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monarch butterflies migrate thousands of miles each autumn to reach warm forests in Mexico. They travel south because their food plant, milkweed, dies back in cold weather and the insects cannot survive freezing temperatures.",
+  "q": "According to the text, why do monarchs migrate south?",
+  "o": [
+   "Cold weather kills their food plant and the insects cannot survive freezing.",
+   "They are searching for new milkweed.",
+   "They follow humans.",
+   "Mexico has more milkweed."
+  ],
+  "a": 0,
+  "e": "Metin nedeni belirtiyor: soğukta besin bitkisi ölür ve böcekler donmaya dayanamaz.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:1:24758",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 162 students, 48 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "114 students",
+   "48 students",
+   "162 students",
+   "210 students"
+  ],
+  "a": 0,
+  "e": "162 − 48 = 114 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:32677",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 119 students, 32 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "87 students",
+   "32 students",
+   "119 students",
+   "151 students"
+  ],
+  "a": 0,
+  "e": "119 − 32 = 87 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:40596",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 42 grams and can live for up to 7 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "7 years",
+   "42 years",
+   "9 years",
+   "5 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 7 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:48515",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1972. It holds about 31,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "31 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:56434",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1987. It holds about 63,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "63 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:64353",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 87 grams and can live for up to 6 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "87 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:72272",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "Maria started a neighborhood recycling program after noticing how much trash her street produced each week. Within a year, forty households had joined, and the amount of garbage collected on the street fell by a third.",
+  "q": "According to the text, what happened after the program began?",
+  "o": [
+   "Garbage collected on the street fell by a third.",
+   "The street stopped producing trash.",
+   "Maria moved away.",
+   "The city banned plastic bags."
+  ],
+  "a": 0,
+  "e": "Metin sonucu veriyor: çöp miktarı üçte bir azaldı.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:1:80191",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 85 grams and can live for up to 5 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "5 years",
+   "85 years",
+   "7 years",
+   "3 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 5 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:88110",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 79 students, 60 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "19 students",
+   "60 students",
+   "79 students",
+   "139 students"
+  ],
+  "a": 0,
+  "e": "79 − 60 = 19 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:96029",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 45 grams and can live for up to 15 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "15 years",
+   "45 years",
+   "17 years",
+   "13 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 15 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:111867",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1967. It holds about 40,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "40 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:127705",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 38 grams and can live for up to 8 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "8 years",
+   "38 years",
+   "10 years",
+   "6 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 8 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:143543",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1999. It holds about 52,000 books and is open 7 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "7 days",
+   "6 days",
+   "52 days",
+   "8 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 7 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:151462",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 81 students, 59 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "22 students",
+   "59 students",
+   "81 students",
+   "140 students"
+  ],
+  "a": 0,
+  "e": "81 − 59 = 22 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:159381",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 182 students, 26 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "156 students",
+   "26 students",
+   "182 students",
+   "208 students"
+  ],
+  "a": 0,
+  "e": "182 − 26 = 156 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:167300",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 2007. It holds about 21,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "21 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:175219",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 53 grams and can live for up to 14 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "14 years",
+   "53 years",
+   "16 years",
+   "12 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 14 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:183138",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 159 students, 102 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "57 students",
+   "102 students",
+   "159 students",
+   "261 students"
+  ],
+  "a": 0,
+  "e": "159 − 102 = 57 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:191057",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 1958. It holds about 25,000 books and is open 4 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "4 days",
+   "3 days",
+   "25 days",
+   "5 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 4 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:198976",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 56 grams and can live for up to 11 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "11 years",
+   "56 years",
+   "13 years",
+   "9 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 11 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:206895",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1992. It holds about 23,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "23 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:214814",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 117 students, 20 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "97 students",
+   "20 students",
+   "117 students",
+   "137 students"
+  ],
+  "a": 0,
+  "e": "117 − 20 = 97 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:222733",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 181 students, 50 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "131 students",
+   "50 students",
+   "181 students",
+   "231 students"
+  ],
+  "a": 0,
+  "e": "181 − 50 = 131 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:230652",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The spotted cave beetle is a small insect found in limestone caves. An adult weighs about 84 grams and can live for up to 14 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "14 years",
+   "84 years",
+   "16 years",
+   "12 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 14 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:238571",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 21 grams and can live for up to 9 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "9 years",
+   "21 years",
+   "11 years",
+   "7 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 9 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:246490",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 80 grams and can live for up to 15 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "15 years",
+   "80 years",
+   "17 years",
+   "13 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 15 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:254409",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 108 students, 65 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "43 students",
+   "65 students",
+   "108 students",
+   "173 students"
+  ],
+  "a": 0,
+  "e": "108 − 65 = 43 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:270247",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 88 grams and can live for up to 13 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "13 years",
+   "88 years",
+   "15 years",
+   "11 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 13 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:278166",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 93 students, 76 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "17 students",
+   "76 students",
+   "93 students",
+   "169 students"
+  ],
+  "a": 0,
+  "e": "93 − 76 = 17 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:286085",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 2001. It holds about 84,000 books and is open 7 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "7 days",
+   "6 days",
+   "84 days",
+   "8 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 7 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:301923",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1966. It holds about 75,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "75 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:309842",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1974. It holds about 60,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "60 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:325680",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 67 students, 45 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "22 students",
+   "45 students",
+   "67 students",
+   "112 students"
+  ],
+  "a": 0,
+  "e": "67 − 45 = 22 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:333599",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1958. It holds about 47,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "47 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:341518",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 68 grams and can live for up to 6 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "68 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:349437",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 1977. It holds about 21,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "21 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:357356",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 52 grams and can live for up to 13 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "13 years",
+   "52 years",
+   "15 years",
+   "11 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 13 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:365275",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1958. It holds about 36,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "36 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:373194",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 60 students, 34 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "26 students",
+   "34 students",
+   "60 students",
+   "94 students"
+  ],
+  "a": 0,
+  "e": "60 − 34 = 26 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:381113",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 34 grams and can live for up to 15 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "15 years",
+   "34 years",
+   "17 years",
+   "13 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 15 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:396951",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 2004. It holds about 78,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "78 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:404870",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 50 grams and can live for up to 6 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "50 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:412789",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 71 students, 38 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "33 students",
+   "38 students",
+   "71 students",
+   "109 students"
+  ],
+  "a": 0,
+  "e": "71 − 38 = 33 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:420708",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 132 students, 57 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "75 students",
+   "57 students",
+   "132 students",
+   "189 students"
+  ],
+  "a": 0,
+  "e": "132 − 57 = 75 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:428627",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 180 students, 165 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "15 students",
+   "165 students",
+   "180 students",
+   "345 students"
+  ],
+  "a": 0,
+  "e": "180 − 165 = 15 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:436546",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 56 grams and can live for up to 6 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "56 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:444465",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 84 grams and can live for up to 5 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "5 years",
+   "84 years",
+   "7 years",
+   "3 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 5 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:452384",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1958. It holds about 67,000 books and is open 5 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "5 days",
+   "4 days",
+   "67 days",
+   "6 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 5 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:2:8921",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Bamboo can grow almost three feet in a single day, faster than any other plant. Because it regrows quickly after cutting, it is increasingly used for flooring and furniture in place of slower-growing hardwoods.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Bamboo’s rapid growth makes it a practical alternative to slower-growing woods.",
+   "Hardwoods grow faster than bamboo.",
+   "Bamboo can only be used for flooring.",
+   "Cutting bamboo kills the plant."
+  ],
+  "a": 0,
+  "e": "Ana fikir: hızlı büyüme bambuyu pratik bir alternatif yapıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:16840",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Lighthouses once depended on keepers who trimmed wicks, polished lenses, and climbed hundreds of stairs each night. Automation has since made keepers unnecessary, and most lighthouses now run on electric lamps controlled from distant offices. Yet many communities have preserved their lighthouses as museums.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Automation ended the keeper’s job, but many lighthouses survive as museums.",
+   "Lighthouses are no longer useful.",
+   "Keepers refused to adopt electric lamps.",
+   "Museums have replaced all lighthouses."
+  ],
+  "a": 0,
+  "e": "Ana fikir: otomasyon bekçiyi gereksiz kıldı ama deniz fenerleri müze olarak yaşıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:24759",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "When people walk in a group, they tend to match one another’s pace without noticing. Researchers who tracked walkers on a crowded sidewalk found that pairs of friends fell into step within a few seconds, while strangers rarely did. The effect appears to depend on social connection rather than on proximity alone.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "People walking with friends tend to fall into step, an effect linked to social connection.",
+   "Strangers always walk faster than friends.",
+   "Crowded sidewalks make it impossible to walk in step.",
+   "Walking in step is learned only in childhood."
+  ],
+  "a": 0,
+  "e": "Ana fikir: adım uydurma sosyal bağla ilişkili.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:40597",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "The word “robot” first appeared in a 1920 Czech play, where it described artificial workers made to labor for humans. The word came from a Czech term for forced labor. Today, robots are as likely to assist surgeons or explore planets as to perform factory work.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "The meaning of “robot” has broadened since its origin in a play about artificial laborers.",
+   "Robots are used only in factories today.",
+   "The Czech language has no word for labor.",
+   "Robots were invented by the play’s author."
+  ],
+  "a": 0,
+  "e": "Ana fikir: “robot”un kullanım alanı kökeninden genişlemiş.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:48516",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "In many languages, children learn to count by memorizing a sequence before they understand what the numbers mean. Researchers found that three-year-olds could recite numbers up to ten but often handed over the wrong number of blocks when asked for four. Understanding that each number names a specific quantity develops later.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Children can recite numbers before they understand that each number represents a specific quantity.",
+   "Three-year-olds cannot learn to count in any language.",
+   "Handing over blocks is the best method for teaching counting.",
+   "Counting sequences differ greatly between languages."
+  ],
+  "a": 0,
+  "e": "Ana fikir: sayıları ezberlemek, sayının bir miktarı gösterdiğini anlamaktan önce gelir.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:56435",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Urban rooftops can reach temperatures far higher than surrounding greenery, adding to a city’s heat. Some cities now require green roofs, roofs planted with grass or shrubs. These roofs absorb less heat, soak up rainwater, and can lower cooling costs for the buildings beneath them.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Green roofs offer cities a way to reduce heat and costs while managing rainwater.",
+   "Planted roofs are required in every city.",
+   "Rooftops are always hotter than parks.",
+   "Rainwater is the main cause of urban heat."
+  ],
+  "a": 0,
+  "e": "Ana fikir: yeşil çatılar ısıyı, maliyeti ve yağmur suyunu yönetmeye yardım eder.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:64354",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Libraries are changing. Many now lend not only books but also tools, seeds, and musical instruments. Librarians say the shift reflects a simple idea: a library exists to share resources that people cannot easily afford to own alone.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Libraries are expanding what they lend in order to share resources people may not afford alone.",
+   "Libraries no longer lend books.",
+   "Tools are more valuable than books.",
+   "Librarians dislike change."
+  ],
+  "a": 0,
+  "e": "Ana fikir: kütüphaneler ödünç verdiklerini genişletiyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:80192",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "The first tomatoes brought to Europe in the sixteenth century were treated as ornamental plants, and many people feared they were poisonous. It took more than two centuries before tomatoes became a common ingredient, especially in Italian cooking.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Tomatoes, once viewed with suspicion in Europe, took centuries to become a staple food.",
+   "Tomatoes were poisonous in Europe.",
+   "Italians invented the tomato.",
+   "Tomatoes were never eaten in Europe."
+  ],
+  "a": 0,
+  "e": "Ana fikir: domates yüzyıllar sonra yaygın bir gıda oldu.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:103949",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Because the printing press made books cheaper, literacy rates in Europe slowly rose during the sixteenth century. Yet historians caution that literacy did not spread evenly: cities and wealthier families saw large gains, while rural communities changed little for generations.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Cheaper books raised literacy in Europe, but the increase was uneven across communities.",
+   "The printing press made literacy universal in Europe by 1600.",
+   "Rural communities benefited more than cities from cheaper books.",
+   "Historians doubt that the printing press changed literacy at all."
+  ],
+  "a": 0,
+  "e": "Ana fikir: okuryazarlık arttı ama eşitsiz arttı.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:167301",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Tidal power plants capture energy from the rise and fall of ocean tides. Unlike solar and wind power, tides follow a predictable schedule decades in advance, which makes output easier to plan around. However, building the plants is expensive, and few coastlines have tides strong enough to justify the cost.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Tidal power is more predictable than some renewable sources but is limited by high costs and geography.",
+   "Tidal power is cheaper to build than solar and wind power.",
+   "Most coastlines are ideal sites for tidal power plants.",
+   "Solar and wind power are too unpredictable to be useful."
+  ],
+  "a": 0,
+  "e": "Metin hem avantajı (öngörülebilirlik) hem sınırı (maliyet ve coğrafya) anlatıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:206896",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Sleep researchers have long known that memories are strengthened during rest. A recent study had volunteers learn a set of word pairs and then either sleep or stay awake. Those who slept recalled more pairs the next day, suggesting that sleep helps the brain consolidate new information.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "A study suggests that sleep helps the brain consolidate newly learned information.",
+   "Volunteers who stayed awake learned more word pairs.",
+   "Word pairs are the easiest information to remember.",
+   "Memories are strengthened only during sleep."
+  ],
+  "a": 0,
+  "e": "Ana fikir: uyku yeni bilgilerin pekişmesine yardım eder.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:230653",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Coral reefs cover less than one percent of the ocean floor, yet they support about a quarter of marine species. Because so many species depend on so small an area, damage to reefs can have effects far out of proportion to their size.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Reefs are small in area but vital to marine life, so harming them has outsized effects.",
+   "Reefs cover a quarter of the ocean floor.",
+   "Marine species do not depend on reefs.",
+   "Reefs are easily repaired after damage."
+  ],
+  "a": 0,
+  "e": "Ana fikir: küçük alan, büyük önem.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:2:373195",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 2,
+  "p": "Early in the twentieth century, many American cities relied on horses for transport, and the waste they produced was a serious public health problem. The automobile was widely welcomed as a cleaner alternative. Only decades later did people recognize that car exhaust created problems of its own.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "The automobile solved one urban problem but eventually created new ones.",
+   "Horses remained more practical than automobiles for decades.",
+   "Public health was unaffected by changes in transportation.",
+   "Car exhaust was recognized as harmful as soon as cars appeared."
+  ],
+  "a": 0,
+  "e": "Ana fikir: otomobil bir sorunu çözdü ama yenilerini yarattı.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:3:8922",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 3,
+  "p": "Cities are often described as bad for wildlife, yet researchers have found coyotes, falcons, and foxes thriving in urban areas. These animals exploit food and shelter that humans unintentionally provide. Cities, in other words, are not empty of wildlife but host species that have adapted to them.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Some wildlife species have adapted to thrive in cities.",
+   "Cities are free of wild animals.",
+   "Humans deliberately feed urban wildlife.",
+   "Coyotes prefer cities to forests."
+  ],
+  "a": 0,
+  "e": "Ana fikir: bazı yabani türler şehre uyum sağlamış.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:3:16841",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 3,
+  "p": "Social media is often blamed for shortening attention spans. The evidence, however, is mixed: some studies find a link, while others find none once other factors are controlled. What the research does show is that how people use social media matters more than how long they use it.",
+  "q": "Which choice best states the main idea of the text?",
+  "o": [
+   "Research suggests the way people use social media matters more than the time spent.",
+   "Social media definitely shortens attention spans.",
+   "Studies agree that social media is harmless.",
+   "People should avoid social media entirely."
+  ],
+  "a": 0,
+  "e": "Ana fikir: kullanım biçimi süreden daha önemli.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:3:24760",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 3,
+  "p": "Some argue that schools should abolish homework because it adds stress. But a blanket ban ignores evidence that short, focused assignments help students retain what they learn. The better approach is to limit homework in amount, not eliminate it.",
+  "q": "Which choice best states the central claim of the text?",
+  "o": [
+   "Schools should keep homework but limit how much is assigned.",
+   "Homework should be eliminated entirely.",
+   "Homework adds no stress for students.",
+   "Short assignments are less effective than long ones."
+  ],
+  "a": 0,
+  "e": "Yazar yasaklamaya karşı, miktarı sınırlamayı öneriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:3:48517",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 3,
+  "p": "Critics say electric cars merely shift pollution from tailpipes to power plants. Yet as grids add more wind and solar power, each electric car’s emissions fall over its lifetime, while a gasoline car’s stay the same. The criticism describes today’s grid, not tomorrow’s.",
+  "q": "Which choice best states the central claim of the text?",
+  "o": [
+   "Electric cars’ environmental advantage is likely to grow as power grids become cleaner.",
+   "Electric cars produce no emissions of any kind.",
+   "Gasoline cars become cleaner as grids improve.",
+   "Power plants are the main source of all pollution."
+  ],
+  "a": 0,
+  "e": "Yazar eleştirinin bugünün şebekesini anlattığını, gelecekte avantajın artacağını söylüyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-main:3:175221",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 3,
+  "p": "It is often said that people use only ten percent of their brains. Brain imaging, however, shows activity throughout the brain, even during sleep, and damage to almost any region causes some loss of function. The claim persists mainly because it is encouraging, not because it is accurate.",
+  "q": "Which choice best states the central claim of the text?",
+  "o": [
+   "The idea that people use only ten percent of their brains is a myth contradicted by evidence.",
+   "Brain imaging cannot detect activity during sleep.",
+   "Damage to the brain rarely affects function.",
+   "People should try to use more of their brains."
+  ],
+  "a": 0,
+  "e": "Yazar iddianın kanıtlarla çeliştiğini savunuyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ }
+]

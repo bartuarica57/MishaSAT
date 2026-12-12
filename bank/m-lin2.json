@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-lin2:1:8920",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (−1, 5) and (3, 9)?",
+  "o": [
+   "1",
+   "4",
+   "−1",
+   "2"
+  ],
+  "a": 0,
+  "e": "Eğim = (9 − 5)/(3 − −1) = 4/4 = 1.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:16839",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (0, 5) and (3, 11)?",
+  "o": [
+   "2",
+   "3",
+   "0.5",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Eğim = (11 − 5)/(3 − 0) = 6/3 = 2.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:24758",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the x-intercept of the line y = 5x + 20?",
+  "o": [
+   "−4",
+   "4",
+   "20",
+   "−20"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 5x + 20 = 0. x = −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "y-kesişimini yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:32677",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −4 and passes through (0, −2). What is the value of y when x = 5?",
+  "o": [
+   "−22",
+   "−1",
+   "−12",
+   "3"
+  ],
+  "a": 0,
+  "e": "y = −4x − 2. x = 5 için y = −22.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:40596",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = −2x − 4?",
+  "o": [
+   "−2",
+   "−4",
+   "2",
+   "−1/2"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim −2.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:48515",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = −4x + 2. What is the slope of the line?",
+  "o": [
+   "−4",
+   "4",
+   "1/4",
+   "2"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: −4.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:56434",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (1, −2) and (4, 4). What is its slope?",
+  "o": [
+   "2",
+   "1/2",
+   "−2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (4 − (−2)) ÷ (4 − 1) = 6 ÷ 3 = 2.",
+  "w": [
+   "",
+   "Eğimi ters hesaplamışsın (Δx/Δy).",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:64353",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = −3x + 9?",
+  "o": [
+   "−3",
+   "9",
+   "3",
+   "−1/3"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim −3.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:72272",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (3, 1) and (7, 17)?",
+  "o": [
+   "4",
+   "0.25",
+   "−4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Eğim = (17 − 1)/(7 − 3) = 16/4 = 4.",
+  "w": [
+   "",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:80191",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = 2x + 8?",
+  "o": [
+   "2",
+   "8",
+   "−2",
+   "1/2"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim 2.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:88110",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −4 and passes through (0, 7). What is the value of y when x = 4?",
+  "o": [
+   "−9",
+   "7",
+   "−44",
+   "11"
+  ],
+  "a": 0,
+  "e": "y = −4x + 7. x = 4 için y = −9.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:96029",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = −6x − 3?",
+  "o": [
+   "−3",
+   "−6",
+   "3",
+   "−9"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = −3. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:103948",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (−2, −1) and (2, −9)?",
+  "o": [
+   "−2",
+   "4",
+   "−0.5",
+   "2"
+  ],
+  "a": 0,
+  "e": "Eğim = (−9 − −1)/(2 − −2) = −8/4 = −2.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:111867",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = 3x − 4. What is the slope of the line?",
+  "o": [
+   "3",
+   "−3",
+   "−1/3",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: 3.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:119786",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (2, −4) and (5, 8)?",
+  "o": [
+   "4",
+   "3",
+   "0.25",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Eğim = (8 − −4)/(5 − 2) = 12/3 = 4.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:127705",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = −3x + 2?",
+  "o": [
+   "−3",
+   "2",
+   "3",
+   "−1/3"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim −3.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:135624",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (−1, 4) and (1, 8)?",
+  "o": [
+   "2",
+   "0.5",
+   "−2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Eğim = (8 − 4)/(1 − −1) = 4/2 = 2.",
+  "w": [
+   "",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:143543",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = 3x + 9. What is the slope of the line?",
+  "o": [
+   "3",
+   "−3",
+   "−1/3",
+   "9"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: 3.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:151462",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −4 and passes through (0, 6). What is the value of y when x = 2?",
+  "o": [
+   "−2",
+   "4",
+   "−32",
+   "8"
+  ],
+  "a": 0,
+  "e": "y = −4x + 6. x = 2 için y = −2.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:159381",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the x-intercept of the line y = 6x + 36?",
+  "o": [
+   "−6",
+   "6",
+   "36",
+   "−36"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 6x + 36 = 0. x = −6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "y-kesişimini yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:167300",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = −5x + 9. What is the slope of the line?",
+  "o": [
+   "−5",
+   "5",
+   "1/5",
+   "9"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: −5.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:175219",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = 4x + 5?",
+  "o": [
+   "5",
+   "4",
+   "−5",
+   "9"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = 5. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:183138",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope 3 and passes through (0, 3). What is the value of y when x = 4?",
+  "o": [
+   "15",
+   "10",
+   "21",
+   "7"
+  ],
+  "a": 0,
+  "e": "y = 3x + 3. x = 4 için y = 15.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:191057",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (−3, −5) and (−2, −8). What is its slope?",
+  "o": [
+   "−3",
+   "−1/3",
+   "3",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (−8 − (−5)) ÷ (−2 − (−3)) = −3 ÷ 1 = −3.",
+  "w": [
+   "",
+   "Eğimi ters hesaplamışsın (Δx/Δy).",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:198976",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = −2x + 1?",
+  "o": [
+   "1",
+   "−2",
+   "−1",
+   "−1/2"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = 1. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Bölme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:206895",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = 6x + 4. What is the slope of the line?",
+  "o": [
+   "6",
+   "−6",
+   "−1/6",
+   "4"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: 6.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:214814",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the x-intercept of the line y = 4x + 24?",
+  "o": [
+   "−6",
+   "6",
+   "24",
+   "−24"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 4x + 24 = 0. x = −6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "y-kesişimini yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:222733",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the x-intercept of the line y = 6x + 24?",
+  "o": [
+   "−4",
+   "4",
+   "24",
+   "−24"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 6x + 24 = 0. x = −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "y-kesişimini yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:230652",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = 5x + 8?",
+  "o": [
+   "8",
+   "5",
+   "−8",
+   "13"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = 8. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:238571",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = 5x − 3?",
+  "o": [
+   "5",
+   "−3",
+   "−5",
+   "1/5"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim 5.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:246490",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line y = 6x + 5?",
+  "o": [
+   "6",
+   "5",
+   "−6",
+   "1/6"
+  ],
+  "a": 0,
+  "e": "y = mx + b biçiminde m eğimdir. Burada eğim 6.",
+  "w": [
+   "",
+   "Sabit terimi eğim sanmışsın; o y-kesişimidir.",
+   "Eğimin işaretini ters almışsın.",
+   "Eğimin tersini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:254409",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −1 and passes through (0, 2). What is the value of y when x = 6?",
+  "o": [
+   "−4",
+   "7",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "y = −x + 2. x = 6 için y = −4.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:262328",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (0, −1) and (4, −9)?",
+  "o": [
+   "−2",
+   "4",
+   "−0.5",
+   "2"
+  ],
+  "a": 0,
+  "e": "Eğim = (−9 − −1)/(4 − 0) = −8/4 = −2.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:270247",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = 2x + 9?",
+  "o": [
+   "9",
+   "2",
+   "−9",
+   "11"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = 9. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:278166",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the x-intercept of the line y = 3x − 18?",
+  "o": [
+   "6",
+   "−6",
+   "−18",
+   "18"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 3x − 18 = 0. x = 6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "y-kesişimini yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:286085",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (3, 4) and (7, −8). What is its slope?",
+  "o": [
+   "−3",
+   "−1/3",
+   "3",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (−8 − 4) ÷ (7 − 3) = −12 ÷ 4 = −3.",
+  "w": [
+   "",
+   "Eğimi ters hesaplamışsın (Δx/Δy).",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:294004",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (4, 5) and (7, −7)?",
+  "o": [
+   "−4",
+   "3",
+   "−0.25",
+   "4"
+  ],
+  "a": 0,
+  "e": "Eğim = (−7 − 5)/(7 − 4) = −12/3 = −4.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:301923",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (−2, −1) and (2, 15). What is its slope?",
+  "o": [
+   "4",
+   "1/4",
+   "−4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (15 − (−1)) ÷ (2 − (−2)) = 16 ÷ 4 = 4.",
+  "w": [
+   "",
+   "Eğimi ters hesaplamışsın (Δx/Δy).",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:309842",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (−1, 2) and (2, −1). What is its slope?",
+  "o": [
+   "−1",
+   "1",
+   "−3",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (−1 − 2) ÷ (2 − (−1)) = −3 ÷ 3 = −1.",
+  "w": [
+   "",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Δx’e bölmeyi unutmuşsun.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:317761",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (4, 4) and (6, −4)?",
+  "o": [
+   "−4",
+   "2",
+   "−0.25",
+   "4"
+  ],
+  "a": 0,
+  "e": "Eğim = (−4 − 4)/(6 − 4) = −8/2 = −4.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "Eğim y farkı / x farkıdır, tersi değil.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:325680",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −5 and passes through (0, 5). What is the value of y when x = 3?",
+  "o": [
+   "−10",
+   "3",
+   "−40",
+   "8"
+  ],
+  "a": 0,
+  "e": "y = −5x + 5. x = 3 için y = −10.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:333599",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = −2x + 3. What is the slope of the line?",
+  "o": [
+   "−2",
+   "2",
+   "1/2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: −2.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:341518",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = −4x + 3?",
+  "o": [
+   "3",
+   "−4",
+   "−3",
+   "−1"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = 3. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:349437",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = −5x − 1. What is the slope of the line?",
+  "o": [
+   "−5",
+   "5",
+   "1/5",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: −5.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:357356",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = −3x − 1?",
+  "o": [
+   "−1",
+   "−3",
+   "1",
+   "−4"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = −1. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:365275",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line is parallel to y = 5x − 7. What is the slope of the line?",
+  "o": [
+   "5",
+   "−5",
+   "−1/5",
+   "−7"
+  ],
+  "a": 0,
+  "e": "Paralel doğruların eğimi aynıdır: 5.",
+  "w": [
+   "",
+   "Dikey doğru eğimiyle karıştırmışsın.",
+   "Dik doğrunun eğimini vermişsin; paralel doğrunun eğimi aynıdır.",
+   "Sabiti eğim sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:373194",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line has slope −5 and passes through (0, 1). What is the value of y when x = 5?",
+  "o": [
+   "−24",
+   "1",
+   "−30",
+   "6"
+  ],
+  "a": 0,
+  "e": "y = −5x + 1. x = 5 için y = −24.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın.",
+   "Eğimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:381113",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the y-intercept of the line y = −3x − 6?",
+  "o": [
+   "−6",
+   "−3",
+   "6",
+   "−9"
+  ],
+  "a": 0,
+  "e": "x = 0 iken y = −6. y = mx + b’de b y-kesişimidir.",
+  "w": [
+   "",
+   "Eğimi y-kesişimi sanmışsın.",
+   "İşareti ters almışsın.",
+   "Katsayı ile sabiti toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:389032",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the slope of the line that passes through the points (2, 3) and (6, 7)?",
+  "o": [
+   "1",
+   "4",
+   "−1",
+   "2"
+  ],
+  "a": 0,
+  "e": "Eğim = (7 − 3)/(6 − 2) = 4/4 = 1.",
+  "w": [
+   "",
+   "x farkını eğim sanmışsın.",
+   "İşaret hatası.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:1:396951",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 1,
+  "q": "A line passes through (4, 3) and (8, −5). What is its slope?",
+  "o": [
+   "−2",
+   "−1/2",
+   "2",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Eğim = Δy/Δx = (−5 − 3) ÷ (8 − 4) = −8 ÷ 4 = −2.",
+  "w": [
+   "",
+   "Eğimi ters hesaplamışsın (Δx/Δy).",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:8921",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−5, 0) and (7, 6)?",
+  "o": [
+   "(1, 3)",
+   "(6, 3)",
+   "(12, 6)",
+   "(3, 1)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−5 + 7)/2, (0 + 6)/2) = (1, 3).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:16840",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 2x − 1?",
+  "o": [
+   "(4, 7)",
+   "(4, 9)",
+   "(4, 5)",
+   "(7, 4)"
+  ],
+  "a": 0,
+  "e": "x = 4 için y = 2·4 − 1 = 7.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:24759",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (4, −5) and (8, 7)?",
+  "o": [
+   "(6, 1)",
+   "(2, 6)",
+   "(4, 12)",
+   "(1, 6)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((4 + 8)/2, (−5 + 7)/2) = (6, 1).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:32678",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 4) and (3, -5). At what x-value does the line cross the x-axis?",
+  "o": [
+   "4/3",
+   "−4/3",
+   "4",
+   "3/4"
+  ],
+  "a": 0,
+  "e": "Eğim = (-5 − 4)/3 = −3. Doğru: y = −3x + 4. y = 0: x = 4/3.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:40597",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−7, −4) and (−1, −2)?",
+  "o": [
+   "(−4, −3)",
+   "(3, 1)",
+   "(6, 2)",
+   "(−3, −4)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−7 + (−1))/2, (−4 + (−2))/2) = (−4, −3).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:48516",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope −1 and y-intercept 2?",
+  "o": [
+   "y = −x + 2",
+   "y = 2x − 1",
+   "y = x + 2",
+   "y = −x − 2"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = −x + 2.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:56435",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope 1 and y-intercept 2?",
+  "o": [
+   "y = x + 2",
+   "y = 2x + 1",
+   "y = −x + 2",
+   "y = x − 2"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = x + 2.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:64354",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 5) and (3, 2). At what x-value does the line cross the x-axis?",
+  "o": [
+   "5",
+   "−5",
+   "1/5",
+   "51"
+  ],
+  "a": 0,
+  "e": "Eğim = (2 − 5)/3 = −1. Doğru: y = −1x + 5. y = 0: x = 5.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "Oranı ters yazmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:72273",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 3x + 2y = 24?",
+  "o": [
+   "8",
+   "12",
+   "24",
+   "−8"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 3x = 24. x = 8.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:80192",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 5x − 5?",
+  "o": [
+   "(4, 15)",
+   "(4, 25)",
+   "(4, 4)",
+   "(15, 4)"
+  ],
+  "a": 0,
+  "e": "x = 4 için y = 5·4 − 5 = 15.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:88111",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 2x + 4?",
+  "o": [
+   "(1, 6)",
+   "(1, −2)",
+   "(1, 7)",
+   "(6, 1)"
+  ],
+  "a": 0,
+  "e": "x = 1 için y = 2·1 + 4 = 6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:96030",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−4, −4) and (6, 0)?",
+  "o": [
+   "(1, −2)",
+   "(5, 2)",
+   "(10, 4)",
+   "(−2, 1)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−4 + 6)/2, (−4 + 0)/2) = (1, −2).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:103949",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope −2 and y-intercept 4?",
+  "o": [
+   "y = −2x + 4",
+   "y = 4x − 2",
+   "y = 2x + 4",
+   "y = −2x − 4"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = −2x + 4.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:111868",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 4x + 3?",
+  "o": [
+   "(1, 7)",
+   "(1, 1)",
+   "(1, 8)",
+   "(7, 1)"
+  ],
+  "a": 0,
+  "e": "x = 1 için y = 4·1 + 3 = 7.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:119787",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 2x − 1 passes through the point (−3, k). What is the value of k?",
+  "o": [
+   "−7",
+   "−2",
+   "−5",
+   "−8"
+  ],
+  "a": 0,
+  "e": "x yerine (−3) yaz: k = 2·(−3) − 1 = −7.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:127706",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 3) and (3, 9). At what x-value does the line cross the x-axis?",
+  "o": [
+   "−3/2",
+   "3/2",
+   "3",
+   "−2/3"
+  ],
+  "a": 0,
+  "e": "Eğim = (9 − 3)/3 = 2. Doğru: y = 2x + 3. y = 0: x = −3/2.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:135625",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 6 passes through (2, 4). What is the y-intercept of the line?",
+  "o": [
+   "−8",
+   "16",
+   "8",
+   "−2"
+  ],
+  "a": 0,
+  "e": "y = 6x + b. 4 = 6·2 + b. b = 4 − 12 = −8.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "x değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:143544",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 2) and (3, -7). At what x-value does the line cross the x-axis?",
+  "o": [
+   "2/3",
+   "−2/3",
+   "2",
+   "3/2"
+  ],
+  "a": 0,
+  "e": "Eğim = (-7 − 2)/3 = −3. Doğru: y = −3x + 2. y = 0: x = 2/3.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:151463",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 2x + 9 passes through the point (5, k). What is the value of k?",
+  "o": [
+   "19",
+   "16",
+   "1",
+   "28"
+  ],
+  "a": 0,
+  "e": "x yerine 5 yaz: k = 2·5 + 9 = 19.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:159382",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 3x + 5y = 24?",
+  "o": [
+   "8",
+   "24/5",
+   "24",
+   "−8"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 3x = 24. x = 8.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:167301",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 2x − 9 passes through the point (7, k). What is the value of k?",
+  "o": [
+   "5",
+   "23",
+   "−4",
+   "−2"
+  ],
+  "a": 0,
+  "e": "x yerine 7 yaz: k = 2·7 − 9 = 5.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın.",
+   "Katsayıyı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:175220",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 2) and (3, -4). At what x-value does the line cross the x-axis?",
+  "o": [
+   "1",
+   "−1",
+   "2",
+   "11"
+  ],
+  "a": 0,
+  "e": "Eğim = (-4 − 2)/3 = −2. Doğru: y = −2x + 2. y = 0: x = 1.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:183139",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope −3 and y-intercept −2?",
+  "o": [
+   "y = −3x − 2",
+   "y = −2x − 3",
+   "y = 3x − 2",
+   "y = −3x + 2"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = −3x − 2.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:191058",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (2, 3) and (8, 5)?",
+  "o": [
+   "(5, 4)",
+   "(3, 1)",
+   "(6, 2)",
+   "(4, 5)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((2 + 8)/2, (3 + 5)/2) = (5, 4).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:198977",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 5) and (3, -1). At what x-value does the line cross the x-axis?",
+  "o": [
+   "5/2",
+   "−5/2",
+   "5",
+   "2/5"
+  ],
+  "a": 0,
+  "e": "Eğim = (-1 − 5)/3 = −2. Doğru: y = −2x + 5. y = 0: x = 5/2.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:206896",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 6x − 7 passes through the point (1, k). What is the value of k?",
+  "o": [
+   "−1",
+   "13",
+   "−36",
+   "−6"
+  ],
+  "a": 0,
+  "e": "x yerine 1 yaz: k = 6·1 − 7 = −1.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın.",
+   "Katsayıyı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:214815",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 3x − 7 passes through the point (5, k). What is the value of k?",
+  "o": [
+   "8",
+   "1",
+   "22",
+   "−6"
+  ],
+  "a": 0,
+  "e": "x yerine 5 yaz: k = 3·5 − 7 = 8.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:230653",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 2 passes through (2, 2). What is the y-intercept of the line?",
+  "o": [
+   "−2",
+   "6",
+   "2",
+   "−1"
+  ],
+  "a": 0,
+  "e": "y = 2x + b. 2 = 2·2 + b. b = 2 − 4 = −2.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:238572",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 5x + 5?",
+  "o": [
+   "(4, 25)",
+   "(4, 15)",
+   "(4, 14)",
+   "(25, 4)"
+  ],
+  "a": 0,
+  "e": "x = 4 için y = 5·4 + 5 = 25.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:246491",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 3 passes through (3, −6). What is the y-intercept of the line?",
+  "o": [
+   "−15",
+   "3",
+   "15",
+   "−9"
+  ],
+  "a": 0,
+  "e": "y = 3x + b. −6 = 3·3 + b. b = −6 − 9 = −15.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "x değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:254410",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 7) and (3, 13). At what x-value does the line cross the x-axis?",
+  "o": [
+   "−7/2",
+   "7/2",
+   "7",
+   "−2/7"
+  ],
+  "a": 0,
+  "e": "Eğim = (13 − 7)/3 = 2. Doğru: y = 2x + 7. y = 0: x = −7/2.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:262329",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−5, −3) and (−3, 9)?",
+  "o": [
+   "(−4, 3)",
+   "(1, 6)",
+   "(2, 12)",
+   "(3, −4)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−5 + (−3))/2, (−3 + 9)/2) = (−4, 3).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:270248",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 3x + 9 passes through the point (1, k). What is the value of k?",
+  "o": [
+   "12",
+   "13",
+   "−6",
+   "30"
+  ],
+  "a": 0,
+  "e": "x yerine 1 yaz: k = 3·1 + 9 = 12.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:278167",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope −4 and y-intercept 3?",
+  "o": [
+   "y = −4x + 3",
+   "y = 3x − 4",
+   "y = 4x + 3",
+   "y = −4x − 3"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = −4x + 3.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:286086",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−6, 2) and (2, 8)?",
+  "o": [
+   "(−2, 5)",
+   "(4, 3)",
+   "(8, 6)",
+   "(5, −2)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−6 + 2)/2, (2 + 8)/2) = (−2, 5).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:294005",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 3 passes through (5, −1). What is the y-intercept of the line?",
+  "o": [
+   "−16",
+   "14",
+   "16",
+   "−4"
+  ],
+  "a": 0,
+  "e": "y = 3x + b. −1 = 3·5 + b. b = −1 − 15 = −16.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "x değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:301924",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 4x + 3y = −8?",
+  "o": [
+   "−2",
+   "−8/3",
+   "−8",
+   "2"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 4x = −8. x = −2.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:309843",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 4) and (3, 7). At what x-value does the line cross the x-axis?",
+  "o": [
+   "−4",
+   "4",
+   "−1/4",
+   "−41"
+  ],
+  "a": 0,
+  "e": "Eğim = (7 − 4)/3 = 1. Doğru: y = 1x + 4. y = 0: x = −4.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "Oranı ters yazmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:317762",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line passes through the points (0, 5) and (3, 11). At what x-value does the line cross the x-axis?",
+  "o": [
+   "−5/2",
+   "5/2",
+   "5",
+   "−2/5"
+  ],
+  "a": 0,
+  "e": "Eğim = (11 − 5)/3 = 2. Doğru: y = 2x + 5. y = 0: x = −5/2.",
+  "w": [
+   "",
+   "x eksenini keserken y = 0 yazıp işaretine dikkat etmelisin.",
+   "y-kesişimini x-kesişimi sanmışsın.",
+   "Oranı ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:325681",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 4x + 5y = −8?",
+  "o": [
+   "−2",
+   "−8/5",
+   "−8",
+   "2"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 4x = −8. x = −2.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:333600",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 3 passes through (2, 12). What is the y-intercept of the line?",
+  "o": [
+   "6",
+   "18",
+   "−6",
+   "9"
+  ],
+  "a": 0,
+  "e": "y = 3x + b. 12 = 3·2 + b. b = 12 − 6 = 6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "x değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:341519",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 4x + 5y = 16?",
+  "o": [
+   "4",
+   "16/5",
+   "16",
+   "−4"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 4x = 16. x = 4.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:349438",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 2x + 2y = 2?",
+  "o": [
+   "1",
+   "2",
+   "−1",
+   "4"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 2x = 2. x = 1.",
+  "w": [
+   "",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın.",
+   "Fazladan çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:357357",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the midpoint of the line segment with endpoints (−7, 0) and (3, 6)?",
+  "o": [
+   "(−2, 3)",
+   "(5, 3)",
+   "(10, 6)",
+   "(3, −2)"
+  ],
+  "a": 0,
+  "e": "Orta nokta: ((−7 + 3)/2, (0 + 6)/2) = (−2, 3).",
+  "w": [
+   "",
+   "Yarı farkı almışsın; orta nokta ortalamadır.",
+   "Farkı almışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:365276",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which equation represents the line with slope 5 and y-intercept −2?",
+  "o": [
+   "y = 5x − 2",
+   "y = −2x + 5",
+   "y = −5x − 2",
+   "y = 5x + 2"
+  ],
+  "a": 0,
+  "e": "y = mx + b: y = 5x − 2.",
+  "w": [
+   "",
+   "Eğim ile kesişimi yer değiştirmişsin.",
+   "Eğimin işaretini ters yazmışsın.",
+   "Sabitin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:373195",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 5x − 9 passes through the point (−3, k). What is the value of k?",
+  "o": [
+   "−24",
+   "−7",
+   "−6",
+   "−60"
+  ],
+  "a": 0,
+  "e": "x yerine (−3) yaz: k = 5·(−3) − 9 = −24.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:381114",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "The line y = 5x − 7 passes through the point (−4, k). What is the value of k?",
+  "o": [
+   "−27",
+   "−6",
+   "−13",
+   "−55"
+  ],
+  "a": 0,
+  "e": "x yerine (−4) yaz: k = 5·(−4) − 7 = −27.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:389033",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "A line with slope 6 passes through (4, 10). What is the y-intercept of the line?",
+  "o": [
+   "−14",
+   "34",
+   "14",
+   "4"
+  ],
+  "a": 0,
+  "e": "y = 6x + b. 10 = 6·4 + b. b = 10 − 24 = −14.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Çıkarmayı ters yapmışsın.",
+   "x değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:396952",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the x-intercept of the line 5x + 3y = 10?",
+  "o": [
+   "2",
+   "10/3",
+   "10",
+   "−2"
+  ],
+  "a": 0,
+  "e": "y = 0 koy: 5x = 10. x = 2.",
+  "w": [
+   "",
+   "y = 0 yerine x = 0 koymuşsun; bu y-kesişimini verir.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:2:404871",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following points lies on the line y = 5x − 4?",
+  "o": [
+   "(6, 26)",
+   "(6, 34)",
+   "(6, 7)",
+   "(26, 6)"
+  ],
+  "a": 0,
+  "e": "x = 6 için y = 5·6 − 4 = 26.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Çarpma yerine toplamışsın.",
+   "x ile y’yi yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:8922",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 3) and is parallel to the line y = 4x − 2. What is the y-intercept of the line?",
+  "o": [
+   "−1",
+   "−2",
+   "3",
+   "7"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (1, 3) noktası: 3 = 4 + b, b = −1.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:16841",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 5) and is parallel to the line y = 3x + 6. What is the y-intercept of the line?",
+  "o": [
+   "2",
+   "6",
+   "5",
+   "8"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (1, 5) noktası: 5 = 3 + b, b = 2.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:24760",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $24 plus $45 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 45x + 24",
+   "y = 24x + 45",
+   "y = 69x",
+   "y = 45x − 24"
+  ],
+  "a": 0,
+  "e": "Saatte $45, ve sabit $24: y = 45x + 24.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:32679",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, −3) and is parallel to the line y = 5x − 4. What is the y-intercept of the line?",
+  "o": [
+   "−8",
+   "−4",
+   "−3",
+   "2"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (1, −3) noktası: −3 = 5 + b, b = −8.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:40598",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (4, 6) and is parallel to the line y = 3x + 5. What is the y-intercept of the line?",
+  "o": [
+   "−6",
+   "5",
+   "6",
+   "18"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (4, 6) noktası: 6 = 12 + b, b = −6.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:48517",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $60 plus $53 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 53x + 60",
+   "y = 60x + 53",
+   "y = 113x",
+   "y = 53x − 60"
+  ],
+  "a": 0,
+  "e": "Saatte $53, ve sabit $60: y = 53x + 60.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:56436",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (4, −3) and is parallel to the line y = 3x + 4. What is the y-intercept of the line?",
+  "o": [
+   "−15",
+   "4",
+   "−3",
+   "9"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (4, −3) noktası: −3 = 12 + b, b = −15.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:64355",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 3) and is parallel to the line y = 4x + 3. What is the y-intercept of the line?",
+  "o": [
+   "−9",
+   "3",
+   "15",
+   "9"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (3, 3) noktası: 3 = 12 + b, b = −9.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:72274",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 8) and is parallel to the line y = 4x − 4. What is the y-intercept of the line?",
+  "o": [
+   "−4",
+   "8",
+   "20",
+   "4"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (3, 8) noktası: 8 = 12 + b, b = −4.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:80193",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 6) and is parallel to the line y = 2x − 3. What is the y-intercept of the line?",
+  "o": [
+   "4",
+   "−3",
+   "6",
+   "8"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 2. y = 2x + b ve (1, 6) noktası: 6 = 2 + b, b = 4.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:88112",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 6) and is parallel to the line y = 2x + 0. What is the y-intercept of the line?",
+  "o": [
+   "4",
+   "6",
+   "8",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 2. y = 2x + b ve (1, 6) noktası: 6 = 2 + b, b = 4.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:96031",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $44 plus $58 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 58x + 44",
+   "y = 44x + 58",
+   "y = 102x",
+   "y = 58x − 44"
+  ],
+  "a": 0,
+  "e": "Saatte $58, ve sabit $44: y = 58x + 44.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:103950",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 1) and is parallel to the line y = 3x + 6. What is the y-intercept of the line?",
+  "o": [
+   "−8",
+   "6",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (3, 1) noktası: 1 = 9 + b, b = −8.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:111869",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 3x + 3. What is its slope?",
+  "o": [
+   "−1/3",
+   "1/3",
+   "−3",
+   "3"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/3.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:119788",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (4, 3) and is parallel to the line y = 2x − 4. What is the y-intercept of the line?",
+  "o": [
+   "−5",
+   "−4",
+   "3",
+   "11"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 2. y = 2x + b ve (4, 3) noktası: 3 = 8 + b, b = −5.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:127707",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 0) and is parallel to the line y = 5x − 4. What is the y-intercept of the line?",
+  "o": [
+   "−5",
+   "−4",
+   "5",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (1, 0) noktası: 0 = 5 + b, b = −5.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Çıkarmak yerine toplamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:135626",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 2x − 5. What is its slope?",
+  "o": [
+   "−1/2",
+   "1/2",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/2.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:151464",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 2x − 8. What is its slope?",
+  "o": [
+   "−1/2",
+   "1/2",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/2.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:159383",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (4, 8) and is parallel to the line y = 4x − 2. What is the y-intercept of the line?",
+  "o": [
+   "−8",
+   "−2",
+   "8",
+   "24"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (4, 8) noktası: 8 = 16 + b, b = −8.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:167302",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, −3) and is parallel to the line y = 5x + 1. What is the y-intercept of the line?",
+  "o": [
+   "−18",
+   "1",
+   "−3",
+   "12"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (3, −3) noktası: −3 = 15 + b, b = −18.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:175221",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $74 plus $34 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 34x + 74",
+   "y = 74x + 34",
+   "y = 108x",
+   "y = 34x − 74"
+  ],
+  "a": 0,
+  "e": "Saatte $34, ve sabit $74: y = 34x + 74.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:183140",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 8) and is parallel to the line y = 3x − 2. What is the y-intercept of the line?",
+  "o": [
+   "2",
+   "−2",
+   "8",
+   "14"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (2, 8) noktası: 8 = 6 + b, b = 2.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:191059",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 3x − 5. What is its slope?",
+  "o": [
+   "−1/3",
+   "1/3",
+   "−3",
+   "3"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/3.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:198978",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, −2) and is parallel to the line y = 5x + 2. What is the y-intercept of the line?",
+  "o": [
+   "−7",
+   "2",
+   "−2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (1, −2) noktası: −2 = 5 + b, b = −7.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:206897",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 7x + 4. What is its slope?",
+  "o": [
+   "−1/7",
+   "1/7",
+   "−7",
+   "7"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/7.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:214816",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $30 plus $41 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 41x + 30",
+   "y = 30x + 41",
+   "y = 71x",
+   "y = 41x − 30"
+  ],
+  "a": 0,
+  "e": "Saatte $41, ve sabit $30: y = 41x + 30.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:222735",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $68 plus $42 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 42x + 68",
+   "y = 68x + 42",
+   "y = 110x",
+   "y = 42x − 68"
+  ],
+  "a": 0,
+  "e": "Saatte $42, ve sabit $68: y = 42x + 68.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:230654",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 8) and is parallel to the line y = 4x − 4. What is the y-intercept of the line?",
+  "o": [
+   "0",
+   "−4",
+   "8",
+   "16"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (2, 8) noktası: 8 = 8 + b, b = 0.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:238573",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 1) and is parallel to the line y = 3x − 2. What is the y-intercept of the line?",
+  "o": [
+   "−2",
+   "1",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (1, 1) noktası: 1 = 3 + b, b = −2.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:246492",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 2x − 1. What is its slope?",
+  "o": [
+   "−1/2",
+   "1/2",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/2.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:254411",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 2) and is parallel to the line y = 2x − 2. What is the y-intercept of the line?",
+  "o": [
+   "−4",
+   "−2",
+   "2",
+   "8"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 2. y = 2x + b ve (3, 2) noktası: 2 = 6 + b, b = −4.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:262330",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $67 plus $62 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 62x + 67",
+   "y = 67x + 62",
+   "y = 129x",
+   "y = 62x − 67"
+  ],
+  "a": 0,
+  "e": "Saatte $62, ve sabit $67: y = 62x + 67.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:270249",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 0) and is parallel to the line y = 5x + 1. What is the y-intercept of the line?",
+  "o": [
+   "−15",
+   "1",
+   "15",
+   "−14"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (3, 0) noktası: 0 = 15 + b, b = −15.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Çıkarmak yerine toplamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:278168",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, −1) and is parallel to the line y = 4x − 2. What is the y-intercept of the line?",
+  "o": [
+   "−9",
+   "−2",
+   "−1",
+   "7"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (2, −1) noktası: −1 = 8 + b, b = −9.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:286087",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 8x + 6. What is its slope?",
+  "o": [
+   "−1/8",
+   "1/8",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/8.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:294006",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A plumber charges a fixed fee of $80 plus $41 per hour. Which equation gives the total charge y, in dollars, for x hours of work?",
+  "o": [
+   "y = 41x + 80",
+   "y = 80x + 41",
+   "y = 121x",
+   "y = 41x − 80"
+  ],
+  "a": 0,
+  "e": "Saatte $41, ve sabit $80: y = 41x + 80.",
+  "w": [
+   "",
+   "Sabit ücret ile saat ücretini karıştırmışsın.",
+   "Sabit ücreti saat ücretine eklemişsin.",
+   "Sabit ücretin işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:301925",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 7) and is parallel to the line y = 2x + 0. What is the y-intercept of the line?",
+  "o": [
+   "3",
+   "7",
+   "11",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 2. y = 2x + b ve (2, 7) noktası: 7 = 4 + b, b = 3.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:309844",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 5) and is parallel to the line y = 3x + 0. What is the y-intercept of the line?",
+  "o": [
+   "−1",
+   "5",
+   "11",
+   "1"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (2, 5) noktası: 5 = 6 + b, b = −1.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:317763",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, −3) and is parallel to the line y = 3x + 5. What is the y-intercept of the line?",
+  "o": [
+   "−12",
+   "5",
+   "−3",
+   "6"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (3, −3) noktası: −3 = 9 + b, b = −12.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:325682",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 3) and is parallel to the line y = 5x + 0. What is the y-intercept of the line?",
+  "o": [
+   "−7",
+   "3",
+   "13",
+   "7"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (2, 3) noktası: 3 = 10 + b, b = −7.",
+  "w": [
+   "",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:333601",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 8) and is parallel to the line y = 3x + 1. What is the y-intercept of the line?",
+  "o": [
+   "−1",
+   "1",
+   "8",
+   "17"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (3, 8) noktası: 8 = 9 + b, b = −1.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:341520",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, −2) and is parallel to the line y = 3x + 4. What is the y-intercept of the line?",
+  "o": [
+   "−11",
+   "4",
+   "−2",
+   "7"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (3, −2) noktası: −2 = 9 + b, b = −11.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:349439",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 2x − 3. What is its slope?",
+  "o": [
+   "−1/2",
+   "1/2",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/2.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:357358",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 2) and is parallel to the line y = 3x + 2. What is the y-intercept of the line?",
+  "o": [
+   "−4",
+   "2",
+   "8",
+   "4"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 3. y = 3x + b ve (2, 2) noktası: 2 = 6 + b, b = −4.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Çıkarmak yerine toplamışsın.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:373196",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 8x + 8. What is its slope?",
+  "o": [
+   "−1/8",
+   "1/8",
+   "−8",
+   "8"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/8.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:381115",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (2, 2) and is parallel to the line y = 5x + 3. What is the y-intercept of the line?",
+  "o": [
+   "−8",
+   "3",
+   "2",
+   "12"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (2, 2) noktası: 2 = 10 + b, b = −8.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:389034",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (1, 3) and is parallel to the line y = 5x − 1. What is the y-intercept of the line?",
+  "o": [
+   "−2",
+   "−1",
+   "3",
+   "8"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (1, 3) noktası: 3 = 5 + b, b = −2.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:396953",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line is perpendicular to y = 7x − 5. What is its slope?",
+  "o": [
+   "−1/7",
+   "1/7",
+   "−7",
+   "7"
+  ],
+  "a": 0,
+  "e": "Dik doğruların eğimleri çarpımı −1 olur. Eğim = −1/7.",
+  "w": [
+   "",
+   "Sadece tersini almışsın; işaret de değişmeli.",
+   "Sadece işareti değiştirmişsin.",
+   "Paralel doğrunun eğimini vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:404872",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, −3) and is parallel to the line y = 4x + 2. What is the y-intercept of the line?",
+  "o": [
+   "−15",
+   "2",
+   "−3",
+   "9"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 4. y = 4x + b ve (3, −3) noktası: −3 = 12 + b, b = −15.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin2:3:412791",
+  "skill": "m-lin2",
+  "sec": "M",
+  "d": 3,
+  "q": "A line passes through the point (3, 8) and is parallel to the line y = 5x + 6. What is the y-intercept of the line?",
+  "o": [
+   "−7",
+   "6",
+   "8",
+   "23"
+  ],
+  "a": 0,
+  "e": "Paralel doğru eğimi 5. y = 5x + b ve (3, 8) noktası: 8 = 15 + b, b = −7.",
+  "w": [
+   "",
+   "Paralel doğrunun kesişimi farklı olur; sadece eğim aynıdır.",
+   "Verilen noktanın y değerini kesişim sanmışsın.",
+   "Çıkarmak yerine toplamışsın."
+  ]
+ }
+]

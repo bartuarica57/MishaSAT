@@ -1,0 +1,2249 @@
+[
+ {
+  "id": "g:r-punc2:1:8920",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:16839",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:24758",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice correctly joins the two clauses?",
+  "o": [
+   "Maya studied hard, and she passed the exam.",
+   "Maya studied hard she passed the exam.",
+   "Maya studied hard, she passed the exam.",
+   "Maya studied hard and, she passed the exam."
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bağlaçla birleşirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:32677",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice is a complete and correctly punctuated sentence?",
+  "o": [
+   "After the concert ended, the crowd spilled into the street.",
+   "After the concert ended.",
+   "The crowd, spilling into the street after the concert.",
+   "Spilling into the street, after the concert ended and the crowd."
+  ],
+  "a": 0,
+  "e": "Tam cümle için ana cümle gerekir.",
+  "w": [
+   "",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:40596",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe calls for four ingredients ___ flour, butter, sugar, and eggs.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam bir cümleden (“The recipe calls for four ingredients”) sonra liste geliyor. Listeyi tanıtmak için iki nokta (:) kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir; liste değil.",
+   "Virgül, bağımsız cümleden sonra listeyi ayırmak için yeterli değil.",
+   "Bağımsız cümleden sonra listeyi tanıtmak için iki nokta gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:48515",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe kit contains the following ___ a map, a compass, and a flashlight.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam cümleden sonra liste gelirse iki nokta kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir.",
+   "Listeyi tanıtmak için virgül yetmez.",
+   "“The following” ifadesinden sonra liste iki nokta ile tanıtılır."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:56434",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe first plan was expensive ___ the second was affordable.",
+  "o": [
+   "; by contrast,",
+   ", by contrast,",
+   " by contrast,",
+   ": by contrast,"
+  ],
+  "a": 0,
+  "e": "“by contrast” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:72272",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:80191",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum has two main galleries ___ the Modern Wing and the Old Masters Hall.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam bir cümleden (“The museum has two main galleries”) sonra liste geliyor. Listeyi tanıtmak için iki nokta (:) kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir; liste değil.",
+   "Virgül, bağımsız cümleden sonra listeyi ayırmak için yeterli değil.",
+   "Bağımsız cümleden sonra listeyi tanıtmak için iki nokta gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:88110",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice is a complete and correctly punctuated sentence?",
+  "o": [
+   "Because the road was icy, the bus driver slowed down.",
+   "Because the road was icy.",
+   "The bus driver, slowing down because of the icy road.",
+   "Slowing down because the road was icy and the bus driver."
+  ],
+  "a": 0,
+  "e": "Bağımlı yan cümle + ana cümle: tam cümle.",
+  "w": [
+   "",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:96029",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaya loves astronomy ___ her brother prefers geology.",
+  "o": [
+   ";",
+   ",",
+   ":",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "İki ilişkili bağımsız cümle, bağlaç olmadan noktalı virgülle ayrılır.",
+  "w": [
+   "",
+   "İki bağımsız cümleyi virgül tek başına birleştiremez.",
+   "İkinci cümle birincinin açıklaması değil.",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:103948",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:111867",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPlease bring the following ___ a pencil, a calculator, and an ID.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam cümleden sonra liste gelirse iki nokta kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir.",
+   "Listeyi tanıtmak için virgül yetmez.",
+   "“The following” ifadesinden sonra liste iki nokta ile tanıtılır."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:119786",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:167300",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe requires the following ___ flour, sugar, and eggs.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam cümleden sonra liste gelirse iki nokta kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir.",
+   "Listeyi tanıtmak için virgül yetmez.",
+   "“The following” ifadesinden sonra liste iki nokta ile tanıtılır."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:175219",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum opens at nine ___ it closes at five.",
+  "o": [
+   ";",
+   ",",
+   ":",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "İki ilişkili bağımsız cümle, bağlaç olmadan noktalı virgülle ayrılır.",
+  "w": [
+   "",
+   "İki bağımsız cümleyi virgül tek başına birleştiremez.",
+   "İkinci cümle birincinin açıklaması değil.",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:183138",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice is a complete and correctly punctuated sentence?",
+  "o": [
+   "Although the test was long, most students finished on time.",
+   "Although the test was long.",
+   "Most students, finishing on time although the test long.",
+   "Finishing on time, although the test was long and most students."
+  ],
+  "a": 0,
+  "e": "Tam cümle için ana cümle gerekir.",
+  "w": [
+   "",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda.",
+   "Tam bir cümle değil (fragment) ya da bozuk yapıda."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:191057",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "“nevertheless” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:214814",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice correctly joins the two clauses?",
+  "o": [
+   "The soup was cold, but the bread was warm.",
+   "The soup was cold the bread was warm.",
+   "The soup was cold, the bread was warm.",
+   "The soup was cold but, the bread was warm."
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bağlaçla birleşirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:230652",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe first novel is a mystery ___ the second is a romance.",
+  "o": [
+   ";",
+   ",",
+   ":",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "İki ilişkili bağımsız cümle, bağlaç olmadan noktalı virgülle ayrılır.",
+  "w": [
+   "",
+   "İki bağımsız cümleyi virgül tek başına birleştiremez.",
+   "İkinci cümle birincinin açıklaması değil.",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:238571",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club offers three activities ___ hiking, climbing, and kayaking.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam bir cümleden (“The club offers three activities”) sonra liste geliyor. Listeyi tanıtmak için iki nokta (:) kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir; liste değil.",
+   "Virgül, bağımsız cümleden sonra listeyi ayırmak için yeterli değil.",
+   "Bağımsız cümleden sonra listeyi tanıtmak için iki nokta gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:262328",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:270247",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSome students walk to school ___ others ride the bus.",
+  "o": [
+   ";",
+   ",",
+   ":",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "İki ilişkili bağımsız cümle, bağlaç olmadan noktalı virgülle ayrılır.",
+  "w": [
+   "",
+   "İki bağımsız cümleyi virgül tek başına birleştiremez.",
+   "İkinci cümle birincinin açıklaması değil.",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:278166",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice correctly joins the two clauses?",
+  "o": [
+   "The train was late, so we missed the first act.",
+   "The train was late we missed the first act.",
+   "The train was late, we missed the first act.",
+   "The train was late, missed the first act."
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bağlaçla birleşirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül).",
+   "Cümleler yanlış birleşmiş (run-on, comma splice ya da yanlış virgül)."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:294004",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:301923",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe museum was crowded all morning ___ the afternoon was much quieter.",
+  "o": [
+   "; by contrast,",
+   ", by contrast,",
+   " by contrast,",
+   ": by contrast,"
+  ],
+  "a": 0,
+  "e": "“by contrast” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:309842",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMany animals hibernate in winter ___ bears sleep through most of the season.",
+  "o": [
+   "; for example,",
+   ", for example,",
+   " for example,",
+   ": for example,"
+  ],
+  "a": 0,
+  "e": "“for example” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:389032",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:396951",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe road was closed for repairs ___ traffic backed up for miles.",
+  "o": [
+   "; as a result,",
+   ", as a result,",
+   " as a result,",
+   ": as a result,"
+  ],
+  "a": 0,
+  "e": "“as a result” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:460303",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:507817",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:579088",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:610764",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:642440",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:666197",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHeavy snow fell overnight ___ schools closed for the day.",
+  "o": [
+   "; as a result,",
+   ", as a result,",
+   " as a result,",
+   ": as a result,"
+  ],
+  "a": 0,
+  "e": "“as a result” gibi bağlayıcı ifadeden önce noktalı virgül ya da nokta gerekir, sonra virgül gelir.",
+  "w": [
+   "",
+   "Virgül tek başına iki bağımsız cümleyi bağlayamaz (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir.",
+   "İki nokta bağlayıcı ifade için kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:713711",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:729549",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe team needs two things ___ more practice and better equipment.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam bir cümleden (“The team needs two things”) sonra liste geliyor. Listeyi tanıtmak için iki nokta (:) kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir; liste değil.",
+   "Virgül, bağımsız cümleden sonra listeyi ayırmak için yeterli değil.",
+   "Bağımsız cümleden sonra listeyi tanıtmak için iki nokta gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:769144",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:784982",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:848334",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:880010",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe kit includes three items ___ a map, a compass, and a flashlight.",
+  "o": [
+   ":",
+   ";",
+   ",",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "Tam bir cümleden (“The kit includes three items”) sonra liste geliyor. Listeyi tanıtmak için iki nokta (:) kullanılır.",
+  "w": [
+   "",
+   "Noktalı virgülden sonra bağımsız cümle gerekir; liste değil.",
+   "Virgül, bağımsız cümleden sonra listeyi ayırmak için yeterli değil.",
+   "Bağımsız cümleden sonra listeyi tanıtmak için iki nokta gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:903767",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:911686",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:998795",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1038390",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1077985",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1149256",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1188851",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1323474",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:1:1355150",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:32678",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:64354",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:143544",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:175220",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:198977",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:254410",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:317762",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:428628",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:499899",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:523656",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:650360",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:697874",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:792902",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:816659",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:832497",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:967120",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:975039",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:998796",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1093824",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1236366",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1434341",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1600640",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1687749",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1719425",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1893643",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:1949076",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2059942",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2075780",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2242079",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2519244",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2717219",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2748895",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2764733",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2820166",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:2946870",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaria studied every night ___ she earned the top score.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:3239873",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:3311144",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; moreover,",
+   ", moreover,",
+   " moreover,",
+   ": moreover,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (moreover) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:3786284",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:3944664",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   ", so",
+   "; so",
+   ", so,",
+   ". so"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (so) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:3952583",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:4150558",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:2:4198072",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe orchestra rehearsed for months ___ the performance still had mistakes.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:32679",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:48517",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOur trip will take us to ___ Lisbon, Madrid, and Rome.",
+  "o": [
+   "(noktalama yok)",
+   ":",
+   ";",
+   ","
+  ],
+  "a": 0,
+  "e": "“Our trip will take us to” fiili nesnesini bekliyor; cümle tamamlanmadan iki nokta konmaz. Noktalama gerekmez.",
+  "w": [
+   "",
+   "Fiilden hemen sonra iki nokta konmaz; cümle henüz tamamlanmadı.",
+   "Fiilden sonra noktalı virgül konmaz.",
+   "Fiil ile nesnesi arasına virgül konmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:96031",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe calls for ___ flour, butter, sugar, and eggs.",
+  "o": [
+   "(noktalama yok)",
+   ":",
+   ";",
+   ","
+  ],
+  "a": 0,
+  "e": "“The recipe calls for” fiili nesnesini bekliyor; cümle tamamlanmadan iki nokta konmaz. Noktalama gerekmez.",
+  "w": [
+   "",
+   "Fiilden hemen sonra iki nokta konmaz; cümle henüz tamamlanmadı.",
+   "Fiilden sonra noktalı virgül konmaz.",
+   "Fiil ile nesnesi arasına virgül konmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:111869",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe kit includes ___ a map, a compass, and a flashlight.",
+  "o": [
+   "(noktalama yok)",
+   ":",
+   ";",
+   ","
+  ],
+  "a": 0,
+  "e": "“The kit includes” fiili nesnesini bekliyor; cümle tamamlanmadan iki nokta konmaz. Noktalama gerekmez.",
+  "w": [
+   "",
+   "Fiilden hemen sonra iki nokta konmaz; cümle henüz tamamlanmadı.",
+   "Fiilden sonra noktalı virgül konmaz.",
+   "Fiil ile nesnesi arasına virgül konmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:214816",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe experiment failed twice ___ the team tried a third approach.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:230654",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; consequently,",
+   ", consequently,",
+   " consequently,",
+   ": consequently,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (consequently) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:262330",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival draws thousands of visitors ___ local hotels fill up quickly.",
+  "o": [
+   ", but",
+   "; but",
+   ", but,",
+   ". but"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (but) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:286087",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe committee consists of ___ three teachers, two parents, and a student.",
+  "o": [
+   "(noktalama yok)",
+   ":",
+   ";",
+   ","
+  ],
+  "a": 0,
+  "e": "“The committee consists of” fiili nesnesini bekliyor; cümle tamamlanmadan iki nokta konmaz. Noktalama gerekmez.",
+  "w": [
+   "",
+   "Fiilden hemen sonra iki nokta konmaz; cümle henüz tamamlanmadı.",
+   "Fiilden sonra noktalı virgül konmaz.",
+   "Fiil ile nesnesi arasına virgül konmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:539495",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe river flooded last spring ___ the town built higher walls.",
+  "o": [
+   "; therefore,",
+   ", therefore,",
+   " therefore,",
+   ": therefore,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (therefore) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:626604",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   ", yet",
+   "; yet",
+   ", yet,",
+   ". yet"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (yet) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:800822",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:895850",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   ", and",
+   "; and",
+   ", and,",
+   ". and"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümleyi bağlaçla (and) birleştirirken bağlaçtan önce virgül konur.",
+  "w": [
+   "",
+   "Noktalı virgül bağlaçla birlikte kullanılmaz.",
+   "Bağlaçtan sonra gereksiz virgül konmuş.",
+   "Nokta cümleyi bitirir; küçük harfle bağlaç ile yeni cümle başlatılmaz."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:1481856",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe bridge was closed for repairs ___ drivers took a longer route.",
+  "o": [
+   "; meanwhile,",
+   ", meanwhile,",
+   " meanwhile,",
+   ": meanwhile,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (meanwhile) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:2645949",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is very light ___ it feels fragile in the hand.",
+  "o": [
+   "; nevertheless,",
+   ", nevertheless,",
+   " nevertheless,",
+   ": nevertheless,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (nevertheless) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ },
+ {
+  "id": "g:r-punc2:3:3358659",
+  "skill": "r-punc2",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe recipe seems simple ___ it takes years to master.",
+  "o": [
+   "; however,",
+   ", however,",
+   " however,",
+   ": however,"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bir bağlayıcı ifadeyle (however) birleşiyor: önünde noktalı virgül ya da nokta gerekir, ardından virgül gelir.",
+  "w": [
+   "",
+   "Virgül iki bağımsız cümleyi tek başına bağlayamaz: virgül bileşimi (comma splice).",
+   "Noktalama olmadan iki bağımsız cümle birleşir (run-on).",
+   "İki nokta, bağlayıcı ifade için değil açıklama/liste için kullanılır; burada yanlış."
+  ]
+ }
+]

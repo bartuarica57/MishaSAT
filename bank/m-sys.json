@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-sys:1:8920",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 10 and x − y = −4, what is the value of x?",
+  "o": [
+   "3",
+   "7",
+   "14",
+   "6"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 6, x = 3. Sonra y = 7.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:16839",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 11 and x − y = −3, what is the value of x?",
+  "o": [
+   "4",
+   "7",
+   "14",
+   "8"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 8, x = 4. Sonra y = 7.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:24758",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 26 and their difference is 22. What is the larger number?",
+  "o": [
+   "24",
+   "2",
+   "26",
+   "22"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 48. Büyük sayı 24.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:32677",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 9 and y = 2, what is the value of x?",
+  "o": [
+   "7",
+   "9",
+   "2",
+   "11"
+  ],
+  "a": 0,
+  "e": "y = 2 yerine yaz: x + 2 = 9. x = 7.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:40596",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 12 and x − y = 6, what is the value of x?",
+  "o": [
+   "9",
+   "3",
+   "12",
+   "6"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 18. x = 9.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:48515",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 11 and y = 4, what is the value of x?",
+  "o": [
+   "7",
+   "11",
+   "4",
+   "15"
+  ],
+  "a": 0,
+  "e": "y = 4 yerine yaz: x + 4 = 11. x = 7.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:56434",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 4x and x + y = 40, what is the value of x?",
+  "o": [
+   "8",
+   "32",
+   "40",
+   "33"
+  ],
+  "a": 0,
+  "e": "y yerine 4x koy: x + 4x = 5x = 40. x = 8.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:64353",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 10 and x − y = 2, what is the value of x?",
+  "o": [
+   "6",
+   "4",
+   "10",
+   "2"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 12. x = 6.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:80191",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 24 and x − y = 6, what is the value of x?",
+  "o": [
+   "15",
+   "9",
+   "24",
+   "6"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 30. x = 15.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:88110",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 12 and y = 9, what is the value of x?",
+  "o": [
+   "3",
+   "12",
+   "9",
+   "21"
+  ],
+  "a": 0,
+  "e": "y = 9 yerine yaz: x + 9 = 12. x = 3.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:96029",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 2x and x + y = 15, what is the value of x?",
+  "o": [
+   "5",
+   "10",
+   "15",
+   "11"
+  ],
+  "a": 0,
+  "e": "y yerine 2x koy: x + 2x = 3x = 15. x = 5.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:103948",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 5 and x − y = −1, what is the value of x?",
+  "o": [
+   "2",
+   "3",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 4, x = 2. Sonra y = 3.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:111867",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 15 and y = 3, what is the value of x?",
+  "o": [
+   "12",
+   "15",
+   "3",
+   "18"
+  ],
+  "a": 0,
+  "e": "y = 3 yerine yaz: x + 3 = 15. x = 12.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:119786",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 7 and x − y = 5, what is the value of x?",
+  "o": [
+   "6",
+   "1",
+   "2",
+   "12"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 12, x = 6. Sonra y = 1.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:127705",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 16 and x − y = 10, what is the value of x?",
+  "o": [
+   "13",
+   "3",
+   "16",
+   "10"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 26. x = 13.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:135624",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 9 and x − y = −3, what is the value of x?",
+  "o": [
+   "3",
+   "6",
+   "12",
+   "4"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 6, x = 3. Sonra y = 6.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:143543",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 51 muffins and bagels in one day. It sold 9 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "30",
+   "21",
+   "25.5",
+   "51"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 9. Toplam 2y + 9 = 51, y = 21. Çörek = 30.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:151462",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 17 and their difference is 5. What is the larger number?",
+  "o": [
+   "11",
+   "6",
+   "17",
+   "5"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 22. Büyük sayı 11.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:159381",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 29 and their difference is 27. What is the larger number?",
+  "o": [
+   "28",
+   "1",
+   "29",
+   "27"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 56. Büyük sayı 28.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:167300",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 32 muffins and bagels in one day. It sold 10 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "21",
+   "11",
+   "16",
+   "32"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 10. Toplam 2y + 10 = 32, y = 11. Çörek = 21.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:175219",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 3x and x + y = 28, what is the value of x?",
+  "o": [
+   "7",
+   "21",
+   "28",
+   "22"
+  ],
+  "a": 0,
+  "e": "y yerine 3x koy: x + 3x = 4x = 28. x = 7.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:183138",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 29 and their difference is 19. What is the larger number?",
+  "o": [
+   "24",
+   "5",
+   "29",
+   "19"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 48. Büyük sayı 24.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:191057",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 25 muffins and bagels in one day. It sold 3 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "14",
+   "11",
+   "12.5",
+   "25"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 3. Toplam 2y + 3 = 25, y = 11. Çörek = 14.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:206895",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 22 and y = 7, what is the value of x?",
+  "o": [
+   "15",
+   "22",
+   "7",
+   "29"
+  ],
+  "a": 0,
+  "e": "y = 7 yerine yaz: x + 7 = 22. x = 15.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:214814",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 18 and their difference is 16. What is the larger number?",
+  "o": [
+   "17",
+   "1",
+   "18",
+   "16"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 34. Büyük sayı 17.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:222733",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 29 and their difference is 25. What is the larger number?",
+  "o": [
+   "27",
+   "2",
+   "29",
+   "25"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 54. Büyük sayı 27.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:230652",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 5x and x + y = 66, what is the value of x?",
+  "o": [
+   "11",
+   "55",
+   "66",
+   "56"
+  ],
+  "a": 0,
+  "e": "y yerine 5x koy: x + 5x = 6x = 66. x = 11.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:238571",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 14 and x − y = 12, what is the value of x?",
+  "o": [
+   "13",
+   "1",
+   "14",
+   "12"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 26. x = 13.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:246490",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 18 and x − y = 2, what is the value of x?",
+  "o": [
+   "10",
+   "8",
+   "18",
+   "2"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 20. x = 10.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:254409",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 20 and y = 6, what is the value of x?",
+  "o": [
+   "14",
+   "20",
+   "6",
+   "26"
+  ],
+  "a": 0,
+  "e": "y = 6 yerine yaz: x + 6 = 20. x = 14.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:262328",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 6 and x − y = 0, what is the value of x?",
+  "o": [
+   "3",
+   "6",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 6, x = 3. Sonra y = 3.",
+  "w": [
+   "",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:270247",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 4x and x + y = 60, what is the value of x?",
+  "o": [
+   "12",
+   "48",
+   "60",
+   "49"
+  ],
+  "a": 0,
+  "e": "y yerine 4x koy: x + 4x = 5x = 60. x = 12.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:278166",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "The sum of two numbers is 20 and their difference is 6. What is the larger number?",
+  "o": [
+   "13",
+   "7",
+   "20",
+   "6"
+  ],
+  "a": 0,
+  "e": "Toplam ile farkı topla: 2x = 26. Büyük sayı 13.",
+  "w": [
+   "",
+   "Küçük sayıyı yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:286085",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 2x and x + y = 33, what is the value of x?",
+  "o": [
+   "11",
+   "22",
+   "33",
+   "23"
+  ],
+  "a": 0,
+  "e": "y yerine 2x koy: x + 2x = 3x = 33. x = 11.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:294004",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 14 and x − y = 0, what is the value of x?",
+  "o": [
+   "7",
+   "14",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 14, x = 7. Sonra y = 7.",
+  "w": [
+   "",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:301923",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 5x and x + y = 30, what is the value of x?",
+  "o": [
+   "5",
+   "25",
+   "30",
+   "26"
+  ],
+  "a": 0,
+  "e": "y yerine 5x koy: x + 5x = 6x = 30. x = 5.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:309842",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 37 muffins and bagels in one day. It sold 5 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "21",
+   "16",
+   "18.5",
+   "37"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 5. Toplam 2y + 5 = 37, y = 16. Çörek = 21.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:325680",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 9 and y = 7, what is the value of x?",
+  "o": [
+   "2",
+   "9",
+   "7",
+   "16"
+  ],
+  "a": 0,
+  "e": "y = 7 yerine yaz: x + 7 = 9. x = 2.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:333599",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 37 muffins and bagels in one day. It sold 3 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "20",
+   "17",
+   "18.5",
+   "37"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 3. Toplam 2y + 3 = 37, y = 17. Çörek = 20.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:341518",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 2x and x + y = 27, what is the value of x?",
+  "o": [
+   "9",
+   "18",
+   "27",
+   "19"
+  ],
+  "a": 0,
+  "e": "y yerine 2x koy: x + 2x = 3x = 27. x = 9.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:349437",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 8 and y = 5, what is the value of x?",
+  "o": [
+   "3",
+   "8",
+   "5",
+   "13"
+  ],
+  "a": 0,
+  "e": "y = 5 yerine yaz: x + 5 = 8. x = 3.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:357356",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 12 and x − y = 2, what is the value of x?",
+  "o": [
+   "7",
+   "5",
+   "12",
+   "2"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 14. x = 7.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:365275",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "A bakery sold 59 muffins and bagels in one day. It sold 3 more muffins than bagels. How many muffins did it sell?",
+  "o": [
+   "31",
+   "28",
+   "29.5",
+   "59"
+  ],
+  "a": 0,
+  "e": "Simit y ise çörek y + 3. Toplam 2y + 3 = 59, y = 28. Çörek = 31.",
+  "w": [
+   "",
+   "Simit sayısını vermişsin.",
+   "Toplamı ikiye bölmüşsün; fark dikkate alınmalı.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:373194",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 8 and y = 6, what is the value of x?",
+  "o": [
+   "2",
+   "8",
+   "6",
+   "14"
+  ],
+  "a": 0,
+  "e": "y = 6 yerine yaz: x + 6 = 8. x = 2.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Verilen y değerini yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:381113",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 3x and x + y = 16, what is the value of x?",
+  "o": [
+   "4",
+   "12",
+   "16",
+   "13"
+  ],
+  "a": 0,
+  "e": "y yerine 3x koy: x + 3x = 4x = 16. x = 4.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:389032",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 11 and x − y = −1, what is the value of x?",
+  "o": [
+   "5",
+   "6",
+   "12",
+   "10"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 10, x = 5. Sonra y = 6.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:396951",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If y = 3x and x + y = 44, what is the value of x?",
+  "o": [
+   "11",
+   "33",
+   "44",
+   "34"
+  ],
+  "a": 0,
+  "e": "y yerine 3x koy: x + 3x = 4x = 44. x = 11.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Denklemin sağ tarafını yazmışsın.",
+   "Hesabı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:404870",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 18 and x − y = 10, what is the value of x?",
+  "o": [
+   "14",
+   "4",
+   "18",
+   "10"
+  ],
+  "a": 0,
+  "e": "İki denklemi topla: 2x = 28. x = 14.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "İlk denklemin sağ tarafını yazmışsın.",
+   "İkinci denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:412789",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 5 and x − y = −3, what is the value of x?",
+  "o": [
+   "1",
+   "4",
+   "8",
+   "2"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 2, x = 1. Sonra y = 4.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:1:420708",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + y = 7 and x − y = 1, what is the value of x?",
+  "o": [
+   "4",
+   "3",
+   "6",
+   "8"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 2x = 8, x = 4. Sonra y = 3.",
+  "w": [
+   "",
+   "x yerine y'yi bulmuşsun.",
+   "Denklemleri çıkarmışsın ama 2'ye bölmemişsin.",
+   "Toplamı 2'ye bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:8921",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + y = 48 and x − y = 2. What is the value of x?",
+  "o": [
+   "10",
+   "8",
+   "18",
+   "48"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 5x = 50. x = 10.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:16840",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 3y = 12 and 2x − 2y = −4, what is the value of x + y?",
+  "o": [
+   "4",
+   "1",
+   "3",
+   "5"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 1, y = 3. Kontrol: 3·1+3·3 = 12. x + y = 4.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:24759",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "5x + y = 43 and x − y = 5. What is the value of x?",
+  "o": [
+   "8",
+   "3",
+   "11",
+   "43"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 6x = 48. x = 8.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:32678",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 2y = 26 and 2x − 4y = −22, what is the value of x + y?",
+  "o": [
+   "10",
+   "3",
+   "7",
+   "21"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 3, y = 7. Kontrol: 4·3+2·7 = 26. x + y = 10.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:40597",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "3x + y = 23 and x − y = 1. What is the value of x?",
+  "o": [
+   "6",
+   "5",
+   "11",
+   "23"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 4x = 24. x = 6.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:48516",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + 4y = 32 and 4x − 4y = 4. What is the value of x?",
+  "o": [
+   "6",
+   "5",
+   "11",
+   "−14"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 6x = 36. x = 6.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:56435",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "3x + 4y = 33 and 4x − 4y = −12. What is the value of x?",
+  "o": [
+   "3",
+   "6",
+   "9",
+   "−45"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 7x = 21. x = 3.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:64354",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 4y = 20 and 2x − 2y = 6, what is the value of x + y?",
+  "o": [
+   "5",
+   "4",
+   "1",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 4, y = 1. Kontrol: 4·4+4·1 = 20. x + y = 5.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:72273",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 10 and x − y = 6, what is the value of x² − y²?",
+  "o": [
+   "60",
+   "16",
+   "64",
+   "68"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 10 · 6 = 60.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:80192",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2x + 3y = 26 and 2x − 2y = 6, what is the value of x + y?",
+  "o": [
+   "11",
+   "7",
+   "4",
+   "28"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 7, y = 4. Kontrol: 2·7+3·4 = 26. x + y = 11.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:88111",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2x + 4y = 28 and 2x − 3y = −14, what is the value of x + y?",
+  "o": [
+   "8",
+   "2",
+   "6",
+   "12"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 2, y = 6. Kontrol: 2·2+4·6 = 28. x + y = 8.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:96030",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + y = 41 and x − y = 9. What is the value of x?",
+  "o": [
+   "10",
+   "1",
+   "11",
+   "41"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 5x = 50. x = 10.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:103949",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + 5y = 36 and 4x − 5y = −18. What is the value of x?",
+  "o": [
+   "3",
+   "6",
+   "9",
+   "−27"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 6x = 18. x = 3.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:119787",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 4x + 4 and y = −4x − 12?",
+  "o": [
+   "(−2, −4)",
+   "(−4, −2)",
+   "(−2, 4)",
+   "(2, −4)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 4x + 4 = −4x − 12. x = −2, y = −4.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:127706",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 2y = 12 and 2x − 4y = −8, what is the value of x + y?",
+  "o": [
+   "5",
+   "2",
+   "3",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 2, y = 3. Kontrol: 3·2+2·3 = 12. x + y = 5.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:135625",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 18 and x − y = 10, what is the value of x² − y²?",
+  "o": [
+   "180",
+   "28",
+   "224",
+   "212"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 18 · 10 = 180.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:143544",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 3y = 25 and 2x − 4y = −26, what is the value of x + y?",
+  "o": [
+   "8",
+   "1",
+   "7",
+   "9"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 1, y = 7. Kontrol: 4·1+3·7 = 25. x + y = 8.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:151463",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 2x − 4 and y = −2x + 20?",
+  "o": [
+   "(6, 8)",
+   "(8, 6)",
+   "(6, −8)",
+   "(−6, 8)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 2x − 4 = −2x + 20. x = 6, y = 8.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:159382",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 15 and x − y = 1, what is the value of x² − y²?",
+  "o": [
+   "15",
+   "16",
+   "224",
+   "113"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 15 · 1 = 15.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:167301",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 2x − 15 and y = −3x + 10?",
+  "o": [
+   "(5, −5)",
+   "(−5, 5)",
+   "(5, 5)",
+   "(−5, −5)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 2x − 15 = −3x + 10. x = 5, y = −5.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:175220",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 2y = 13 and 1x − 3y = −14, what is the value of x + y?",
+  "o": [
+   "6",
+   "1",
+   "5",
+   "7"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 1, y = 5. Kontrol: 3·1+2·5 = 13. x + y = 6.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:183139",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + 4y = 42 and 2x − 4y = −6. What is the value of x?",
+  "o": [
+   "9",
+   "6",
+   "15",
+   "3"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 4x = 36. x = 9.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:191058",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "5x + y = 59 and x − y = 7. What is the value of x?",
+  "o": [
+   "11",
+   "4",
+   "15",
+   "59"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 6x = 66. x = 11.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:198977",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 1y = 20 and 2x − 3y = −4, what is the value of x + y?",
+  "o": [
+   "8",
+   "4",
+   "16",
+   "9"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 4, y = 4. Kontrol: 4·4+1·4 = 20. x + y = 8.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Toplam yerine çarpım.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:206896",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "5x + 2y = 29 and 3x − 2y = 11. What is the value of x?",
+  "o": [
+   "5",
+   "2",
+   "7",
+   "9"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 8x = 40. x = 5.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:214815",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + 5y = 16 and 3x − 5y = −1. What is the value of x?",
+  "o": [
+   "3",
+   "2",
+   "5",
+   "−17"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 5x = 15. x = 3.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:222734",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2x + 1y = 9 and 2x − 1y = −5, what is the value of x + y?",
+  "o": [
+   "8",
+   "1",
+   "7",
+   "9"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 1, y = 7. Kontrol: 2·1+1·7 = 9. x + y = 8.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:230653",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 9 and x − y = 1, what is the value of x² − y²?",
+  "o": [
+   "9",
+   "10",
+   "80",
+   "41"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 9 · 1 = 9.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:238572",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 1y = 25 and 3x − 4y = −10, what is the value of x + y?",
+  "o": [
+   "13",
+   "6",
+   "7",
+   "42"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 6, y = 7. Kontrol: 3·6+1·7 = 25. x + y = 13.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:246491",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 11 and x − y = 1, what is the value of x² − y²?",
+  "o": [
+   "11",
+   "12",
+   "120",
+   "61"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 11 · 1 = 11.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:254410",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 3y = 33 and 1x − 2y = 0, what is the value of x + y?",
+  "o": [
+   "9",
+   "6",
+   "3",
+   "18"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 6, y = 3. Kontrol: 4·6+3·3 = 33. x + y = 9.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:262329",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + y = 21 and x − y = 9. What is the value of x?",
+  "o": [
+   "10",
+   "1",
+   "11",
+   "21"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 3x = 30. x = 10.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:270248",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 3x − 14 and y = −3x + 22?",
+  "o": [
+   "(6, 4)",
+   "(4, 6)",
+   "(6, −4)",
+   "(−6, 4)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 3x − 14 = −3x + 22. x = 6, y = 4.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:278167",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "x + 5y = 33 and 4x − 5y = 7. What is the value of x?",
+  "o": [
+   "8",
+   "5",
+   "13",
+   "3"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 5x = 40. x = 8.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Farkı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:286086",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "3x + y = 39 and x − y = 5. What is the value of x?",
+  "o": [
+   "11",
+   "6",
+   "17",
+   "39"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 4x = 44. x = 11.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:301924",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 13 and x − y = 7, what is the value of x² − y²?",
+  "o": [
+   "91",
+   "20",
+   "120",
+   "109"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 13 · 7 = 91.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:309843",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 1y = 12 and 2x − 4y = −6, what is the value of x + y?",
+  "o": [
+   "6",
+   "3",
+   "9",
+   "7"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 3, y = 3. Kontrol: 3·3+1·3 = 12. x + y = 6.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Toplam yerine çarpım.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:317762",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 1y = 19 and 2x − 3y = −1, what is the value of x + y?",
+  "o": [
+   "7",
+   "4",
+   "3",
+   "12"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 4, y = 3. Kontrol: 4·4+1·3 = 19. x + y = 7.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:325681",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 3x + 8 and y = −2x − 2?",
+  "o": [
+   "(−2, 2)",
+   "(2, −2)",
+   "(−2, −2)",
+   "(2, 2)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 3x + 8 = −2x − 2. x = −2, y = 2.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:333600",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 12 and x − y = 4, what is the value of x² − y²?",
+  "o": [
+   "48",
+   "16",
+   "128",
+   "80"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 12 · 4 = 48.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:341519",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 17 and x − y = 3, what is the value of x² − y²?",
+  "o": [
+   "51",
+   "20",
+   "280",
+   "149"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 17 · 3 = 51.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:349438",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 6 and x − y = 4, what is the value of x² − y²?",
+  "o": [
+   "24",
+   "10",
+   "20",
+   "26"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 6 · 4 = 24.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:357357",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "3x + y = 36 and x − y = 4. What is the value of x?",
+  "o": [
+   "10",
+   "6",
+   "16",
+   "36"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 4x = 40. x = 10.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "İlk denklemin sağ tarafını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:365276",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "5x + 2y = 51 and 2x − 2y = 12. What is the value of x?",
+  "o": [
+   "9",
+   "3",
+   "12",
+   "13"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 7x = 63. x = 9.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:373195",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + 2y = 16 and 2x − 2y = −4. What is the value of x?",
+  "o": [
+   "2",
+   "4",
+   "6",
+   "10"
+  ],
+  "a": 0,
+  "e": "Denklemleri topla: 6x = 12. x = 2.",
+  "w": [
+   "",
+   "x yerine y’yi vermişsin.",
+   "Toplamı yazmışsın.",
+   "Çıkarmayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:381114",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "Which ordered pair (x, y) is the solution to the system y = 5x + 10 and y = −5x − 20?",
+  "o": [
+   "(−3, −5)",
+   "(−5, −3)",
+   "(−3, 5)",
+   "(3, −5)"
+  ],
+  "a": 0,
+  "e": "İki ifadeyi eşitle: 5x + 10 = −5x − 20. x = −3, y = −5.",
+  "w": [
+   "",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters yazmışsın.",
+   "x’in işaretini ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:389033",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 20 and x − y = 6, what is the value of x² − y²?",
+  "o": [
+   "120",
+   "26",
+   "364",
+   "218"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 20 · 6 = 120.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:396952",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + y = 15 and x − y = 9, what is the value of x² − y²?",
+  "o": [
+   "135",
+   "24",
+   "144",
+   "153"
+  ],
+  "a": 0,
+  "e": "x² − y² = (x + y)(x − y) = 15 · 9 = 135.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Kareleri yanlış çıkarmışsın.",
+   "İşareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:404871",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 3y = 34 and 2x − 4y = 6, what is the value of x + y?",
+  "o": [
+   "9",
+   "7",
+   "2",
+   "14"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 7, y = 2. Kontrol: 4·7+3·2 = 34. x + y = 9.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Toplam yerine çarpım."
+  ]
+ },
+ {
+  "id": "g:m-sys:2:412790",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x + 3y = 9 and 1x − 3y = −5, what is the value of x + y?",
+  "o": [
+   "3",
+   "1",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "e": "Çözüm: x = 1, y = 2. Kontrol: 3·1+3·2 = 9. x + y = 3.",
+  "w": [
+   "",
+   "Sadece x'i bulmuşsun.",
+   "Sadece y'yi bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:8922",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $7 for children. A group buys 22 tickets for a total of $169. How many adult tickets did the group buy?",
+  "o": [
+   "15",
+   "7",
+   "21",
+   "11"
+  ],
+  "a": 0,
+  "e": "a + c = 22 ve 8a + 7c = 169. c = 22 − a yaz: 8a + 7(22 − a) = 169, a = 15.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:16841",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $9 for adults and $8 for children. A group buys 11 tickets for a total of $95. How many adult tickets did the group buy?",
+  "o": [
+   "7",
+   "4",
+   "11",
+   "6"
+  ],
+  "a": 0,
+  "e": "a + c = 11 ve 9a + 8c = 95. c = 11 − a yaz: 9a + 8(11 − a) = 95, a = 7.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:24760",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 4 more than twice another number. The sum of the two numbers is 13. What is the smaller number?",
+  "o": [
+   "3",
+   "10",
+   "4.5",
+   "9"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 4. Toplam 3x + 4 = 13. x = 3.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:32679",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $4 for children. A group buys 13 tickets for a total of $84. How many adult tickets did the group buy?",
+  "o": [
+   "8",
+   "5",
+   "11",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 13 ve 8a + 4c = 84. c = 13 − a yaz: 8a + 4(13 − a) = 84, a = 8.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:40598",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $14 for adults and $8 for children. A group buys 12 tickets for a total of $126. How many adult tickets did the group buy?",
+  "o": [
+   "5",
+   "7",
+   "9",
+   "6"
+  ],
+  "a": 0,
+  "e": "a + c = 12 ve 14a + 8c = 126. c = 12 − a yaz: 14a + 8(12 − a) = 126, a = 5.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:48517",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 6 more than twice another number. The sum of the two numbers is 39. What is the smaller number?",
+  "o": [
+   "11",
+   "28",
+   "16.5",
+   "33"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 6. Toplam 3x + 6 = 39. x = 11.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:56436",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $14 for adults and $4 for children. A group buys 14 tickets for a total of $106. How many adult tickets did the group buy?",
+  "o": [
+   "5",
+   "9",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "a + c = 14 ve 14a + 4c = 106. c = 14 − a yaz: 14a + 4(14 − a) = 106, a = 5.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:64355",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $12 for adults and $7 for children. A group buys 18 tickets for a total of $156. How many adult tickets did the group buy?",
+  "o": [
+   "6",
+   "12",
+   "13",
+   "8"
+  ],
+  "a": 0,
+  "e": "a + c = 18 ve 12a + 7c = 156. c = 18 − a yaz: 12a + 7(18 − a) = 156, a = 6.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:72274",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $13 for adults and $9 for children. A group buys 10 tickets for a total of $102. How many adult tickets did the group buy?",
+  "o": [
+   "3",
+   "7",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "a + c = 10 ve 13a + 9c = 102. c = 10 − a yaz: 13a + 9(10 − a) = 102, a = 3.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:80193",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $8 for children. A group buys 19 tickets for a total of $152. How many adult tickets did the group buy?",
+  "o": [
+   "16",
+   "3",
+   "19",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 19 ve 8a + 8c = 152. c = 19 − a yaz: 8a + 8(19 − a) = 152, a = 16.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:88112",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $8 for children. A group buys 18 tickets for a total of $144. How many adult tickets did the group buy?",
+  "o": [
+   "12",
+   "6",
+   "18",
+   "9"
+  ],
+  "a": 0,
+  "e": "a + c = 18 ve 8a + 8c = 144. c = 18 − a yaz: 8a + 8(18 − a) = 144, a = 12.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:96031",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 6 more than twice another number. The sum of the two numbers is 30. What is the smaller number?",
+  "o": [
+   "8",
+   "22",
+   "12",
+   "24"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 6. Toplam 3x + 6 = 30. x = 8.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:103950",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $13 for adults and $6 for children. A group buys 17 tickets for a total of $186. How many adult tickets did the group buy?",
+  "o": [
+   "12",
+   "5",
+   "14",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 17 ve 13a + 6c = 186. c = 17 − a yaz: 13a + 6(17 − a) = 186, a = 12.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:111869",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $11 and child tickets cost $7. A group bought 9 tickets for $87. How many adult tickets did the group buy?",
+  "o": [
+   "6",
+   "3",
+   "9",
+   "4.5"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 9 − A. 11A + 7(9 − A) = 87. Buradan A = 6.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Toplamı ikiye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:119788",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $15 for adults and $7 for children. A group buys 21 tickets for a total of $283. How many adult tickets did the group buy?",
+  "o": [
+   "17",
+   "4",
+   "19",
+   "13"
+  ],
+  "a": 0,
+  "e": "a + c = 21 ve 15a + 7c = 283. c = 21 − a yaz: 15a + 7(21 − a) = 283, a = 17.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:127707",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $9 for adults and $5 for children. A group buys 24 tickets for a total of $156. How many adult tickets did the group buy?",
+  "o": [
+   "9",
+   "15",
+   "17",
+   "11"
+  ],
+  "a": 0,
+  "e": "a + c = 24 ve 9a + 5c = 156. c = 24 − a yaz: 9a + 5(24 − a) = 156, a = 9.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:135626",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $10 and child tickets cost $5. A group bought 11 tickets for $90. How many adult tickets did the group buy?",
+  "o": [
+   "7",
+   "4",
+   "11",
+   "9"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 11 − A. 10A + 5(11 − A) = 90. Buradan A = 7.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:143545",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $8 for children. A group buys 19 tickets for a total of $152. How many adult tickets did the group buy?",
+  "o": [
+   "12",
+   "7",
+   "19",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 19 ve 8a + 8c = 152. c = 19 − a yaz: 8a + 8(19 − a) = 152, a = 12.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:151464",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $10 and child tickets cost $4. A group bought 19 tickets for $142. How many adult tickets did the group buy?",
+  "o": [
+   "11",
+   "8",
+   "19",
+   "14.2"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 19 − A. 10A + 4(19 − A) = 142. Buradan A = 11.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:159383",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $15 for adults and $9 for children. A group buys 21 tickets for a total of $225. How many adult tickets did the group buy?",
+  "o": [
+   "6",
+   "15",
+   "9",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 21 ve 15a + 9c = 225. c = 21 − a yaz: 15a + 9(21 − a) = 225, a = 6.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "İki fiyatı toplayıp bölmüşsün.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:167302",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $12 for adults and $4 for children. A group buys 11 tickets for a total of $68. How many adult tickets did the group buy?",
+  "o": [
+   "3",
+   "8",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "a + c = 11 ve 12a + 4c = 68. c = 11 − a yaz: 12a + 4(11 − a) = 68, a = 3.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:175221",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 2 more than twice another number. The sum of the two numbers is 44. What is the smaller number?",
+  "o": [
+   "14",
+   "30",
+   "21",
+   "42"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 2. Toplam 3x + 2 = 44. x = 14.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:183140",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $11 for adults and $9 for children. A group buys 20 tickets for a total of $198. How many adult tickets did the group buy?",
+  "o": [
+   "9",
+   "11",
+   "18",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 20 ve 11a + 9c = 198. c = 20 − a yaz: 11a + 9(20 − a) = 198, a = 9.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:191059",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $15 and child tickets cost $6. A group bought 17 tickets for $201. How many adult tickets did the group buy?",
+  "o": [
+   "11",
+   "6",
+   "17",
+   "13.4"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 17 − A. 15A + 6(17 − A) = 201. Buradan A = 11.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:198978",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $9 for adults and $4 for children. A group buys 13 tickets for a total of $92. How many adult tickets did the group buy?",
+  "o": [
+   "8",
+   "5",
+   "10",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 13 ve 9a + 4c = 92. c = 13 − a yaz: 9a + 4(13 − a) = 92, a = 8.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:206897",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $15 and child tickets cost $7. A group bought 12 tickets for $156. How many adult tickets did the group buy?",
+  "o": [
+   "9",
+   "3",
+   "12",
+   "10.4"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 12 − A. 15A + 7(12 − A) = 156. Buradan A = 9.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:214816",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 3 more than twice another number. The sum of the two numbers is 18. What is the smaller number?",
+  "o": [
+   "5",
+   "13",
+   "7.5",
+   "15"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 3. Toplam 3x + 3 = 18. x = 5.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:222735",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 4 more than twice another number. The sum of the two numbers is 43. What is the smaller number?",
+  "o": [
+   "13",
+   "30",
+   "19.5",
+   "39"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 4. Toplam 3x + 4 = 43. x = 13.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:230654",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $11 for adults and $9 for children. A group buys 21 tickets for a total of $221. How many adult tickets did the group buy?",
+  "o": [
+   "16",
+   "5",
+   "20",
+   "11"
+  ],
+  "a": 0,
+  "e": "a + c = 21 ve 11a + 9c = 221. c = 21 − a yaz: 11a + 9(21 − a) = 221, a = 16.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:238573",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $6 for children. A group buys 17 tickets for a total of $118. How many adult tickets did the group buy?",
+  "o": [
+   "8",
+   "9",
+   "15",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 17 ve 8a + 6c = 118. c = 17 − a yaz: 8a + 6(17 − a) = 118, a = 8.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:246492",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $15 and child tickets cost $4. A group bought 9 tickets for $80. How many adult tickets did the group buy?",
+  "o": [
+   "4",
+   "5",
+   "9",
+   "4.5"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 9 − A. 15A + 4(9 − A) = 80. Buradan A = 4.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Toplamı ikiye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:254411",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $12 for adults and $6 for children. A group buys 18 tickets for a total of $180. How many adult tickets did the group buy?",
+  "o": [
+   "12",
+   "6",
+   "15",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 18 ve 12a + 6c = 180. c = 18 − a yaz: 12a + 6(18 − a) = 180, a = 12.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:262330",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 7 more than twice another number. The sum of the two numbers is 46. What is the smaller number?",
+  "o": [
+   "13",
+   "33",
+   "19.5",
+   "39"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 7. Toplam 3x + 7 = 46. x = 13.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:270249",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $12 for adults and $5 for children. A group buys 12 tickets for a total of $102. How many adult tickets did the group buy?",
+  "o": [
+   "6",
+   "9",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "a + c = 12 ve 12a + 5c = 102. c = 12 − a yaz: 12a + 5(12 − a) = 102, a = 6.",
+  "w": [
+   "",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:278168",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $10 for adults and $5 for children. A group buys 13 tickets for a total of $100. How many adult tickets did the group buy?",
+  "o": [
+   "7",
+   "6",
+   "10",
+   "8"
+  ],
+  "a": 0,
+  "e": "a + c = 13 ve 10a + 5c = 100. c = 13 − a yaz: 10a + 5(13 − a) = 100, a = 7.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:286087",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $16 and child tickets cost $7. A group bought 9 tickets for $99. How many adult tickets did the group buy?",
+  "o": [
+   "4",
+   "5",
+   "9",
+   "4.5"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 9 − A. 16A + 7(9 − A) = 99. Buradan A = 4.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Toplamı ikiye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:294006",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "One number is 3 more than twice another number. The sum of the two numbers is 48. What is the smaller number?",
+  "o": [
+   "15",
+   "33",
+   "22.5",
+   "45"
+  ],
+  "a": 0,
+  "e": "Küçük sayı x ise büyük sayı 2x + 3. Toplam 3x + 3 = 48. x = 15.",
+  "w": [
+   "",
+   "Büyük sayıyı yazmışsın.",
+   "İlişkiyi yanlış kurmuşsun.",
+   "Farkı çıkarıp bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:301925",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $10 for adults and $9 for children. A group buys 16 tickets for a total of $150. How many adult tickets did the group buy?",
+  "o": [
+   "6",
+   "10",
+   "15",
+   "8"
+  ],
+  "a": 0,
+  "e": "a + c = 16 ve 10a + 9c = 150. c = 16 − a yaz: 10a + 9(16 − a) = 150, a = 6.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:309844",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $10 for adults and $8 for children. A group buys 17 tickets for a total of $152. How many adult tickets did the group buy?",
+  "o": [
+   "8",
+   "9",
+   "15",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 17 ve 10a + 8c = 152. c = 17 − a yaz: 10a + 8(17 − a) = 152, a = 8.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:317763",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $13 for adults and $4 for children. A group buys 12 tickets for a total of $111. How many adult tickets did the group buy?",
+  "o": [
+   "7",
+   "5",
+   "9",
+   "8"
+  ],
+  "a": 0,
+  "e": "a + c = 12 ve 13a + 4c = 111. c = 12 − a yaz: 13a + 4(12 − a) = 111, a = 7.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:325682",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $11 for adults and $7 for children. A group buys 17 tickets for a total of $131. How many adult tickets did the group buy?",
+  "o": [
+   "3",
+   "14",
+   "12",
+   "7"
+  ],
+  "a": 0,
+  "e": "a + c = 17 ve 11a + 7c = 131. c = 17 − a yaz: 11a + 7(17 − a) = 131, a = 3.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:333601",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $13 for adults and $9 for children. A group buys 10 tickets for a total of $106. How many adult tickets did the group buy?",
+  "o": [
+   "4",
+   "6",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "a + c = 10 ve 13a + 9c = 106. c = 10 − a yaz: 13a + 9(10 − a) = 106, a = 4.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:341520",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $12 for adults and $4 for children. A group buys 22 tickets for a total of $200. How many adult tickets did the group buy?",
+  "o": [
+   "14",
+   "8",
+   "17",
+   "13"
+  ],
+  "a": 0,
+  "e": "a + c = 22 ve 12a + 4c = 200. c = 22 − a yaz: 12a + 4(22 − a) = 200, a = 14.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:349439",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $10 and child tickets cost $5. A group bought 16 tickets for $140. How many adult tickets did the group buy?",
+  "o": [
+   "12",
+   "4",
+   "16",
+   "14"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 16 − A. 10A + 5(16 − A) = 140. Buradan A = 12.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:357358",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $11 for adults and $6 for children. A group buys 19 tickets for a total of $164. How many adult tickets did the group buy?",
+  "o": [
+   "10",
+   "9",
+   "15",
+   "11"
+  ],
+  "a": 0,
+  "e": "a + c = 19 ve 11a + 6c = 164. c = 19 − a yaz: 11a + 6(19 − a) = 164, a = 10.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:365277",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $10 and child tickets cost $6. A group bought 12 tickets for $84. How many adult tickets did the group buy?",
+  "o": [
+   "3",
+   "9",
+   "12",
+   "8.4"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 12 − A. 10A + 6(12 − A) = 84. Buradan A = 3.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:373196",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $16 and child tickets cost $8. A group bought 14 tickets for $200. How many adult tickets did the group buy?",
+  "o": [
+   "11",
+   "3",
+   "14",
+   "12.5"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 14 − A. 16A + 8(14 − A) = 200. Buradan A = 11.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:381115",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $10 for adults and $6 for children. A group buys 15 tickets for a total of $130. How many adult tickets did the group buy?",
+  "o": [
+   "10",
+   "5",
+   "13",
+   "8"
+  ],
+  "a": 0,
+  "e": "a + c = 15 ve 10a + 6c = 130. c = 15 − a yaz: 10a + 6(15 − a) = 130, a = 10.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:389034",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Tickets for a show cost $8 for adults and $7 for children. A group buys 20 tickets for a total of $144. How many adult tickets did the group buy?",
+  "o": [
+   "4",
+   "16",
+   "18",
+   "10"
+  ],
+  "a": 0,
+  "e": "a + c = 20 ve 8a + 7c = 144. c = 20 − a yaz: 8a + 7(20 − a) = 144, a = 4.",
+  "w": [
+   "",
+   "Çocuk biletlerini bulmuşsun.",
+   "Toplam parayı sadece yetişkin fiyatına bölmüşsün.",
+   "İki fiyatı toplayıp bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-sys:3:396953",
+  "skill": "m-sys",
+  "sec": "M",
+  "d": 3,
+  "q": "Adult tickets cost $15 and child tickets cost $5. A group bought 17 tickets for $165. How many adult tickets did the group buy?",
+  "o": [
+   "8",
+   "9",
+   "17",
+   "11"
+  ],
+  "a": 0,
+  "e": "Yetişkin A, çocuk 17 − A. 15A + 5(17 − A) = 165. Buradan A = 8.",
+  "w": [
+   "",
+   "Çocuk bilet sayısını vermişsin.",
+   "Toplam bilet sayısını yazmışsın.",
+   "Tüm biletleri yetişkin fiyatıyla bölmüşsün."
+  ]
+ }
+]

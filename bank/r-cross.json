@@ -1,0 +1,332 @@
+[
+ {
+  "id": "g:r-cross:2:8921",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nNew technologies frequently create jobs that did not previously exist.\n\nText 2\nTwo decades ago, no one worked as a social media manager or a drone pilot; today both are common occupations.",
+  "q": "Text 2 provides an example of which idea in Text 1?",
+  "o": [
+   "The creation of previously nonexistent jobs by new technology.",
+   "Technology eliminating all jobs.",
+   "Workers refusing new technology.",
+   "Jobs becoming easier to learn."
+  ],
+  "a": 0,
+  "e": "İki yeni meslek, teknolojinin yeni işler yarattığını gösteriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:16840",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nThe author argues that museums should offer free admission so that everyone can benefit from art and history.\n\nText 2\nThe author argues that modest admission fees help museums pay for conservation and should be kept, with free days for visitors who cannot afford them.",
+  "q": "Which choice best describes how the authors differ?",
+  "o": [
+   "Text 1 favors free admission for all, while Text 2 favors fees with some exceptions.",
+   "Text 1 opposes museums, while Text 2 supports them.",
+   "Both argue that museums should close.",
+   "Text 2 argues that art should be sold."
+  ],
+  "a": 0,
+  "e": "Fark: herkese ücretsiz giriş ile istisnalı ücret.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:24759",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nA word’s meaning can shift over time as speakers use it in new ways.\n\nText 2\nThe word “awful” once meant inspiring awe; today it usually describes something very bad.",
+  "q": "Text 2 provides an example of which idea in Text 1?",
+  "o": [
+   "A word changing meaning over time.",
+   "A word falling out of use.",
+   "Speakers inventing entirely new words.",
+   "Dictionaries disagreeing about meaning."
+  ],
+  "a": 0,
+  "e": "“Awful” kelimesi zamanla anlam değiştirmiş.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:32678",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nThe author claims that community radio remains the best way to reach rural listeners.\n\nText 2\nThe author claims that podcasts have overtaken radio even in rural areas.",
+  "q": "Which finding, if true, would most directly support the claim in Text 1 over the claim in Text 2?",
+  "o": [
+   "Surveys show that most rural households rely on radio for daily news and have limited internet access.",
+   "Podcast downloads increased in cities.",
+   "Radio stations have changed formats.",
+   "Many people enjoy music podcasts."
+  ],
+  "a": 0,
+  "e": "Kırsalda internet erişiminin sınırlı olması radyoyu destekler.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:48516",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nA historian argues that the invention of the telegraph ended regional isolation, since news that once took weeks could now cross a continent in minutes.\n\nText 2\nA second historian agrees that the telegraph sped up communication but notes that wires reached mostly towns along railroad lines, so rural areas often stayed isolated for decades.",
+  "q": "Which choice best describes how Text 2 relates to Text 1?",
+  "o": [
+   "It accepts part of Text 1’s claim but qualifies it with a limitation.",
+   "It rejects Text 1’s claim entirely.",
+   "It repeats Text 1’s evidence in different words.",
+   "It shifts to an unrelated invention."
+  ],
+  "a": 0,
+  "e": "Text 2 iddiayı kısmen kabul ediyor, ama bir sınır getiriyor.",
+  "w": [
+   "",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:64354",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nThe writer believes cities should build more housing to lower rents.\n\nText 2\nThe writer believes lowering rents also requires stronger tenant protections, since new construction alone may not help current renters.",
+  "q": "Which choice best describes how the authors differ?",
+  "o": [
+   "Text 1 emphasizes building housing, while Text 2 adds protections for tenants.",
+   "Both oppose any new construction.",
+   "Text 2 argues that rents should rise.",
+   "Text 1 focuses on tenant protections."
+  ],
+  "a": 0,
+  "e": "Text 2, inşaata ek olarak kiracı korumasını da gerektiriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:72273",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nLearning a second language in childhood improves attention and the ability to switch between tasks.\n\nText 2\nStudies of bilingual adults also show advantages in attention, suggesting that the benefits of knowing two languages last into adulthood.",
+  "q": "Which statement would both authors most likely agree with?",
+  "o": [
+   "Knowing two languages is associated with better attention.",
+   "Only children can learn second languages.",
+   "Bilingual people are always more intelligent.",
+   "Attention cannot be improved."
+  ],
+  "a": 0,
+  "e": "İkisi de iki dil bilmeyi dikkatle ilişkilendiriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:103949",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nMany urban planners argue that adding bike lanes always reduces traffic congestion, because commuters switch from cars to bicycles.\n\nText 2\nA recent traffic study found that in two of five cities, congestion rose after new bike lanes were added, since removing a lane for cars narrowed the road for everyone. The authors note that results depended on how many commuters actually switched.",
+  "q": "Based on the texts, how would the authors of Text 2 most likely respond to the claim in Text 1?",
+  "o": [
+   "By stating that the claim is too absolute, since the effect on congestion varied by city.",
+   "By agreeing that bike lanes always reduce congestion.",
+   "By arguing that bike lanes should be removed everywhere.",
+   "By claiming that commuters never switch to bicycles."
+  ],
+  "a": 0,
+  "e": "Text 2 sonuçların şehre göre değiştiğini gösteriyor; “her zaman” iddiasına karşı çıkıyor.",
+  "w": [
+   "",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:119787",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nSome economists argue that raising the minimum wage always costs jobs, since employers hire fewer workers when labor becomes more expensive.\n\nText 2\nA study of neighboring counties found that employment in fast-food restaurants did not fall after one county raised its minimum wage, though prices rose slightly.",
+  "q": "Based on the texts, how would the authors of Text 2 most likely respond to the claim in Text 1?",
+  "o": [
+   "By offering evidence that the claim does not always hold.",
+   "By agreeing that wages and jobs always move in opposite directions.",
+   "By arguing that prices never change when wages rise.",
+   "By recommending that all minimum wages be abolished."
+  ],
+  "a": 0,
+  "e": "Text 2, “her zaman” iddiasına karşı örnek veriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:135625",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nPublic transit reduces traffic by moving many riders in fewer vehicles.\n\nText 2\nCities that invest in frequent, reliable bus service see more riders leave their cars at home.",
+  "q": "Which statement would both authors most likely agree with?",
+  "o": [
+   "Good public transit can reduce the number of cars on the road.",
+   "All cities should build subways.",
+   "Riders prefer cars to buses.",
+   "Traffic cannot be reduced."
+  ],
+  "a": 0,
+  "e": "İkisi de toplu taşımanın araç sayısını azaltabileceğini söylüyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:198977",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nA scientist argues that the species’ decline is mainly caused by habitat loss.\n\nText 2\nAnother scientist argues that a disease is the main cause.",
+  "q": "Which finding, if true, would most directly support the claim in Text 1 over the claim in Text 2?",
+  "o": [
+   "Populations fell sharply in areas where forests were cleared, even where no disease was found.",
+   "The disease has been found in other species.",
+   "Forests are home to many animals.",
+   "Habitat maps were updated last year."
+  ],
+  "a": 0,
+  "e": "Hastalık olmayan yerlerde de düşüş olması habitat kaybını destekler.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:206896",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nCritics say that standardized tests measure only memorization, so they reveal little about a student’s ability to think.\n\nText 2\nA testing researcher counters that well-designed exams include reasoning tasks that cannot be solved by memorization alone, such as interpreting unfamiliar data.",
+  "q": "How would the researcher in Text 2 most likely respond to the critics in Text 1?",
+  "o": [
+   "By arguing that some tests do assess reasoning, which the critics overlook.",
+   "By admitting that tests assess nothing beyond memory.",
+   "By arguing that students should memorize more.",
+   "By proposing that testing be abolished."
+  ],
+  "a": 0,
+  "e": "Araştırmacı, iyi tasarlanmış sınavların akıl yürütmeyi de ölçtüğünü savunuyor.",
+  "w": [
+   "",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor.",
+   "Text 2’nin söylediğiyle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:230653",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nUrban gardens produce fresh vegetables in neighborhoods that lack grocery stores, and they give residents a place to meet.\n\nText 2\nCommunity gardens can also strengthen neighborhoods by bringing neighbors together, though they require volunteers to maintain them over time.",
+  "q": "Which statement would both authors most likely agree with?",
+  "o": [
+   "Community gardens can benefit the neighborhoods that host them.",
+   "Gardens are cheaper than grocery stores.",
+   "Gardens need no maintenance.",
+   "Volunteers should be paid."
+  ],
+  "a": 0,
+  "e": "İkisi de bahçelerin mahalleye fayda sağladığını söylüyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:262329",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nSpecies often adapt to human-altered environments, finding new food sources and shelter.\n\nText 2\nIn several cities, red foxes now den under porches and feed on discarded food, a lifestyle unknown to their rural ancestors.",
+  "q": "Text 2 provides an example of which idea in Text 1?",
+  "o": [
+   "Animals adapting to environments changed by humans.",
+   "Foxes becoming extinct in cities.",
+   "Humans protecting wild animals.",
+   "Rural environments being preserved."
+  ],
+  "a": 0,
+  "e": "Şehirdeki tilkiler, insan yapımı çevreye uyumun örneği.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-cross:2:381114",
+  "skill": "r-cross",
+  "sec": "RW",
+  "d": 2,
+  "p": "Text 1\nThe author contends that reading on paper is superior because readers recall more of what they read.\n\nText 2\nA review of studies notes that paper readers did recall more in some experiments, but the gap shrank when participants were experienced with screens and read at their own pace.",
+  "q": "Which choice best describes the relationship between the texts?",
+  "o": [
+   "Text 2 qualifies the claim in Text 1 by identifying conditions under which the difference shrinks.",
+   "Text 2 confirms Text 1 without reservation.",
+   "Text 2 argues that no one reads on paper.",
+   "Text 2 changes the topic to typing speed."
+  ],
+  "a": 0,
+  "e": "Text 2 iddiayı koşullara bağlayarak sınırlıyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ }
+]

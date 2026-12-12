@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-func:1:8920",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x + 6, what is the value of f(4)?",
+  "o": [
+   "18",
+   "13",
+   "6",
+   "30"
+  ],
+  "a": 0,
+  "e": "f(4) = 3·(4) + 6 = 18.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:16839",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x + 7, what is the value of f(1)?",
+  "o": [
+   "10",
+   "11",
+   "−4",
+   "24"
+  ],
+  "a": 0,
+  "e": "f(1) = 3·(1) + 7 = 10.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:24758",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 3, what is the value of f(−3)?",
+  "o": [
+   "−15",
+   "−2",
+   "−9",
+   "−24"
+  ],
+  "a": 0,
+  "e": "f(−3) = 4·(−3) − 3 = -15.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:32677",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x², what is the value of f(−3)?",
+  "o": [
+   "27",
+   "81",
+   "−9",
+   "12"
+  ],
+  "a": 0,
+  "e": "f(−3) = 3·((−3))² = 3·9 = 27.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:40596",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 4, what is the value of f(−2)?",
+  "o": [
+   "−12",
+   "−4",
+   "−2",
+   "−24"
+  ],
+  "a": 0,
+  "e": "f(−2) = 4·(−2) − 4 = −12.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:48515",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 2, what is the value of f(0)?",
+  "o": [
+   "−2",
+   "4",
+   "2",
+   "−1"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = −2.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-func:1:56434",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² + 2, what is the value of f(1)?",
+  "o": [
+   "3",
+   "4",
+   "9",
+   "−1"
+  ],
+  "a": 0,
+  "e": "f(1) = 1² + 2 = 1 + 2 = 3.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:64353",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x + 9, what is the value of f(−3)?",
+  "o": [
+   "0",
+   "−18",
+   "9",
+   "18"
+  ],
+  "a": 0,
+  "e": "f(−3) = 3·(−3) + 9 = 0.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:72272",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x + 1, what is the value of f(4)?",
+  "o": [
+   "21",
+   "10",
+   "19",
+   "25"
+  ],
+  "a": 0,
+  "e": "f(4) = 5·(4) + 1 = 21.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:80191",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 6x + 8, what is the value of f(−5)?",
+  "o": [
+   "−22",
+   "−38",
+   "9",
+   "18"
+  ],
+  "a": 0,
+  "e": "f(−5) = 6·(−5) + 8 = −22.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:88110",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x², what is the value of f(4)?",
+  "o": [
+   "32",
+   "64",
+   "8",
+   "18"
+  ],
+  "a": 0,
+  "e": "f(4) = 2·(4)² = 2·16 = 32.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:96029",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x − 3, what is the value of f(8)?",
+  "o": [
+   "13",
+   "19",
+   "7",
+   "10"
+  ],
+  "a": 0,
+  "e": "f(8) = 2·8 − 3 = 13.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:103948",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x − 1, what is the value of f(4)?",
+  "o": [
+   "7",
+   "5",
+   "9",
+   "6"
+  ],
+  "a": 0,
+  "e": "f(4) = 2·(4) − 1 = 7.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:111867",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 7x − 4, what is the value of f(0)?",
+  "o": [
+   "−4",
+   "7",
+   "3",
+   "4"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = −4.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:119786",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 6, what is the value of f(2)?",
+  "o": [
+   "2",
+   "14",
+   "−16",
+   "3"
+  ],
+  "a": 0,
+  "e": "f(2) = 4·(2) − 6 = 2.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-func:1:127705",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 6x − 4, what is the value of f(−1)?",
+  "o": [
+   "−10",
+   "−2",
+   "1",
+   "−30"
+  ],
+  "a": 0,
+  "e": "f(−1) = 6·(−1) − 4 = −10.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:135624",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x + 5, what is the value of f(−1)?",
+  "o": [
+   "2",
+   "7",
+   "−8",
+   "12"
+  ],
+  "a": 0,
+  "e": "f(−1) = 3·(−1) + 5 = 2.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:143543",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 6x + 6, what is the value of f(0)?",
+  "o": [
+   "6",
+   "12",
+   "−6",
+   "7"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = 6.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-func:1:151462",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x², what is the value of f(3)?",
+  "o": [
+   "18",
+   "36",
+   "6",
+   "11"
+  ],
+  "a": 0,
+  "e": "f(3) = 2·(3)² = 2·9 = 18.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:159381",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x − 6, what is the value of f(2)?",
+  "o": [
+   "4",
+   "1",
+   "16",
+   "−20"
+  ],
+  "a": 0,
+  "e": "f(2) = 5·(2) − 6 = 4.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:167300",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x + 9, what is the value of f(0)?",
+  "o": [
+   "9",
+   "3",
+   "12",
+   "−9"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = 9.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:175219",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 1, what is the value of f(4)?",
+  "o": [
+   "15",
+   "7",
+   "9",
+   "17"
+  ],
+  "a": 0,
+  "e": "f(4) = 4² − 1 = 16 − 1 = 15.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:183138",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x², what is the value of f(−4)?",
+  "o": [
+   "48",
+   "144",
+   "−12",
+   "19"
+  ],
+  "a": 0,
+  "e": "f(−4) = 3·((−4))² = 3·16 = 48.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:191057",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 7, what is the value of f(−5)?",
+  "o": [
+   "18",
+   "−17",
+   "144",
+   "32"
+  ],
+  "a": 0,
+  "e": "f(−5) = (−5)² − 7 = 25 − 7 = 18.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:198976",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 3, what is the value of f(1)?",
+  "o": [
+   "−2",
+   "−1",
+   "4",
+   "−4"
+  ],
+  "a": 0,
+  "e": "f(1) = 1² − 3 = 1 − 3 = −2.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Negatif sayının karesini negatif almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:206895",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 8x + 4, what is the value of f(0)?",
+  "o": [
+   "4",
+   "8",
+   "12",
+   "−4"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = 4.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:214814",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x − 6, what is the value of f(4)?",
+  "o": [
+   "6",
+   "1",
+   "18",
+   "−6"
+  ],
+  "a": 0,
+  "e": "f(4) = 3·(4) − 6 = 6.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:222733",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x − 4, what is the value of f(2)?",
+  "o": [
+   "6",
+   "3",
+   "14",
+   "−10"
+  ],
+  "a": 0,
+  "e": "f(2) = 5·(2) − 4 = 6.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:230652",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² + 8, what is the value of f(5)?",
+  "o": [
+   "33",
+   "18",
+   "169",
+   "17"
+  ],
+  "a": 0,
+  "e": "f(5) = 5² + 8 = 25 + 8 = 33.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:238571",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 6x − 9, what is the value of f(1)?",
+  "o": [
+   "−3",
+   "15",
+   "−2",
+   "−48"
+  ],
+  "a": 0,
+  "e": "f(1) = 6·1 − 9 = −3.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:246490",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x + 7, what is the value of f(8)?",
+  "o": [
+   "47",
+   "33",
+   "20",
+   "75"
+  ],
+  "a": 0,
+  "e": "f(8) = 5·8 + 7 = 47.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:254409",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x², what is the value of f(−3)?",
+  "o": [
+   "18",
+   "36",
+   "−6",
+   "11"
+  ],
+  "a": 0,
+  "e": "f(−3) = 2·((−3))² = 2·9 = 18.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:262328",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x − 2, what is the value of f(3)?",
+  "o": [
+   "7",
+   "4",
+   "11",
+   "3"
+  ],
+  "a": 0,
+  "e": "f(3) = 3·(3) − 2 = 7.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:270247",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² + 4, what is the value of f(6)?",
+  "o": [
+   "40",
+   "16",
+   "100",
+   "32"
+  ],
+  "a": 0,
+  "e": "f(6) = 6² + 4 = 36 + 4 = 40.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:278166",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x + 7, what is the value of f(4)?",
+  "o": [
+   "15",
+   "13",
+   "1",
+   "22"
+  ],
+  "a": 0,
+  "e": "f(4) = 2·(4) + 7 = 15.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:286085",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 7, what is the value of f(4)?",
+  "o": [
+   "9",
+   "1",
+   "23",
+   "−23"
+  ],
+  "a": 0,
+  "e": "f(4) = 4² − 7 = 16 − 7 = 9.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Negatif sayının karesini negatif almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:294004",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x + 6, what is the value of f(2)?",
+  "o": [
+   "16",
+   "13",
+   "4",
+   "40"
+  ],
+  "a": 0,
+  "e": "f(2) = 5·(2) + 6 = 16.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:301923",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² + 6, what is the value of f(−3)?",
+  "o": [
+   "15",
+   "9",
+   "3",
+   "−3"
+  ],
+  "a": 0,
+  "e": "f(−3) = (−3)² + 6 = 9 + 6 = 15.",
+  "w": [
+   "",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Negatif sayının karesini negatif almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:317761",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x + 6, what is the value of f(−2)?",
+  "o": [
+   "−4",
+   "9",
+   "−16",
+   "20"
+  ],
+  "a": 0,
+  "e": "f(−2) = 5·(−2) + 6 = -4.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:325680",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x², what is the value of f(2)?",
+  "o": [
+   "8",
+   "16",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "f(2) = 2·(2)² = 2·4 = 8.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:333599",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 7, what is the value of f(0)?",
+  "o": [
+   "−7",
+   "4",
+   "−3",
+   "7"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = −7.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:341518",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 6, what is the value of f(2)?",
+  "o": [
+   "−2",
+   "16",
+   "10",
+   "−10"
+  ],
+  "a": 0,
+  "e": "f(2) = 2² − 6 = 4 − 6 = −2.",
+  "w": [
+   "",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Negatif sayının karesini negatif almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:349437",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 2x − 1, what is the value of f(0)?",
+  "o": [
+   "−1",
+   "2",
+   "1",
+   "−2"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = −1.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-func:1:357356",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 3x − 1, what is the value of f(6)?",
+  "o": [
+   "17",
+   "19",
+   "8",
+   "15"
+  ],
+  "a": 0,
+  "e": "f(6) = 3·6 − 1 = 17.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:365275",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 8x − 7, what is the value of f(0)?",
+  "o": [
+   "−7",
+   "8",
+   "1",
+   "7"
+  ],
+  "a": 0,
+  "e": "x = 0 yaz: f(0) = −7.",
+  "w": [
+   "",
+   "Eğimi yazmışsın.",
+   "Toplama yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:373194",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 5x², what is the value of f(4)?",
+  "o": [
+   "80",
+   "400",
+   "20",
+   "21"
+  ],
+  "a": 0,
+  "e": "f(4) = 5·(4)² = 5·16 = 80.",
+  "w": [
+   "",
+   "Katsayıyı da karelemişsin.",
+   "Kare almayı unutmuşsun.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:381113",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x − 6, what is the value of f(8)?",
+  "o": [
+   "26",
+   "38",
+   "6",
+   "8"
+  ],
+  "a": 0,
+  "e": "f(8) = 4·8 − 6 = 26.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:389032",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 4x + 4, what is the value of f(3)?",
+  "o": [
+   "16",
+   "11",
+   "8",
+   "28"
+  ],
+  "a": 0,
+  "e": "f(3) = 4·(3) + 4 = 16.",
+  "w": [
+   "",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Sabiti çarpmaya katmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:1:396951",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = x² − 4, what is the value of f(5)?",
+  "o": [
+   "21",
+   "6",
+   "1",
+   "29"
+  ],
+  "a": 0,
+  "e": "f(5) = 5² − 4 = 25 − 4 = 21.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sabiti de karelemişsin.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:1:404870",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 1,
+  "q": "If f(x) = 6x − 1, what is the value of f(−3)?",
+  "o": [
+   "−19",
+   "−17",
+   "2",
+   "−24"
+  ],
+  "a": 0,
+  "e": "f(−3) = 6·(−3) − 1 = −19.",
+  "w": [
+   "",
+   "Sabitin işaretini değiştirmişsin.",
+   "Çarpma yerine toplamışsın.",
+   "Sabiti de çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:8921",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 4 and f(k) = 40 for a positive number k, what is the value of k?",
+  "o": [
+   "6",
+   "36",
+   "40",
+   "−6"
+  ],
+  "a": 0,
+  "e": "k² + 4 = 40 → k² = 36 → k = 6 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:16840",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is linear. If f(3) = 5 and the slope of its graph is −4, what is the value of f(7)?",
+  "o": [
+   "−11",
+   "1",
+   "−23",
+   "−16"
+  ],
+  "a": 0,
+  "e": "x 4 birim artıyor; f −16 değişir. f(7) = 5 + (−4) · 4 = −11.",
+  "w": [
+   "",
+   "Eğimi x farkıyla çarpmamışsın.",
+   "x farkı yerine x’in kendisini kullanmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:24759",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² − 4 and f(k) = 77 for a positive number k, what is the value of k?",
+  "o": [
+   "9",
+   "81",
+   "77",
+   "−9"
+  ],
+  "a": 0,
+  "e": "k² − 4 = 77 → k² = 81 → k = 9 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:32678",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x² + 7x + 3, what is the value of f(−1)?",
+  "o": [
+   "−1",
+   "13",
+   "5",
+   "−4"
+  ],
+  "a": 0,
+  "e": "f(−1) = 3·1 − 7 + 3 = -1.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:40597",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² − 3 and f(k) = 22 for a positive number k, what is the value of k?",
+  "o": [
+   "5",
+   "25",
+   "22",
+   "−5"
+  ],
+  "a": 0,
+  "e": "k² − 3 = 22 → k² = 25 → k = 5 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:48516",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x + 2 and f(k) = 11, what is the value of k?",
+  "o": [
+   "3",
+   "11",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "3k + 2 = 11 → 3k = 9 → k = 3.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:56435",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x + 1 and f(k) = 13, what is the value of k?",
+  "o": [
+   "3",
+   "13",
+   "3.5",
+   "12"
+  ],
+  "a": 0,
+  "e": "4k + 1 = 13 → 4k = 12 → k = 3.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:64354",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x² − 5x + 6, what is the value of f(3)?",
+  "o": [
+   "27",
+   "57",
+   "135",
+   "21"
+  ],
+  "a": 0,
+  "e": "f(3) = 4·9 − 15 + 6 = 27.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:72273",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x − 7 and g(x) = x², what is the value of f(g(5))?",
+  "o": [
+   "68",
+   "64",
+   "8",
+   "−100"
+  ],
+  "a": 0,
+  "e": "Önce g(5) = 25. Sonra f(25) = 3·25 − 7 = 68.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:80192",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is linear. If f(3) = −4 and the slope of its graph is 4, what is the value of f(7)?",
+  "o": [
+   "12",
+   "24",
+   "16",
+   "13"
+  ],
+  "a": 0,
+  "e": "x 4 birim artıyor; f 16 değişir. f(7) = −4 + 4 · 4 = 12.",
+  "w": [
+   "",
+   "x farkı yerine x’in kendisini kullanmışsın.",
+   "Başlangıç değerini unutmuşsun.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-func:2:88111",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is linear. If f(5) = −4 and the slope of its graph is −3, what is the value of f(10)?",
+  "o": [
+   "−19",
+   "−7",
+   "−34",
+   "−15"
+  ],
+  "a": 0,
+  "e": "x 5 birim artıyor; f −15 değişir. f(10) = −4 + (−3) · 5 = −19.",
+  "w": [
+   "",
+   "Eğimi x farkıyla çarpmamışsın.",
+   "x farkı yerine x’in kendisini kullanmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:96030",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 5 and f(k) = 54 for a positive number k, what is the value of k?",
+  "o": [
+   "7",
+   "49",
+   "54",
+   "−7"
+  ],
+  "a": 0,
+  "e": "k² + 5 = 54 → k² = 49 → k = 7 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:103949",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x + 3 and f(k) = 18, what is the value of k?",
+  "o": [
+   "5",
+   "18",
+   "7",
+   "15"
+  ],
+  "a": 0,
+  "e": "3k + 3 = 18 → 3k = 15 → k = 5.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:111868",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is linear. If f(4) = −5 and the slope of its graph is 2, what is the value of f(8)?",
+  "o": [
+   "3",
+   "−3",
+   "11",
+   "8"
+  ],
+  "a": 0,
+  "e": "x 4 birim artıyor; f 8 değişir. f(8) = −5 + 2 · 4 = 3.",
+  "w": [
+   "",
+   "Eğimi x farkıyla çarpmamışsın.",
+   "x farkı yerine x’in kendisini kullanmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:119787",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = −6 and f(1) = −9. What is the value of f(6)?",
+  "o": [
+   "−24",
+   "−3",
+   "−36",
+   "−18"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = −3. f(x) = −3x − 6. f(6) = −24.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:127706",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 2x² − 1x + 2, what is the value of f(−2)?",
+  "o": [
+   "12",
+   "8",
+   "20",
+   "10"
+  ],
+  "a": 0,
+  "e": "f(−2) = 2·4 + 2 + 2 = 12.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:135625",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x − 9) is not defined when x is equal to which value?",
+  "o": [
+   "9",
+   "−9",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "Payda x − 9 = 0 olduğunda tanımsız. x = 9.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:143544",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 2x² + 6x + 3, what is the value of f(2)?",
+  "o": [
+   "23",
+   "−1",
+   "31",
+   "20"
+  ],
+  "a": 0,
+  "e": "f(2) = 2·4 + 12 + 3 = 23.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:151463",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = −6 and f(1) = −2. What is the value of f(9)?",
+  "o": [
+   "30",
+   "7",
+   "−54",
+   "36"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = 4. f(x) = 4x − 6. f(9) = 30.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:159382",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x + 3 and g(x) = x², what is the value of f(g(4))?",
+  "o": [
+   "51",
+   "225",
+   "15",
+   "96"
+  ],
+  "a": 0,
+  "e": "Önce g(4) = 16. Sonra f(16) = 3·16 + 3 = 51.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:167301",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = −7 and f(1) = −2. What is the value of f(3)?",
+  "o": [
+   "8",
+   "1",
+   "−21",
+   "15"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = 5. f(x) = 5x − 7. f(3) = 8.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:175220",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 2x² + 2x − 1, what is the value of f(−2)?",
+  "o": [
+   "3",
+   "11",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "e": "f(−2) = 2·4 − 4 − 1 = 3.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Sabit terimi unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-func:2:183139",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x + 9 and f(k) = 15, what is the value of k?",
+  "o": [
+   "2",
+   "15",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "3k + 9 = 15 → 3k = 6 → k = 2.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:191058",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 6 and f(k) = 70 for a positive number k, what is the value of k?",
+  "o": [
+   "8",
+   "64",
+   "70",
+   "−8"
+  ],
+  "a": 0,
+  "e": "k² + 6 = 70 → k² = 64 → k = 8 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:198977",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x² + 1x + 4, what is the value of f(−4)?",
+  "o": [
+   "64",
+   "72",
+   "256",
+   "60"
+  ],
+  "a": 0,
+  "e": "f(−4) = 4·16 − 4 + 4 = 64.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:206896",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = 7 and f(1) = 3. What is the value of f(5)?",
+  "o": [
+   "−13",
+   "8",
+   "35",
+   "−20"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = −4. f(x) = −4x + 7. f(5) = −13.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:214815",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = −2 and f(1) = −3. What is the value of f(8)?",
+  "o": [
+   "−10",
+   "5",
+   "−16",
+   "−8"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = −1. f(x) = −x − 2. f(8) = −10.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:222734",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 2x² + 7x − 2, what is the value of f(−3)?",
+  "o": [
+   "−5",
+   "37",
+   "13",
+   "−3"
+  ],
+  "a": 0,
+  "e": "f(−3) = 2·9 − 21 − 2 = -5.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:230653",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x + 7) is not defined when x is equal to which value?",
+  "o": [
+   "−7",
+   "7",
+   "1",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Payda x + 7 = 0 olduğunda tanımsız. x = −7.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:238572",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f is linear. If f(5) = 4 and the slope of its graph is 3, what is the value of f(7)?",
+  "o": [
+   "10",
+   "7",
+   "25",
+   "6"
+  ],
+  "a": 0,
+  "e": "x 2 birim artıyor; f 6 değişir. f(7) = 4 + 3 · 2 = 10.",
+  "w": [
+   "",
+   "Eğimi x farkıyla çarpmamışsın.",
+   "x farkı yerine x’in kendisini kullanmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:246491",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x + 6) is not defined when x is equal to which value?",
+  "o": [
+   "−6",
+   "6",
+   "1",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Payda x + 6 = 0 olduğunda tanımsız. x = −6.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:254410",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 5x² − 1x + 4, what is the value of f(2)?",
+  "o": [
+   "22",
+   "26",
+   "102",
+   "18"
+  ],
+  "a": 0,
+  "e": "f(2) = 5·4 − 2 + 4 = 22.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:262329",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 4 and f(k) = 8 for a positive number k, what is the value of k?",
+  "o": [
+   "2",
+   "4",
+   "8",
+   "−2"
+  ],
+  "a": 0,
+  "e": "k² + 4 = 8 → k² = 4 → k = 2 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:270248",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = −4 and f(1) = 2. What is the value of f(7)?",
+  "o": [
+   "38",
+   "9",
+   "−28",
+   "42"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = 6. f(x) = 6x − 4. f(7) = 38.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:278167",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 2x + 5 and f(k) = 13, what is the value of k?",
+  "o": [
+   "4",
+   "13",
+   "9",
+   "8"
+  ],
+  "a": 0,
+  "e": "2k + 5 = 13 → 2k = 8 → k = 4.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:286086",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 6 and f(k) = 22 for a positive number k, what is the value of k?",
+  "o": [
+   "4",
+   "16",
+   "22",
+   "−4"
+  ],
+  "a": 0,
+  "e": "k² + 6 = 22 → k² = 16 → k = 4 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:294005",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x + 4) is not defined when x is equal to which value?",
+  "o": [
+   "−4",
+   "4",
+   "1",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Payda x + 4 = 0 olduğunda tanımsız. x = −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:301924",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x − 4 and g(x) = x², what is the value of f(g(−3))?",
+  "o": [
+   "32",
+   "256",
+   "−16",
+   "40"
+  ],
+  "a": 0,
+  "e": "Önce g(−3) = 9. Sonra f(9) = 4·9 − 4 = 32.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:309843",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x² − 2x − 1, what is the value of f(−2)?",
+  "o": [
+   "15",
+   "7",
+   "39",
+   "16"
+  ],
+  "a": 0,
+  "e": "f(−2) = 3·4 + 4 − 1 = 15.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:317762",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 3x² − 2x + 3, what is the value of f(−3)?",
+  "o": [
+   "36",
+   "24",
+   "90",
+   "33"
+  ],
+  "a": 0,
+  "e": "f(−3) = 3·9 + 6 + 3 = 36.",
+  "w": [
+   "",
+   "Negatif sayıyı karelerken ve çarparken işareti kaybetmişsin.",
+   "Kare sadece x'e uygulanır, a'ya değil.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:325681",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x + 5 and g(x) = x², what is the value of f(g(−3))?",
+  "o": [
+   "41",
+   "49",
+   "−7",
+   "81"
+  ],
+  "a": 0,
+  "e": "Önce g(−3) = 9. Sonra f(9) = 4·9 + 5 = 41.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:333600",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x + 2) is not defined when x is equal to which value?",
+  "o": [
+   "−2",
+   "2",
+   "1",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Payda x + 2 = 0 olduğunda tanımsız. x = −2.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:341519",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 4x + 1 and g(x) = x², what is the value of f(g(3))?",
+  "o": [
+   "37",
+   "169",
+   "13",
+   "45"
+  ],
+  "a": 0,
+  "e": "Önce g(3) = 9. Sonra f(9) = 4·9 + 1 = 37.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:349438",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 5x + 2 and g(x) = x², what is the value of f(g(5))?",
+  "o": [
+   "127",
+   "729",
+   "27",
+   "175"
+  ],
+  "a": 0,
+  "e": "Önce g(5) = 25. Sonra f(25) = 5·25 + 2 = 127.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:2:357357",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = x² + 4 and f(k) = 20 for a positive number k, what is the value of k?",
+  "o": [
+   "4",
+   "16",
+   "20",
+   "−4"
+  ],
+  "a": 0,
+  "e": "k² + 4 = 20 → k² = 16 → k = 4 (pozitif).",
+  "w": [
+   "",
+   "Kare değerini yazmışsın.",
+   "Fonksiyon değerini yazmışsın.",
+   "Negatif kökü yazmışsın; k pozitif."
+  ]
+ },
+ {
+  "id": "g:m-func:2:365276",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 6x − 9 and f(k) = −15, what is the value of k?",
+  "o": [
+   "−1",
+   "−15",
+   "−4",
+   "−6"
+  ],
+  "a": 0,
+  "e": "6k − 9 = −15 → 6k = −6 → k = −1.",
+  "w": [
+   "",
+   "Fonksiyon değerini yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:373195",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = 4 and f(1) = 3. What is the value of f(4)?",
+  "o": [
+   "0",
+   "7",
+   "16",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = −1. f(x) = −x + 4. f(4) = 0.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:381114",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The linear function f satisfies f(0) = 5 and f(1) = 1. What is the value of f(4)?",
+  "o": [
+   "−11",
+   "5",
+   "20",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Eğim m = f(1) − f(0) = −4. f(x) = −4x + 5. f(4) = −11.",
+  "w": [
+   "",
+   "Eğimi n ile çarpmamışsın.",
+   "Başlangıç değerini çarpmışsın.",
+   "Başlangıç değerini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-func:2:389033",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "The function f(x) = 1/(x − 7) is not defined when x is equal to which value?",
+  "o": [
+   "7",
+   "−7",
+   "1",
+   "8"
+  ],
+  "a": 0,
+  "e": "Payda x − 7 = 0 olduğunda tanımsız. x = 7.",
+  "w": [
+   "",
+   "İşareti ters almışsın; payda sıfır olduğunda x = k.",
+   "Payı sıfır sanmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:2:396952",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 2,
+  "q": "If f(x) = 5x − 4 and g(x) = x², what is the value of f(g(−2))?",
+  "o": [
+   "16",
+   "196",
+   "−14",
+   "4"
+  ],
+  "a": 0,
+  "e": "Önce g(−2) = 4. Sonra f(4) = 5·4 − 4 = 16.",
+  "w": [
+   "",
+   "g(f(x)) hesaplamışsın; sıra ters.",
+   "g’yi uygulamamışsın.",
+   "Sabiti de karelemişsin."
+  ]
+ },
+ {
+  "id": "g:m-func:3:8922",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 3 and g(x) = 3x − 3, what is the value of f(g(2))?",
+  "o": [
+   "15",
+   "30",
+   "14",
+   "33"
+  ],
+  "a": 0,
+  "e": "g(2) = 3. f(3) = 4·3 + 3 = 15.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:16841",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 3 and g(x) = 3x + 1, what is the value of f(g(2))?",
+  "o": [
+   "17",
+   "22",
+   "14",
+   "49"
+  ],
+  "a": 0,
+  "e": "g(2) = 7. f(7) = 2·7 + 3 = 17.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:24760",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x³ + 3x, what is the value of f(2) + f(−2)?",
+  "o": [
+   "0",
+   "60",
+   "30",
+   "−30"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−2) = −f(2). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(2) değerini yazmışsın.",
+   "Yalnızca f(−2) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:32679",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 3 and g(x) = 2x − 3, what is the value of f(g(−4))?",
+  "o": [
+   "−19",
+   "−13",
+   "−16",
+   "55"
+  ],
+  "a": 0,
+  "e": "g(−4) = -11. f(-11) = 2·-11 + 3 = -19.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:40598",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 1 and g(x) = 3x + 3, what is the value of f(g(3))?",
+  "o": [
+   "23",
+   "18",
+   "17",
+   "60"
+  ],
+  "a": 0,
+  "e": "g(3) = 12. f(12) = 2·12 − 1 = 23.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:48517",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x³ + x, what is the value of f(1) + f(−1)?",
+  "o": [
+   "0",
+   "6",
+   "3",
+   "−3"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−1) = −f(1). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(1) değerini yazmışsın.",
+   "Yalnızca f(−1) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:56436",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 1 and g(x) = 5x − 1, what is the value of f(g(−4))?",
+  "o": [
+   "−43",
+   "−46",
+   "−30",
+   "189"
+  ],
+  "a": 0,
+  "e": "g(−4) = -21. f(-21) = 2·-21 − 1 = -43.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:64355",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x − 1 and g(x) = 4x − 1, what is the value of f(g(1))?",
+  "o": [
+   "8",
+   "7",
+   "5",
+   "6"
+  ],
+  "a": 0,
+  "e": "g(1) = 3. f(3) = 3·3 − 1 = 8.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:72274",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 3 and g(x) = 3x − 2, what is the value of f(g(4))?",
+  "o": [
+   "17",
+   "13",
+   "15",
+   "50"
+  ],
+  "a": 0,
+  "e": "g(4) = 10. f(10) = 2·10 − 3 = 17.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:80193",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 5 and g(x) = 5x + 2, what is the value of f(g(3))?",
+  "o": [
+   "56",
+   "72",
+   "31",
+   "238"
+  ],
+  "a": 0,
+  "e": "g(3) = 17. f(17) = 3·17 + 5 = 56.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:88112",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3 and g(x) = 4x + 2, what is the value of f(g(3))?",
+  "o": [
+   "45",
+   "50",
+   "26",
+   "168"
+  ],
+  "a": 0,
+  "e": "g(3) = 14. f(14) = 3·14 + 3 = 45.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:96031",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x³ + 2x, what is the value of f(2) + f(−2)?",
+  "o": [
+   "0",
+   "40",
+   "20",
+   "−20"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−2) = −f(2). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(2) değerini yazmışsın.",
+   "Yalnızca f(−2) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:103950",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3 and g(x) = 3x + 1, what is the value of f(g(−1))?",
+  "o": [
+   "−3",
+   "1",
+   "−2",
+   "−4"
+  ],
+  "a": 0,
+  "e": "g(−1) = -2. f(-2) = 3·-2 + 3 = -3.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-func:3:111869",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x − 3)/3",
+   "(x + 3)/3",
+   "x/3 − 3",
+   "3x − 3"
+  ],
+  "a": 0,
+  "e": "y = 3x + 3 yaz, x’i çöz: x = (y − 3)/3. x ve y’yi değiştir: f⁻¹(x) = (x − 3)/3.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:119788",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 5 and g(x) = 3x + 4, what is the value of f(g(1))?",
+  "o": [
+   "33",
+   "31",
+   "16",
+   "63"
+  ],
+  "a": 0,
+  "e": "g(1) = 7. f(7) = 4·7 + 5 = 33.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:127707",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 1 and g(x) = 4x − 2, what is the value of f(g(−2))?",
+  "o": [
+   "−39",
+   "−30",
+   "−17",
+   "70"
+  ],
+  "a": 0,
+  "e": "g(−2) = -10. f(-10) = 4·-10 + 1 = -39.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:135626",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 5, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 5)/2",
+   "(x − 5)/2",
+   "x/2 + 5",
+   "2x + 5"
+  ],
+  "a": 0,
+  "e": "y = 2x − 5 yaz, x’i çöz: x = (y + 5)/2. x ve y’yi değiştir: f⁻¹(x) = (x + 5)/2.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:143545",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3 and g(x) = 2x + 1, what is the value of f(g(2))?",
+  "o": [
+   "18",
+   "19",
+   "14",
+   "45"
+  ],
+  "a": 0,
+  "e": "g(2) = 5. f(5) = 3·5 + 3 = 18.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:151464",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 8, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 8)/2",
+   "(x − 8)/2",
+   "x/2 + 8",
+   "2x + 8"
+  ],
+  "a": 0,
+  "e": "y = 2x − 8 yaz, x’i çöz: x = (y + 8)/2. x ve y’yi değiştir: f⁻¹(x) = (x + 8)/2.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:159383",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x − 1 and g(x) = 3x − 3, what is the value of f(g(4))?",
+  "o": [
+   "35",
+   "42",
+   "24",
+   "135"
+  ],
+  "a": 0,
+  "e": "g(4) = 9. f(9) = 4·9 − 1 = 35.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:167302",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 2 and g(x) = 2x + 1, what is the value of f(g(−4))?",
+  "o": [
+   "−16",
+   "−19",
+   "−17",
+   "70"
+  ],
+  "a": 0,
+  "e": "g(−4) = -7. f(-7) = 2·-7 − 2 = -16.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:175221",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x³ − 3x, what is the value of f(3) + f(−3)?",
+  "o": [
+   "0",
+   "144",
+   "72",
+   "−72"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−3) = −f(3). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(3) değerini yazmışsın.",
+   "Yalnızca f(−3) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:183140",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 1 and g(x) = 3x − 1, what is the value of f(g(4))?",
+  "o": [
+   "45",
+   "50",
+   "28",
+   "187"
+  ],
+  "a": 0,
+  "e": "g(4) = 11. f(11) = 4·11 + 1 = 45.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:191059",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x − 5, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 5)/3",
+   "(x − 5)/3",
+   "x/3 + 5",
+   "3x + 5"
+  ],
+  "a": 0,
+  "e": "y = 3x − 5 yaz, x’i çöz: x = (y + 5)/3. x ve y’yi değiştir: f⁻¹(x) = (x + 5)/3.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:198978",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 3 and g(x) = 5x + 3, what is the value of f(g(−4))?",
+  "o": [
+   "−31",
+   "−22",
+   "85",
+   "−29"
+  ],
+  "a": 0,
+  "e": "g(−4) = -17. f(-17) = 2·-17 + 3 = -31.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-func:3:206897",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 5x + 4, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x − 4)/5",
+   "(x + 4)/5",
+   "x/5 − 4",
+   "5x − 4"
+  ],
+  "a": 0,
+  "e": "y = 5x + 4 yaz, x’i çöz: x = (y − 4)/5. x ve y’yi değiştir: f⁻¹(x) = (x − 4)/5.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:214816",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = x³ − 2x, what is the value of f(1) + f(−1)?",
+  "o": [
+   "0",
+   "−2",
+   "−1",
+   "1"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−1) = −f(1). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(1) değerini yazmışsın.",
+   "Yalnızca f(−1) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:222735",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x³ − 2x, what is the value of f(3) + f(−3)?",
+  "o": [
+   "0",
+   "150",
+   "75",
+   "−75"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−3) = −f(3). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(3) değerini yazmışsın.",
+   "Yalnızca f(−3) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:230654",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 4 and g(x) = 3x + 1, what is the value of f(g(4))?",
+  "o": [
+   "56",
+   "61",
+   "33",
+   "260"
+  ],
+  "a": 0,
+  "e": "g(4) = 13. f(13) = 4·13 + 4 = 56.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:238573",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 1 and g(x) = 2x + 3, what is the value of f(g(−1))?",
+  "o": [
+   "4",
+   "−1",
+   "−2",
+   "7"
+  ],
+  "a": 0,
+  "e": "g(−1) = 1. f(1) = 3·1 + 1 = 4.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-func:3:246492",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 1, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 1)/2",
+   "(x − 1)/2",
+   "x/2 + 1",
+   "2x + 1"
+  ],
+  "a": 0,
+  "e": "y = 2x − 1 yaz, x’i çöz: x = (y + 1)/2. x ve y’yi değiştir: f⁻¹(x) = (x + 1)/2.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:254411",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3 and g(x) = 5x − 2, what is the value of f(g(2))?",
+  "o": [
+   "27",
+   "43",
+   "17",
+   "72"
+  ],
+  "a": 0,
+  "e": "g(2) = 8. f(8) = 3·8 + 3 = 27.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:270249",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 1 and g(x) = 3x − 2, what is the value of f(g(−2))?",
+  "o": [
+   "−15",
+   "−11",
+   "24",
+   "−13"
+  ],
+  "a": 0,
+  "e": "g(−2) = -8. f(-8) = 2·-8 + 1 = -15.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-func:3:278168",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 2 and g(x) = 2x − 3, what is the value of f(g(−3))?",
+  "o": [
+   "−16",
+   "−11",
+   "−13",
+   "36"
+  ],
+  "a": 0,
+  "e": "g(−3) = -9. f(-9) = 2·-9 + 2 = -16.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:286087",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 6x + 6, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x − 6)/6",
+   "(x + 6)/6",
+   "x/6 − 6",
+   "6x − 6"
+  ],
+  "a": 0,
+  "e": "y = 6x + 6 yaz, x’i çöz: x = (y − 6)/6. x ve y’yi değiştir: f⁻¹(x) = (x − 6)/6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:294006",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x³ − 2x, what is the value of f(1) + f(−1)?",
+  "o": [
+   "0",
+   "2",
+   "1",
+   "−1"
+  ],
+  "a": 0,
+  "e": "f tek fonksiyondur (yalnızca tek dereceli terimler): f(−1) = −f(1). Toplam 0.",
+  "w": [
+   "",
+   "İki değeri toplayıp ikiye katlamışsın; f tek fonksiyon.",
+   "Yalnızca f(1) değerini yazmışsın.",
+   "Yalnızca f(−1) değerini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:301925",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x − 1 and g(x) = 5x − 1, what is the value of f(g(3))?",
+  "o": [
+   "41",
+   "39",
+   "22",
+   "112"
+  ],
+  "a": 0,
+  "e": "g(3) = 14. f(14) = 3·14 − 1 = 41.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:309844",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 1 and g(x) = 2x + 2, what is the value of f(g(2))?",
+  "o": [
+   "19",
+   "16",
+   "13",
+   "42"
+  ],
+  "a": 0,
+  "e": "g(2) = 6. f(6) = 3·6 + 1 = 19.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:317763",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 3 and g(x) = 4x − 2, what is the value of f(g(−4))?",
+  "o": [
+   "−33",
+   "−22",
+   "−23",
+   "90"
+  ],
+  "a": 0,
+  "e": "g(−4) = -18. f(-18) = 2·-18 + 3 = -33.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:325682",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x − 3 and g(x) = 5x − 3, what is the value of f(g(2))?",
+  "o": [
+   "18",
+   "12",
+   "10",
+   "21"
+  ],
+  "a": 0,
+  "e": "g(2) = 7. f(7) = 3·7 − 3 = 18.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:333601",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 1 and g(x) = 5x + 1, what is the value of f(g(4))?",
+  "o": [
+   "43",
+   "46",
+   "30",
+   "189"
+  ],
+  "a": 0,
+  "e": "g(4) = 21. f(21) = 2·21 + 1 = 43.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:341520",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x + 2 and g(x) = 2x − 3, what is the value of f(g(−4))?",
+  "o": [
+   "−42",
+   "−31",
+   "−25",
+   "154"
+  ],
+  "a": 0,
+  "e": "g(−4) = -11. f(-11) = 4·-11 + 2 = -42.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:349439",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x − 3, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 3)/2",
+   "(x − 3)/2",
+   "x/2 + 3",
+   "2x + 3"
+  ],
+  "a": 0,
+  "e": "y = 2x − 3 yaz, x’i çöz: x = (y + 3)/2. x ve y’yi değiştir: f⁻¹(x) = (x + 3)/2.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:357358",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 1 and g(x) = 5x − 2, what is the value of f(g(2))?",
+  "o": [
+   "25",
+   "33",
+   "15",
+   "56"
+  ],
+  "a": 0,
+  "e": "g(2) = 8. f(8) = 3·8 + 1 = 25.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:373196",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 6x + 8, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x − 8)/6",
+   "(x + 8)/6",
+   "x/6 − 8",
+   "6x − 8"
+  ],
+  "a": 0,
+  "e": "y = 6x + 8 yaz, x’i çöz: x = (y − 8)/6. x ve y’yi değiştir: f⁻¹(x) = (x − 8)/6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:381115",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x + 3 and g(x) = 4x − 2, what is the value of f(g(2))?",
+  "o": [
+   "21",
+   "34",
+   "15",
+   "54"
+  ],
+  "a": 0,
+  "e": "g(2) = 6. f(6) = 3·6 + 3 = 21.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:389034",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 4x − 3 and g(x) = 3x + 3, what is the value of f(g(2))?",
+  "o": [
+   "33",
+   "18",
+   "14",
+   "45"
+  ],
+  "a": 0,
+  "e": "g(2) = 9. f(9) = 4·9 − 3 = 33.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:396953",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 6x − 5, which of the following is the inverse function f⁻¹(x)?",
+  "o": [
+   "(x + 5)/6",
+   "(x − 5)/6",
+   "x/6 + 5",
+   "6x + 5"
+  ],
+  "a": 0,
+  "e": "y = 6x − 5 yaz, x’i çöz: x = (y + 5)/6. x ve y’yi değiştir: f⁻¹(x) = (x + 5)/6.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Bölmeyi sabite uygulamamışsın.",
+   "Ters fonksiyon yerine aynı fonksiyonu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:404872",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 2x + 3 and g(x) = 2x + 2, what is the value of f(g(−4))?",
+  "o": [
+   "−9",
+   "−8",
+   "−11",
+   "30"
+  ],
+  "a": 0,
+  "e": "g(−4) = -6. f(-6) = 2·-6 + 3 = -9.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-func:3:412791",
+  "skill": "m-func",
+  "sec": "M",
+  "d": 3,
+  "q": "If f(x) = 3x − 1 and g(x) = 4x − 2, what is the value of f(g(4))?",
+  "o": [
+   "41",
+   "42",
+   "25",
+   "154"
+  ],
+  "a": 0,
+  "e": "g(4) = 14. f(14) = 3·14 − 1 = 41.",
+  "w": [
+   "",
+   "Fonksiyonların sırasını karıştırmışsın: önce iç fonksiyon g.",
+   "Fonksiyonları toplamışsın.",
+   "Fonksiyonları çarpmışsın."
+  ]
+ }
+]

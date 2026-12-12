@@ -1,0 +1,758 @@
+[
+ {
+  "id": "g:r-concise:1:8920",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe new rule will ___ the problem.",
+  "o": [
+   "eliminate",
+   "completely eliminate",
+   "totally eradicate completely",
+   "entirely eliminate"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:16839",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe author wrote about her ___ in the village.",
+  "o": [
+   "plans",
+   "future plans",
+   "plans for the future ahead",
+   "forward plans for later"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:24758",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe report is ___ and easy to read.",
+  "o": [
+   "brief",
+   "short in length and brief",
+   "brief and short",
+   "concise and brief in length"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:32677",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe lecture focused ___ climate change.",
+  "o": [
+   "on",
+   "with respect to",
+   "in the area of",
+   "in connection with"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “on”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:40596",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe coach praised ___ player after the game.",
+  "o": [
+   "every",
+   "each and every",
+   "each and every single",
+   "every single and individual"
+  ],
+  "a": 0,
+  "e": "“Every” yeterlidir; diğerleri aynı fikri tekrarlıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:48515",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe store sells ___ kinds of tea.",
+  "o": [
+   "various",
+   "various different",
+   "several different various",
+   "a variety of different"
+  ],
+  "a": 0,
+  "e": "“Various” çeşitlilik anlamını zaten taşır.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:56434",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe project is ___.",
+  "o": [
+   "finished",
+   "completely finished",
+   "totally finished and complete",
+   "finished and completed"
+  ],
+  "a": 0,
+  "e": "“Finished” zaten bitmiş demektir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:72272",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe artist’s ___ was admired by critics.",
+  "o": [
+   "talent",
+   "natural born talent",
+   "innate natural talent",
+   "inborn natural talent"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:88110",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe speaker talked ___ the importance of sleep.",
+  "o": [
+   "about",
+   "in regard to",
+   "with reference to",
+   "in relation to"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “about”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:103948",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe shop gave every customer a ___ with their purchase.",
+  "o": [
+   "gift",
+   "free gift",
+   "complimentary free gift",
+   "gift for free"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:183138",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe package arrived ___ Friday.",
+  "o": [
+   "on",
+   "on the day of",
+   "in the day known as",
+   "during the span of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “on”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:278166",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe committee reviewed the ___ of the town before voting.",
+  "o": [
+   "history",
+   "past history",
+   "historical past",
+   "prior history"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:317761",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe film’s ___ was predictable.",
+  "o": [
+   "ending",
+   "final ending",
+   "concluding end",
+   "last and final ending"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:412789",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe scientists were surprised by the ___ of the experiment.",
+  "o": [
+   "result",
+   "end result",
+   "final outcome",
+   "ultimate end result"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:420708",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe coach asked the players to ___ the drill.",
+  "o": [
+   "repeat",
+   "repeat again",
+   "redo again",
+   "do over again"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:460303",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nResearchers hope to ___ the data by Friday.",
+  "o": [
+   "combine",
+   "combine together",
+   "merge together",
+   "join together"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:1:713711",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe ___ of the book is clear from the first page.",
+  "o": [
+   "purpose",
+   "purpose and aim",
+   "main purpose and goal",
+   "overall purpose and intent"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir; diğerleri aynı fikri tekrar ediyor (redundancy).",
+  "w": [
+   "",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir.",
+   "Gereksiz tekrar ya da uzatma içeriyor; aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:8921",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe software will ___ to its default settings.",
+  "o": [
+   "revert",
+   "revert back",
+   "go back and revert",
+   "return back"
+  ],
+  "a": 0,
+  "e": "“Revert” zaten geri dönmek demektir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:16840",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe report ___ the main findings.",
+  "o": [
+   "summarizes",
+   "gives a summary of",
+   "provides a summary regarding",
+   "makes a summarization of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “summarizes”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:40597",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThis is ___ the bridge closed.",
+  "o": [
+   "why",
+   "the reason why",
+   "the reason that why",
+   "the reason for the fact that"
+  ],
+  "a": 0,
+  "e": "“Why” tek başına nedeni belirtir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:48516",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe library will remain closed ___ Monday.",
+  "o": [
+   "until",
+   "up until the point in time of",
+   "up to and until",
+   "through to the time of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “until”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:56435",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe results were ___ the researchers expected.",
+  "o": [
+   "what",
+   "exactly what precisely",
+   "just what exactly",
+   "precisely and exactly what"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “what”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:64354",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe manager ___ the proposal.",
+  "o": [
+   "rejected",
+   "made a rejection of",
+   "gave a rejection to",
+   "was in rejection of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “rejected”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:72273",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nHer ___ in teaching helped her lead the workshop.",
+  "o": [
+   "experience",
+   "past experience",
+   "previous past experience",
+   "prior experience in the past"
+  ],
+  "a": 0,
+  "e": "“Experience” zaten geçmişe ait birikimdir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:80192",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe scientists ___ the data.",
+  "o": [
+   "analyzed",
+   "conducted an analysis of",
+   "performed an analysis on",
+   "made an analysis regarding"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “analyzed”.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir.",
+   "Aynı anlam daha az sözcükle verilebilir."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:103949",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe study was conducted ___ five years.",
+  "o": [
+   "over",
+   "during the period of",
+   "throughout the duration of",
+   "across the span of time of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “over”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:119787",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe team met ___ the plan on Monday.",
+  "o": [
+   "to discuss",
+   "in order to discuss",
+   "for the purpose of discussing",
+   "with the intention of discussing"
+  ],
+  "a": 0,
+  "e": "“To + fiil” aynı anlamı kısa verir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:183139",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe team met ___ the plan on Monday.",
+  "o": [
+   "to review",
+   "in order to review",
+   "for the purpose of reviewing",
+   "with the intention of reviewing"
+  ],
+  "a": 0,
+  "e": "“To + fiil” aynı anlamı kısa verir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:206896",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe team met ___ the plan on Monday.",
+  "o": [
+   "to approve",
+   "in order to approve",
+   "for the purpose of approveing",
+   "with the intention of approveing"
+  ],
+  "a": 0,
+  "e": "“To + fiil” aynı anlamı kısa verir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:278167",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\n___ the weather improves, the festival will resume.",
+  "o": [
+   "If",
+   "In the event that",
+   "In the case that",
+   "Under the circumstances that"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “If”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:325681",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe museum is ___ closed for renovation.",
+  "o": [
+   "currently",
+   "at this point in time",
+   "at the present moment in time",
+   "right now at present"
+  ],
+  "a": 0,
+  "e": "“Currently” aynı anlamı tek sözcükle verir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:365276",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nSeveral students ___ the lab each afternoon.",
+  "o": [
+   "visit",
+   "pay a visit to",
+   "make visits to",
+   "go and visit with"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “visit”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:373195",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe team met ___ the plan on Monday.",
+  "o": [
+   "to finalize",
+   "in order to finalize",
+   "for the purpose of finalizeing",
+   "with the intention of finalizeing"
+  ],
+  "a": 0,
+  "e": "“To + fiil” aynı anlamı kısa verir.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma ya da tekrar var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:460304",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe new bridge will ___ the commute for thousands of drivers.",
+  "o": [
+   "shorten",
+   "make shorter",
+   "bring about a reduction in the length of",
+   "cause the shortening of"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “shorten”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:745388",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe senator ___ the proposal at the meeting.",
+  "o": [
+   "opposed",
+   "was in opposition to",
+   "took a position against",
+   "expressed opposition against"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “opposed”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ },
+ {
+  "id": "g:r-concise:2:1125500",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?\n\nThe manager arrived late ___ traffic was heavy.",
+  "o": [
+   "because",
+   "due to the fact that",
+   "owing to the fact that",
+   "for the reason that"
+  ],
+  "a": 0,
+  "e": "En kısa seçenek aynı anlamı verir: “because”. Diğerleri aynı fikri uzatıyor.",
+  "w": [
+   "",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
+   "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
+  ]
+ }
+]

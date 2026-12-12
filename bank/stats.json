@@ -1,0 +1,363 @@
+{
+ "per": 50,
+ "skills": {
+  "m-arith": {
+   "name": "Order of Operations",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 13
+  },
+  "m-frac": {
+   "name": "Fractions & Decimals",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 12
+  },
+  "m-ratio": {
+   "name": "Ratios & Rates",
+   "sec": "M",
+   "count": 136,
+   "d1": 50,
+   "d2": 50,
+   "d3": 36,
+   "templates": 12
+  },
+  "m-lin1": {
+   "name": "Linear Equations in One Variable",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 12
+  },
+  "r-sv": {
+   "name": "Subject-Verb Agreement",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 25
+  },
+  "r-tense": {
+   "name": "Verb Tense",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 16
+  },
+  "r-pron": {
+   "name": "Pronouns",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 15
+  },
+  "r-punc1": {
+   "name": "Commas & Apostrophes",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 17
+  },
+  "m-lin2": {
+   "name": "Lines & Slope",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 14
+  },
+  "m-sys": {
+   "name": "Systems of Equations",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 11
+  },
+  "m-ineq": {
+   "name": "Linear Inequalities",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 10
+  },
+  "m-pct": {
+   "name": "Percent Problems",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 14
+  },
+  "m-stats": {
+   "name": "Mean, Median & Range",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 14
+  },
+  "m-prob": {
+   "name": "Probability",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 14
+  },
+  "m-geo": {
+   "name": "Area, Volume & Circles",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 16
+  },
+  "m-tri": {
+   "name": "Right Triangles",
+   "sec": "M",
+   "count": 113,
+   "d1": 50,
+   "d2": 50,
+   "d3": 13,
+   "templates": 13
+  },
+  "r-punc2": {
+   "name": "Sentence Boundaries",
+   "sec": "RW",
+   "count": 107,
+   "d1": 50,
+   "d2": 42,
+   "d3": 15,
+   "templates": 7
+  },
+  "r-trans": {
+   "name": "Transitions",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 15
+  },
+  "r-vocab": {
+   "name": "Words in Context",
+   "sec": "RW",
+   "count": 65,
+   "d1": 10,
+   "d2": 50,
+   "d3": 5,
+   "templates": 14
+  },
+  "r-parallel": {
+   "name": "Parallelism & Modifiers",
+   "sec": "RW",
+   "count": 74,
+   "d1": 31,
+   "d2": 30,
+   "d3": 13,
+   "templates": 11
+  },
+  "r-main": {
+   "name": "Main Idea & Details",
+   "sec": "RW",
+   "count": 68,
+   "d1": 50,
+   "d2": 13,
+   "d3": 5,
+   "templates": 9
+  },
+  "m-quad": {
+   "name": "Quadratics",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 13
+  },
+  "m-exp": {
+   "name": "Exponents & Growth",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 13
+  },
+  "m-func": {
+   "name": "Functions",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 12
+  },
+  "m-abs": {
+   "name": "Absolute Value",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 10
+  },
+  "m-circle": {
+   "name": "Circle Equations",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 9
+  },
+  "m-trig": {
+   "name": "Trigonometry Basics",
+   "sec": "M",
+   "count": 97,
+   "d1": 14,
+   "d2": 50,
+   "d3": 33,
+   "templates": 10
+  },
+  "r-infer": {
+   "name": "Inferences",
+   "sec": "RW",
+   "count": 108,
+   "d1": 50,
+   "d2": 50,
+   "d3": 8,
+   "templates": 10
+  },
+  "r-tone": {
+   "name": "Tone & Purpose",
+   "sec": "RW",
+   "count": 17,
+   "d1": 4,
+   "d2": 8,
+   "d3": 5,
+   "templates": 6
+  },
+  "r-evid": {
+   "name": "Evidence & Data",
+   "sec": "RW",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 16
+  },
+  "r-struct": {
+   "name": "Text Structure",
+   "sec": "RW",
+   "count": 18,
+   "d1": 12,
+   "d2": 0,
+   "d3": 6,
+   "templates": 7
+  },
+  "m-tangent": {
+   "name": "Discriminant & Tangents",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 9
+  },
+  "m-inf": {
+   "name": "Infinite / No Solution Parameters",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 8
+  },
+  "m-rad": {
+   "name": "Radical & Rational Equations",
+   "sec": "M",
+   "count": 142,
+   "d1": 50,
+   "d2": 50,
+   "d3": 42,
+   "templates": 10
+  },
+  "m-poly": {
+   "name": "Polynomials & Remainders",
+   "sec": "M",
+   "count": 150,
+   "d1": 50,
+   "d2": 50,
+   "d3": 50,
+   "templates": 14
+  },
+  "r-synth": {
+   "name": "Synthesis & Rhetorical Goals",
+   "sec": "RW",
+   "count": 109,
+   "d1": 50,
+   "d2": 50,
+   "d3": 9,
+   "templates": 8
+  },
+  "r-cross": {
+   "name": "Cross-Text Connections",
+   "sec": "RW",
+   "count": 15,
+   "d1": 0,
+   "d2": 15,
+   "d3": 0,
+   "templates": 6
+  },
+  "r-hard": {
+   "name": "Advanced Vocabulary",
+   "sec": "RW",
+   "count": 30,
+   "d1": 0,
+   "d2": 30,
+   "d3": 0,
+   "templates": 8
+  },
+  "r-concise": {
+   "name": "Concision & Style",
+   "sec": "RW",
+   "count": 36,
+   "d1": 17,
+   "d2": 19,
+   "d3": 0,
+   "templates": 11
+  }
+ },
+ "total": 4735,
+ "byD": {
+  "1": 1638,
+  "2": 1707,
+  "3": 1390
+ },
+ "mismatch": 0
+}

@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:r-sv:1:8920",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The row of trees, along with several other items, ___ still waiting to be reviewed.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “row” (tekil); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:16839",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The trees along the road, along with several other items, ___ ready for the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “trees” (çoğul); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:24758",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe average of the tickets ___ higher than expected.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the average” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “average” tekil; “of the …” ek bilgidir.",
+   "Özne “average” tekil; “of the …” ek bilgidir.",
+   "Özne “average” tekil; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:32677",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSeveral of the volunteers ___ already submitted their forms.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "is"
+  ],
+  "a": 0,
+  "e": "“Several” çoğul: “have submitted”.",
+  "w": [
+   "",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:40596",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe series of lectures in the east wing ___ available to the public.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "Özne “the series” tekil. Araya giren “of lectures” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “is”.",
+  "w": [
+   "",
+   "Özne “series” tekildir; “of lectures” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:48515",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe editor of the three novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the editor” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:56434",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe contractor and the contractor ___ scheduled to arrive at noon.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "İki özne “and” ile bağlı: çoğul “are”.",
+  "w": [
+   "",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:64353",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe group of students in the town hall ___ available to the public.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "Özne “the group” tekil. Araya giren “of students” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “is”.",
+  "w": [
+   "",
+   "Özne “group” tekildir; “of students” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:72272",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The collection of stamps, along with several other items, ___ missing from the shelf.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “collection” (tekil); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:80191",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe photographs of the album ___ open to the public.",
+  "o": [
+   "remain",
+   "remains",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "Özne “the photographs” çoğul. “Of the album” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “remain”.",
+  "w": [
+   "",
+   "Özne “photographs” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:88110",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSeveral of the applicants ___ already submitted their forms.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "is"
+  ],
+  "a": 0,
+  "e": "“Several” çoğul: “have submitted”.",
+  "w": [
+   "",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:96029",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students of the class ___ improved over the years.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "Özne “the students” çoğul. “Of the class” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “have”.",
+  "w": [
+   "",
+   "Özne “students” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:103948",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The box of old letters, along with several other items, ___ currently on display.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “box” (tekil); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:111867",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe publisher of the two novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the publisher” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:119786",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The stack of papers, along with several other items, ___ kept in the archive.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “stack” (tekil); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:127705",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe set of tools in the east wing ___ attracted a lot of attention.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "Özne “the set” tekil. Araya giren “of tools” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “has”.",
+  "w": [
+   "",
+   "Özne “set” tekildir; “of tools” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:143543",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe publisher of the four novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the publisher” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “publisher” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:151462",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe price of the supplies ___ higher than expected.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the price” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “price” tekil; “of the …” ek bilgidir.",
+   "Özne “price” tekil; “of the …” ek bilgidir.",
+   "Özne “price” tekil; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:159381",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe level of the tickets ___ higher than expected.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the level” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “level” tekil; “of the …” ek bilgidir.",
+   "Özne “level” tekil; “of the …” ek bilgidir.",
+   "Özne “level” tekil; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:167300",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author of the four novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the author” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:175219",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe posters of the exhibit ___ improved over the years.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "Özne “the posters” çoğul. “Of the exhibit” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “have”.",
+  "w": [
+   "",
+   "Özne “posters” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:183138",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSeveral of the engineers ___ already submitted their forms.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "is"
+  ],
+  "a": 0,
+  "e": "“Several” çoğul: “have submitted”.",
+  "w": [
+   "",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:191057",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEveryone in the main hall ___ invited to the ceremony.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Everyone” tekil: “is invited”.",
+  "w": [
+   "",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:198976",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe windows of the old house ___ popular with local visitors.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "Özne “the windows” çoğul. “Of the old house” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “seem”.",
+  "w": [
+   "",
+   "Özne “windows” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:206895",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe illustrator of the four novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the illustrator” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “illustrator” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “illustrator” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “illustrator” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:214814",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe cost of the tickets ___ higher than expected.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the cost” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “cost” tekil; “of the …” ek bilgidir.",
+   "Özne “cost” tekil; “of the …” ek bilgidir.",
+   "Özne “cost” tekil; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:230652",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe translator and the translator ___ scheduled to arrive at noon.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "İki özne “and” ile bağlı: çoğul “are”.",
+  "w": [
+   "",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:238571",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe box of pencils in the main hall ___ improved over the years.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "Özne “the box” tekil. Araya giren “of pencils” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “has”.",
+  "w": [
+   "",
+   "Özne “box” tekildir; “of pencils” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:246490",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe list of names in the town hall ___ popular among tourists.",
+  "o": [
+   "remains",
+   "remain",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "Özne “the list” tekil. Araya giren “of names” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “remains”.",
+  "w": [
+   "",
+   "Özne “list” tekildir; “of names” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:262328",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The winners of the contest, along with several other items, ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “winners” (çoğul); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:270247",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe photographs of the album ___ popular among tourists.",
+  "o": [
+   "remain",
+   "remains",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "Özne “the photographs” çoğul. “Of the album” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “remain”.",
+  "w": [
+   "",
+   "Özne “photographs” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:286085",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe manager and the translator ___ scheduled to arrive at noon.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "İki özne “and” ile bağlı: çoğul “are”.",
+  "w": [
+   "",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:294004",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The row of trees, along with several other items, ___ missing from the shelf.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “row” (tekil); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:301923",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe editor and the driver ___ scheduled to arrive at noon.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "İki özne “and” ile bağlı: çoğul “are”.",
+  "w": [
+   "",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:309842",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEveryone in the east wing ___ invited to the ceremony.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Everyone” tekil: “is invited”.",
+  "w": [
+   "",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:333599",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe editor of the two novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the editor” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “editor” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:341518",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe books of the library ___ larger than expected.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "Özne “the books” çoğul. “Of the library” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “seem”.",
+  "w": [
+   "",
+   "Özne “books” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:349437",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe author of the three novels ___ visiting the school today.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the author” tekil: “is”.",
+  "w": [
+   "",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi.",
+   "Özne “author” tekil; “of the … novels” yalnızca ek bilgi."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:357356",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe windows of the old house ___ improved over the years.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "Özne “the windows” çoğul. “Of the old house” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “have”.",
+  "w": [
+   "",
+   "Özne “windows” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:365275",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEveryone in the town hall ___ invited to the ceremony.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Everyone” tekil: “is invited”.",
+  "w": [
+   "",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir.",
+   "“Everyone” tekil bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:381113",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe windows of the old house ___ listed on the museum’s website.",
+  "o": [
+   "are",
+   "is",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "Özne “the windows” çoğul. “Of the old house” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “are”.",
+  "w": [
+   "",
+   "Özne “windows” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:389032",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The findings in the report, along with several other items, ___ kept in the archive.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “findings” (çoğul); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:396951",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe driver and the translator ___ scheduled to arrive at noon.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "İki özne “and” ile bağlı: çoğul “are”.",
+  "w": [
+   "",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir.",
+   "“And” ile bağlanan iki özne çoğul çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:404870",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe set of tools in the school library ___ now on display in the main hall.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "Özne “the set” tekil. Araya giren “of tools” ifadesi özneyi çoğul yapmaz. Tekil özne tekil fiil alır: “is”.",
+  "w": [
+   "",
+   "Özne “set” tekildir; “of tools” yalnızca ek bilgidir. Çoğul fiil uymaz.",
+   "Zaman ve uyum bozulmuş; özne tekil.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:412789",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the applicants ___ responsible for a different task.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Each” tekil: “is responsible”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir.",
+   "“Each” tekil bir zamirdir.",
+   "“Each” tekil bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:420708",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the students ___ responsible for a different task.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Each” tekil: “is responsible”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir.",
+   "“Each” tekil bir zamirdir.",
+   "“Each” tekil bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:428627",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSeveral of the candidates ___ already submitted their forms.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "is"
+  ],
+  "a": 0,
+  "e": "“Several” çoğul: “have submitted”.",
+  "w": [
+   "",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir.",
+   "“Several” çoğul bir zamirdir."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:436546",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students of the class ___ larger than expected.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "Özne “the students” çoğul. “Of the class” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “seem”.",
+  "w": [
+   "",
+   "Özne “students” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:444465",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe books of the library ___ open to the public.",
+  "o": [
+   "remain",
+   "remains",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "Özne “the books” çoğul. “Of the library” yalnızca ek bilgi. Çoğul özne çoğul fiil alır: “remain”.",
+  "w": [
+   "",
+   "Özne “books” çoğuldur; tekil fiil uymaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:1:460303",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 1,
+  "q": "The letters in the box, along with several other items, ___ kept in the archive.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "Asıl özne “letters” (çoğul); araya giren “of / on / in / along with” öbekleri özneyi değiştirmez. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:8921",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne of the students ___ lost the key to the supply room.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "Özne “one” tekil: “has lost”.",
+  "w": [
+   "",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:16840",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe runners who ___ first receive medals.",
+  "o": [
+   "finish",
+   "finishes",
+   "finishing",
+   "to finish"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin öncülü çoğul: “finish”.",
+  "w": [
+   "",
+   "Öncül çoğul; tekil fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:24759",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nGenetics ___ a required course for all science majors.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Genetics” bir ders adıdır ve tekil çekimlenir: “is”.",
+  "w": [
+   "",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:32678",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the passengers nor the writers ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:40597",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne of the volunteers ___ lost the key to the supply room.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "Özne “one” tekil: “has lost”.",
+  "w": [
+   "",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:48516",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the volunteers ___ eager to start.",
+  "o": [
+   "seems",
+   "seem",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Each” tekil bir özne. “Of the volunteers” araya giren ifade. Tekil fiil: “seems”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:56435",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe mayor, along with Elena and Kenji, ___ available after class.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "“Along with …” virgüllerle ayrılmış ek bilgidir. Asıl özne “the mayor” tekil: “is”.",
+  "w": [
+   "",
+   "“Along with” özneyi çoğul yapmaz; asıl özne “mayor” tekildir.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:64354",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe players who ___ first win the game.",
+  "o": [
+   "score",
+   "scores",
+   "scoring",
+   "to score"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin öncülü çoğul: “score”.",
+  "w": [
+   "",
+   "Öncül çoğul; tekil fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:72273",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe jury ___ meeting on Thursday to vote on the proposal.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The jury” tek bir topluluk olarak tekil: “is meeting”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:80192",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe team that ___ first advances.",
+  "o": [
+   "qualifies",
+   "qualify",
+   "qualifying",
+   "to qualify"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin özneyi tekil olan öncüle bağlı: “qualifies”.",
+  "w": [
+   "",
+   "Öncül “qualifies” tekil bir özneye bağlı; çoğul fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:96030",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne of the engineers ___ lost the key to the supply room.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "Özne “one” tekil: “has lost”.",
+  "w": [
+   "",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:103949",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the volunteers ___ pleased with the results.",
+  "o": [
+   "seems",
+   "seem",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Each” tekil bir özne. “Of the volunteers” araya giren ifade. Tekil fiil: “seems”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:111868",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe player who ___ first wins the game.",
+  "o": [
+   "scores",
+   "score",
+   "scoring",
+   "to score"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin özneyi tekil olan öncüle bağlı: “scores”.",
+  "w": [
+   "",
+   "Öncül “scores” tekil bir özneye bağlı; çoğul fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:119787",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of visitors in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:127706",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe team of scientists ___ expected to announce its findings next week.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the team” tek bir topluluk: “is expected”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tekil; zaman da uyuşmuyor.",
+   "Topluluk adı tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:135625",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither of the players ___ finished the application.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "“Neither” tekil: “has finished”.",
+  "w": [
+   "",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:143544",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the passengers nor the writers ___ currently on display.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:167301",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of applicants in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:175220",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the editor nor the coach ___ currently on display.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (coach) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:183139",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach, along with Omar and Kenji, ___ available for questions.",
+  "o": [
+   "remains",
+   "remain",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "“Along with …” virgüllerle ayrılmış ek bilgidir. Asıl özne “the coach” tekil: “remains”.",
+  "w": [
+   "",
+   "“Along with” özneyi çoğul yapmaz; asıl özne “coach” tekildir.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:198977",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the players nor the writers ___ ready for the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:206896",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of players in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:214815",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of volunteers in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:222734",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the passengers nor the employees ___ currently on display.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (employees) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:230653",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither of the applicants ___ finished the application.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "“Neither” tekil: “has finished”.",
+  "w": [
+   "",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:246491",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither of the visitors ___ finished the application.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "“Neither” tekil: “has finished”.",
+  "w": [
+   "",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "“Neither” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:254410",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the coach nor the pilot ___ kept in the archive.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (pilot) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:262329",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nPhysics ___ a required course for all science majors.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Physics” bir ders adıdır ve tekil çekimlenir: “is”.",
+  "w": [
+   "",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:278167",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the students ___ pleased with the results.",
+  "o": [
+   "seems",
+   "seem",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Each” tekil bir özne. “Of the students” araya giren ifade. Tekil fiil: “seems”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:301924",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe board ___ meeting on Thursday to vote on the proposal.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The board” tek bir topluluk olarak tekil: “is meeting”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:309843",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the employees nor the employees ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (employees) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:317762",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe students who ___ first get prizes.",
+  "o": [
+   "answer",
+   "answers",
+   "answering",
+   "to answer"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin öncülü çoğul: “answer”.",
+  "w": [
+   "",
+   "Öncül çoğul; tekil fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:349438",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe committee ___ meeting on Thursday to vote on the proposal.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The committee” tek bir topluluk olarak tekil: “is meeting”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:365276",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the teachers ___ arrived early.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "“Each” tekil bir özne. “Of the teachers” araya giren ifade. Tekil fiil: “has”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:373195",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of engineers in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:381114",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nA number of candidates ___ waiting in the lobby.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“A number of …” çoğul çekimlenir: “are waiting”.",
+  "w": [
+   "",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:404871",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe teams that ___ first advance.",
+  "o": [
+   "qualify",
+   "qualifies",
+   "qualifying",
+   "to qualify"
+  ],
+  "a": 0,
+  "e": "Yan cümlenin öncülü çoğul: “qualify”.",
+  "w": [
+   "",
+   "Öncül çoğul; tekil fiil uymaz.",
+   "Çekimli fiil gerekir.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:420709",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nA number of engineers ___ waiting in the lobby.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“A number of …” çoğul çekimlenir: “are waiting”.",
+  "w": [
+   "",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:428628",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe group of scientists ___ expected to announce its findings next week.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the group” tek bir topluluk: “is expected”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tekil; zaman da uyuşmuyor.",
+   "Topluluk adı tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:436547",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe number of candidates in the waiting room ___ growing.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“The number of …” tekil bir öznedir: “is growing”.",
+  "w": [
+   "",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir.",
+   "“The number of …” tekil çekimlenir; çoğul isim yalnızca ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:452385",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the employees nor the pilot ___ ready for the meeting.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (pilot) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:460304",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach of the players ___ reviewed the plan.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "“Each” tekil bir özne. “Of the players” araya giren ifade. Tekil fiil: “has”.",
+  "w": [
+   "",
+   "“Each” tekil bir zamirdir; sonraki çoğul isim özneyi çoğul yapmaz.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:491980",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe committee of scientists ___ expected to announce its findings next week.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "Özne “the committee” tek bir topluluk: “is expected”.",
+  "w": [
+   "",
+   "Topluluk adı tek bir birim olarak tekil çekimlenir.",
+   "Topluluk adı tekil; zaman da uyuşmuyor.",
+   "Topluluk adı tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:499899",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the coach nor the writers ___ ready for the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:507818",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne of the players ___ lost the key to the supply room.",
+  "o": [
+   "has",
+   "have",
+   "having",
+   "are"
+  ],
+  "a": 0,
+  "e": "Özne “one” tekil: “has lost”.",
+  "w": [
+   "",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir.",
+   "“One” tekil özne; “of the …” ek bilgidir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:515737",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nA number of visitors ___ waiting in the lobby.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“A number of …” çoğul çekimlenir: “are waiting”.",
+  "w": [
+   "",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır.",
+   "“A number of …” “birkaç” anlamındadır ve çoğul fiil alır."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:523656",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Neither the players nor the pilot ___ kept in the archive.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (pilot) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:531575",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nChemistry ___ a required course for all science majors.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Chemistry” bir ders adıdır ve tekil çekimlenir: “is”.",
+  "w": [
+   "",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:579089",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nStatistics ___ a required course for all science majors.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Statistics” bir ders adıdır ve tekil çekimlenir: “is”.",
+  "w": [
+   "",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir.",
+   "-s ile biten alan adları tekildir."
+  ]
+ },
+ {
+  "id": "g:r-sv:2:610765",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe captain, along with Leo and Ana, ___ pleased with the results.",
+  "o": [
+   "seems",
+   "seem",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Along with …” virgüllerle ayrılmış ek bilgidir. Asıl özne “the captain” tekil: “seems”.",
+  "w": [
+   "",
+   "“Along with” özneyi çoğul yapmaz; asıl özne “captain” tekildir.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:8922",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nTwo hours ___ not enough time to finish the exam.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Two hours” tek bir süre olarak tekil: “is”.",
+  "w": [
+   "",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:16841",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the coach nor the players ___ ready for the game.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne çoğul: “are”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil en yakın özneye uyar: “players” çoğul.",
+   "“Neither … nor” yapısında fiil en yakın özneye uyar: “players” çoğul.",
+   "“Neither … nor” yapısında fiil en yakın özneye uyar: “players” çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:24760",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the manager or the volunteers ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “volunteers” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “volunteers” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:32679",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the teacher nor the teacher ___ missing from the shelf.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (teacher) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:40598",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the pilot nor the pilot ___ still waiting to be reviewed.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (pilot) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:48517",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the contractor or the contractor ___ responsible for the delay.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “contractor” tekil: “is”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:56436",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nForty minutes ___ not enough time to finish the exam.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Forty minutes” tek bir süre olarak tekil: “is”.",
+  "w": [
+   "",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:64355",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the editor nor the editor ___ ready for the meeting.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (editor) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:80193",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the students nor the teacher ___ currently on display.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (teacher) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:96031",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the pilot or the contractor ___ responsible for the delay.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “contractor” tekil: “is”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:111869",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the coach nor the players ___ arrived early.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “players” çoğul: “have”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “players” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:127707",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the teacher nor the manager ___ missing from the shelf.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (manager) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:135626",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the director nor the volunteers ___ arrived early.",
+  "o": [
+   "have",
+   "has",
+   "having",
+   "to have"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “volunteers” çoğul: “have”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “volunteers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:151464",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 3 paintings on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “3 paintings” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “paintings” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:167302",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the players nor the players ___ missing from the shelf.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (players) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:175221",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the translator or the driver ___ responsible for the delay.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “driver” tekil: “is”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:191059",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 4 students on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “4 students” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “students” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:198978",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the editor nor the manager ___ missing from the shelf.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (manager) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:206897",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the captain nor the players ___ confident about the plan.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “players” çoğul: “seem”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “players” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:214816",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the driver or the volunteers ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “volunteers” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “volunteers” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:222735",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the editor or the volunteers ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “volunteers” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “volunteers” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:230654",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the teacher nor the employees ___ ready for the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (employees) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:238573",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the manager nor the teacher ___ ready for the meeting.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (teacher) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:246492",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 3 volunteers on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “3 volunteers” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “volunteers” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:254411",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThree hours ___ not enough time to finish the exam.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Three hours” tek bir süre olarak tekil: “is”.",
+  "w": [
+   "",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:262330",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the editor or the candidates ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “candidates” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “candidates” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:286087",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the principal nor the players ___ scheduled to speak at noon.",
+  "o": [
+   "are",
+   "is",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “players” çoğul: “are”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “players” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:317763",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the pilot nor the writers ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:325682",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNinety minutes ___ not enough time to finish the exam.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Ninety minutes” tek bir süre olarak tekil: “is”.",
+  "w": [
+   "",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir.",
+   "Zaman ya da miktar birimi tek bir bütün olarak tekil çekimlenir."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:341520",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the writers nor the players ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (players) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:349439",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the director nor the volunteers ___ hopeful about the season.",
+  "o": [
+   "remain",
+   "remains",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “volunteers” çoğul: “remain”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “volunteers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:365277",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the director nor the engineers ___ available after class.",
+  "o": [
+   "are",
+   "is",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “engineers” çoğul: “are”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “engineers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:373196",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the principal nor the teachers ___ hopeful about the season.",
+  "o": [
+   "remain",
+   "remains",
+   "remaining",
+   "to remain"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “teachers” çoğul: “remain”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “teachers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:381115",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the writers nor the employees ___ missing from the shelf.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (employees) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:389034",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the employees nor the teacher ___ kept in the archive.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (teacher) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:396953",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 8 students on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “8 students” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “students” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:436548",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the editor or the engineers ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “engineers” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “engineers” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:444467",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the captain nor the players ___ eager to start.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “players” çoğul: “seem”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “players” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:452386",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the mayor nor the teachers ___ scheduled to speak at noon.",
+  "o": [
+   "are",
+   "is",
+   "were",
+   "being"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “teachers” çoğul: “are”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “teachers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:460305",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the students nor the manager ___ ready for the meeting.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (manager) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:476143",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the manager or the driver ___ responsible for the delay.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “driver” tekil: “is”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:484062",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the editor or the students ___ expected to attend the meeting.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “students” çoğul: “are expected”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar: “students” çoğul.",
+   "En yakın özne çoğul; ayrıca zaman uyuşmuyor.",
+   "En yakın özne çoğul; tekil fiil uymaz."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:491981",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 6 paintings on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “6 paintings” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “paintings” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:499900",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the pilot nor the teacher ___ kept in the archive.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (teacher) uyar; o da tekil. Doğru: “is”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:507819",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the students nor the writers ___ kept in the archive.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (writers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:531576",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThere ___ currently 5 paintings on the waiting list.",
+  "o": [
+   "are",
+   "is",
+   "has been",
+   "was"
+  ],
+  "a": 0,
+  "e": "“There” özne değildir. Gerçek özne fiilden sonra gelen “5 paintings” (çoğul): “are”.",
+  "w": [
+   "",
+   "Özne fiilden sonra gelen “paintings” (çoğul); tekil fiil uymaz.",
+   "Özne çoğul; “has been” tekil.",
+   "“Currently” şimdiki zamanı belirtir; ayrıca özne çoğul."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:539495",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the contractor or the driver ___ responsible for the delay.",
+  "o": [
+   "is",
+   "are",
+   "were",
+   "have been"
+  ],
+  "a": 0,
+  "e": "En yakın özne “driver” tekil: “is”.",
+  "w": [
+   "",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil.",
+   "“Either … or” yapısında fiil en yakın özneye uyar; ikisi de tekil."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:547414",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the coach nor the volunteers ___ eager to start.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “volunteers” çoğul: “seem”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “volunteers” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:563252",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Neither the editor nor the passengers ___ still waiting to be reviewed.",
+  "o": [
+   "are",
+   "is",
+   "was",
+   "has been"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil, kendisine en yakın özneye (passengers) uyar; o da çoğul. Doğru: “are”.",
+  "w": [
+   "",
+   "Fiil, asıl özneyle uyuşmuyor.",
+   "Hem özneyle hem şimdiki zaman ipucuyla uyuşmuyor.",
+   "Özne-fiil uyumu bozuk."
+  ]
+ },
+ {
+  "id": "g:r-sv:3:587009",
+  "skill": "r-sv",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNeither the principal nor the players ___ eager to start.",
+  "o": [
+   "seem",
+   "seems",
+   "seeming",
+   "to seem"
+  ],
+  "a": 0,
+  "e": "“Neither … nor” yapısında fiil en yakın özneye uyar. En yakın özne “players” çoğul: “seem”.",
+  "w": [
+   "",
+   "“Neither … nor” yapısında fiil, kendisine en yakın özneye uyar: “players” çoğul.",
+   "Zaman ve uyum bozulmuş.",
+   "Bu biçim cümlede çekimli fiil yerine geçemez."
+  ]
+ }
+]

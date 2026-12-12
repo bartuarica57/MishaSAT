@@ -1,0 +1,662 @@
+[
+ {
+  "id": "g:r-hard:2:8921",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The mayor tried to ___ the angry crowd by promising to listen to every complaint.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "appease",
+   "provoke",
+   "ignore",
+   "amuse"
+  ],
+  "a": 0,
+  "e": "Öfkeli kalabalığı yatıştırmak.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:16840",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Her ___ attention to detail ensured that the final report contained no errors.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "scrupulous",
+   "cursory",
+   "indifferent",
+   "sporadic"
+  ],
+  "a": 0,
+  "e": "Hatasız rapor titiz dikkat gerektirir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:24759",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The editor asked the author to ___ the chapter, cutting it to half its length.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "condense",
+   "expand",
+   "postpone",
+   "illustrate"
+  ],
+  "a": 0,
+  "e": "Yarıya indirmek özetlemek/kısaltmaktır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:32678",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The explorer’s ___ in the face of danger inspired her crew.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "composure",
+   "despair",
+   "confusion",
+   "carelessness"
+  ],
+  "a": 0,
+  "e": "Tehlikede sakin kalmak mürettebata ilham verir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:40597",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The scientist’s careful experiments helped ___ the long-standing myth.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "debunk",
+   "promote",
+   "embellish",
+   "repeat"
+  ],
+  "a": 0,
+  "e": "Deneyler efsaneyi çürütür.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:48516",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The author’s ___ prose, with its short sentences and plain words, stands in contrast to the ornate style of her contemporaries.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "unadorned",
+   "florid",
+   "convoluted",
+   "verbose"
+  ],
+  "a": 0,
+  "e": "Kısa ve sade: süssüz (unadorned).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:56435",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Archaeologists were ___ about the artifact’s origin until radiocarbon dating settled the question.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "tentative",
+   "adamant",
+   "indifferent",
+   "unanimous"
+  ],
+  "a": 0,
+  "e": "Soru dating ile çözüldü: önceden çekingen, kesin değildi.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:64354",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Their ___ friendship survived decades of distance and disagreement.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "steadfast",
+   "fleeting",
+   "superficial",
+   "strained"
+  ],
+  "a": 0,
+  "e": "Onlarca yıla dayanan dostluk sarsılmaz.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:72273",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The professor’s ___ lectures, delivered without notes, captivated students.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "extemporaneous",
+   "rehearsed",
+   "scripted",
+   "monotonous"
+  ],
+  "a": 0,
+  "e": "Notsuz konuşma hazırlıksız (extemporaneous) olur.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:80192",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The senator’s ___ promises sounded generous but had no funding behind them.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "illusory",
+   "binding",
+   "modest",
+   "specific"
+  ],
+  "a": 0,
+  "e": "Fonu olmayan vaatler yanıltıcıdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:119787",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The scholar’s argument was so ___ that few readers could follow its reasoning.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "abstruse",
+   "lucid",
+   "succinct",
+   "jocular"
+  ],
+  "a": 0,
+  "e": "Takip edilemeyen akıl yürütme anlaşılması güçtür (abstruse).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:135625",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The film’s ___ ending left viewers debating what had really happened.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "equivocal",
+   "conclusive",
+   "predictable",
+   "tidy"
+  ],
+  "a": 0,
+  "e": "Tartışmaya yol açan son belirsizdir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:143544",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The ___ of the new policy became clear only after several years of data.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "ramifications",
+   "origins",
+   "ceremonies",
+   "warnings"
+  ],
+  "a": 0,
+  "e": "Yıllar sonra anlaşılan şey sonuçlar.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:183139",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Though the theory was ___ when first proposed, later evidence made it widely accepted.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "contentious",
+   "uncontroversial",
+   "irrelevant",
+   "obsolete"
+  ],
+  "a": 0,
+  "e": "“Though” + sonradan kabul: başta tartışmalıydı.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:198977",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "There was a clear ___ between the study’s claims and its data.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "discrepancy",
+   "agreement",
+   "repetition",
+   "alliance"
+  ],
+  "a": 0,
+  "e": "İddia ile veri arasındaki tutarsızlık.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:206896",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The ___ of the evidence left no room for doubt about the defendant’s guilt.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "preponderance",
+   "paucity",
+   "ambiguity",
+   "irrelevance"
+  ],
+  "a": 0,
+  "e": "Şüpheye yer bırakmayan çok sayıda kanıt: preponderance.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:230653",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The treaty’s language was deliberately ___, allowing each side to read it as favorable.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "ambiguous",
+   "explicit",
+   "precise",
+   "blunt"
+  ],
+  "a": 0,
+  "e": "Her tarafın kendi lehine okuyabilmesi belirsizlik demektir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:254410",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Her ___ for the old neighborhood surfaced whenever she walked its streets.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "nostalgia",
+   "hostility",
+   "curiosity",
+   "ambition"
+  ],
+  "a": 0,
+  "e": "Eski mahalleye duyulan özlem.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:262329",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The new evidence did not ___ the theory; instead, it strengthened the case for it.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "undermine",
+   "bolster",
+   "affirm",
+   "endorse"
+  ],
+  "a": 0,
+  "e": "“Instead” zıtlık: kuramı zayıflatmadı, güçlendirdi.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:270248",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The mayor’s ___ remarks calmed an angry crowd.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "placating",
+   "inflammatory",
+   "dismissive",
+   "cryptic"
+  ],
+  "a": 0,
+  "e": "Kalabalığı yatıştıran sözler yatıştırıcıdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:278167",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The politician’s ___ speech, full of lofty words and little substance, left voters unmoved.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "grandiloquent",
+   "concise",
+   "candid",
+   "sincere"
+  ],
+  "a": 0,
+  "e": "Gösterişli ama içi boş konuşma: grandiloquent.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:301924",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "After years of ___, the old rivals finally became allies.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "enmity",
+   "friendship",
+   "cooperation",
+   "loyalty"
+  ],
+  "a": 0,
+  "e": "Rakipken müttefik olmak, önceki düşmanlığı gerektirir.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:317762",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The ___ reply, one word long, ended the conversation.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "curt",
+   "effusive",
+   "lengthy",
+   "rambling"
+  ],
+  "a": 0,
+  "e": "Tek sözcüklük cevap kısa ve ters (curt).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:365276",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The island’s ___ species, found nowhere else on Earth, are especially vulnerable to invasive predators.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "endemic",
+   "ubiquitous",
+   "artificial",
+   "transient"
+  ],
+  "a": 0,
+  "e": "Yalnızca orada bulunan türler: endemic.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:373195",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The company’s ___ growth, achieved in just two years, startled even its investors.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "meteoric",
+   "gradual",
+   "nominal",
+   "stagnant"
+  ],
+  "a": 0,
+  "e": "İki yılda şaşırtıcı büyüme: göktaşı gibi hızlı (meteoric).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:381114",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Critics called the novel ___: its plot was predictable and its characters familiar.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "derivative",
+   "groundbreaking",
+   "enigmatic",
+   "audacious"
+  ],
+  "a": 0,
+  "e": "Öngörülebilir ve tanıdık: özgün olmayan (derivative).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:420709",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The explorer’s ___ determination carried her across the frozen plateau.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "indomitable",
+   "fleeting",
+   "feeble",
+   "wavering"
+  ],
+  "a": 0,
+  "e": "Donmuş platoyu geçiren azim yılmazdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:460304",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "Her ___ nature made her reluctant to speak at meetings, though her ideas were often the best.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "diffident",
+   "brazen",
+   "garrulous",
+   "imperious"
+  ],
+  "a": 0,
+  "e": "Konuşmaya isteksizlik çekingenliktir (diffident).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:1125500",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The critic’s review was so ___ that the author could not tell whether the book had been praised or condemned.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "equivocal",
+   "emphatic",
+   "scathing",
+   "laudatory"
+  ],
+  "a": 0,
+  "e": "Övgü mü yergi mi anlaşılmıyor: belirsiz, ikircikli (equivocal).",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-hard:2:3002303",
+  "skill": "r-hard",
+  "sec": "RW",
+  "d": 2,
+  "p": "The diplomat’s ___ remarks defused tensions that had threatened to derail the talks.",
+  "q": "Which choice completes the text with the most logical and precise word or phrase?",
+  "o": [
+   "conciliatory",
+   "inflammatory",
+   "perfunctory",
+   "ambiguous"
+  ],
+  "a": 0,
+  "e": "Gerginliği azaltan sözler uzlaştırıcıdır.",
+  "w": [
+   "",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor.",
+   "Cümlenin bağlamıyla uyuşmuyor."
+  ]
+ }
+]

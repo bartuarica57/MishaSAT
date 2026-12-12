@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-arith:1:8920",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4 + 9 · 6?",
+  "o": [
+   "58",
+   "78",
+   "42",
+   "19"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 9·6 = 54. Sonra toplama: 4 + 54 = 58.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:16839",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5 + 9 · 5?",
+  "o": [
+   "50",
+   "70",
+   "19",
+   "59"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 9·5 = 45. Sonra toplama: 5 + 45 = 50.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpma yerine toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:24758",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 + 3 × 2 − 2?",
+  "o": [
+   "11",
+   "18",
+   "7",
+   "10"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 3 × 2 = 6. Sonra soldan sağa: 7 + 6 − 2 = 11.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:32677",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 8² − 2²?",
+  "o": [
+   "60",
+   "36",
+   "68",
+   "12"
+  ],
+  "a": 0,
+  "e": "8² = 64 ve 2² = 4. Fark: 60.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:40596",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4 · 4 − 3?",
+  "o": [
+   "13",
+   "4",
+   "19",
+   "−8"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 4 · 4 = 16. Sonra çıkarma: 16 − 3 = 13.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:48515",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5(4 + 2)?",
+  "o": [
+   "30",
+   "22",
+   "13",
+   "18"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 4 + 2 = 6. Sonra 5 · 6 = 30.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Çarpanı yanlış gruplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:56434",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 10 + 6²?",
+  "o": [
+   "46",
+   "256",
+   "32",
+   "22"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 6² = 36. Sonra toplama: 10 + 36 = 46.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 6 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:64353",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4 · 9 − 2?",
+  "o": [
+   "34",
+   "28",
+   "38",
+   "−14"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 4 · 9 = 36. Sonra çıkarma: 36 − 2 = 34.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:72272",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 8 + 6 · 8?",
+  "o": [
+   "56",
+   "112",
+   "22",
+   "62"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 6·8 = 48. Sonra toplama: 8 + 48 = 56.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpma yerine toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:80191",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 · 9 − 1?",
+  "o": [
+   "62",
+   "56",
+   "64",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 7 · 9 = 63. Sonra çıkarma: 63 − 1 = 62.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:88110",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 6² − 4²?",
+  "o": [
+   "20",
+   "4",
+   "52",
+   "32"
+  ],
+  "a": 0,
+  "e": "6² = 36 ve 4² = 16. Fark: 20.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "İkinci sayının karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:96029",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 10 − 4 + 9?",
+  "o": [
+   "15",
+   "−3",
+   "23",
+   "5"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 10 − 4 = 6, sonra + 9 = 15.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:103948",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3 + 5 · 3?",
+  "o": [
+   "18",
+   "24",
+   "11",
+   "23"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 5·3 = 15. Sonra toplama: 3 + 15 = 18.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpma yerine toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:111867",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7(3 + 3)?",
+  "o": [
+   "42",
+   "24",
+   "16",
+   "30"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 3 + 3 = 6. Sonra 7 · 6 = 42.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Çarpanı yanlış gruplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:119786",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 + 2 · 8?",
+  "o": [
+   "23",
+   "72",
+   "22",
+   "17"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 2·8 = 16. Sonra toplama: 7 + 16 = 23.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:127705",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 6 · 4 − 3?",
+  "o": [
+   "21",
+   "6",
+   "27",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 6 · 4 = 24. Sonra çıkarma: 24 − 3 = 21.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:135624",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4 + 8 · 5?",
+  "o": [
+   "44",
+   "60",
+   "37",
+   "17"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 8·5 = 40. Sonra toplama: 4 + 40 = 44.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:143543",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 6(8 + 5)?",
+  "o": [
+   "78",
+   "53",
+   "46",
+   "70"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 8 + 5 = 13. Sonra 6 · 13 = 78.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Çarpanı yanlış gruplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:159381",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 8 + 2 × 6 − 7?",
+  "o": [
+   "13",
+   "53",
+   "6",
+   "9"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 2 × 6 = 12. Sonra soldan sağa: 8 + 12 − 7 = 13.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:167300",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3(9 + 1)?",
+  "o": [
+   "30",
+   "28",
+   "12",
+   "27"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 9 + 1 = 10. Sonra 3 · 10 = 30.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:175219",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 20 − 5 + 8?",
+  "o": [
+   "23",
+   "7",
+   "33",
+   "17"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 20 − 5 = 15, sonra + 8 = 23.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:183138",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 10² − 3²?",
+  "o": [
+   "91",
+   "49",
+   "109",
+   "14"
+  ],
+  "a": 0,
+  "e": "10² = 100 ve 3² = 9. Fark: 91.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:191057",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 4 + 3²?",
+  "o": [
+   "13",
+   "49",
+   "14",
+   "10"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 3² = 9. Sonra toplama: 4 + 9 = 13.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 3 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:198976",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 21 − 3 + 9?",
+  "o": [
+   "27",
+   "9",
+   "33",
+   "15"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 21 − 3 = 18, sonra + 9 = 27.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:206895",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 9(7 + 1)?",
+  "o": [
+   "72",
+   "64",
+   "16",
+   "63"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 7 + 1 = 8. Sonra 9 · 8 = 72.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:214814",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5 + 2 × 4 − 9?",
+  "o": [
+   "4",
+   "19",
+   "−5",
+   "2"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 2 × 4 = 8. Sonra soldan sağa: 5 + 8 − 9 = 4.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:222733",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 8 + 3 × 2 − 5?",
+  "o": [
+   "9",
+   "17",
+   "−1",
+   "8"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 3 × 2 = 6. Sonra soldan sağa: 8 + 6 − 5 = 9.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:230652",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 24 − 8 + 7?",
+  "o": [
+   "23",
+   "9",
+   "39",
+   "25"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 24 − 8 = 16, sonra + 7 = 23.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:238571",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 6 · 2 − 4?",
+  "o": [
+   "8",
+   "−12",
+   "16",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 6 · 2 = 12. Sonra çıkarma: 12 − 4 = 8.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:246490",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5 · 8 − 9?",
+  "o": [
+   "31",
+   "−5",
+   "49",
+   "−67"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 5 · 8 = 40. Sonra çıkarma: 40 − 9 = 31.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:254409",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7² − 3²?",
+  "o": [
+   "40",
+   "16",
+   "58",
+   "8"
+  ],
+  "a": 0,
+  "e": "7² = 49 ve 3² = 9. Fark: 40.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:262328",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5 + 4 · 3?",
+  "o": [
+   "17",
+   "27",
+   "23",
+   "12"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 4·3 = 12. Sonra toplama: 5 + 12 = 17.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:270247",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 24 − 9 + 8?",
+  "o": [
+   "23",
+   "7",
+   "41",
+   "25"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 24 − 9 = 15, sonra + 8 = 23.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:278166",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3 + 6 × 6 − 9?",
+  "o": [
+   "30",
+   "45",
+   "−15",
+   "6"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 6 × 6 = 36. Sonra soldan sağa: 3 + 36 − 9 = 30.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:286085",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 3 + 8²?",
+  "o": [
+   "67",
+   "121",
+   "22",
+   "19"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 8² = 64. Sonra toplama: 3 + 64 = 67.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 8 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:294004",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 9 + 9 · 2?",
+  "o": [
+   "27",
+   "36",
+   "83",
+   "20"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 9·2 = 18. Sonra toplama: 9 + 18 = 27.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:301923",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 13 + 4²?",
+  "o": [
+   "29",
+   "289",
+   "34",
+   "21"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 4² = 16. Sonra toplama: 13 + 16 = 29.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 4 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:309842",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 + 5²?",
+  "o": [
+   "32",
+   "144",
+   "24",
+   "17"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 5² = 25. Sonra toplama: 7 + 25 = 32.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 5 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:325680",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5² − 4²?",
+  "o": [
+   "9",
+   "1",
+   "41",
+   "2"
+  ],
+  "a": 0,
+  "e": "5² = 25 ve 4² = 16. Fark: 9.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:333599",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5(2 + 4)?",
+  "o": [
+   "30",
+   "14",
+   "13",
+   "28"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 2 + 4 = 6. Sonra 5 · 6 = 30.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Çarpanı yanlış gruplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:341518",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 13 − 7 + 2?",
+  "o": [
+   "8",
+   "4",
+   "22",
+   "18"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 13 − 7 = 6, sonra + 2 = 8.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:349437",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 2(5 + 1)?",
+  "o": [
+   "12",
+   "11",
+   "7",
+   "10"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 5 + 1 = 6. Sonra 2 · 6 = 12.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:357356",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 15 − 5 + 8?",
+  "o": [
+   "18",
+   "2",
+   "28",
+   "12"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 15 − 5 = 10, sonra + 8 = 18.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:365275",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 9(2 + 3)?",
+  "o": [
+   "45",
+   "21",
+   "15",
+   "33"
+  ],
+  "a": 0,
+  "e": "Parantez önce: 2 + 3 = 5. Sonra 9 · 5 = 45.",
+  "w": [
+   "",
+   "Çarpanı yalnızca ilk terime dağıtmışsın.",
+   "Parantezi dikkate almamışsın.",
+   "Çarpanı yanlış gruplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:373194",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5² − 3²?",
+  "o": [
+   "16",
+   "4",
+   "34",
+   "22"
+  ],
+  "a": 0,
+  "e": "5² = 25 ve 3² = 9. Fark: 16.",
+  "w": [
+   "",
+   "Farkı karelemişsin; her sayının karesi ayrı alınır.",
+   "Çıkarma yerine toplamışsın.",
+   "İkinci sayının karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:381113",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 16 − 3 + 9?",
+  "o": [
+   "22",
+   "4",
+   "28",
+   "10"
+  ],
+  "a": 0,
+  "e": "Aynı öncelikli işlemler soldan sağa: 16 − 3 = 13, sonra + 9 = 22.",
+  "w": [
+   "",
+   "Toplama ile çıkarma aynı önceliktedir; soldan sağa gidilir.",
+   "Çıkarma işaretini yok saymışsın.",
+   "İşareti karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:389032",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 + 8 · 6?",
+  "o": [
+   "55",
+   "90",
+   "62",
+   "21"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 8·6 = 48. Sonra toplama: 7 + 48 = 55.",
+  "w": [
+   "",
+   "Toplamayı önce yapmışsın; çarpma önceliklidir.",
+   "Çarpmayı yanlış gruplamışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:396951",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 5 + 9²?",
+  "o": [
+   "86",
+   "196",
+   "28",
+   "23"
+  ],
+  "a": 0,
+  "e": "Üs önce gelir: 9² = 81. Sonra toplama: 5 + 81 = 86.",
+  "w": [
+   "",
+   "Toplamı karelemişsin; üs yalnızca 9 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:404870",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 7 · 5 − 2?",
+  "o": [
+   "33",
+   "21",
+   "37",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 7 · 5 = 35. Sonra çıkarma: 35 − 2 = 33.",
+  "w": [
+   "",
+   "Çıkarmayı önce yapmışsın; çarpma önceliklidir.",
+   "Çıkarma yerine toplamışsın.",
+   "İşlem sırasını ters uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:1:412789",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of 2 + 4 × 5 − 3?",
+  "o": [
+   "19",
+   "27",
+   "10",
+   "8"
+  ],
+  "a": 0,
+  "e": "Önce çarpma: 4 × 5 = 20. Sonra soldan sağa: 2 + 20 − 3 = 19.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:8921",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(6 + 7) − 3(14 − 2)?",
+  "o": [
+   "−10",
+   "−25",
+   "−18",
+   "62"
+  ],
+  "a": 0,
+  "e": "2(6 + 7) = 26. 3(14 − 2) = 36. Fark: −10.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:16840",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −3 − (−6)?",
+  "o": [
+   "3",
+   "−9",
+   "9",
+   "−3"
+  ],
+  "a": 0,
+  "e": "−(−6) = +6. Yani −3 + 6 = 3.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:24759",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(9 + 6) − 3(8 − 5)?",
+  "o": [
+   "21",
+   "−5",
+   "1",
+   "39"
+  ],
+  "a": 0,
+  "e": "2(9 + 6) = 30. 3(8 − 5) = 9. Fark: 21.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:32678",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 4 + 6(11 − 2)²?",
+  "o": [
+   "490",
+   "810",
+   "112",
+   "66"
+  ],
+  "a": 0,
+  "e": "Parantez: 11 − 2 = 9. Üs: 81. Çarpma: 6·81 = 486. Toplama: 490.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:40597",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(5 + 4) − 3(11 − 5)?",
+  "o": [
+   "0",
+   "−24",
+   "−20",
+   "36"
+  ],
+  "a": 0,
+  "e": "2(5 + 4) = 18. 3(11 − 5) = 18. Fark: 0.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:48516",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 6 + 6(11 − 3)?",
+  "o": [
+   "54",
+   "96",
+   "69",
+   "288"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 11 − 3 = 8. Sonra çarpma: 6 · 8 = 48. Sonra toplama: 6 + 48 = 54.",
+  "w": [
+   "",
+   "Dışarıdaki toplamı da parantezin çarpanı yapmışsın.",
+   "Parantezi açarken d’yi çarpmaya katmamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:56435",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 8 + 6(11 − 2)?",
+  "o": [
+   "62",
+   "126",
+   "72",
+   "432"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 11 − 2 = 9. Sonra çarpma: 6 · 9 = 54. Sonra toplama: 8 + 54 = 62.",
+  "w": [
+   "",
+   "Dışarıdaki toplamı da parantezin çarpanı yapmışsın.",
+   "Parantezi açarken d’yi çarpmaya katmamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:64354",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 6 + 2(12 − 5)²?",
+  "o": [
+   "104",
+   "392",
+   "34",
+   "5"
+  ],
+  "a": 0,
+  "e": "Parantez: 12 − 5 = 7. Üs: 49. Çarpma: 2·49 = 98. Toplama: 104.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:72273",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 14 ÷ 2 · 5?",
+  "o": [
+   "35",
+   "1.4",
+   "10",
+   "12"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 14 ÷ 2 = 7, sonra 7 · 5 = 35.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:80192",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −11 − (−7)?",
+  "o": [
+   "−4",
+   "−18",
+   "18",
+   "4"
+  ],
+  "a": 0,
+  "e": "−(−7) = +7. Yani −11 + 7 = −4.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:88111",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −3 − (−11)?",
+  "o": [
+   "8",
+   "−14",
+   "14",
+   "−8"
+  ],
+  "a": 0,
+  "e": "−(−11) = +11. Yani −3 + 11 = 8.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:96030",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(7 + 8) − 3(6 − 1)?",
+  "o": [
+   "15",
+   "3",
+   "11",
+   "45"
+  ],
+  "a": 0,
+  "e": "2(7 + 8) = 30. 3(6 − 1) = 15. Fark: 15.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:103949",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 5 + 7(12 − 1)?",
+  "o": [
+   "82",
+   "132",
+   "88",
+   "385"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 12 − 1 = 11. Sonra çarpma: 7 · 11 = 77. Sonra toplama: 5 + 77 = 82.",
+  "w": [
+   "",
+   "Dışarıdaki toplamı da parantezin çarpanı yapmışsın.",
+   "Parantezi açarken d’yi çarpmaya katmamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:111868",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −8 − (−10)?",
+  "o": [
+   "2",
+   "−18",
+   "18",
+   "−2"
+  ],
+  "a": 0,
+  "e": "−(−10) = +10. Yani −8 + 10 = 2.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:119787",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 + 2)² − 5?",
+  "o": [
+   "11",
+   "3",
+   "21",
+   "6"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 2 + 2 = 4. Kare: 4² = 16. Sonra 5 çıkar: 11.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Son işlemin işaretini yanlış almışsın.",
+   "Çıkarmayı yanlış uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:127706",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 3 + 3(10 − 2)²?",
+  "o": [
+   "195",
+   "384",
+   "51",
+   "29"
+  ],
+  "a": 0,
+  "e": "Parantez: 10 − 2 = 8. Üs: 64. Çarpma: 3·64 = 192. Toplama: 195.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:135625",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −8² + 20?",
+  "o": [
+   "−44",
+   "84",
+   "4",
+   "−84"
+  ],
+  "a": 0,
+  "e": "−8², “8 sayısının karesinin eksi işaretlisi”dir: −64. Sonra 20 ekle: −44.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 8 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sonuncu işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:143544",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2 + 6(11 − 4)²?",
+  "o": [
+   "296",
+   "392",
+   "86",
+   "52"
+  ],
+  "a": 0,
+  "e": "Parantez: 11 − 4 = 7. Üs: 49. Çarpma: 6·49 = 294. Toplama: 296.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:151463",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 + 5)² − 9?",
+  "o": [
+   "40",
+   "20",
+   "5",
+   "58"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 2 + 5 = 7. Kare: 7² = 49. Sonra 9 çıkar: 40.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:159382",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 30 ÷ 5 · 4?",
+  "o": [
+   "24",
+   "1.5",
+   "20",
+   "10"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 30 ÷ 5 = 6, sonra 6 · 4 = 24.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:167301",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (1 + 3)² − 9?",
+  "o": [
+   "7",
+   "1",
+   "−1",
+   "25"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 1 + 3 = 4. Kare: 4² = 16. Sonra 9 çıkar: 7.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:175220",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2 + 5(8 − 2)²?",
+  "o": [
+   "182",
+   "252",
+   "62",
+   "38"
+  ],
+  "a": 0,
+  "e": "Parantez: 8 − 2 = 6. Üs: 36. Çarpma: 5·36 = 180. Toplama: 182.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:183139",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 4 + 5(11 − 5)?",
+  "o": [
+   "34",
+   "54",
+   "120",
+   "15"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 11 − 5 = 6. Sonra çarpma: 5 · 6 = 30. Sonra toplama: 4 + 30 = 34.",
+  "w": [
+   "",
+   "Dışarıdaki toplamı da parantezin çarpanı yapmışsın.",
+   "Toplama yerine çarpma yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:191058",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(8 + 8) − 3(9 − 1)?",
+  "o": [
+   "8",
+   "−4",
+   "4",
+   "56"
+  ],
+  "a": 0,
+  "e": "2(8 + 8) = 32. 3(9 − 1) = 24. Fark: 8.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:198977",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 6 + 4(11 − 1)²?",
+  "o": [
+   "406",
+   "1000",
+   "86",
+   "49"
+  ],
+  "a": 0,
+  "e": "Parantez: 11 − 1 = 10. Üs: 100. Çarpma: 4·100 = 400. Toplama: 406.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:206896",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (6 + 3)² − 2?",
+  "o": [
+   "79",
+   "43",
+   "16",
+   "83"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 6 + 3 = 9. Kare: 9² = 81. Sonra 2 çıkar: 79.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:214815",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (3 + 3)² − 7?",
+  "o": [
+   "29",
+   "11",
+   "5",
+   "43"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 3 + 3 = 6. Kare: 6² = 36. Sonra 7 çıkar: 29.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:222734",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2 + 6(8 − 2)²?",
+  "o": [
+   "218",
+   "288",
+   "74",
+   "46"
+  ],
+  "a": 0,
+  "e": "Parantez: 8 − 2 = 6. Üs: 36. Çarpma: 6·36 = 216. Toplama: 218.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:230653",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −2² + 21?",
+  "o": [
+   "17",
+   "25",
+   "−25",
+   "−17"
+  ],
+  "a": 0,
+  "e": "−2², “2 sayısının karesinin eksi işaretlisi”dir: −4. Sonra 21 ekle: 17.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 2 sayısı için geçerli.",
+   "Sonuncu işareti yanlış almışsın.",
+   "İşaretleri tersine çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:238572",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −10 − (−11)?",
+  "o": [
+   "1",
+   "−21",
+   "21",
+   "−1"
+  ],
+  "a": 0,
+  "e": "−(−11) = +11. Yani −10 + 11 = 1.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:246491",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −3² + 25?",
+  "o": [
+   "16",
+   "34",
+   "19",
+   "−34"
+  ],
+  "a": 0,
+  "e": "−3², “3 sayısının karesinin eksi işaretlisi”dir: −9. Sonra 25 ekle: 16.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 3 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sonuncu işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:254410",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 8 + 4(11 − 4)²?",
+  "o": [
+   "204",
+   "588",
+   "64",
+   "36"
+  ],
+  "a": 0,
+  "e": "Parantez: 11 − 4 = 7. Üs: 49. Çarpma: 4·49 = 196. Toplama: 204.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:262329",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(2 + 7) − 3(7 − 5)?",
+  "o": [
+   "12",
+   "−15",
+   "−8",
+   "24"
+  ],
+  "a": 0,
+  "e": "2(2 + 7) = 18. 3(7 − 5) = 6. Fark: 12.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:270248",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (2 + 3)² − 9?",
+  "o": [
+   "16",
+   "4",
+   "1",
+   "34"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 2 + 3 = 5. Kare: 5² = 25. Sonra 9 çıkar: 16.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:278167",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 3 + 7(13 − 5)?",
+  "o": [
+   "59",
+   "80",
+   "89",
+   "168"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 13 − 5 = 8. Sonra çarpma: 7 · 8 = 56. Sonra toplama: 3 + 56 = 59.",
+  "w": [
+   "",
+   "Dışarıdaki toplamı da parantezin çarpanı yapmışsın.",
+   "Parantezi açarken d’yi çarpmaya katmamışsın.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:286086",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(4 + 8) − 3(11 − 2)?",
+  "o": [
+   "−3",
+   "−19",
+   "−11",
+   "51"
+  ],
+  "a": 0,
+  "e": "2(4 + 8) = 24. 3(11 − 2) = 27. Fark: −3.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:294005",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −4² + 37?",
+  "o": [
+   "21",
+   "53",
+   "29",
+   "−53"
+  ],
+  "a": 0,
+  "e": "−4², “4 sayısının karesinin eksi işaretlisi”dir: −16. Sonra 37 ekle: 21.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 4 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sonuncu işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:301924",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 30 ÷ 5 · 2?",
+  "o": [
+   "12",
+   "3",
+   "10",
+   "8"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 30 ÷ 5 = 6, sonra 6 · 2 = 12.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:309843",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 4 + 3(8 − 2)²?",
+  "o": [
+   "112",
+   "252",
+   "40",
+   "24"
+  ],
+  "a": 0,
+  "e": "Parantez: 8 − 2 = 6. Üs: 36. Çarpma: 3·36 = 108. Toplama: 112.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:317762",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 5 + 3(11 − 1)²?",
+  "o": [
+   "305",
+   "800",
+   "65",
+   "37"
+  ],
+  "a": 0,
+  "e": "Parantez: 11 − 1 = 10. Üs: 100. Çarpma: 3·100 = 300. Toplama: 305.",
+  "w": [
+   "",
+   "Toplamayı çarpmadan önce yapmışsın.",
+   "Kareyi almak yerine 2 ile çarpmışsın.",
+   "Parantezi ve kareyi doğru uygulamamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:325681",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 24 ÷ 4 · 5?",
+  "o": [
+   "30",
+   "1.2",
+   "20",
+   "11"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 24 ÷ 4 = 6, sonra 6 · 5 = 30.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:333600",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −4² + 22?",
+  "o": [
+   "6",
+   "38",
+   "14",
+   "−38"
+  ],
+  "a": 0,
+  "e": "−4², “4 sayısının karesinin eksi işaretlisi”dir: −16. Sonra 22 ekle: 6.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 4 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sonuncu işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:349438",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 12 ÷ 4 · 6?",
+  "o": [
+   "18",
+   "0.5",
+   "24",
+   "9"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 12 ÷ 4 = 3, sonra 3 · 6 = 18.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:357357",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 2(4 + 7) − 3(12 − 3)?",
+  "o": [
+   "−5",
+   "−24",
+   "−17",
+   "49"
+  ],
+  "a": 0,
+  "e": "2(4 + 7) = 22. 3(12 − 3) = 27. Fark: −5.",
+  "w": [
+   "",
+   "Çarpanları parantezin tüm terimlerine dağıtmamışsın.",
+   "İkinci parantezi yanlış dağıtmışsın.",
+   "Çıkarma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:365276",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 12 + 4(6 − 5)?",
+  "o": [
+   "16",
+   "31",
+   "48",
+   "17"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 6 − 5 = 1. Sonra çarpma: 4 · 1 = 4. Sonra toplama: 12 + 4 = 16.",
+  "w": [
+   "",
+   "Parantezi açarken d’yi çarpmaya katmamışsın.",
+   "Toplama yerine çarpma yapmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:373195",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (5 + 3)² − 2?",
+  "o": [
+   "62",
+   "32",
+   "14",
+   "66"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 5 + 3 = 8. Kare: 8² = 64. Sonra 2 çıkar: 62.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:381114",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of (5 + 1)² − 2?",
+  "o": [
+   "34",
+   "24",
+   "10",
+   "38"
+  ],
+  "a": 0,
+  "e": "Önce parantez: 5 + 1 = 6. Kare: 6² = 36. Sonra 2 çıkar: 34.",
+  "w": [
+   "",
+   "(a + b)² ≠ a² + b².",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Son işlemin işaretini yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:389033",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −8² + 31?",
+  "o": [
+   "−33",
+   "95",
+   "15",
+   "−95"
+  ],
+  "a": 0,
+  "e": "−8², “8 sayısının karesinin eksi işaretlisi”dir: −64. Sonra 31 ekle: −33.",
+  "w": [
+   "",
+   "Eksi işaretini kareye katmışsın; burada üs yalnızca 8 sayısı için geçerli.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Sonuncu işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:396952",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of 21 ÷ 3 · 5?",
+  "o": [
+   "35",
+   "1.4",
+   "15",
+   "12"
+  ],
+  "a": 0,
+  "e": "Soldan sağa: 21 ÷ 3 = 7, sonra 7 · 5 = 35.",
+  "w": [
+   "",
+   "Bölme ve çarpma soldan sağa uygulanır; bölmeden sonra çarpmışsın.",
+   "Bölme sonucunu yanlış almışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:2:404871",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the value of −12 − (−4)?",
+  "o": [
+   "−8",
+   "−16",
+   "16",
+   "8"
+  ],
+  "a": 0,
+  "e": "−(−4) = +4. Yani −12 + 4 = −8.",
+  "w": [
+   "",
+   "Parantezdeki eksiyi açarken işareti değiştirmemişsin.",
+   "İşaretleri karıştırmışsın.",
+   "Sırayı ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:8922",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (12 − 2)² − 2 · 4 · 4?",
+  "o": [
+   "68",
+   "96",
+   "108",
+   "−12"
+  ],
+  "a": 0,
+  "e": "(12 − 2)² = 100. 2·4·4 = 32. Fark: 68.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:16841",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 6)² − 2 · 5 · 2?",
+  "o": [
+   "−4",
+   "8",
+   "44",
+   "−12"
+  ],
+  "a": 0,
+  "e": "(10 − 6)² = 16. 2·5·2 = 20. Fark: -4.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:24760",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (8 − 3)² − 2 · 5 · 4?",
+  "o": [
+   "−15",
+   "19",
+   "15",
+   "−30"
+  ],
+  "a": 0,
+  "e": "(8 − 3)² = 25. 2·5·4 = 40. Fark: -15.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:32679",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 1)² − 2 · 2 · 2?",
+  "o": [
+   "136",
+   "142",
+   "160",
+   "16"
+  ],
+  "a": 0,
+  "e": "(13 − 1)² = 144. 2·2·2 = 8. Fark: 136.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:40598",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (9 − 6)² − 5 · 5 · 2?",
+  "o": [
+   "−41",
+   "−14",
+   "−5",
+   "−44"
+  ],
+  "a": 0,
+  "e": "(9 − 6)² = 9. 5·5·2 = 50. Fark: -41.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:48517",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 79 − 4(9 − 2)²?",
+  "o": [
+   "−117",
+   "3675",
+   "23",
+   "−241"
+  ],
+  "a": 0,
+  "e": "Parantez: 9 − 2 = 7. Kare: 49. Çarpma: 4 · 49 = 196. Çıkarma: 79 − 196 = −117.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:56436",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 5)² − 5 · 2 · 2?",
+  "o": [
+   "5",
+   "17",
+   "55",
+   "−10"
+  ],
+  "a": 0,
+  "e": "(10 − 5)² = 25. 5·2·2 = 20. Fark: 5.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:64355",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (11 − 4)² − 4 · 4 · 3?",
+  "o": [
+   "1",
+   "36",
+   "57",
+   "−34"
+  ],
+  "a": 0,
+  "e": "(11 − 4)² = 49. 4·4·3 = 48. Fark: 1.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:72274",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (11 − 1)² − 4 · 6 · 2?",
+  "o": [
+   "52",
+   "78",
+   "72",
+   "−28"
+  ],
+  "a": 0,
+  "e": "(11 − 1)² = 100. 4·6·2 = 48. Fark: 52.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:80193",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (8 − 2)² − 2 · 6 · 3?",
+  "o": [
+   "0",
+   "27",
+   "24",
+   "−24"
+  ],
+  "a": 0,
+  "e": "(8 − 2)² = 36. 2·6·3 = 36. Fark: 0.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:88112",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (8 − 3)² − 2 · 6 · 3?",
+  "o": [
+   "−11",
+   "16",
+   "19",
+   "−26"
+  ],
+  "a": 0,
+  "e": "(8 − 3)² = 25. 2·6·3 = 36. Fark: -11.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:96031",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 56 − 3(8 − 1)²?",
+  "o": [
+   "−91",
+   "2597",
+   "14",
+   "−135"
+  ],
+  "a": 0,
+  "e": "Parantez: 8 − 1 = 7. Kare: 49. Çarpma: 3 · 49 = 147. Çıkarma: 56 − 147 = −91.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:103950",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 6)² − 4 · 4 · 3?",
+  "o": [
+   "−32",
+   "3",
+   "16",
+   "−40"
+  ],
+  "a": 0,
+  "e": "(10 − 6)² = 16. 4·4·3 = 48. Fark: -32.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:111869",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 49 − 3(6 − 1)²?",
+  "o": [
+   "−26",
+   "1150",
+   "19",
+   "−58"
+  ],
+  "a": 0,
+  "e": "Parantez: 6 − 1 = 5. Kare: 25. Çarpma: 3 · 25 = 75. Çıkarma: 49 − 75 = −26.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:119788",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (9 − 1)² − 5 · 4 · 4?",
+  "o": [
+   "−16",
+   "48",
+   "−64",
+   "944"
+  ],
+  "a": 0,
+  "e": "(9 − 1)² = 64. 5·4·4 = 80. Fark: -16.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Çıkarmayı çarpmadan önce yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:127707",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 1)² − 2 · 3 · 4?",
+  "o": [
+   "145",
+   "167",
+   "171",
+   "2"
+  ],
+  "a": 0,
+  "e": "(14 − 1)² = 169. 2·3·4 = 24. Fark: 145.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:135626",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 42 − 2(7 − 1)²?",
+  "o": [
+   "−30",
+   "1440",
+   "18",
+   "−55"
+  ],
+  "a": 0,
+  "e": "Parantez: 7 − 1 = 6. Kare: 36. Çarpma: 2 · 36 = 72. Çıkarma: 42 − 72 = −30.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:143545",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (11 − 6)² − 2 · 5 · 3?",
+  "o": [
+   "−5",
+   "18",
+   "55",
+   "−20"
+  ],
+  "a": 0,
+  "e": "(11 − 6)² = 25. 2·5·3 = 30. Fark: -5.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:151464",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 42 − 2(9 − 3)²?",
+  "o": [
+   "−30",
+   "1440",
+   "18",
+   "−111"
+  ],
+  "a": 0,
+  "e": "Parantez: 9 − 3 = 6. Kare: 36. Çarpma: 2 · 36 = 72. Çıkarma: 42 − 72 = −30.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:159383",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (11 − 2)² − 5 · 6 · 4?",
+  "o": [
+   "−39",
+   "55",
+   "−3",
+   "−102"
+  ],
+  "a": 0,
+  "e": "(11 − 2)² = 81. 5·6·4 = 120. Fark: -39.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:167302",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 4)² − 4 · 2 · 2?",
+  "o": [
+   "84",
+   "94",
+   "164",
+   "4"
+  ],
+  "a": 0,
+  "e": "(14 − 4)² = 100. 4·2·2 = 16. Fark: 84.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:175221",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 2)² − 5 · 6 · 4?",
+  "o": [
+   "24",
+   "118",
+   "72",
+   "−96"
+  ],
+  "a": 0,
+  "e": "(14 − 2)² = 144. 5·6·4 = 120. Fark: 24.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:183140",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (9 − 2)² − 3 · 6 · 4?",
+  "o": [
+   "−23",
+   "35",
+   "5",
+   "−58"
+  ],
+  "a": 0,
+  "e": "(9 − 2)² = 49. 3·6·4 = 72. Fark: -23.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:191059",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 48 − 2(5 − 2)²?",
+  "o": [
+   "30",
+   "414",
+   "36",
+   "2"
+  ],
+  "a": 0,
+  "e": "Parantez: 5 − 2 = 3. Kare: 9. Çarpma: 2 · 9 = 18. Çıkarma: 48 − 18 = 30.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:198978",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 4)² − 2 · 2 · 2?",
+  "o": [
+   "73",
+   "79",
+   "145",
+   "10"
+  ],
+  "a": 0,
+  "e": "(13 − 4)² = 81. 2·2·2 = 8. Fark: 73.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:206897",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 69 − 4(8 − 1)²?",
+  "o": [
+   "−127",
+   "3185",
+   "13",
+   "−186"
+  ],
+  "a": 0,
+  "e": "Parantez: 8 − 1 = 7. Kare: 49. Çarpma: 4 · 49 = 196. Çıkarma: 69 − 196 = −127.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:214816",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (9 − 2)² − 2 · 3 · 2?",
+  "o": [
+   "37",
+   "45",
+   "65",
+   "2"
+  ],
+  "a": 0,
+  "e": "(9 − 2)² = 49. 2·3·2 = 12. Fark: 37.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:222735",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 3)² − 5 · 3 · 3?",
+  "o": [
+   "55",
+   "88",
+   "115",
+   "−25"
+  ],
+  "a": 0,
+  "e": "(13 − 3)² = 100. 5·3·3 = 45. Fark: 55.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:230654",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (11 − 1)² − 3 · 6 · 4?",
+  "o": [
+   "28",
+   "86",
+   "48",
+   "−52"
+  ],
+  "a": 0,
+  "e": "(11 − 1)² = 100. 3·6·4 = 72. Fark: 28.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:238573",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 2)² − 2 · 3 · 3?",
+  "o": [
+   "46",
+   "61",
+   "78",
+   "−2"
+  ],
+  "a": 0,
+  "e": "(10 − 2)² = 64. 2·3·3 = 18. Fark: 46.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:246492",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 44 − 3(7 − 3)²?",
+  "o": [
+   "−4",
+   "656",
+   "20",
+   "−94"
+  ],
+  "a": 0,
+  "e": "Parantez: 7 − 3 = 4. Kare: 16. Çarpma: 3 · 16 = 48. Çıkarma: 44 − 48 = −4.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:254411",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (8 − 2)² − 4 · 4 · 3?",
+  "o": [
+   "−12",
+   "23",
+   "12",
+   "−36"
+  ],
+  "a": 0,
+  "e": "(8 − 2)² = 36. 4·4·3 = 48. Fark: -12.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:262330",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 5)² − 3 · 3 · 2?",
+  "o": [
+   "46",
+   "57",
+   "126",
+   "−2"
+  ],
+  "a": 0,
+  "e": "(13 − 5)² = 64. 3·3·2 = 18. Fark: 46.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:270249",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 4)² − 4 · 3 · 2?",
+  "o": [
+   "76",
+   "90",
+   "156",
+   "−4"
+  ],
+  "a": 0,
+  "e": "(14 − 4)² = 100. 4·3·2 = 24. Fark: 76.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:278168",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (12 − 2)² − 3 · 2 · 2?",
+  "o": [
+   "88",
+   "96",
+   "128",
+   "8"
+  ],
+  "a": 0,
+  "e": "(12 − 2)² = 100. 3·2·2 = 12. Fark: 88.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:286087",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 80 − 4(5 − 2)²?",
+  "o": [
+   "44",
+   "684",
+   "56",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Parantez: 5 − 2 = 3. Kare: 9. Çarpma: 4 · 9 = 36. Çıkarma: 80 − 36 = 44.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:294006",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 2)² − 3 · 3 · 4?",
+  "o": [
+   "108",
+   "139",
+   "156",
+   "−12"
+  ],
+  "a": 0,
+  "e": "(14 − 2)² = 144. 3·3·4 = 36. Fark: 108.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:301925",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (8 − 3)² − 3 · 6 · 3?",
+  "o": [
+   "−29",
+   "10",
+   "1",
+   "−44"
+  ],
+  "a": 0,
+  "e": "(8 − 3)² = 25. 3·6·3 = 54. Fark: -29.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:309844",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 3)² − 3 · 5 · 3?",
+  "o": [
+   "4",
+   "37",
+   "46",
+   "−31"
+  ],
+  "a": 0,
+  "e": "(10 − 3)² = 49. 3·5·3 = 45. Fark: 4.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:317763",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 6)² − 4 · 2 · 2?",
+  "o": [
+   "0",
+   "10",
+   "48",
+   "−8"
+  ],
+  "a": 0,
+  "e": "(10 − 6)² = 16. 4·2·2 = 16. Fark: 0.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:325682",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 3)² − 3 · 4 · 3?",
+  "o": [
+   "64",
+   "91",
+   "124",
+   "−16"
+  ],
+  "a": 0,
+  "e": "(13 − 3)² = 100. 3·4·3 = 36. Fark: 64.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:333601",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 3)² − 4 · 6 · 2?",
+  "o": [
+   "1",
+   "27",
+   "43",
+   "−34"
+  ],
+  "a": 0,
+  "e": "(10 − 3)² = 49. 4·6·2 = 48. Fark: 1.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:341520",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (9 − 5)² − 4 · 2 · 4?",
+  "o": [
+   "−16",
+   "12",
+   "24",
+   "−24"
+  ],
+  "a": 0,
+  "e": "(9 − 5)² = 16. 4·2·4 = 32. Fark: -16.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:349439",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 43 − 2(9 − 1)²?",
+  "o": [
+   "−85",
+   "2624",
+   "11",
+   "−118"
+  ],
+  "a": 0,
+  "e": "Parantez: 9 − 1 = 8. Kare: 64. Çarpma: 2 · 64 = 128. Çıkarma: 43 − 128 = −85.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:357358",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (10 − 4)² − 3 · 4 · 3?",
+  "o": [
+   "0",
+   "27",
+   "48",
+   "−24"
+  ],
+  "a": 0,
+  "e": "(10 − 4)² = 36. 3·4·3 = 36. Fark: 0.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:365277",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 45 − 3(5 − 4)²?",
+  "o": [
+   "42",
+   "39",
+   "−14",
+   "−18"
+  ],
+  "a": 0,
+  "e": "Parantez: 5 − 4 = 1. Kare: 1. Çarpma: 3 · 1 = 3. Çıkarma: 45 − 3 = 42.",
+  "w": [
+   "",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın.",
+   "Karenin kapsamını yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:373196",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 76 − 4(9 − 1)²?",
+  "o": [
+   "−180",
+   "4608",
+   "12",
+   "−247"
+  ],
+  "a": 0,
+  "e": "Parantez: 9 − 1 = 8. Kare: 64. Çarpma: 4 · 64 = 256. Çıkarma: 76 − 256 = −180.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:381115",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (14 − 5)² − 3 · 4 · 3?",
+  "o": [
+   "45",
+   "72",
+   "135",
+   "−18"
+  ],
+  "a": 0,
+  "e": "(14 − 5)² = 81. 3·4·3 = 36. Fark: 45.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:389034",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of (13 − 3)² − 2 · 4 · 4?",
+  "o": [
+   "68",
+   "96",
+   "128",
+   "−12"
+  ],
+  "a": 0,
+  "e": "(13 − 3)² = 100. 2·4·4 = 32. Fark: 68.",
+  "w": [
+   "",
+   "Çarpmayı yarıda bırakmışsın.",
+   "(a − b)² ≠ a² − b².",
+   "Kare yerine 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-arith:3:396953",
+  "skill": "m-arith",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 74 − 2(7 − 4)²?",
+  "o": [
+   "56",
+   "648",
+   "62",
+   "−8"
+  ],
+  "a": 0,
+  "e": "Parantez: 7 − 4 = 3. Kare: 9. Çarpma: 2 · 9 = 18. Çıkarma: 74 − 18 = 56.",
+  "w": [
+   "",
+   "Çıkarma, çarpmadan önce yapılmış.",
+   "Kare yerine 2 ile çarpmışsın.",
+   "Parantezin karesini dağıtırken hata yapmışsın."
+  ]
+ }
+]

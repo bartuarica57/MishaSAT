@@ -1,0 +1,1556 @@
+[
+ {
+  "id": "g:r-parallel:1:8920",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys reading, writing, and ___.",
+  "o": [
+   "drawing",
+   "to draw",
+   "draw",
+   "drawed"
+  ],
+  "a": 0,
+  "e": "“reading, writing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “drawing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:16839",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys cooking, baking, and ___.",
+  "o": [
+   "grilling",
+   "to grill",
+   "grill",
+   "grilled"
+  ],
+  "a": 0,
+  "e": "“cooking, baking” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “grilling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:24758",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys singing, dancing, and ___.",
+  "o": [
+   "acting",
+   "to act",
+   "act",
+   "acted"
+  ],
+  "a": 0,
+  "e": "“singing, dancing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “acting”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:32677",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys cooking, baking, and ___.",
+  "o": [
+   "grilling",
+   "to grill",
+   "grill",
+   "grilled"
+  ],
+  "a": 0,
+  "e": "“cooking, baking” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “grilling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:40596",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club likes both hiking and ___.",
+  "o": [
+   "camping",
+   "to camp",
+   "camp",
+   "camped"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “camping”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:48515",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHe prefers reading to ___ television.",
+  "o": [
+   "watching",
+   "watch",
+   "to watch",
+   "watched"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “watching”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:72272",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys singing, dancing, and ___.",
+  "o": [
+   "acting",
+   "to act",
+   "act",
+   "acted"
+  ],
+  "a": 0,
+  "e": "“singing, dancing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “acting”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:80191",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHe is good at both writing and ___.",
+  "o": [
+   "editing",
+   "to edit",
+   "edit",
+   "edited"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “editing”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:88110",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys hiking, swimming, and ___.",
+  "o": [
+   "cycling",
+   "to cycle",
+   "cycle",
+   "cycleed"
+  ],
+  "a": 0,
+  "e": "“hiking, swimming” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “cycling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:96029",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaya enjoys both painting and ___.",
+  "o": [
+   "sculpting",
+   "to sculpt",
+   "sculpt",
+   "sculpted"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “sculpting”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:103948",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys hiking, swimming, and ___.",
+  "o": [
+   "cycling",
+   "to cycle",
+   "cycle",
+   "cycleed"
+  ],
+  "a": 0,
+  "e": "“hiking, swimming” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “cycling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:111867",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThey prefer swimming to ___.",
+  "o": [
+   "running",
+   "run",
+   "to run",
+   "ran"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “running”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:159381",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys measuring, recording, and ___.",
+  "o": [
+   "comparing",
+   "to compare",
+   "compare",
+   "compareed"
+  ],
+  "a": 0,
+  "e": "“measuring, recording” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “comparing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:167300",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe prefers hiking to ___.",
+  "o": [
+   "camping",
+   "camp",
+   "to camp",
+   "camped"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “camping”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:230652",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThey love both singing and ___.",
+  "o": [
+   "dancing",
+   "to dance",
+   "dance",
+   "danced"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “dancing”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:254409",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys cooking, baking, and ___.",
+  "o": [
+   "grilling",
+   "to grill",
+   "grill",
+   "grilled"
+  ],
+  "a": 0,
+  "e": "“cooking, baking” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “grilling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:262328",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys cooking, baking, and ___.",
+  "o": [
+   "grilling",
+   "to grill",
+   "grill",
+   "grilled"
+  ],
+  "a": 0,
+  "e": "“cooking, baking” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “grilling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:294004",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys measuring, recording, and ___.",
+  "o": [
+   "comparing",
+   "to compare",
+   "compare",
+   "compareed"
+  ],
+  "a": 0,
+  "e": "“measuring, recording” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “comparing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:373194",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys hiking, swimming, and ___.",
+  "o": [
+   "cycling",
+   "to cycle",
+   "cycle",
+   "cycleed"
+  ],
+  "a": 0,
+  "e": "“hiking, swimming” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “cycling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:389032",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys singing, dancing, and ___.",
+  "o": [
+   "acting",
+   "to act",
+   "act",
+   "acted"
+  ],
+  "a": 0,
+  "e": "“singing, dancing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “acting”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:420708",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys planning, building, and ___.",
+  "o": [
+   "testing",
+   "to test",
+   "test",
+   "tested"
+  ],
+  "a": 0,
+  "e": "“planning, building” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “testing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:460303",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys singing, dancing, and ___.",
+  "o": [
+   "acting",
+   "to act",
+   "act",
+   "acted"
+  ],
+  "a": 0,
+  "e": "“singing, dancing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “acting”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:515736",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys planning, building, and ___.",
+  "o": [
+   "testing",
+   "to test",
+   "test",
+   "tested"
+  ],
+  "a": 0,
+  "e": "“planning, building” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “testing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:579088",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys measuring, recording, and ___.",
+  "o": [
+   "comparing",
+   "to compare",
+   "compare",
+   "compareed"
+  ],
+  "a": 0,
+  "e": "“measuring, recording” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “comparing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:642440",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys measuring, recording, and ___.",
+  "o": [
+   "comparing",
+   "to compare",
+   "compare",
+   "compareed"
+  ],
+  "a": 0,
+  "e": "“measuring, recording” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “comparing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:682035",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe coach enjoys reading, writing, and ___.",
+  "o": [
+   "drawing",
+   "to draw",
+   "draw",
+   "drawed"
+  ],
+  "a": 0,
+  "e": "“reading, writing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “drawing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:713711",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys planning, building, and ___.",
+  "o": [
+   "testing",
+   "to test",
+   "test",
+   "tested"
+  ],
+  "a": 0,
+  "e": "“planning, building” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “testing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:911686",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club enjoys planning, building, and ___.",
+  "o": [
+   "testing",
+   "to test",
+   "test",
+   "tested"
+  ],
+  "a": 0,
+  "e": "“planning, building” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “testing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:1085904",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMy brother enjoys reading, writing, and ___.",
+  "o": [
+   "drawing",
+   "to draw",
+   "draw",
+   "drawed"
+  ],
+  "a": 0,
+  "e": "“reading, writing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “drawing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:1101742",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys hiking, swimming, and ___.",
+  "o": [
+   "cycling",
+   "to cycle",
+   "cycle",
+   "cycleed"
+  ],
+  "a": 0,
+  "e": "“hiking, swimming” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “cycling”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:1:1188851",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe enjoys reading, writing, and ___.",
+  "o": [
+   "drawing",
+   "to draw",
+   "draw",
+   "drawed"
+  ],
+  "a": 0,
+  "e": "“reading, writing” gerund (-ing) biçiminde; üçüncü öğe de aynı biçimde olmalı: “drawing”.",
+  "w": [
+   "",
+   "Gerund (-ing) dizisi bozuldu; “to + fiil” paralel değil.",
+   "Gerund dizisi bozuldu; yalın fiil paralel değil.",
+   "Dizi -ing biçiminde; geçmiş zaman paralel değil."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:8921",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe workshop teaches participants to plan a budget, track expenses, and ___.",
+  "o": [
+   "save for emergencies",
+   "savings for emergencies",
+   "saving up is important",
+   "they should save"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “save for emergencies”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:16840",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nShe is not only a gifted violinist but also ___.",
+  "o": [
+   "a patient teacher",
+   "teaches patiently",
+   "patient in teaching others",
+   "she is patient as a teacher"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “a patient teacher”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:24759",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe volunteers cleaned the beach, sorted the litter, and ___.",
+  "o": [
+   "recorded the totals",
+   "the totals were recorded",
+   "recording of totals",
+   "totals recording"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “recorded the totals”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:48516",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe tutor was patient, knowledgeable, and ___.",
+  "o": [
+   "encouraging",
+   "she encouraged students",
+   "was encouraging students",
+   "an encourager of students"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “encouraging”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:56435",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nApplicants must submit a résumé, write an essay, and ___.",
+  "o": [
+   "attend an interview",
+   "an interview is required",
+   "attending an interview",
+   "they should go for an interview"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “attend an interview”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:64354",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new library offers free tutoring, quiet study rooms, and ___.",
+  "o": [
+   "extended weekend hours",
+   "it stays open on weekends",
+   "to stay open on weekends",
+   "staying open on weekends if possible"
+  ],
+  "a": 0,
+  "e": "Dizideki öğeler aynı dilbilgisi yapısında olmalı. İlk iki öğe isim öbeği; üçüncüsü de isim öbeği olmalı.",
+  "w": [
+   "",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:72273",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe company will either hire new staff or ___ the deadline.",
+  "o": [
+   "extend",
+   "extending",
+   "to extend",
+   "extends"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “extend”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:80192",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe city is known not only for its museums but also for its ___.",
+  "o": [
+   "parks",
+   "parks are beautiful",
+   "how beautiful its parks are",
+   "having parks"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “parks”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:103949",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe mayor promised to lower taxes, to repair roads, and ___.",
+  "o": [
+   "to expand parks",
+   "expanding parks",
+   "that parks would be expanded",
+   "she will expand parks"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “to expand parks”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:111868",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe book is not only informative but also ___.",
+  "o": [
+   "entertaining",
+   "it entertains",
+   "an entertainer",
+   "to entertain"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “entertaining”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:119787",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nWalking to school is healthier than ___ there.",
+  "o": [
+   "driving",
+   "to drive",
+   "drive",
+   "drove"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “driving”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:135625",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe hotel is clean, quiet, and ___.",
+  "o": [
+   "affordable",
+   "it is affordable",
+   "costs little",
+   "an affordable price"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “affordable”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:198977",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe park has walking trails, picnic areas, and ___.",
+  "o": [
+   "a small boat dock",
+   "you can dock a boat",
+   "docking boats",
+   "to dock boats there"
+  ],
+  "a": 0,
+  "e": "Dizideki öğeler aynı dilbilgisi yapısında olmalı. İlk iki öğe isim öbeği; üçüncüsü de isim öbeği olmalı.",
+  "w": [
+   "",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:206896",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBuilding a boat takes longer than ___ a raft.",
+  "o": [
+   "making",
+   "to make",
+   "make",
+   "made"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “making”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:214815",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nReading a book is more relaxing than ___ television.",
+  "o": [
+   "watching",
+   "to watch",
+   "watch",
+   "watched"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “watching”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:230653",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new phone is cheaper, lighter, and ___.",
+  "o": [
+   "faster",
+   "it is faster",
+   "has more speed",
+   "speedier than before"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “faster”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:262329",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe new policy is intended to reduce waste, lower costs, and ___.",
+  "o": [
+   "improve service",
+   "service improvement",
+   "improving of service",
+   "to be improved service"
+  ],
+  "a": 0,
+  "e": "Paralel yapı: “improve service”.",
+  "w": [
+   "",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş.",
+   "Paralellik bozulmuş."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:278167",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nMaya is both a talented painter and ___.",
+  "o": [
+   "a skilled sculptor",
+   "she sculpts skillfully",
+   "sculpting skillfully",
+   "sculpts"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “a skilled sculptor”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:333600",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe report was clear, accurate, and ___.",
+  "o": [
+   "concise",
+   "it was concise",
+   "conciseness",
+   "written concisely"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “concise”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:349438",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe club will either raise its fees or ___ its budget.",
+  "o": [
+   "cut",
+   "cutting",
+   "to cut",
+   "cuts"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “cut”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:365276",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRather than waiting for the report, the team decided to start the project and ___.",
+  "o": [
+   "review the data later",
+   "reviewing the data later",
+   "the data would be reviewed later",
+   "having reviewed the data later"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “review the data later”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:373195",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nCooking at home costs less than ___ out.",
+  "o": [
+   "eating",
+   "to eat",
+   "eat",
+   "ate"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “eating”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:396952",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nStudents can either submit the form online or ___ it in person.",
+  "o": [
+   "deliver",
+   "delivering",
+   "to deliver",
+   "delivers"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “deliver”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:452385",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe program trains students in data analysis, public speaking, and ___.",
+  "o": [
+   "project management",
+   "how to manage projects",
+   "to manage projects",
+   "managing projects well is taught"
+  ],
+  "a": 0,
+  "e": "Dizideki öğeler aynı dilbilgisi yapısında olmalı. İlk iki öğe isim öbeği; üçüncüsü de isim öbeği olmalı.",
+  "w": [
+   "",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:460304",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe garden is valued for its beauty, its history, and its ___.",
+  "o": [
+   "educational programs",
+   "it educates visitors",
+   "educating visitors",
+   "how it educates visitors"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “educational programs”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:745388",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEither the museum will extend its hours or it will ___.",
+  "o": [
+   "add weekend tours",
+   "adding weekend tours",
+   "weekend tours will be added",
+   "to add weekend tours"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “add weekend tours”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:880011",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSaving money is easier than ___ it.",
+  "o": [
+   "earning",
+   "to earn",
+   "earn",
+   "earned"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “earning”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:975039",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe festival features local musicians, international chefs, and ___.",
+  "o": [
+   "a juried craft market",
+   "crafts are sold there",
+   "to sell crafts",
+   "a market sells crafts"
+  ],
+  "a": 0,
+  "e": "Dizideki öğeler aynı dilbilgisi yapısında olmalı. İlk iki öğe isim öbeği; üçüncüsü de isim öbeği olmalı.",
+  "w": [
+   "",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:998796",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe report examines rising costs, falling enrollment, and ___.",
+  "o": [
+   "the shortage of qualified teachers",
+   "teachers who are in short supply",
+   "that there are too few teachers",
+   "how few teachers there are"
+  ],
+  "a": 0,
+  "e": "Dizideki öğeler aynı dilbilgisi yapısında olmalı. İlk iki öğe isim öbeği; üçüncüsü de isim öbeği olmalı.",
+  "w": [
+   "",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur.",
+   "Dizinin ilk iki öğesi isim öbeği; bu seçenek cümle ya da farklı bir yapı. Paralellik bozulur."
+  ]
+ },
+ {
+  "id": "g:r-parallel:2:1125500",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe program not only teaches coding but also ___.",
+  "o": [
+   "builds teamwork",
+   "it builds teamwork",
+   "building teamwork",
+   "teamwork is built"
+  ],
+  "a": 0,
+  "e": "Sıralanan öğeler aynı yapıda olmalı. Doğru seçenek önceki öğelerle paralel: “builds teamwork”.",
+  "w": [
+   "",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş).",
+   "Dizideki öğelerle aynı dilbilgisi yapısında değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:8922",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHaving finished the exam, ___",
+  "o": [
+   "the students left the room quietly.",
+   "the room was left quietly.",
+   "the exam seemed easy.",
+   "leaving quietly was expected."
+  ],
+  "a": 0,
+  "e": "“Having finished the exam,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:24760",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nDriving along the coast, ___",
+  "o": [
+   "Maya noticed the cliffs glowing in the evening sun.",
+   "the cliffs glowed in the evening sun.",
+   "a beautiful view appeared.",
+   "the sunset was spectacular."
+  ],
+  "a": 0,
+  "e": "“Driving along the coast,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:48517",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe guide describes where to park, where to eat, and ___.",
+  "o": [
+   "where to stay",
+   "hotels to stay in",
+   "staying places",
+   "a place for staying"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “where to stay”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:56436",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nUnable to find a parking space, ___",
+  "o": [
+   "the driver circled the block twice.",
+   "the block was circled twice.",
+   "two circles were made.",
+   "a second trip seemed necessary."
+  ],
+  "a": 0,
+  "e": "“Unable to find a parking space,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:111869",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe manual explains how to install the software, how to update it, and ___.",
+  "o": [
+   "how to remove it",
+   "removal of it",
+   "to remove it",
+   "removing it"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “how to remove it”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:135626",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nExhausted after the long hike, ___",
+  "o": [
+   "the campers fell asleep within minutes.",
+   "the tents were pitched in the dark.",
+   "a quick dinner seemed like enough.",
+   "sleep came easily."
+  ],
+  "a": 0,
+  "e": "“Exhausted after the long hike,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:175221",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe course teaches students how to research, how to write, and ___.",
+  "o": [
+   "how to revise",
+   "revision",
+   "to revise",
+   "revising them"
+  ],
+  "a": 0,
+  "e": "Paralel yapı gerekir: “how to revise”.",
+  "w": [
+   "",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş).",
+   "Karşılaştırılan ya da sıralanan öğelerle aynı biçimde değil (paralellik bozulmuş)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:191059",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nHaving reviewed the budget, ___",
+  "o": [
+   "the committee approved the proposal.",
+   "the proposal was approved quickly.",
+   "approval of the proposal followed.",
+   "the budget seemed reasonable."
+  ],
+  "a": 0,
+  "e": "“Having reviewed the budget,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:206897",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nLooking out the window, ___",
+  "o": [
+   "Lena saw the first snow of the season.",
+   "the first snow of the season appeared.",
+   "snow was falling heavily.",
+   "it was the first snow of the season."
+  ],
+  "a": 0,
+  "e": "“Looking out the window,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:222735",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSurprised by the news, ___",
+  "o": [
+   "Omar called his sister right away.",
+   "a phone call was made right away.",
+   "the news seemed unbelievable.",
+   "calling his sister was the first step."
+  ],
+  "a": 0,
+  "e": "“Surprised by the news,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:286087",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nWritten in 1925, ___",
+  "o": [
+   "the novel remains popular today.",
+   "critics still praise the novel today.",
+   "readers still love it.",
+   "its popularity has not faded."
+  ],
+  "a": 0,
+  "e": "“Written in 1925,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:491981",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nTo qualify for the final round, ___",
+  "o": [
+   "contestants must score at least 80 points.",
+   "at least 80 points must be scored.",
+   "a score of 80 is required.",
+   "80 points is the minimum."
+  ],
+  "a": 0,
+  "e": "“To qualify for the final round,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ },
+ {
+  "id": "g:r-parallel:3:887931",
+  "skill": "r-parallel",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAfter finishing the experiment, ___",
+  "o": [
+   "the students cleaned their equipment.",
+   "the equipment was cleaned by the students.",
+   "cleaning the equipment was required.",
+   "the cleanup took twenty minutes."
+  ],
+  "a": 0,
+  "e": "“After finishing the experiment,” ifadesinin eylemini yapan özne hemen virgülden sonra gelmeli. Doğru seçenek bu şartı sağlıyor.",
+  "w": [
+   "",
+   "Giriş ifadesinin öznesi yanlış: ifade eylemi yapan kişiyi hemen sonra bekler (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier).",
+   "Giriş ifadesinin öznesi yanlış (dangling modifier)."
+  ]
+ }
+]

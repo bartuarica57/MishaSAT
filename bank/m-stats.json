@@ -1,0 +1,3152 @@
+[
+ {
+  "id": "g:m-stats:1:8920",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 7, 19, 13, 19, 7?",
+  "o": [
+   "13",
+   "12",
+   "65",
+   "14"
+  ],
+  "a": 0,
+  "e": "Toplam 65, adet 5. Ortalama = 13.",
+  "w": [
+   "",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:16839",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 10, 20, 9, 13, 18?",
+  "o": [
+   "14",
+   "13",
+   "11",
+   "70"
+  ],
+  "a": 0,
+  "e": "Toplam 70, adet 5. Ortalama = 14.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:24758",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 9, 17, and 19?",
+  "o": [
+   "15",
+   "19",
+   "16",
+   "13"
+  ],
+  "a": 0,
+  "e": "(9 + 17 + 19) ÷ 3 = 45 ÷ 3 = 15.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yalnızca iki sayıyı ortalamışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:32677",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 4, 11, 23, 11, 36, 11, 45?",
+  "o": [
+   "11",
+   "4",
+   "23",
+   "36"
+  ],
+  "a": 0,
+  "e": "11 üç kez tekrar ediyor; mod 11.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:40596",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 14, 13, 17, 20, and 16?",
+  "o": [
+   "16",
+   "20",
+   "17",
+   "15"
+  ],
+  "a": 0,
+  "e": "Toplam 80. Ortalama 80 ÷ 5 = 16.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:48515",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 7 numbers is 14. What is the sum of the numbers?",
+  "o": [
+   "98",
+   "21",
+   "105",
+   "84"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 7 · 14 = 98.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:56434",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 24, 30, 9, 5. What is its range?",
+  "o": [
+   "25",
+   "30",
+   "5",
+   "35"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 30 − 5 = 25.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:64353",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 20, 10, 12, 14, and 14?",
+  "o": [
+   "14",
+   "20",
+   "15",
+   "13"
+  ],
+  "a": 0,
+  "e": "Toplam 70. Ortalama 70 ÷ 5 = 14.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:72272",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 17, 12, 17, 20, 9?",
+  "o": [
+   "15",
+   "17",
+   "11",
+   "75"
+  ],
+  "a": 0,
+  "e": "Toplam 75, adet 5. Ortalama = 15.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:80191",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 28, 17, 18, 21, and 31?",
+  "o": [
+   "23",
+   "31",
+   "24",
+   "22"
+  ],
+  "a": 0,
+  "e": "Toplam 115. Ortalama 115 ÷ 5 = 23.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:88110",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 2, 19, 24, 19, 39, 19, 41?",
+  "o": [
+   "19",
+   "2",
+   "24",
+   "39"
+  ],
+  "a": 0,
+  "e": "19 üç kez tekrar ediyor; mod 19.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:96029",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 9, 2, 13, 4, 12?",
+  "o": [
+   "9",
+   "8",
+   "13",
+   "4"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 2, 4, 9, 12, 13. Ortadaki değer 9.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:103948",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 4, 9, 5, 19, 3?",
+  "o": [
+   "8",
+   "5",
+   "16",
+   "40"
+  ],
+  "a": 0,
+  "e": "Toplam 40, adet 5. Ortalama = 8.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:111867",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 10 numbers is 12. What is the sum of the numbers?",
+  "o": [
+   "120",
+   "22",
+   "130",
+   "108"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 10 · 12 = 120.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:119786",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 15, 2, 17, 12, 9?",
+  "o": [
+   "11",
+   "12",
+   "15",
+   "55"
+  ],
+  "a": 0,
+  "e": "Toplam 55, adet 5. Ortalama = 11.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:127705",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 17, 24, 20, 25, and 14?",
+  "o": [
+   "20",
+   "25",
+   "21",
+   "19"
+  ],
+  "a": 0,
+  "e": "Toplam 100. Ortalama 100 ÷ 5 = 20.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:135624",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 7, 18, 11, 9, 5?",
+  "o": [
+   "10",
+   "9",
+   "13",
+   "50"
+  ],
+  "a": 0,
+  "e": "Toplam 50, adet 5. Ortalama = 10.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:143543",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 9 numbers is 26. What is the sum of the numbers?",
+  "o": [
+   "234",
+   "35",
+   "243",
+   "208"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 9 · 26 = 234.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:151462",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 2, 18, 20, 18, 34, 18, 42?",
+  "o": [
+   "18",
+   "2",
+   "20",
+   "34"
+  ],
+  "a": 0,
+  "e": "18 üç kez tekrar ediyor; mod 18.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:159381",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 31, 42, and 38?",
+  "o": [
+   "37",
+   "42",
+   "38",
+   "36.5"
+  ],
+  "a": 0,
+  "e": "(31 + 42 + 38) ÷ 3 = 111 ÷ 3 = 37.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yalnızca iki sayıyı ortalamışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:167300",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 5 numbers is 29. What is the sum of the numbers?",
+  "o": [
+   "145",
+   "34",
+   "150",
+   "116"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 5 · 29 = 145.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:175219",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 13, 5, 20, 8, 17?",
+  "o": [
+   "13",
+   "12.6",
+   "20",
+   "8"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 5, 8, 13, 17, 20. Ortadaki değer 13.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:183138",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 7, 16, 24, 16, 30, 16, 41?",
+  "o": [
+   "16",
+   "7",
+   "24",
+   "30"
+  ],
+  "a": 0,
+  "e": "16 üç kez tekrar ediyor; mod 16.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:191057",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 28, 26, 19, 30. What is its range?",
+  "o": [
+   "11",
+   "30",
+   "19",
+   "49"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 30 − 19 = 11.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:198976",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 10, 4, 14, 7, 13?",
+  "o": [
+   "10",
+   "9.6",
+   "14",
+   "7"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 4, 7, 10, 13, 14. Ortadaki değer 10.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:206895",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 12 numbers is 22. What is the sum of the numbers?",
+  "o": [
+   "264",
+   "34",
+   "276",
+   "242"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 12 · 22 = 264.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:214814",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 16, 23, and 27?",
+  "o": [
+   "22",
+   "27",
+   "23",
+   "19.5"
+  ],
+  "a": 0,
+  "e": "(16 + 23 + 27) ÷ 3 = 66 ÷ 3 = 22.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yalnızca iki sayıyı ortalamışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:222733",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 32, 30, and 46?",
+  "o": [
+   "36",
+   "46",
+   "37",
+   "31"
+  ],
+  "a": 0,
+  "e": "(32 + 30 + 46) ÷ 3 = 108 ÷ 3 = 36.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yalnızca iki sayıyı ortalamışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:230652",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 19, 9, 27, 14, 23?",
+  "o": [
+   "19",
+   "18.4",
+   "27",
+   "14"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 9, 14, 19, 23, 27. Ortadaki değer 19.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:238571",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 15, 20, 24, 26, and 20?",
+  "o": [
+   "21",
+   "26",
+   "22",
+   "20"
+  ],
+  "a": 0,
+  "e": "Toplam 105. Ortalama 105 ÷ 5 = 21.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:246490",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 23, 24, 21, 18, and 4?",
+  "o": [
+   "18",
+   "24",
+   "19",
+   "17"
+  ],
+  "a": 0,
+  "e": "Toplam 90. Ortalama 90 ÷ 5 = 18.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:254409",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 4, 16, 29, 16, 36, 16, 46?",
+  "o": [
+   "16",
+   "4",
+   "29",
+   "36"
+  ],
+  "a": 0,
+  "e": "16 üç kez tekrar ediyor; mod 16.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:262328",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 9, 8, 6, 16, 11?",
+  "o": [
+   "10",
+   "9",
+   "50",
+   "11"
+  ],
+  "a": 0,
+  "e": "Toplam 50, adet 5. Ortalama = 10.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Toplamı bulmuşsun, adede bölmedin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:270247",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 16, 7, 23, 12, 18?",
+  "o": [
+   "16",
+   "15.2",
+   "23",
+   "12"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 7, 12, 16, 18, 23. Ortadaki değer 16.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:278166",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of 14, 18, and 4?",
+  "o": [
+   "12",
+   "18",
+   "13",
+   "16"
+  ],
+  "a": 0,
+  "e": "(14 + 18 + 4) ÷ 3 = 36 ÷ 3 = 12.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Yalnızca iki sayıyı ortalamışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:286085",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 9, 35, 37, 34. What is its range?",
+  "o": [
+   "28",
+   "37",
+   "9",
+   "46"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 37 − 9 = 28.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:294004",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 18, 19, 3, 12, 18?",
+  "o": [
+   "14",
+   "18",
+   "16",
+   "70"
+  ],
+  "a": 0,
+  "e": "Toplam 70, adet 5. Ortalama = 14.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:301923",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 34, 14, 33, 20. What is its range?",
+  "o": [
+   "20",
+   "34",
+   "14",
+   "48"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 34 − 14 = 20.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:309842",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 18, 19, 25, 29. What is its range?",
+  "o": [
+   "11",
+   "29",
+   "18",
+   "47"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 29 − 18 = 11.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:317761",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 20, 19, 3, 7, 1?",
+  "o": [
+   "10",
+   "7",
+   "19",
+   "50"
+  ],
+  "a": 0,
+  "e": "Toplam 50, adet 5. Ortalama = 10.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:325680",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 1, 17, 23, 17, 35, 17, 43?",
+  "o": [
+   "17",
+   "1",
+   "23",
+   "35"
+  ],
+  "a": 0,
+  "e": "17 üç kez tekrar ediyor; mod 17.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:333599",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 7 numbers is 8. What is the sum of the numbers?",
+  "o": [
+   "56",
+   "15",
+   "63",
+   "48"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 7 · 8 = 56.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:341518",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 8, 3, 18, 7, 13?",
+  "o": [
+   "8",
+   "9.8",
+   "18",
+   "7"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 3, 7, 8, 13, 18. Ortadaki değer 8.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:349437",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 5 numbers is 16. What is the sum of the numbers?",
+  "o": [
+   "80",
+   "21",
+   "85",
+   "64"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 5 · 16 = 80.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:357356",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 12, 4, 19, 7, 14?",
+  "o": [
+   "12",
+   "11.2",
+   "19",
+   "7"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 4, 7, 12, 14, 19. Ortadaki değer 12.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:365275",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The mean of 12 numbers is 8. What is the sum of the numbers?",
+  "o": [
+   "96",
+   "20",
+   "108",
+   "88"
+  ],
+  "a": 0,
+  "e": "Ortalama = toplam ÷ adet. Toplam = 12 · 8 = 96.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Fazladan eklemişsin.",
+   "Bir sayıyı eksik saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:373194",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mode of the data set 1, 15, 27, 15, 39, 15, 45?",
+  "o": [
+   "15",
+   "1",
+   "27",
+   "39"
+  ],
+  "a": 0,
+  "e": "15 üç kez tekrar ediyor; mod 15.",
+  "w": [
+   "",
+   "İlk değeri yazmışsın; mod en çok tekrar eden değerdir.",
+   "Tekrar etmeyen bir değeri yazmışsın.",
+   "Tekrar etmeyen bir değeri yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:381113",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the median of the data set 11, 4, 15, 6, 14?",
+  "o": [
+   "11",
+   "10",
+   "15",
+   "6"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 4, 6, 11, 14, 15. Ortadaki değer 11.",
+  "w": [
+   "",
+   "Ortalamayı hesaplamışsın; medyan için sıralamak gerekir.",
+   "Son sayıyı almışsın; sıralamadan ortadakini seçmelisin.",
+   "Sıralamayı yanlış yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:389032",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the mean of the data set 14, 16, 12, 17, 6?",
+  "o": [
+   "13",
+   "14",
+   "11",
+   "65"
+  ],
+  "a": 0,
+  "e": "Toplam 65, adet 5. Ortalama = 13.",
+  "w": [
+   "",
+   "Medyanı bulmuşsun; soru ortalama.",
+   "Açıklığı bulmuşsun.",
+   "Toplamı bulmuşsun, adede bölmedin."
+  ]
+ },
+ {
+  "id": "g:m-stats:1:396951",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 1,
+  "q": "The data set is 14, 37, 34, 30. What is its range?",
+  "o": [
+   "23",
+   "37",
+   "14",
+   "51"
+  ],
+  "a": 0,
+  "e": "Açıklık = en büyük − en küçük = 37 − 14 = 23.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "En küçük değeri yazmışsın.",
+   "Toplamı almışsın; açıklık farktır."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:8921",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 42 and a range of 25. If every value in the set is increased by 9, what is the range of the new data set?",
+  "o": [
+   "25",
+   "34",
+   "51",
+   "225"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 25.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:16840",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 4, 12, 18, 22, 27, 98 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:24759",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 59 and a range of 20. If every value in the set is increased by 4, what is the range of the new data set?",
+  "o": [
+   "20",
+   "24",
+   "63",
+   "80"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 20.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:32678",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 3, 45, 19, 57, 33, 27?",
+  "o": [
+   "30",
+   "27",
+   "33",
+   "31"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 3, 19, 27, 33, 45, 57. Ortadaki 2 sayı 27 ve 33. Ortalamaları 30.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:40597",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of 5 numbers is 22. When one of the numbers is removed, the mean of the remaining 4 numbers is 23. What number was removed?",
+  "o": [
+   "18",
+   "22",
+   "23",
+   "110"
+  ],
+  "a": 0,
+  "e": "İlk toplam 110. Yeni toplam 92. Çıkarılan sayı 110 − 92 = 18.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın.",
+   "Yeni ortalamayı yazmışsın.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:48516",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of five test scores is 72. After a sixth score of 90 is added, what is the mean of all six scores?",
+  "o": [
+   "75",
+   "72",
+   "81",
+   "90"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5 · 72 = 360. Yeni toplam 360 + 90 = 450. Yeni ortalama 450 ÷ 6 = 75.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın; yeni puan ortalamayı değiştirir.",
+   "İki ortalamayı ortalamışsın; ağırlıklar farklı.",
+   "Eklenen puanı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:56435",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of five test scores is 81. After a sixth score of 93 is added, what is the mean of all six scores?",
+  "o": [
+   "83",
+   "81",
+   "87",
+   "93"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5 · 81 = 405. Yeni toplam 405 + 93 = 498. Yeni ortalama 498 ÷ 6 = 83.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın; yeni puan ortalamayı değiştirir.",
+   "İki ortalamayı ortalamışsın; ağırlıklar farklı.",
+   "Eklenen puanı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:64354",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 7, 10, 19, 24, 27, 100 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:72273",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 35 and a range of 12. If every value in the set is increased by 9, what is the mean of the new data set?",
+  "o": [
+   "44",
+   "315",
+   "35",
+   "56"
+  ],
+  "a": 0,
+  "e": "Her değere 9 eklenirse ortalama da 9 artar: 44.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:80192",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 9, 12, 15, 22, 28, 98 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:88111",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 4, 14, 15, 23, 26, 132 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:96030",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of 7 numbers is 30. When one of the numbers is removed, the mean of the remaining 6 numbers is 25. What number was removed?",
+  "o": [
+   "60",
+   "30",
+   "25",
+   "210"
+  ],
+  "a": 0,
+  "e": "İlk toplam 210. Yeni toplam 150. Çıkarılan sayı 210 − 150 = 60.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın.",
+   "Yeni ortalamayı yazmışsın.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:103949",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of five test scores is 84. After a sixth score of 90 is added, what is the mean of all six scores?",
+  "o": [
+   "85",
+   "84",
+   "87",
+   "90"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5 · 84 = 420. Yeni toplam 420 + 90 = 510. Yeni ortalama 510 ÷ 6 = 85.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın; yeni puan ortalamayı değiştirir.",
+   "İki ortalamayı ortalamışsın; ağırlıklar farklı.",
+   "Eklenen puanı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:119787",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 11, 5, 3, 8?",
+  "o": [
+   "6.5",
+   "5",
+   "8",
+   "7"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 3, 5, 8, 11. Ortadaki iki değer 5 ve 8; medyan = (5 + 8) ÷ 2 = 6.5.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:127706",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 2, 26, 32, 57, 13, 43?",
+  "o": [
+   "29",
+   "26",
+   "32",
+   "30"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 2, 13, 26, 32, 43, 57. Ortadaki 2 sayı 26 ve 32. Ortalamaları 29.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:135625",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 60 and a range of 17. If every value in the set is increased by 6, what is the mean of the new data set?",
+  "o": [
+   "66",
+   "360",
+   "60",
+   "83"
+  ],
+  "a": 0,
+  "e": "Her değere 6 eklenirse ortalama da 6 artar: 66.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:143544",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 58, 19, 1, 46, 27, 37?",
+  "o": [
+   "32",
+   "27",
+   "37",
+   "33"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 1, 19, 27, 37, 46, 58. Ortadaki 2 sayı 27 ve 37. Ortalamaları 32.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:151463",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 20, 8, 3, 14?",
+  "o": [
+   "11",
+   "8",
+   "14",
+   "11.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 3, 8, 14, 20. Ortadaki iki değer 8 ve 14; medyan = (8 + 14) ÷ 2 = 11.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:159382",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 36 and a range of 24. If every value in the set is increased by 8, what is the mean of the new data set?",
+  "o": [
+   "44",
+   "288",
+   "36",
+   "68"
+  ],
+  "a": 0,
+  "e": "Her değere 8 eklenirse ortalama da 8 artar: 44.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:167301",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 12, 5, 2, 11?",
+  "o": [
+   "8",
+   "5",
+   "11",
+   "7"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 2, 5, 11, 12. Ortadaki iki değer 5 ve 11; medyan = (5 + 11) ÷ 2 = 8.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:175220",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 24, 16, 55, 1, 33, 41?",
+  "o": [
+   "28.5",
+   "24",
+   "33",
+   "29.5"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 1, 16, 24, 33, 41, 55. Ortadaki 2 sayı 24 ve 33. Ortalamaları 28.5.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:183139",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 17, 7, 4, 11?",
+  "o": [
+   "9",
+   "7",
+   "11",
+   "10.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 4, 7, 11, 17. Ortadaki iki değer 7 ve 11; medyan = (7 + 11) ÷ 2 = 9.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:191058",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of 8 numbers is 32. When one of the numbers is removed, the mean of the remaining 7 numbers is 31. What number was removed?",
+  "o": [
+   "39",
+   "32",
+   "31",
+   "256"
+  ],
+  "a": 0,
+  "e": "İlk toplam 256. Yeni toplam 217. Çıkarılan sayı 256 − 217 = 39.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın.",
+   "Yeni ortalamayı yazmışsın.",
+   "Toplamı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:198977",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 27, 5, 55, 15, 30, 44?",
+  "o": [
+   "28.5",
+   "27",
+   "30",
+   "29.5"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 5, 15, 27, 30, 44, 55. Ortadaki 2 sayı 27 ve 30. Ortalamaları 28.5.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:206896",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 14, 9, 3, 10?",
+  "o": [
+   "9.5",
+   "9",
+   "10",
+   "8.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 3, 9, 10, 14. Ortadaki iki değer 9 ve 10; medyan = (9 + 10) ÷ 2 = 9.5.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:214815",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 14, 8, 5, 13?",
+  "o": [
+   "10.5",
+   "8",
+   "13",
+   "9.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 5, 8, 13, 14. Ortadaki iki değer 8 ve 13; medyan = (8 + 13) ÷ 2 = 10.5.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:222734",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 19, 50, 32, 46, 23, 1?",
+  "o": [
+   "27.5",
+   "23",
+   "32",
+   "28.5"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 1, 19, 23, 32, 46, 50. Ortadaki 2 sayı 23 ve 32. Ortalamaları 27.5.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Ortalamayı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:230653",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 24 and a range of 17. If every value in the set is increased by 5, what is the mean of the new data set?",
+  "o": [
+   "29",
+   "120",
+   "24",
+   "46"
+  ],
+  "a": 0,
+  "e": "Her değere 5 eklenirse ortalama da 5 artar: 29.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:238572",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 8, 14, 18, 20, 29, 147 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:246491",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 28 and a range of 20. If every value in the set is increased by 2, what is the mean of the new data set?",
+  "o": [
+   "30",
+   "56",
+   "28",
+   "50"
+  ],
+  "a": 0,
+  "e": "Her değere 2 eklenirse ortalama da 2 artar: 30.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:254410",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 7, 37, 53, 14, 28, 42?",
+  "o": [
+   "32.5",
+   "28",
+   "37",
+   "33.5"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 7, 14, 28, 37, 42, 53. Ortadaki 2 sayı 28 ve 37. Ortalamaları 32.5.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:262329",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 23 and a range of 24. If every value in the set is increased by 2, what is the range of the new data set?",
+  "o": [
+   "24",
+   "26",
+   "25",
+   "48"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 24.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:270248",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 17, 7, 4, 13?",
+  "o": [
+   "10",
+   "7",
+   "13",
+   "10.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 4, 7, 13, 17. Ortadaki iki değer 7 ve 13; medyan = (7 + 13) ÷ 2 = 10.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:278167",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of five test scores is 78. After a sixth score of 96 is added, what is the mean of all six scores?",
+  "o": [
+   "81",
+   "78",
+   "87",
+   "96"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5 · 78 = 390. Yeni toplam 390 + 96 = 486. Yeni ortalama 486 ÷ 6 = 81.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın; yeni puan ortalamayı değiştirir.",
+   "İki ortalamayı ortalamışsın; ağırlıklar farklı.",
+   "Eklenen puanı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:286086",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 32 and a range of 27. If every value in the set is increased by 7, what is the range of the new data set?",
+  "o": [
+   "27",
+   "34",
+   "39",
+   "189"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 27.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:294005",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 32 and a range of 28. If every value in the set is increased by 4, what is the mean of the new data set?",
+  "o": [
+   "36",
+   "128",
+   "32",
+   "64"
+  ],
+  "a": 0,
+  "e": "Her değere 4 eklenirse ortalama da 4 artar: 36.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:301924",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 43 and a range of 15. If every value in the set is increased by 3, what is the mean of the new data set?",
+  "o": [
+   "46",
+   "129",
+   "43",
+   "61"
+  ],
+  "a": 0,
+  "e": "Her değere 3 eklenirse ortalama da 3 artar: 46.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:309843",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of the data set 57, 32, 23, 13, 3, 44?",
+  "o": [
+   "27.5",
+   "23",
+   "32",
+   "28.5"
+  ],
+  "a": 0,
+  "e": "Sıralı veri: 3, 13, 23, 32, 44, 57. Ortadaki 2 sayı 23 ve 32. Ortalamaları 27.5.",
+  "w": [
+   "",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Çift sayıda veride ortadaki iki sayının ortalaması alınır.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:317762",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 6, 11, 18, 20, 28, 131 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:325681",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The average (arithmetic mean) of 22, 33, and x is 19. What is the value of x?",
+  "o": [
+   "2",
+   "57",
+   "19",
+   "35"
+  ],
+  "a": 0,
+  "e": "Üç sayının toplamı 3 · 19 = 57. x = 57 − 22 − 33 = 2.",
+  "w": [
+   "",
+   "Toplamı yazmışsın; verilen sayıları çıkarmalısın.",
+   "Ortalamayı yazmışsın.",
+   "Yalnızca bir sayıyı çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:333600",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 35 and a range of 18. If every value in the set is increased by 9, what is the mean of the new data set?",
+  "o": [
+   "44",
+   "315",
+   "35",
+   "62"
+  ],
+  "a": 0,
+  "e": "Her değere 9 eklenirse ortalama da 9 artar: 44.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:341519",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 42 and a range of 25. If every value in the set is increased by 4, what is the mean of the new data set?",
+  "o": [
+   "46",
+   "168",
+   "42",
+   "71"
+  ],
+  "a": 0,
+  "e": "Her değere 4 eklenirse ortalama da 4 artar: 46.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:349438",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 24 and a range of 12. If every value in the set is increased by 5, what is the mean of the new data set?",
+  "o": [
+   "29",
+   "120",
+   "24",
+   "41"
+  ],
+  "a": 0,
+  "e": "Her değere 5 eklenirse ortalama da 5 artar: 29.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:357357",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 32 and a range of 25. If every value in the set is increased by 7, what is the range of the new data set?",
+  "o": [
+   "25",
+   "32",
+   "39",
+   "175"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 25.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:365276",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The mean of five test scores is 75. After a sixth score of 93 is added, what is the mean of all six scores?",
+  "o": [
+   "78",
+   "75",
+   "84",
+   "93"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5 · 75 = 375. Yeni toplam 375 + 93 = 468. Yeni ortalama 468 ÷ 6 = 78.",
+  "w": [
+   "",
+   "İlk ortalamayı yazmışsın; yeni puan ortalamayı değiştirir.",
+   "İki ortalamayı ortalamışsın; ağırlıklar farklı.",
+   "Eklenen puanı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:373195",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the median of 12, 10, 7, 11?",
+  "o": [
+   "10.5",
+   "10",
+   "11",
+   "9.5"
+  ],
+  "a": 0,
+  "e": "Sıralı küme: 7, 10, 11, 12. Ortadaki iki değer 10 ve 11; medyan = (10 + 11) ÷ 2 = 10.5.",
+  "w": [
+   "",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "Çift sayıda veri varsa ortadaki iki değerin ortalaması alınır.",
+   "En uç değerlerin ortalamasını almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:381114",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The average (arithmetic mean) of 33, 13, and x is 18. What is the value of x?",
+  "o": [
+   "8",
+   "54",
+   "18",
+   "21"
+  ],
+  "a": 0,
+  "e": "Üç sayının toplamı 3 · 18 = 54. x = 54 − 33 − 13 = 8.",
+  "w": [
+   "",
+   "Toplamı yazmışsın; verilen sayıları çıkarmalısın.",
+   "Ortalamayı yazmışsın.",
+   "Yalnızca bir sayıyı çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:389033",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 55 and a range of 24. If every value in the set is increased by 8, what is the range of the new data set?",
+  "o": [
+   "24",
+   "32",
+   "63",
+   "192"
+  ],
+  "a": 0,
+  "e": "Her değere aynı sayıyı eklemek açıklığı değiştirmez: 24.",
+  "w": [
+   "",
+   "Aralığın değiştiğini sanmışsın.",
+   "Ortalamayı yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:396952",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "A data set has a mean of 49 and a range of 16. If every value in the set is increased by 5, what is the mean of the new data set?",
+  "o": [
+   "54",
+   "245",
+   "49",
+   "70"
+  ],
+  "a": 0,
+  "e": "Her değere 5 eklenirse ortalama da 5 artar: 54.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; her değere toplama yapılınca ortalama da o kadar artar.",
+   "Ortalamanın değişmediğini sanmışsın.",
+   "Açıklığı da eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-stats:2:404871",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 2,
+  "q": "The data set 9, 11, 19, 23, 27, 146 contains one extreme value. Which of the following measures is least affected by that extreme value?",
+  "o": [
+   "The median",
+   "The mean",
+   "The range",
+   "The sum"
+  ],
+  "a": 0,
+  "e": "Medyan sıralı verinin ortasındadır; tek bir uç değer onu çok az etkiler.",
+  "w": [
+   "",
+   "Ortalama uç değerden güçlü etkilenir.",
+   "Açıklık uç değere doğrudan bağlıdır.",
+   "Toplam uç değerle artar."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:8922",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 78. An eleventh score is added and the mean of all eleven scores is still 78. What is the eleventh score?",
+  "o": [
+   "78",
+   "858",
+   "79",
+   "77"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 78.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:16841",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 81. An eleventh score is added and the mean of all eleven scores is still 81. What is the eleventh score?",
+  "o": [
+   "81",
+   "891",
+   "82",
+   "80"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 81.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:24760",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 69. An eleventh score is added and the mean of all eleven scores is still 69. What is the eleventh score?",
+  "o": [
+   "69",
+   "759",
+   "70",
+   "68"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 69.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:32679",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 82. An eleventh score is added and the mean of all eleven scores is still 82. What is the eleventh score?",
+  "o": [
+   "82",
+   "902",
+   "83",
+   "81"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 82.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:48517",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 80. An eleventh score is added and the mean of all eleven scores is still 80. What is the eleventh score?",
+  "o": [
+   "80",
+   "880",
+   "81",
+   "79"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 80.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:64355",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 18. When one number is removed, the mean of the remaining 4 numbers is 18. What number was removed?",
+  "o": [
+   "18",
+   "23",
+   "90",
+   "19"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·18 = 90. Yeni toplam 4·18 = 72. Fark: 18.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Toplamı cevap sanmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:72274",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 10. When one number is removed, the mean of the remaining 4 numbers is 3. What number was removed?",
+  "o": [
+   "38",
+   "3",
+   "7",
+   "43"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·10 = 50. Yeni toplam 4·3 = 12. Fark: 38.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:80193",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 75. An eleventh score is added and the mean of all eleven scores is still 75. What is the eleventh score?",
+  "o": [
+   "75",
+   "825",
+   "76",
+   "74"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 75.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:88112",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 18. When one number is removed, the mean of the remaining 5 numbers is 14. What number was removed?",
+  "o": [
+   "38",
+   "14",
+   "4",
+   "44"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·18 = 108. Yeni toplam 5·14 = 70. Fark: 38.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:96031",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 72. An eleventh score is added and the mean of all eleven scores is still 72. What is the eleventh score?",
+  "o": [
+   "72",
+   "792",
+   "73",
+   "71"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 72.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:103950",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 10. When one number is removed, the mean of the remaining 5 numbers is 5. What number was removed?",
+  "o": [
+   "35",
+   "5",
+   "41",
+   "60"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·10 = 60. Yeni toplam 5·5 = 25. Fark: 35.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Hesap hatası.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:111869",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 66. An eleventh score is added and the mean of all eleven scores is still 66. What is the eleventh score?",
+  "o": [
+   "66",
+   "726",
+   "67",
+   "65"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 66.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:119788",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 67. An eleventh score is added and the mean of all eleven scores is still 67. What is the eleventh score?",
+  "o": [
+   "67",
+   "737",
+   "68",
+   "66"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 67.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:127707",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 16. When one number is removed, the mean of the remaining 4 numbers is 11. What number was removed?",
+  "o": [
+   "36",
+   "11",
+   "5",
+   "41"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·16 = 80. Yeni toplam 4·11 = 44. Fark: 36.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:135626",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 61. An eleventh score is added and the mean of all eleven scores is still 61. What is the eleventh score?",
+  "o": [
+   "61",
+   "671",
+   "62",
+   "60"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 61.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:143545",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 20. When one number is removed, the mean of the remaining 4 numbers is 18. What number was removed?",
+  "o": [
+   "28",
+   "18",
+   "2",
+   "33"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·20 = 100. Yeni toplam 4·18 = 72. Fark: 28.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:159383",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 15. When one number is removed, the mean of the remaining 3 numbers is 7. What number was removed?",
+  "o": [
+   "39",
+   "7",
+   "8",
+   "43"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·15 = 60. Yeni toplam 3·7 = 21. Fark: 39.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:167302",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 63. An eleventh score is added and the mean of all eleven scores is still 63. What is the eleventh score?",
+  "o": [
+   "63",
+   "693",
+   "64",
+   "62"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 63.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:175221",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 10. When one number is removed, the mean of the remaining 4 numbers is 4. What number was removed?",
+  "o": [
+   "34",
+   "4",
+   "6",
+   "39"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·10 = 50. Yeni toplam 4·4 = 16. Fark: 34.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:183140",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 73. An eleventh score is added and the mean of all eleven scores is still 73. What is the eleventh score?",
+  "o": [
+   "73",
+   "803",
+   "74",
+   "72"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 73.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:214816",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 13. When one number is removed, the mean of the remaining 3 numbers is 13. What number was removed?",
+  "o": [
+   "13",
+   "17",
+   "52",
+   "14"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·13 = 52. Yeni toplam 3·13 = 39. Fark: 13.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Toplamı cevap sanmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:222735",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 11. When one number is removed, the mean of the remaining 3 numbers is 12. What number was removed?",
+  "o": [
+   "8",
+   "12",
+   "−1",
+   "44"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·11 = 44. Yeni toplam 3·12 = 36. Fark: 8.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:238573",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 12. When one number is removed, the mean of the remaining 4 numbers is 11. What number was removed?",
+  "o": [
+   "16",
+   "11",
+   "1",
+   "21"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·12 = 60. Yeni toplam 4·11 = 44. Fark: 16.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:254411",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 12. When one number is removed, the mean of the remaining 3 numbers is 9. What number was removed?",
+  "o": [
+   "21",
+   "9",
+   "3",
+   "25"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·12 = 48. Yeni toplam 3·9 = 27. Fark: 21.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:270249",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 76. An eleventh score is added and the mean of all eleven scores is still 76. What is the eleventh score?",
+  "o": [
+   "76",
+   "836",
+   "77",
+   "75"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 76.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:286087",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 90. An eleventh score is added and the mean of all eleven scores is still 90. What is the eleventh score?",
+  "o": [
+   "90",
+   "990",
+   "91",
+   "89"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 90.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:294006",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 17. When one number is removed, the mean of the remaining 5 numbers is 18. What number was removed?",
+  "o": [
+   "12",
+   "18",
+   "−1",
+   "102"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·17 = 102. Yeni toplam 5·18 = 90. Fark: 12.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:301925",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 20. When one number is removed, the mean of the remaining 3 numbers is 17. What number was removed?",
+  "o": [
+   "29",
+   "17",
+   "3",
+   "33"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·20 = 80. Yeni toplam 3·17 = 51. Fark: 29.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:309844",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 87. An eleventh score is added and the mean of all eleven scores is still 87. What is the eleventh score?",
+  "o": [
+   "87",
+   "957",
+   "88",
+   "86"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 87.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:325682",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 17. When one number is removed, the mean of the remaining 4 numbers is 18. What number was removed?",
+  "o": [
+   "13",
+   "18",
+   "−1",
+   "85"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·17 = 85. Yeni toplam 4·18 = 72. Fark: 13.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:333601",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 71. An eleventh score is added and the mean of all eleven scores is still 71. What is the eleventh score?",
+  "o": [
+   "71",
+   "781",
+   "72",
+   "70"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 71.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:341520",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 18. When one number is removed, the mean of the remaining 3 numbers is 22. What number was removed?",
+  "o": [
+   "6",
+   "22",
+   "−4",
+   "10"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·18 = 72. Yeni toplam 3·22 = 66. Fark: 6.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:349439",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 62. An eleventh score is added and the mean of all eleven scores is still 62. What is the eleventh score?",
+  "o": [
+   "62",
+   "682",
+   "63",
+   "61"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 62.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:357358",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 19. When one number is removed, the mean of the remaining 4 numbers is 16. What number was removed?",
+  "o": [
+   "31",
+   "16",
+   "3",
+   "36"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·19 = 95. Yeni toplam 4·16 = 64. Fark: 31.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:365277",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 64. An eleventh score is added and the mean of all eleven scores is still 64. What is the eleventh score?",
+  "o": [
+   "64",
+   "704",
+   "65",
+   "63"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 64.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:381115",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 68. An eleventh score is added and the mean of all eleven scores is still 68. What is the eleventh score?",
+  "o": [
+   "68",
+   "748",
+   "69",
+   "67"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 68.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:389034",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 13. When one number is removed, the mean of the remaining 5 numbers is 11. What number was removed?",
+  "o": [
+   "23",
+   "11",
+   "2",
+   "29"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·13 = 78. Yeni toplam 5·11 = 55. Fark: 23.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:396953",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 86. An eleventh score is added and the mean of all eleven scores is still 86. What is the eleventh score?",
+  "o": [
+   "86",
+   "946",
+   "87",
+   "85"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 86.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:404872",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 83. An eleventh score is added and the mean of all eleven scores is still 83. What is the eleventh score?",
+  "o": [
+   "83",
+   "913",
+   "84",
+   "82"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 83.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:412791",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 17. When one number is removed, the mean of the remaining 3 numbers is 10. What number was removed?",
+  "o": [
+   "38",
+   "10",
+   "7",
+   "42"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·17 = 68. Yeni toplam 3·10 = 30. Fark: 38.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:420710",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 79. An eleventh score is added and the mean of all eleven scores is still 79. What is the eleventh score?",
+  "o": [
+   "79",
+   "869",
+   "80",
+   "78"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 79.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:428629",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 12. When one number is removed, the mean of the remaining 3 numbers is 13. What number was removed?",
+  "o": [
+   "9",
+   "13",
+   "−1",
+   "48"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·12 = 48. Yeni toplam 3·13 = 39. Fark: 9.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:484062",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 10. When one number is removed, the mean of the remaining 5 numbers is 11. What number was removed?",
+  "o": [
+   "5",
+   "11",
+   "−1",
+   "60"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·10 = 60. Yeni toplam 5·11 = 55. Fark: 5.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:499900",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 19. When one number is removed, the mean of the remaining 5 numbers is 17. What number was removed?",
+  "o": [
+   "29",
+   "17",
+   "2",
+   "35"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·19 = 114. Yeni toplam 5·17 = 85. Fark: 29.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:507819",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 15. When one number is removed, the mean of the remaining 3 numbers is 13. What number was removed?",
+  "o": [
+   "21",
+   "13",
+   "2",
+   "25"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·15 = 60. Yeni toplam 3·13 = 39. Fark: 21.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:523657",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 6 numbers is 20. When one number is removed, the mean of the remaining 5 numbers is 18. What number was removed?",
+  "o": [
+   "30",
+   "18",
+   "2",
+   "36"
+  ],
+  "a": 0,
+  "e": "İlk toplam 6·20 = 120. Yeni toplam 5·18 = 90. Fark: 30.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:547414",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of ten test scores is 70. An eleventh score is added and the mean of all eleven scores is still 70. What is the eleventh score?",
+  "o": [
+   "70",
+   "770",
+   "71",
+   "69"
+  ],
+  "a": 0,
+  "e": "Ortalama değişmiyorsa eklenen sayı mevcut ortalamaya eşittir: 70.",
+  "w": [
+   "",
+   "Toplamı yazmışsın.",
+   "Bir fazla almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:555333",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 5 numbers is 18. When one number is removed, the mean of the remaining 4 numbers is 19. What number was removed?",
+  "o": [
+   "14",
+   "19",
+   "−1",
+   "90"
+  ],
+  "a": 0,
+  "e": "İlk toplam 5·18 = 90. Yeni toplam 4·19 = 76. Fark: 14.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:579090",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 19. When one number is removed, the mean of the remaining 3 numbers is 20. What number was removed?",
+  "o": [
+   "16",
+   "20",
+   "−1",
+   "76"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·19 = 76. Yeni toplam 3·20 = 60. Fark: 16.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Toplamı cevap sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-stats:3:602847",
+  "skill": "m-stats",
+  "sec": "M",
+  "d": 3,
+  "q": "The mean of 4 numbers is 10. When one number is removed, the mean of the remaining 3 numbers is 8. What number was removed?",
+  "o": [
+   "16",
+   "8",
+   "2",
+   "20"
+  ],
+  "a": 0,
+  "e": "İlk toplam 4·10 = 40. Yeni toplam 3·8 = 24. Fark: 16.",
+  "w": [
+   "",
+   "Yeni ortalamayı cevap sanmışsın.",
+   "Ortalamaların farkını almışsın; toplamları kullanmalısın.",
+   "Hesap hatası."
+  ]
+ }
+]

@@ -1,0 +1,3302 @@
+[
+ {
+  "id": "g:r-evid:1:8920",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 26%\nFood: 29%\nTravel: 14%\nOther: 31%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Other",
+   "Rent",
+   "Food",
+   "Travel"
+  ],
+  "a": 0,
+  "e": "En büyük pay %31: Other.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:16839",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 32%\nFood: 28%\nTravel: 13%\nOther: 27%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Rent",
+   "Food",
+   "Travel",
+   "Other"
+  ],
+  "a": 0,
+  "e": "En büyük pay %32: Rent.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:24758",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 33\nRobotics: 18\nDrama: 17",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "68",
+   "51",
+   "33",
+   "78"
+  ],
+  "a": 0,
+  "e": "33 + 18 + 17 = 68.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:32677",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 24\nRobotics: 16\nDrama: 23",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "63",
+   "40",
+   "24",
+   "73"
+  ],
+  "a": 0,
+  "e": "24 + 16 + 23 = 63.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:40596",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 232\nMay: 204\nJune: 329",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "June, with 329 books.",
+   "May, with 204 books.",
+   "June, with 232 books.",
+   "May, with 329 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 329; bu değer June ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:48515",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 255\nMay: 177\nJune: 331",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "May, with 177 books.",
+   "June, with 331 books.",
+   "May, with 255 books.",
+   "June, with 177 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 177, May ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:56434",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 377\nAugust: 167\nSeptember: 130",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "September, with 130 books.",
+   "July, with 377 books.",
+   "September, with 167 books.",
+   "July, with 130 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 130, September ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:64353",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 462\nMay: 184\nJune: 252",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "April, with 462 books.",
+   "May, with 184 books.",
+   "April, with 252 books.",
+   "May, with 462 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 462; bu değer April ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:72272",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 37%\nFood: 21%\nTravel: 18%\nOther: 24%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Rent",
+   "Food",
+   "Travel",
+   "Other"
+  ],
+  "a": 0,
+  "e": "En büyük pay %37: Rent.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:80191",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 191\nMay: 386\nJune: 252",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "May, with 386 books.",
+   "April, with 191 books.",
+   "May, with 252 books.",
+   "April, with 386 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 386; bu değer May ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:88110",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 16\nRobotics: 38\nDrama: 25",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "79",
+   "54",
+   "38",
+   "89"
+  ],
+  "a": 0,
+  "e": "16 + 38 + 25 = 79.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:96029",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJanuary: 250\nFebruary: 463\nMarch: 276",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "February, with 463 books.",
+   "January, with 250 books.",
+   "February, with 276 books.",
+   "January, with 463 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 463; bu değer February ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:103948",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 23%\nFood: 18%\nTravel: 8%\nOther: 51%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Other",
+   "Rent",
+   "Food",
+   "Travel"
+  ],
+  "a": 0,
+  "e": "En büyük pay %51: Other.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:111867",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nOctober: 203\nNovember: 273\nDecember: 168",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "December, with 168 books.",
+   "November, with 273 books.",
+   "December, with 203 books.",
+   "November, with 168 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 168, December ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:119786",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 35%\nFood: 10%\nTravel: 18%\nOther: 37%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Other",
+   "Rent",
+   "Food",
+   "Travel"
+  ],
+  "a": 0,
+  "e": "En büyük pay %37: Other.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:127705",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 310\nAugust: 206\nSeptember: 404",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "September, with 404 books.",
+   "August, with 206 books.",
+   "September, with 310 books.",
+   "August, with 404 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 404; bu değer September ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:135624",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 26%\nFood: 27%\nTravel: 12%\nOther: 35%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Other",
+   "Rent",
+   "Food",
+   "Travel"
+  ],
+  "a": 0,
+  "e": "En büyük pay %35: Other.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:143543",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 413\nAugust: 285\nSeptember: 480",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "August, with 285 books.",
+   "September, with 480 books.",
+   "August, with 413 books.",
+   "September, with 285 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 285, August ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:151462",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 16\nRobotics: 36\nDrama: 13",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "65",
+   "52",
+   "36",
+   "75"
+  ],
+  "a": 0,
+  "e": "16 + 36 + 13 = 65.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:159381",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 34\nRobotics: 24\nDrama: 26",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "84",
+   "58",
+   "34",
+   "94"
+  ],
+  "a": 0,
+  "e": "34 + 24 + 26 = 84.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:167300",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJanuary: 462\nFebruary: 126\nMarch: 211",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "February, with 126 books.",
+   "January, with 462 books.",
+   "February, with 211 books.",
+   "January, with 126 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 126, February ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:175219",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 288\nMay: 422\nJune: 398",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "May, with 422 books.",
+   "April, with 288 books.",
+   "May, with 398 books.",
+   "April, with 422 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 422; bu değer May ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:183138",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 32\nRobotics: 31\nDrama: 26",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "89",
+   "63",
+   "32",
+   "99"
+  ],
+  "a": 0,
+  "e": "32 + 31 + 26 = 89.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:191057",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 331\nAugust: 262\nSeptember: 379",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "August, with 262 books.",
+   "September, with 379 books.",
+   "August, with 331 books.",
+   "September, with 262 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 262, August ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:198976",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJanuary: 167\nFebruary: 361\nMarch: 466",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "March, with 466 books.",
+   "January, with 167 books.",
+   "March, with 361 books.",
+   "January, with 466 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 466; bu değer March ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:206895",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nOctober: 369\nNovember: 140\nDecember: 220",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "November, with 140 books.",
+   "October, with 369 books.",
+   "November, with 220 books.",
+   "October, with 140 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 140, November ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:214814",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 23\nRobotics: 12\nDrama: 28",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "63",
+   "35",
+   "28",
+   "73"
+  ],
+  "a": 0,
+  "e": "23 + 12 + 28 = 63.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:222733",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 36\nRobotics: 18\nDrama: 12",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "66",
+   "54",
+   "36",
+   "76"
+  ],
+  "a": 0,
+  "e": "36 + 18 + 12 = 66.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:230652",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nOctober: 377\nNovember: 138\nDecember: 447",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "December, with 447 books.",
+   "November, with 138 books.",
+   "December, with 377 books.",
+   "November, with 447 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 447; bu değer December ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:238571",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 127\nAugust: 276\nSeptember: 375",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "September, with 375 books.",
+   "July, with 127 books.",
+   "September, with 276 books.",
+   "July, with 375 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 375; bu değer September ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:246490",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 429\nMay: 455\nJune: 394",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "May, with 455 books.",
+   "June, with 394 books.",
+   "May, with 429 books.",
+   "June, with 455 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 455; bu değer May ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:254409",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 21\nRobotics: 29\nDrama: 38",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "88",
+   "50",
+   "38",
+   "98"
+  ],
+  "a": 0,
+  "e": "21 + 29 + 38 = 88.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:262328",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 28%\nFood: 16%\nTravel: 8%\nOther: 48%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Other",
+   "Rent",
+   "Food",
+   "Travel"
+  ],
+  "a": 0,
+  "e": "En büyük pay %48: Other.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:270247",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 468\nAugust: 406\nSeptember: 242",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "July, with 468 books.",
+   "September, with 242 books.",
+   "July, with 406 books.",
+   "September, with 468 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 468; bu değer July ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:278166",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 39\nRobotics: 24\nDrama: 28",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "91",
+   "63",
+   "39",
+   "101"
+  ],
+  "a": 0,
+  "e": "39 + 24 + 28 = 91.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:286085",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJuly: 413\nAugust: 238\nSeptember: 196",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "September, with 196 books.",
+   "July, with 413 books.",
+   "September, with 238 books.",
+   "July, with 196 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 196, September ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:294004",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 38%\nFood: 29%\nTravel: 5%\nOther: 28%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Rent",
+   "Food",
+   "Travel",
+   "Other"
+  ],
+  "a": 0,
+  "e": "En büyük pay %38: Rent.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:301923",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nOctober: 219\nNovember: 402\nDecember: 280",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "October, with 219 books.",
+   "November, with 402 books.",
+   "October, with 280 books.",
+   "November, with 219 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 219, October ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:309842",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 265\nMay: 326\nJune: 365",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "April, with 265 books.",
+   "June, with 365 books.",
+   "April, with 326 books.",
+   "June, with 265 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 265, April ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:317761",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 40%\nFood: 28%\nTravel: 6%\nOther: 26%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Rent",
+   "Food",
+   "Travel",
+   "Other"
+  ],
+  "a": 0,
+  "e": "En büyük pay %40: Rent.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:325680",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 13\nRobotics: 34\nDrama: 22",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "69",
+   "47",
+   "34",
+   "79"
+  ],
+  "a": 0,
+  "e": "13 + 34 + 22 = 69.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:333599",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 173\nMay: 258\nJune: 349",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "April, with 173 books.",
+   "June, with 349 books.",
+   "April, with 258 books.",
+   "June, with 173 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 173, April ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:341518",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nJanuary: 365\nFebruary: 157\nMarch: 409",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "March, with 409 books.",
+   "February, with 157 books.",
+   "March, with 365 books.",
+   "February, with 409 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 409; bu değer March ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:349437",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 172\nMay: 430\nJune: 306",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "April, with 172 books.",
+   "May, with 430 books.",
+   "April, with 306 books.",
+   "May, with 172 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 172, April ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:357356",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 284\nMay: 409\nJune: 225",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "May, with 409 books.",
+   "June, with 225 books.",
+   "May, with 284 books.",
+   "June, with 409 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 409; bu değer May ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:365275",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nOctober: 167\nNovember: 204\nDecember: 334",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "October, with 167 books.",
+   "December, with 334 books.",
+   "October, with 204 books.",
+   "December, with 167 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 167, October ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:373194",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Club membership\nChess: 12\nRobotics: 28\nDrama: 35",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“In total, the three clubs had ___ members.”",
+  "o": [
+   "75",
+   "40",
+   "35",
+   "85"
+  ],
+  "a": 0,
+  "e": "12 + 28 + 35 = 75.",
+  "w": [
+   "",
+   "Üçüncü kulübü eklememişsin.",
+   "En büyük değeri yazmışsın.",
+   "Toplamı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:381113",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 192\nMay: 465\nJune: 298",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its highest number of checkouts in ___”",
+  "o": [
+   "May, with 465 books.",
+   "April, with 192 books.",
+   "May, with 298 books.",
+   "April, with 465 books."
+  ],
+  "a": 0,
+  "e": "En yüksek değer 465; bu değer May ayına ait.",
+  "w": [
+   "",
+   "En düşük ayı ve değeri vermişsin.",
+   "Doğru ay ama yanlış değer.",
+   "Doğru değer ama yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:389032",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Monthly budget (percent)\nRent: 34%\nFood: 25%\nTravel: 13%\nOther: 28%",
+  "q": "Which category accounted for the largest share of the budget?",
+  "o": [
+   "Rent",
+   "Food",
+   "Travel",
+   "Other"
+  ],
+  "a": 0,
+  "e": "En büyük pay %34: Rent.",
+  "w": [
+   "",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin.",
+   "Daha küçük bir payı seçmişsin."
+  ]
+ },
+ {
+  "id": "g:r-evid:1:396951",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 1,
+  "p": "Books checked out at a library\nApril: 445\nMay: 415\nJune: 378",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“The library recorded its lowest number of checkouts in ___”",
+  "o": [
+   "June, with 378 books.",
+   "April, with 445 books.",
+   "June, with 415 books.",
+   "April, with 378 books."
+  ],
+  "a": 0,
+  "e": "En düşük değer 378, June ayına ait.",
+  "w": [
+   "",
+   "En yüksek ayı vermişsin.",
+   "Doğru ay, yanlış değer.",
+   "Doğru değer, yanlış ay."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:8921",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 83\nGroup B: 71",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 12 points higher than Group B’s.",
+   "Group A’s average was 17 points higher than Group B’s.",
+   "Group B’s average was 12 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "83 − 71 = 12.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:16840",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "A school claims that its new reading program improved comprehension, noting that average scores rose 8 points.",
+  "q": "Which finding, if true, would most directly support the claim?",
+  "o": [
+   "Students in a similar school without the program saw no change in scores over the same period.",
+   "The program uses tablets.",
+   "Some students enjoyed the books.",
+   "Scores are reported in June."
+  ],
+  "a": 0,
+  "e": "Karşılaştırma grubunda değişim olmaması, artışın programdan geldiğini destekler.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:24759",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 90\nGroup B: 80",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 10 points higher than Group B’s.",
+   "Group A’s average was 15 points higher than Group B’s.",
+   "Group B’s average was 10 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "90 − 80 = 10.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:32678",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2016   2020\nProduct A: 50   40\nProduct B: 33   50",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell.",
+   "Sales of both products rose."
+  ],
+  "a": 0,
+  "e": "A: 50 → 40; B: 33 → 50.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:40597",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Claim: The poem presents the sea as both beautiful and threatening.",
+  "q": "Which quotation from the text most effectively illustrates the claim?",
+  "o": [
+   "“Its silver surface glittered, though beneath it the cold currents waited.”",
+   "“The harbor opened at six each morning.”",
+   "“Fishermen mended their nets on the pier.”",
+   "“Gulls circled above the lighthouse.”"
+  ],
+  "a": 0,
+  "e": "İlk alıntı hem güzelliği hem tehdidi içeriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:48516",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2013: 73\n2014: 84\n2015: 70",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year.",
+   "Rainfall decreased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 73, 84, 70: rainfall rose and then fell.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:56435",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2015: 71\n2016: 79\n2017: 62",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year.",
+   "Rainfall decreased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 71, 79, 62: rainfall rose and then fell.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:64354",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Researchers claim that a new bridge design reduces wind damage, based on a computer simulation.",
+  "q": "Which finding, if true, would most directly support the claim?",
+  "o": [
+   "A full-scale test in a wind tunnel produced results matching the simulation.",
+   "The simulation took three days to run.",
+   "The bridge design is expensive.",
+   "Engineers often use computers."
+  ],
+  "a": 0,
+  "e": "Gerçek testin simülasyonla uyuşması iddiayı destekler.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:72273",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nPoster: 24\nSticker: 48\nOther items: 138",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Sticker sales were ___ Poster sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "48 = 2 · 24: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:103949",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2012: 77\n2013: 84\n2014: 68",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year.",
+   "Rainfall decreased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 77, 84, 68: rainfall rose and then fell.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:119787",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 42%\ndrama: 21%\nOther clubs: 37%",
+  "q": "A student claims that soccer was more popular than drama. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "42% of students chose soccer, compared with 21% for drama.",
+   "21% of students chose soccer, compared with 42% for drama.",
+   "Only 21% of students chose drama.",
+   "37% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 42% ve 21%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:127706",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of respondents who agreed with the proposal\nStudents: 55%\nTeachers: 36%",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "A larger percentage of students than of teachers agreed, by 19 percentage points.",
+   "A larger percentage of teachers than of students agreed, by 19 percentage points.",
+   "A larger percentage of students than of teachers agreed, by 91 percentage points.",
+   "The same percentage of both groups agreed."
+  ],
+  "a": 0,
+  "e": "55 − 36 = 19 puan fark.",
+  "w": [
+   "",
+   "Grupları ters yazmışsın.",
+   "Farkı yanlış hesaplamışsın.",
+   "Yüzdeler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:135625",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nTicket: 33\nSouvenir: 66\nOther items: 87",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Souvenir sales were ___ Ticket sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "66 = 2 · 33: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:143544",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2015   2019\nProduct A: 50   38\nProduct B: 49   67",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell.",
+   "Sales of both products rose."
+  ],
+  "a": 0,
+  "e": "A: 50 → 38; B: 49 → 67.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:151463",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 54%\ndebate: 43%\nOther clubs: 3%",
+  "q": "A student claims that soccer was more popular than debate. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "54% of students chose soccer, compared with 43% for debate.",
+   "43% of students chose soccer, compared with 54% for debate.",
+   "Only 43% of students chose debate.",
+   "3% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 54% ve 43%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:159382",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nPoster: 47\nSticker: 94\nOther items: 132",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Sticker sales were ___ Poster sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "94 = 2 · 47: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:167301",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 53%\nchoir: 11%\nOther clubs: 36%",
+  "q": "A student claims that soccer was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "53% of students chose soccer, compared with 11% for choir.",
+   "11% of students chose soccer, compared with 53% for choir.",
+   "Only 11% of students chose choir.",
+   "36% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 53% ve 11%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:175220",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2015   2019\nProduct A: 36   29\nProduct B: 33   23",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell.",
+   "Sales of both products rose.",
+   "Sales of A fell while sales of B rose."
+  ],
+  "a": 0,
+  "e": "A: 36 → 29; B: 33 → 23.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:183139",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 43%\nchoir: 34%\nOther clubs: 23%",
+  "q": "A student claims that soccer was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "43% of students chose soccer, compared with 34% for choir.",
+   "34% of students chose soccer, compared with 43% for choir.",
+   "Only 34% of students chose choir.",
+   "23% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 43% ve 34%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:191058",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Claim: The character’s determination is evident early in the story.",
+  "q": "Which quotation from the text most effectively illustrates the claim?",
+  "o": [
+   "“Though the climb had already defeated three others, she tightened her laces and started up again.”",
+   "“The mountain was covered in snow.”",
+   "“Her backpack was blue.”",
+   "“The guide checked the weather report.”"
+  ],
+  "a": 0,
+  "e": "İlk alıntı kararlılığı gösteriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:198977",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2017   2021\nProduct A: 51   42\nProduct B: 22   12",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell.",
+   "Sales of both products rose.",
+   "Sales of A fell while sales of B rose."
+  ],
+  "a": 0,
+  "e": "A: 51 → 42; B: 22 → 12.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:206896",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nrobotics: 33%\nchoir: 16%\nOther clubs: 51%",
+  "q": "A student claims that robotics was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "33% of students chose robotics, compared with 16% for choir.",
+   "16% of students chose robotics, compared with 33% for choir.",
+   "Only 16% of students chose choir.",
+   "51% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 33% ve 16%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:214815",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nchess: 49%\nchoir: 14%\nOther clubs: 37%",
+  "q": "A student claims that chess was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "49% of students chose chess, compared with 14% for choir.",
+   "14% of students chose chess, compared with 49% for choir.",
+   "Only 14% of students chose choir.",
+   "37% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 49% ve 14%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:222734",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2015   2019\nProduct A: 33   22\nProduct B: 28   36",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell.",
+   "Sales of both products rose."
+  ],
+  "a": 0,
+  "e": "A: 33 → 22; B: 28 → 36.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:230653",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nNotebook: 35\nPen: 70\nOther items: 73",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Pen sales were ___ Notebook sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "70 = 2 · 35: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:246491",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nNotebook: 40\nPen: 80\nOther items: 18",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Pen sales were ___ Notebook sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "80 = 2 · 40: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:254410",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2018   2022\nProduct A: 52   63\nProduct B: 49   61",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of both products rose.",
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell."
+  ],
+  "a": 0,
+  "e": "A: 52 → 63; B: 49 → 61.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:262329",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 73\nGroup B: 61",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 12 points higher than Group B’s.",
+   "Group A’s average was 17 points higher than Group B’s.",
+   "Group B’s average was 12 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "73 − 61 = 12.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:270248",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 55%\nchoir: 33%\nOther clubs: 12%",
+  "q": "A student claims that soccer was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "55% of students chose soccer, compared with 33% for choir.",
+   "33% of students chose soccer, compared with 55% for choir.",
+   "Only 33% of students chose choir.",
+   "12% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 55% ve 33%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:278167",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2011: 81\n2012: 95\n2013: 80",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year.",
+   "Rainfall decreased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 81, 95, 80: rainfall rose and then fell.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:286086",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 80\nGroup B: 66",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 14 points higher than Group B’s.",
+   "Group A’s average was 19 points higher than Group B’s.",
+   "Group B’s average was 14 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "80 − 66 = 14.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:294005",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nNotebook: 56\nPen: 112\nOther items: 51",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Pen sales were ___ Notebook sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "112 = 2 · 56: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:301924",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nPoster: 31\nSticker: 62\nOther items: 34",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Sticker sales were ___ Poster sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "62 = 2 · 31: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:309843",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2016   2020\nProduct A: 34   48\nProduct B: 30   48",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of both products rose.",
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell."
+  ],
+  "a": 0,
+  "e": "A: 34 → 48; B: 30 → 48.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:325681",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Participants in school clubs\nThe Chess Club: 31\nThe Debate Team: 21\nThe Garden Club: 24",
+  "q": "Which choice most effectively uses data from the table to support the claim that The Chess Club had more participants than The Debate Team?",
+  "o": [
+   "The Chess Club had 31 participants, 10 more than The Debate Team, which had 21.",
+   "The Debate Team had 21 participants.",
+   "The Chess Club had 21 participants, compared with 31 for The Debate Team.",
+   "The Garden Club had 24 participants."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma; iki sayıyı ve farkı (10) birlikte veren cümle doğru.",
+  "w": [
+   "",
+   "Karşılaştırma yapmıyor.",
+   "Sayıları yer değiştirmişsin.",
+   "İddiayla ilgisiz bir kulübü anlatıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:333600",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nPoster: 36\nSticker: 72\nOther items: 149",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Sticker sales were ___ Poster sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "72 = 2 · 36: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:341519",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nPoster: 50\nSticker: 100\nOther items: 56",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Sticker sales were ___ Poster sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "100 = 2 · 50: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:349438",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nNotebook: 24\nPen: 48\nOther items: 68",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Pen sales were ___ Notebook sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "48 = 2 · 24: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:357357",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 79\nGroup B: 66",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 13 points higher than Group B’s.",
+   "Group A’s average was 18 points higher than Group B’s.",
+   "Group B’s average was 13 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "79 − 66 = 13.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:365276",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2018: 51\n2019: 36\n2020: 28",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall decreased each year.",
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 51, 36, 28: rainfall decreased each year.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:373195",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nrobotics: 34%\nchoir: 10%\nOther clubs: 56%",
+  "q": "A student claims that robotics was more popular than choir. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "34% of students chose robotics, compared with 10% for choir.",
+   "10% of students chose robotics, compared with 34% for choir.",
+   "Only 10% of students chose choir.",
+   "56% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 34% ve 10%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:381114",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Participants in school clubs\nThe Art Club: 21\nThe Drama Club: 10\nThe Garden Club: 20",
+  "q": "Which choice most effectively uses data from the table to support the claim that The Art Club had more participants than The Drama Club?",
+  "o": [
+   "The Art Club had 21 participants, 11 more than The Drama Club, which had 10.",
+   "The Drama Club had 10 participants.",
+   "The Art Club had 10 participants, compared with 21 for The Drama Club.",
+   "The Garden Club had 20 participants."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma; iki sayıyı ve farkı (11) birlikte veren cümle doğru.",
+  "w": [
+   "",
+   "Karşılaştırma yapmıyor.",
+   "Sayıları yer değiştirmişsin.",
+   "İddiayla ilgisiz bir kulübü anlatıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:389033",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average quiz scores\nGroup A: 90\nGroup B: 78",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Group A’s average was 12 points higher than Group B’s.",
+   "Group A’s average was 17 points higher than Group B’s.",
+   "Group B’s average was 12 points higher than Group A’s.",
+   "The two groups had the same average."
+  ],
+  "a": 0,
+  "e": "90 − 78 = 12.",
+  "w": [
+   "",
+   "Farkı yanlış hesaplamışsın.",
+   "Hangi grubun önde olduğunu ters yazmışsın.",
+   "Ortalamalar eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:396952",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold last quarter\nTicket: 32\nSouvenir: 64\nOther items: 76",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Souvenir sales were ___ Ticket sales.”",
+  "o": [
+   "exactly twice",
+   "half of",
+   "three times",
+   "equal to"
+  ],
+  "a": 0,
+  "e": "64 = 2 · 32: iki katı.",
+  "w": [
+   "",
+   "İlişkiyi ters kurmuşsun.",
+   "Oranı yanlış hesaplamışsın.",
+   "Değerler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:420709",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Participants in school clubs\nThe Chess Club: 40\nThe Drama Club: 26\nThe Garden Club: 25",
+  "q": "Which choice most effectively uses data from the table to support the claim that The Chess Club had more participants than The Drama Club?",
+  "o": [
+   "The Chess Club had 40 participants, 14 more than The Drama Club, which had 26.",
+   "The Drama Club had 26 participants.",
+   "The Chess Club had 26 participants, compared with 40 for The Drama Club.",
+   "The Garden Club had 25 participants."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma; iki sayıyı ve farkı (14) birlikte veren cümle doğru.",
+  "w": [
+   "",
+   "Karşılaştırma yapmıyor.",
+   "Sayıları yer değiştirmişsin.",
+   "İddiayla ilgisiz bir kulübü anlatıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:428628",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of respondents who agreed with the proposal\nResidents: 78%\nBusiness owners: 53%",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "A larger percentage of residents than of business owners agreed, by 25 percentage points.",
+   "A larger percentage of business owners than of residents agreed, by 25 percentage points.",
+   "A larger percentage of residents than of business owners agreed, by 131 percentage points.",
+   "The same percentage of both groups agreed."
+  ],
+  "a": 0,
+  "e": "78 − 53 = 25 puan fark.",
+  "w": [
+   "",
+   "Grupları ters yazmışsın.",
+   "Farkı yanlış hesaplamışsın.",
+   "Yüzdeler eşit değil."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:436547",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nrobotics: 31%\ndrama: 17%\nOther clubs: 52%",
+  "q": "A student claims that robotics was more popular than drama. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "31% of students chose robotics, compared with 17% for drama.",
+   "17% of students chose robotics, compared with 31% for drama.",
+   "Only 17% of students chose drama.",
+   "52% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 31% ve 17%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:444466",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Percent of students who chose each club as their favorite\nsoccer: 46%\ndebate: 37%\nOther clubs: 17%",
+  "q": "A student claims that soccer was more popular than debate. Which choice most effectively uses data from the table to support the claim?",
+  "o": [
+   "46% of students chose soccer, compared with 37% for debate.",
+   "37% of students chose soccer, compared with 46% for debate.",
+   "Only 37% of students chose debate.",
+   "17% of students chose other clubs."
+  ],
+  "a": 0,
+  "e": "İddia bir karşılaştırma. Doğru seçenek her iki yüzdeyi birlikte veriyor: 46% ve 37%.",
+  "w": [
+   "",
+   "Yüzdeleri yer değiştirmişsin.",
+   "Karşılaştırma yapmıyor; iddiayı doğrudan desteklemiyor.",
+   "İddia edilen iki kulüple ilgisiz."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:452385",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Units sold (thousands)\n          2017   2021\nProduct A: 55   73\nProduct B: 46   60",
+  "q": "Which choice most accurately describes the data in the table?",
+  "o": [
+   "Sales of both products rose.",
+   "Sales of A fell while sales of B rose.",
+   "Sales of both products fell.",
+   "Sales of A rose while sales of B fell."
+  ],
+  "a": 0,
+  "e": "A: 55 → 73; B: 46 → 60.",
+  "w": [
+   "",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor.",
+   "Tablodaki yönlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:2:460304",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 2,
+  "p": "Average monthly rainfall at a weather station (mm)\n2016: 70\n2017: 59\n2018: 45",
+  "q": "Which choice most accurately describes the trend shown in the table?",
+  "o": [
+   "Rainfall decreased each year.",
+   "Rainfall rose and then fell.",
+   "Rainfall fell and then rose.",
+   "Rainfall increased each year."
+  ],
+  "a": 0,
+  "e": "Değerler sırayla 70, 59, 45: rainfall decreased each year.",
+  "w": [
+   "",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor.",
+   "Tablodaki sıralı değerlerle uyuşmuyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:8922",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2016: 560\n2020: 616",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2016 to 2020.”",
+  "o": [
+   "10 percent",
+   "56 percent",
+   "110 percent",
+   "20 percent"
+  ],
+  "a": 0,
+  "e": "Artış 56; 56 ÷ 560 = 10%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:16841",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2016: Company A 55, Company B 21\n2020: Company A 33, Company B 46",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2016, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in 2016, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2016: A 55, B 21. 2020: A 33, B 46. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:24760",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2012: 640\n2016: 704",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2012 to 2016.”",
+  "o": [
+   "10 percent",
+   "64 percent",
+   "110 percent",
+   "20 percent"
+  ],
+  "a": 0,
+  "e": "Artış 64; 64 ÷ 640 = 10%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:32679",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 20, Company B 45\n2016: Company A 55, Company B 23",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2016.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2016.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 20, B 45. 2016: A 55, B 23. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:40598",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2016: Company A 56, Company B 23\n2022: Company A 25, Company B 48",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2016, but Company B had higher revenue in 2022.",
+   "Company B had higher revenue in 2016, but Company A had higher revenue in 2022.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2016: A 56, B 23. 2022: A 25, B 48. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:48517",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "A principal claims that most students in the district prefer online classes, based on a survey of 40 students in one school’s computer club.",
+  "q": "Which finding, if true, would most directly weaken the claim?",
+  "o": [
+   "Computer club members are more likely than other students to enjoy online learning.",
+   "The survey took about ten minutes to complete.",
+   "The district has twelve schools.",
+   "Some computer club members also take in-person classes."
+  ],
+  "a": 0,
+  "e": "Örneklem tüm öğrencileri temsil etmiyor; bu da genellemeyi zayıflatır.",
+  "w": [
+   "",
+   "Bu bulgu iddiayı zayıflatmıyor.",
+   "Bu bulgu iddiayla ilgisiz.",
+   "Bu bulgu iddiayı zayıflatmıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:56436",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2014: 420\n2018: 630",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2014 to 2018.”",
+  "o": [
+   "50 percent",
+   "210 percent",
+   "150 percent",
+   "60 percent"
+  ],
+  "a": 0,
+  "e": "Artış 210; 210 ÷ 420 = 50%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:64355",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2015: Company A 30, Company B 51\n2020: Company A 46, Company B 34",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2015, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in 2015, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2015: A 30, B 51. 2020: A 46, B 34. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:72274",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 37, Company B 40\n2018: Company A 41, Company B 27",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2018.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2018.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 37, B 40. 2018: A 41, B 27. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:80193",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 56, Company B 31\n2016: Company A 38, Company B 56",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2016.",
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2016.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 56, B 31. 2016: A 38, B 56. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:88112",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 57, Company B 30\n2018: Company A 34, Company B 55",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2018.",
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2018.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 57, B 30. 2018: A 34, B 55. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:96031",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Researchers claim that a new fertilizer improved tomato yields because plants treated with it produced more fruit than untreated plants.",
+  "q": "Which finding, if true, would most directly weaken the claim?",
+  "o": [
+   "The treated plants were grown in sunnier, better-watered plots than the untreated plants.",
+   "Tomatoes are among the most widely grown garden crops.",
+   "The fertilizer was developed in a university laboratory.",
+   "Some treated plants produced larger fruit."
+  ],
+  "a": 0,
+  "e": "Güneş ve su farkı da verimi açıklayabilir; gübrenin etkisi şüpheli hale gelir.",
+  "w": [
+   "",
+   "Bu bulgu iddiayı zayıflatmıyor.",
+   "Bu bulgu iddiayla ilgisiz.",
+   "Bu bulgu iddiayı zayıflatmıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:103950",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2016: Company A 48, Company B 29\n2022: Company A 34, Company B 47",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2016, but Company B had higher revenue in 2022.",
+   "Company B had higher revenue in 2016, but Company A had higher revenue in 2022.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2016: A 48, B 29. 2022: A 34, B 47. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:111869",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "A city councilor claims that the new bus route increased downtown shopping because sales in the area rose 12% in the year after the route opened.",
+  "q": "Which finding, if true, would most directly weaken the claim?",
+  "o": [
+   "A large retail chain opened a flagship store downtown during the same year.",
+   "The bus route runs every fifteen minutes.",
+   "Some shoppers prefer to drive downtown.",
+   "The bus route is eight miles long."
+  ],
+  "a": 0,
+  "e": "Aynı yıl başka bir açıklama (yeni büyük mağaza) satış artışını açıklayabilir; iddia zayıflar.",
+  "w": [
+   "",
+   "Bu bulgu iddiayı zayıflatmıyor.",
+   "Bu bulgu iddiayla ilgisiz.",
+   "Bu bulgu iddiayı zayıflatmıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:119788",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 51, Company B 34\n2018: Company A 37, Company B 45",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2018.",
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2018.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 51, B 34. 2018: A 37, B 45. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:127707",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 25, Company B 60\n2016: Company A 47, Company B 30",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2016.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2016.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 25, B 60. 2016: A 47, B 30. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:143545",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2015: 640\n2021: 704",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2015 to 2021.”",
+  "o": [
+   "10 percent",
+   "64 percent",
+   "110 percent",
+   "20 percent"
+  ],
+  "a": 0,
+  "e": "Artış 64; 64 ÷ 640 = 10%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:159383",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 37, Company B 55\n2018: Company A 44, Company B 29",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2018.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2018.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 37, B 55. 2018: A 44, B 29. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:167302",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 20, Company B 41\n2019: Company A 42, Company B 24",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2019.",
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2019.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 20, B 41. 2019: A 42, B 24. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:175221",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2018: 720\n2021: 1080",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2018 to 2021.”",
+  "o": [
+   "50 percent",
+   "360 percent",
+   "150 percent",
+   "60 percent"
+  ],
+  "a": 0,
+  "e": "Artış 360; 360 ÷ 720 = 50%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:183140",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2013: 800\n2016: 960",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2013 to 2016.”",
+  "o": [
+   "20 percent",
+   "160 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 160; 160 ÷ 800 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:198978",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2015: Company A 22, Company B 44\n2019: Company A 55, Company B 38",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2015, but Company A had higher revenue in 2019.",
+   "Company A had higher revenue in 2015, but Company B had higher revenue in 2019.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2015: A 22, B 44. 2019: A 55, B 38. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:214816",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2013: 440\n2017: 484",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2013 to 2017.”",
+  "o": [
+   "10 percent",
+   "44 percent",
+   "110 percent",
+   "20 percent"
+  ],
+  "a": 0,
+  "e": "Artış 44; 44 ÷ 440 = 10%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:222735",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 400\n2021: 600",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2021.”",
+  "o": [
+   "50 percent",
+   "200 percent",
+   "150 percent",
+   "60 percent"
+  ],
+  "a": 0,
+  "e": "Artış 200; 200 ÷ 400 = 50%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:230654",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 37, Company B 56\n2017: Company A 57, Company B 27",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2017.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2017.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 37, B 56. 2017: A 57, B 27. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:238573",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2013: Company A 47, Company B 29\n2017: Company A 28, Company B 42",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2013, but Company B had higher revenue in 2017.",
+   "Company B had higher revenue in 2013, but Company A had higher revenue in 2017.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2013: A 47, B 29. 2017: A 28, B 42. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:254411",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2012: 540\n2015: 675",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2012 to 2015.”",
+  "o": [
+   "25 percent",
+   "135 percent",
+   "125 percent",
+   "35 percent"
+  ],
+  "a": 0,
+  "e": "Artış 135; 135 ÷ 540 = 25%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:262330",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 400\n2022: 480",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2022.”",
+  "o": [
+   "20 percent",
+   "80 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 80; 80 ÷ 400 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:270249",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2018: 440\n2023: 550",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2018 to 2023.”",
+  "o": [
+   "25 percent",
+   "110 percent",
+   "125 percent",
+   "35 percent"
+  ],
+  "a": 0,
+  "e": "Artış 110; 110 ÷ 440 = 25%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:278168",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 23, Company B 44\n2017: Company A 52, Company B 23",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2017.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2017.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 23, B 44. 2017: A 52, B 23. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:286087",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "A museum director claims that free admission days increase museum visits, noting that attendance doubled on the first free day.",
+  "q": "Which finding, if true, would most directly weaken the claim?",
+  "o": [
+   "The first free day coincided with a citywide holiday when most attractions saw record crowds.",
+   "The museum has four floors of exhibits.",
+   "Admission is normally twelve dollars.",
+   "Attendance remained high on the second free day."
+  ],
+  "a": 0,
+  "e": "Tatil, katılımı tek başına artırmış olabilir; iddia zayıflar.",
+  "w": [
+   "",
+   "Bu bulgu iddiayı zayıflatmıyor.",
+   "Bu bulgu iddiayla ilgisiz.",
+   "Bu bulgu iddiayı zayıflatmıyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:294006",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2018: 460\n2022: 552",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2018 to 2022.”",
+  "o": [
+   "20 percent",
+   "92 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 92; 92 ÷ 460 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:301925",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2012: 740\n2016: 888",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2012 to 2016.”",
+  "o": [
+   "20 percent",
+   "148 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 148; 148 ÷ 740 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:309844",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 55, Company B 29\n2019: Company A 27, Company B 41",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2019.",
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2019.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 55, B 29. 2019: A 27, B 41. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:317763",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2016: Company A 40, Company B 23\n2022: Company A 33, Company B 53",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2016, but Company B had higher revenue in 2022.",
+   "Company B had higher revenue in 2016, but Company A had higher revenue in 2022.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2016: A 40, B 23. 2022: A 33, B 53. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:325682",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 560\n2021: 672",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2021.”",
+  "o": [
+   "20 percent",
+   "112 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 112; 112 ÷ 560 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:333601",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 59, Company B 21\n2020: Company A 27, Company B 57",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 59, B 21. 2020: A 27, B 57. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:341520",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2015: Company A 41, Company B 35\n2020: Company A 32, Company B 42",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2015, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in 2015, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2015: A 41, B 35. 2020: A 32, B 42. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:357358",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 49, Company B 31\n2019: Company A 29, Company B 58",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2019.",
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2019.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 49, B 31. 2019: A 29, B 58. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:381115",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2015: Company A 29, Company B 47\n2020: Company A 55, Company B 31",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2015, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in 2015, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2015: A 29, B 47. 2020: A 55, B 31. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:389034",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2013: Company A 30, Company B 54\n2017: Company A 41, Company B 25",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2013, but Company A had higher revenue in 2017.",
+   "Company A had higher revenue in 2013, but Company B had higher revenue in 2017.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2013: A 30, B 54. 2017: A 41, B 25. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:404872",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2016: 300\n2021: 375",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2016 to 2021.”",
+  "o": [
+   "25 percent",
+   "75 percent",
+   "125 percent",
+   "35 percent"
+  ],
+  "a": 0,
+  "e": "Artış 75; 75 ÷ 300 = 25%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:412791",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 780\n2023: 975",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2023.”",
+  "o": [
+   "25 percent",
+   "195 percent",
+   "125 percent",
+   "35 percent"
+  ],
+  "a": 0,
+  "e": "Artış 195; 195 ÷ 780 = 25%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:420710",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 620\n2021: 744",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2021.”",
+  "o": [
+   "20 percent",
+   "124 percent",
+   "120 percent",
+   "30 percent"
+  ],
+  "a": 0,
+  "e": "Artış 124; 124 ÷ 620 = 20%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:428629",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2014: Company A 48, Company B 33\n2020: Company A 22, Company B 44",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2014, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in 2014, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2014: A 48, B 33. 2020: A 22, B 44. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:436548",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 460\n2022: 506",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2022.”",
+  "o": [
+   "10 percent",
+   "46 percent",
+   "110 percent",
+   "20 percent"
+  ],
+  "a": 0,
+  "e": "Artış 46; 46 ÷ 460 = 10%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:460305",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 52, Company B 20\n2016: Company A 24, Company B 44",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2016.",
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2016.",
+   "Company A had higher revenue in both years.",
+   "Company B had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 52, B 20. 2016: A 24, B 44. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:484062",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "School enrollment\n2017: 400\n2022: 500",
+  "q": "Which choice most accurately uses data from the table to complete the statement?\n\n“Enrollment rose by ___ from 2017 to 2022.”",
+  "o": [
+   "25 percent",
+   "100 percent",
+   "125 percent",
+   "35 percent"
+  ],
+  "a": 0,
+  "e": "Artış 100; 100 ÷ 400 = 25%.",
+  "w": [
+   "",
+   "Öğrenci sayısı farkını yüzde sanmışsın.",
+   "Yeni değerin eskiye oranını artış sanmışsın.",
+   "Yüzdeyi yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:499900",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2016: Company A 33, Company B 41\n2020: Company A 52, Company B 26",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2016, but Company A had higher revenue in 2020.",
+   "Company A had higher revenue in 2016, but Company B had higher revenue in 2020.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2016: A 33, B 41. 2020: A 52, B 26. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ },
+ {
+  "id": "g:r-evid:3:507819",
+  "skill": "r-evid",
+  "sec": "RW",
+  "d": 3,
+  "p": "Annual revenue (millions of dollars)\n2012: Company A 30, Company B 58\n2018: Company A 52, Company B 34",
+  "q": "Which choice most accurately uses data from the table to complete the statement?",
+  "o": [
+   "Company B had higher revenue in 2012, but Company A had higher revenue in 2018.",
+   "Company A had higher revenue in 2012, but Company B had higher revenue in 2018.",
+   "Company B had higher revenue in both years.",
+   "Company A had higher revenue in both years."
+  ],
+  "a": 0,
+  "e": "2012: A 30, B 58. 2018: A 52, B 34. Öndeki şirket değişiyor.",
+  "w": [
+   "",
+   "Yılları ters eşleştirmişsin.",
+   "İkinci yılda önde olan değişiyor.",
+   "İlk yılda önde olan değişiyor."
+  ]
+ }
+]
