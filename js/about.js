@@ -24,7 +24,7 @@ function starPrompt(){
   ${extLink(REPO,'Yıldız ver','','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="S.starAsk=${a?9:1};save();render()">Sonra</button></div>`;
 }
 function apkBanner(){   // sadece Android tarayıcısında ve uygulama içinde değilken görünür
-  if(!isAndroidWeb()||S.apkHide||(S.lessons||0)<1)return '';
+  if(!isAndroidWeb()||S.apkHide)return '';   // Android tarayıcısında ilk açılıştan itibaren görünür
   return `<div class="card mt"><div class="gap">${cat('wink',54)}<div class="bubble">Android'de misin? Uygulamayı indir: bildirimler uygulama kapalıyken de gelir ve internetsiz de açılır.</div></div>
   ${extLink(APK_URL,"APK'yı indir",'')}<p class="sm mt">Kurarken Android “bilinmeyen kaynaklardan yükleme” izni isteyebilir. Bu normal.</p><button class="btn sec" onclick="S.apkHide=1;save();render()">Kapat</button></div>`;
 }
