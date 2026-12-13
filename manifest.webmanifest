@@ -68,5 +68,31 @@
       "form_factor": "narrow",
       "label": "Goal screen"
     }
+  ],
+  "shortcuts": [
+    {
+      "name": "Daily question",
+      "short_name": "Daily",
+      "url": "./#daily",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "Tactics",
+      "short_name": "Tactics",
+      "url": "./#tactics",
+      "icons": [
+        {
+          "src": "icons/icon-192.png",
+          "sizes": "192x192",
+          "type": "image/png"
+        }
+      ]
+    }
   ]
 }

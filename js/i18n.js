@@ -28,5 +28,10 @@ function i18nApply(el){
   el.querySelectorAll('[placeholder],[aria-label],[title]').forEach(e=>['placeholder','aria-label','title'].forEach(a=>{const v=e.getAttribute(a);if(v){const t=trStr(v);if(t!==v)e.setAttribute(a,t)}}));
 }
 {const A=window.alert,C=window.confirm;window.alert=m=>A.call(window,trStr(m));window.confirm=m=>C.call(window,trStr(m))}
-function setLang(k){S.lang=k;TRM=null;save();scheduleNags();HM=null;PM=null;document.documentElement.lang=k;render()}
+function loadLang(l,cb){   // çeviri paketi sadece seçilen dil için yüklenir
+  if(l==='tr'||(window.I18N_C||{})[l]||typeof document==='undefined'||!document.head){cb&&cb();return}
+  const s=document.createElement('script');s.src='data/i18n_content.'+l+'.js';
+  s.onload=s.onerror=()=>{TRM=null;cb&&cb()};document.head.appendChild(s);
+}
+function setLang(k){S.lang=k;TRM=null;save();scheduleNags();loadLang(k,()=>{TRM=null;HM=null;PM=null;document.documentElement.lang=k;render()})}
 const langBtns=()=>`<div class="goals" style="grid-template-columns:repeat(3,1fr)">${[['tr','Türkçe'],['en','English'],['ru','Русский']].map(([k,l])=>`<button class="${lang()===k?'on':''}" onclick="setLang('${k}')"><b>${l}</b></button>`).join('')}</div>`;

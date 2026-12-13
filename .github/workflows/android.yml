@@ -43,6 +43,9 @@ jobs:
           body: Latest build of the Android app, signed with the public test key in tools/debug.keystore. Install by opening the file on your phone. Rebuilt on every push to main.
           prerelease: true
           files: Misha-SAT.apk
+      - name: Release notes from CHANGELOG.md
+        if: startsWith(github.ref, 'refs/tags/v')
+        run: node tools/release-notes.js "${GITHUB_REF_NAME#v}" > notes.md
       - uses: softprops/action-gh-release@v2
         if: startsWith(github.ref, 'refs/tags/v')
-        with: { files: Misha-SAT.apk }
+        with: { files: Misha-SAT.apk, body_path: notes.md }

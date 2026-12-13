@@ -8,6 +8,17 @@ Dijital SAT'a hazırlanmak için ücretsiz bir uygulama. Tarayıcıda ve Android
 
 Hedef üniversiteni ve puanını seçiyorsun, uygulama çalışma yolunu buna göre kuruyor. Sana iki karakter eşlik ediyor: koçun Misha (sert bir Rus ayısı) ve Desmos derslerine, sınav taktiklerine bakan Pamuk (Türkiye'den bir Van kedisi). Bir gün çalışmazsan serin üzerinden şaka da yaparlar.
 
+<!-- latest:start -->
+**Son sürüm (English notes): [v0.9.1](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.1)**
+
+- Android app with one-click APK download and local notifications
+- Deeper personalisation: current score, study time, a motivation line
+- Daily question with a shareable result, weekly summary, streak sharing
+- English translation, optional visit counter, repo automation
+
+Full list: [CHANGELOG.md](CHANGELOG.md)
+<!-- latest:end -->
+
 **Dene:** https://bartuarica57.github.io/MishaSAT/
 **Android:** [APK'yı indir](https://github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk) (her push'ta yeniden derlenir; Android bilinmeyen kaynak izni isteyebilir).
 
@@ -31,6 +42,10 @@ Taktik sekmesinde dokuz Desmos dersi ve sınav taktikleri duruyor. Her şey ciha
 Türkçe tam. İngilizce kısmen çevrildi, Rusçada şimdilik sadece menüler var, bu yüzden bazı açıklamalar hâlâ Türkçe görünüyor. En büyük açık iş çeviri, bkz. [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Sorular özgün, gerçek SAT sorusu değil ve birkaçı büyük ihtimalle hatalı. Puan tahminleri kaba bir fikir verir, tahmin değildir. Hatalı soru bulursan issue aç. Proje College Board ile bağlantılı değil; SAT onların markası, Desmos da Desmos Studio'nun.
+
+## Öğretmenler için
+
+Plan bağlantısı, gönderilebilir ilerleme raporu, meydan okuma bağlantıları ve takvim dışa aktarma: [docs/for-teachers.md](docs/for-teachers.md) (İngilizce).
 
 ## Kendi bilgisayarında çalıştır
 

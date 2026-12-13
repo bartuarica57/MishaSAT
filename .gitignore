@@ -6,3 +6,9 @@ ios/
 *.keystore
 *.jks
 .DS_Store
+
+# Herkese açık test anahtarı: APK her derlemede aynı anahtarla imzalansın diye repoda durur
+!tools/debug.keystore
+test-results/
+playwright-report/
+notes.md

@@ -2,7 +2,7 @@
 // Elle yazılmış sözlükte (data/i18n.js) olanlar çıkarılır. Kullanım: node tools/i18n-extract.js
 const fs=require('fs'),path=require('path'),vm=require('vm'),acorn=require('acorn'),walk=require('acorn-walk');
 const ROOT=path.join(__dirname,'..'),SKIP=new Set(['dict.js','dict2.js','i18n.js','i18n_content.js','icons.js','mascot.js']);
-const TR=/[çğıöşüÇĞİÖŞÜ]|\b(ve|bir|bu|için|ile|olur|değil|gibi|kadar|yani|ama|çünkü|hadi|ders|konu)\b/i;
+const TR=/[çğıöşüÇĞİÖŞÜ]|(?<!['’])\b(ve|bir|bu|için|ile|olur|değil|gibi|kadar|yani|ama|çünkü|hadi|ders|konu)\b/i;
 const SPLIT=new Set(['ico','bear','cat','face','wrap']);               // bu çağrılar HTML öğesi üretir: metni böler
 const TAG=/<\/?[a-zA-Z](?:[^>"']|"[^"]*"|'[^']*')*>|<>/g;
 function extract(){

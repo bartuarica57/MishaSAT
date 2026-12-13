@@ -11,7 +11,9 @@
     "android": "npm run sync && cap open android",
     "ios": "npm run sync && cap open ios",
     "translate": "node tools/translate.js",
-    "assets": "capacitor-assets generate"
+    "assets": "capacitor-assets generate",
+    "release": "node tools/release.js",
+    "test:browser": "playwright test"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.0",
@@ -26,6 +28,7 @@
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
     "@capacitor/cli": "^9.2.0",
+    "@playwright/test": "^1.66.0",
     "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5"
   },

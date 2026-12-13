@@ -7,6 +7,7 @@ function startLesson(kind,id,step){
   else if(kind==='mistakes')list=shuf(S.mistakes).slice(0,8);
   else if(kind==='placement'){DG=dgInit();const f=dgNextQ(DG);list=f?[f]:[]}
   else if(kind==='daily'){const q=dailyQ();list=q?[q]:[]}
+  else if(kind==='challenge'){list=CH?[CH]:[]}
   else list=buildLesson(kind,id,step);
   if(!list.length){alert('Bu ders için yeterli soru bulunamadı.');return}
   Z={kind,id,step,list,i:0,correct:0,pick:null,sel:null,combo:0,bestCombo:0,missed:[],opts:null,mood:'normal',said:'',hinted:false,showHint:false,okMap:[],t0:Date.now()};
@@ -33,7 +34,7 @@ function quiz(){
   }else{
     const good=isFill?!!Z.okMap[Z.i]:Z.opts[Z.sel].i===q.a,wt=isFill?'':(q.w||[])[Z.opts[Z.sel].i];
     const det=good?`<p>${esc(q.e)}</p>`:`<p><b>Doğru cevap:</b> ${esc(q.o[q.a])}</p>${wt?`<p><b>Seçtiğin neden olmaz:</b> ${esc(wt)}</p>`:''}<p><b>Çözüm:</b> ${esc(q.e)}</p>${q.r?`<p class="rule"><b>${SK[q.skill]?esc(SK[q.skill].tr):'Kural'}</b>${SK[q.skill]?'':': '+esc(q.r)}</p>`:''}`;
-    bottom=`<div class="bottom ${good?'ok':'no'}"><div class="in"><div class="gap">${face(Z.who||WH,Z.mood,60)}<div><b style="font-size:18px;color:${good?'var(--pri)':'var(--bad)'}">${good?'Doğru':'Yanlış'}</b><br><span>${Z.said}</span></div></div><div class="det">${det}</div><button class="rep" onclick="reportQ(this,Z.list[Z.i])">Soru hatalı mı?</button><button class="btn ${good?'':'bad'}" onclick="next()">${Z.tutor&&!good&&Z.tutor.redo&&Z.tutor.n<Z.tutor.max?'Aynı kalıptan bir tane daha':'Devam'}</button></div></div>`;
+    bottom=`<div class="bottom ${good?'ok':'no'}"><div class="in"><div class="gap">${face(Z.who||WH,Z.mood,60)}<div><b style="font-size:18px;color:${good?'var(--pri)':'var(--bad)'}">${good?'Doğru':'Yanlış'}</b><br><span>${Z.said}</span></div></div><div class="det">${det}</div>${challengeBtn(Z.list[Z.i])}<button class="rep" onclick="reportQ(this,Z.list[Z.i])">Soru hatalı mı?</button><button class="btn ${good?'':'bad'}" onclick="next()">${Z.tutor&&!good&&Z.tutor.redo&&Z.tutor.n<Z.tutor.max?'Aynı kalıptan bir tane daha':'Devam'}</button></div></div>`;
   }
   const sname=SK[q.skill]?SK[q.skill].name:'Vocabulary';
   const timer=Z.kind==='mock'?`<span class="timer" id="tm">${fmt(Z.tleft)}</span>`:'';
@@ -86,6 +87,7 @@ function endLesson(){
   clearInterval(TM);
   if(Z.kind==='placement'){finishPlacement(Z);HM=null;go('placeres');return}
   if(Z.kind==='daily'){endDaily();return}
+  if(Z.kind==='challenge'){endChallenge();return}
   if(Z.kind==='mock'){endModule();return}
   finishLesson(Z);HM=null;scheduleNags();
   if(Z.kind==='tutor'){tutorEnd(Z);go('tutorres');return}
@@ -213,7 +215,8 @@ if(!S.lang&&!S.grade){const l=((navigator.language||'tr')+'').slice(0,2);S.lang=
 document.documentElement.lang=lang();
 if(!S.grade)S.seenV=APP_V;
 applyTheme();
-view=initView();render();
+function boot(){view=initView();render();bootLinks()}
+loadLang(lang(),boot);
 if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!NATIVE)navigator.serviceWorker.register('sw.js').catch(()=>{});
 
 scheduleNags();

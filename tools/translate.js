@@ -29,8 +29,10 @@ if(cmd==='fill'){   // fill <dil> <dosya.json>: JSON dizisindeki çevirileri tod
     console.log(`${l}: ${Object.keys(out[l]).length} / ${src.length} çevrildi${add?' (+'+add+' yeni)':''}${bad?', '+bad+' hatalı':''}`);
   }
   if(cmd==='build'){
-    const body=LANGS.map(l=>JSON.stringify(l)+':{\n'+Object.entries(out[l]).map(([a,b])=>JSON.stringify(a)+':'+JSON.stringify(b)).join(',\n')+'\n}').join(',\n');
-    fs.writeFileSync(path.join(__dirname,'../data/i18n_content.js'),'// tools/translate.js build tarafından üretildi. Elle düzenleme: tools/i18n-cache/*.json\nwindow.I18N_C={\n'+body+'\n};\n');
-    console.log('yazıldı: data/i18n_content.js');
+    for(const l of LANGS){
+      const body=Object.entries(out[l]).map(([k,v])=>JSON.stringify(k)+':'+JSON.stringify(v)).join(',\n');
+      fs.writeFileSync(path.join(__dirname,'../data/i18n_content.'+l+'.js'),'// tools/translate.js build tarafından üretildi. Elle düzenleme: tools/i18n-cache/'+l+'.json\nwindow.I18N_C=window.I18N_C||{};\nwindow.I18N_C.'+l+'={\n'+body+'\n};\n');
+    }
+    console.log('yazıldı: data/i18n_content.en.js, data/i18n_content.ru.js');
   }
 }

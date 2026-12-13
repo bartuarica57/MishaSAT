@@ -154,7 +154,7 @@ function settings(){
   ${S.notif?`<button class="btn sec" onclick="notify('Misha SAT','Test bildirimi')">Test bildirimi gönder</button><button class="btn sec" onclick="S.notif=false;save();render()">Bildirimleri kapat</button>`:`<button class="btn" onclick="enableNotif()">Bildirimleri aç</button>`}
   <p class="sm mt">Web sürümünde bildirimler uygulama ya da sekme açıkken çalışır. Kapalıyken de gelmesi için mobil uygulama sürümü gerekir.</p></div>
   <div class="card"><h3>Yedek</h3><p class="sm mt">İlerlemen sadece bu tarayıcıda saklanır. Tarayıcı verisi silinirse ya da başka cihaza geçersen kaybolur. Düzenli olarak yedek indir.</p><button class="btn sec" onclick="exportBackup()">Yedeği indir</button><label class="btn sec" style="display:block;text-align:center;cursor:pointer">Yedeği yükle<input type="file" accept="application/json,.json" style="display:none" onchange="importBackup(this)"></label></div>
-  ${aboutCard()}
+  ${shareCard()}${aboutCard()}
   <div class="card"><h3>Hatalı soru bildirimleri</h3><p class="sm mt">Soru çözerken “Soru hatalı mı?” dediklerin burada birikir (${(S.reports||[]).length}). Kopyalayıp geliştiriciye gönderebilirsin.</p>${(S.reports||[]).length?`<button class="btn" onclick="reportGithub()">GitHub'da gönder</button><button class="btn sec" onclick="copyReports(this)">Bildirimleri kopyala</button>`:''}</div>
   <div class="card"><button class="btn bad" style="margin:0" onclick="if(confirm('Tüm ilerleme silinsin mi?')){localStorage.removeItem(KEY);location.reload()}">Tüm ilerlemeyi sıfırla</button></div>`;
 }

@@ -62,6 +62,9 @@ startLesson('free','m-quad',0);Z.correct=0;Z.list.forEach((_,i)=>Z.okMap[i]=fals
 ['en','ru'].forEach(l=>{S.lang=l;['home','settings','profile','tacticsView'].forEach(f=>chk(f+' '+l,()=>eval(f)()));['good','bad','combo','done','idle','late','risk','lost','comeback','due','nag'].forEach(k=>{const t=say(k,{streak:3,days:4,due:2,h:23,combo:3,xp:50});if(!t||/undefined/.test(t))errs.push('say '+k+' '+l)});['good','bad','combo','idle'].forEach(k=>{if(!jk('M',k,{combo:3,h:23,streak:3})||!jk('P',k,{combo:3}))errs.push('jk '+k+' '+l)})});S.lang='tr';
 {const a=dailyQ(),b=dailyQ();if(!a||a.q!==b.q||a.o.join()!==b.o.join())errs.push('günün sorusu deterministik değil')}
 startLesson('daily');if(view!=='quiz')errs.push('daily start');Z.pick=0;check();next();if(view!=='dailyres')errs.push('daily end '+view);chk('dailyres',()=>dailyres());chk('dailyCard',()=>dailyCard());chk('weekCard',()=>weekCard());S.daily=null;
+{const q=dailyQ();CH=window.regenById(q.id);if(!CH||CH.q!==q.q)errs.push('regenById günün sorusunu üretmedi');startChallenge(CH);if(view!=='quiz')errs.push('challenge start');Z.pick=0;check();next();if(view!=='challengeres')errs.push('challenge end '+view);chk('challengeres',()=>challengeres());CH=null;
+ const pl=b64d(planLink().split('#p=')[1]);if(pl.u!==S.uni)errs.push('plan bağlantısı');const cp=cleanPlan(pl);if(!cp||cp.uni!==S.uni)errs.push('cleanPlan');if(cleanPlan({u:'<x>',t:1})!==null)errs.push('cleanPlan doğrulama');
+ chk('shareCard',()=>shareCard());if(!reportText().includes('Misha SAT'))errs.push('reportText')}
 console.log(errs.length?'HATALAR ('+errs.length+'):\n'+errs.slice(0,15).join('\n'):'HATA YOK');
 process.exit(errs.length?1:0);
 `;

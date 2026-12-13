@@ -23,7 +23,7 @@ npm ci && npx cap add android
 npx capacitor-assets generate --android   # assets/ klasöründeki ikon ve açılış ekranı
 npm run android                            # Android Studio açılır, Run'a bas
 ```
-**Google Play:** (1) `capacitor.config.json` içindeki `appId` değerini kendi benzersiz kimliğinle değiştir (ör. `io.github.kullanici.mishasat`); Play'e yüklendikten sonra değişmez. (2) Android Studio > Build > Generate Signed Bundle (AAB) ile **kendi özel keystore'unla** imzala; bu dosyayı ve şifresini repoya koyma, yedekle. (3) Play Console hesabı tek seferlik 25 USD; gizlilik politikası olarak `docs/PRIVACY.md`'nin Pages adresini ver.
+**Mağaza:** Google Play'e çıkış planlanmıyor; dağıtım web sürümü ve Releases'teki APK üzerinden. APK kullanıcıları için Ayarlar'da "Güncellemeleri denetle" düğmesi var (sadece dokununca GitHub'a bakar).
 
 ## 4) iOS
 Mac, Xcode ve Apple Developer hesabı (yıllık 99 USD) gerekir. `npx cap add ios && npm run ios`, Xcode'da Signing ekibini seç, cihazda dene, sonra App Store Connect'e yükle. Mac yoksa önce Android ve web ile yayına çık.
@@ -43,7 +43,7 @@ npm test
 Çeviriyi bir insan (PR), ya da sohbette Claude yapabilir. Çevrilmemiş metin Türkçe görünmeye devam eder, hiçbir şey bozulmaz. Düzeltmek için `tools/i18n-cache/en.json` ve `ru.json` dosyalarını elle düzenleyip `build` çalıştırman yeter. Kelime sözlüğü çevrimdışıdır ve Türkçedir (`data/dict.js`); uygulama hiçbir sunucuya istek göndermez.
 
 ## 7) Sürüm çıkarma
-`package.json` ve `sw.js` içindeki `CACHE` sürümünü artır, `git tag v0.9.1 && git push --tags`.
+Adımlar `docs/RELEASING.md` içinde (İngilizce): `npm run release -- X.Y.Z` sürüm numaralarını, CHANGELOG'u ve README'deki "Latest release" bloğunu hazırlar.
 
 ## 8) Repo otomasyonu ve isteğe bağlı sayaç
 - **Etiketler:** `.github/labels.yml` değişince ya da Actions > Sync labels çalışınca etiketler otomatik oluşur.

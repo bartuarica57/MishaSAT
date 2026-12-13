@@ -8,6 +8,17 @@ A free app for studying for the digital SAT. It runs in a browser and as an Andr
 
 You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also joke about your streak when you skip a day.
 
+<!-- latest:start -->
+**Latest release: [v0.9.1](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.1)**
+
+- Android app with one-click APK download and local notifications
+- Deeper personalisation: current score, study time, a motivation line
+- Daily question with a shareable result, weekly summary, streak sharing
+- English translation, optional visit counter, repo automation
+
+Full list: [CHANGELOG.md](CHANGELOG.md)
+<!-- latest:end -->
+
 **Try it:** https://bartuarica57.github.io/MishaSAT/
 **Android:** [download the APK](https://github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk) (rebuilt on every push; Android may ask to allow installs from unknown sources).
 
@@ -31,6 +42,10 @@ The Tactics tab has nine Desmos lessons and a list of test-taking tactics. Every
 Turkish is complete. English is partly translated and Russian only has the menus so far, so some explanations still show up in Turkish. Translation is the biggest open job, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The questions are original, not real SAT questions, and a few are probably wrong. Score estimates are rough guides, not predictions. If you find a bad question, please open an issue. This project is not affiliated with College Board. SAT is their trademark, and Desmos belongs to Desmos Studio.
+
+## For teachers
+
+A plan link, a progress report you can send, challenge links and a calendar export: see [docs/for-teachers.md](docs/for-teachers.md).
 
 ## Run it locally
 

@@ -16,7 +16,7 @@ function reportGithub(){   // biriken hatalı soru bildirimlerini hazır dolduru
 const extLink=(u,t,cls,on)=>`<a class="btn ${cls||'sec'}" href="${u}" target="_blank" rel="noopener"${on?` onclick="${on}"`:''}>${t}</a>`;
 function aboutCard(){
   return `<div class="card"><h3>Misha SAT hakkında</h3><p class="sm mt">Açık kaynak ve ücretsiz. İlerlemen sadece cihazında durur. Sürüm ${APP_V}</p>
-  ${extLink(REPO,"GitHub'da yıldız ver",'','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="shareApp()">Arkadaşına gönder</button>${NATIVE?'':extLink(APK_URL,'Android uygulamasını indir (APK)')}${extLink(REPO+'/issues/new/choose','Hata ya da öneri bildir')}${extLink(REPO+'/blob/main/CONTRIBUTING.md','Çeviriye yardım et')}<p class="sm mt">${extLinkT(REPO+'/blob/main/docs/PRIVACY.md','Gizlilik')} · ${extLinkT(REPO+'/blob/main/LICENSE','Lisans (MIT)')}</p>${statsToggle()}</div>`;
+  ${extLink(REPO,"GitHub'da yıldız ver",'','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="shareApp()">Arkadaşına gönder</button>${NATIVE?'':extLink(APK_URL,'Android uygulamasını indir (APK)')}${extLink(REPO+'/issues/new/choose','Hata ya da öneri bildir')}${extLink(REPO+'/blob/main/CONTRIBUTING.md','Çeviriye yardım et')}<p class="sm mt">${extLinkT(REPO+'/blob/main/docs/PRIVACY.md','Gizlilik')} · ${extLinkT(REPO+'/blob/main/LICENSE','Lisans (MIT)')}</p>${NATIVE?'<button class="btn sec" onclick="checkUpdate()">Güncellemeleri denetle</button>':''}${statsToggle()}</div>`;
 }
 function starPrompt(){
   const a=S.starAsk||0;if(a>=9||S.fb!=='up'||S.lessons<(a?30:7))return '';
