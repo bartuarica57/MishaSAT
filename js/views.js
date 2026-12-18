@@ -88,7 +88,7 @@ function learn(){
   <div class="card learn"><div class="gap"><div class="float">${bear('reading',84)}</div><div><h2>${wrap(s.name)}</h2><div class="sm">${s.tr}</div></div></div>
   <p class="mt">${wrap(L.goal)}</p><ul>${L.body.map(b=>`<li>${wrap(b)}</li>`).join('')}</ul>
   <div class="ex"><b>Worked example</b><p class="mt">${wrap(L.ex.q)}</p><ol>${L.ex.steps.map(t=>`<li>${wrap(t)}</li>`).join('')}</ol></div>
-  <div class="trbox"><b>Kısaca:</b> ${esc(L.tr)}</div><p class="sm">${ico('info',14)} Bilmediğin İngilizce kelimeye dokun, anlamı çıksın.</p></div>
+  ${skillDesmos(LC.id)}<div class="trbox"><b>Kısaca:</b> ${esc(L.tr)}</div><p class="sm">${ico('info',14)} Bilmediğin İngilizce kelimeye dokun, anlamı çıksın.</p></div>
   ${LC.from==='path'?`<button class="btn" onclick="startLesson('${LC.kind}','${LC.id}',${LC.step})">Anladım, soruları başlat</button>`:`<button class="btn" onclick="startLesson('free','${LC.id}',0)">Alıştırma yap (8 soru)</button>`}
    <button class="btn sec" onclick="startTutor('${LC.id}')">${ico('cap',18)} Misha’dan özel ders iste</button>`;
 }

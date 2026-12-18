@@ -9,7 +9,7 @@ function tacticsView(){
   <div class="card gap" onclick="PM=null;render()" style="cursor:pointer"><div class="float">${cat('happy',92)}</div><div class="bubble">${PM||(PM=jk('P','idle')||pick(PAMUK.intro))}</div></div>
   <div class="goals">${tab('d','Desmos')}${tab('t','Taktikler')}</div><div class="mt">`;
   if(TX==='d'){
-    h+=`<p class="mut" style="margin-bottom:6px">Dijital SAT’ta Desmos hesap makinesi sınavın içinde hazır gelir. Her Math sorusunda kullanabilirsin. Burada kullanımını adım adım öğrenirsin.</p>`+
+    h+=`<div class="card"><h3>Yerleşik hesap makinesi</h3><p class="mut mt">Sınavdaki Desmos gibi çalışır: sayı hesapla, grafik çiz, kesişimleri gör. İnternet gerekmez.</p><button class="btn" onclick="openCalc()">Hesap makinesini aç</button></div><p class="mut" style="margin-bottom:6px">Dijital SAT’ta Desmos hesap makinesi sınavın içinde hazır gelir. Her Math sorusunda kullanabilirsin. Burada kullanımını adım adım öğrenirsin.</p>`+
     DESMOS.map(d=>`<button class="skill M" onclick="DL='${d.id}';go('dlesson')"><span class="ib">${ico('calc',22)}</span><span style="flex:1"><b>${d.title}</b><br><span class="sm">${d.sat}</span></span></button>`).join('');
   }else{
     const f=S.focus==='RW'?['RW','time','M','mind']:S.focus==='M'?['M','time','RW','mind']:['time','M','RW','mind'];
@@ -27,5 +27,5 @@ function dlesson(){
   <h3 class="mt">Desmos’a şunu yaz (dokununca kopyalanır)</h3>${d.type.map(t=>`<code class="kb" data-c="${esc(t)}" onclick="cp(this)">${esc(t)}</code>`).join('')}
   <div class="trbox"><b>Dikkat:</b> ${d.trap}</div></div>
   <a class="btn" href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos’u aç</a>
-  <button class="btn sec" onclick="startLesson('free','${d.skill}',0)">Bu konudan 8 soru çöz (Desmos açık dursun)</button>`;
+  ${d.type.every(x=>calcRow(x).k!=='err')?`<button class="btn sec" onclick="openCalc(DESMOS.find(x=>x.id==='${d.id}').type)">Hesap makinesinde dene</button>`:''}<button class="btn sec" onclick="startLesson('free','${d.skill}',0)">Bu konudan 8 soru çöz (Desmos açık dursun)</button>`;
 }

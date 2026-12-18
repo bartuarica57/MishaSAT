@@ -1,0 +1,25 @@
+// Beceri bazlı Desmos ipuçları: t = ipucu metni, x = hesap makinesine hazır doldurulacak satırlar
+window.DTIPS={
+'m-arith':{t:'Büyük sayıları elle çarpma: işlemi Desmos’a olduğu gibi yaz, sonucu sağdan oku. Parantezi unutma.',x:['(3.5+4.2)*128-17^2','4827*3916']},
+'m-frac':{t:'Kesirleri 3/4+5/6 diye yaz; sonucu ondalık verir, şıklarla karşılaştır.',x:['3/4+5/6','(2/3)/(5/8)']},
+'m-ratio':{t:'Orantıyı çapraz çarpımla kur: 36/9 = x/14 için x = 14*36/9 yaz.',x:['14*36/9']},
+'m-lin1':{t:'Denklemin iki tarafını ayrı satıra yaz; kesişimin x değeri çözümdür.',x:['y=3x+7','y=25']},
+'m-lin2':{t:'Doğruyu çiz, iki noktadan eğimi hesapla ya da kesişimlere bak.',x:['y=2x+3','(1,5)']},
+'m-sys':{t:'İki denklemi yaz, kesişim noktasına bak: (x, y) çözümdür.',x:['y=2x+3','y=-x+6']},
+'m-ineq':{t:'Sınırı çiz, şıktaki değerleri yerine koyup işareti kontrol et.',x:['y=2x+1','2*3+1']},
+'m-pct':{t:'Yüzdeleri çarpanla yaz: %25 artış ve %20 indirim = 80*1.25*0.8.',x:['80*1.25*0.8']},
+'m-stats':{t:'Ortalamayı toplam/adet olarak yaz; medyan için önce sırala.',x:['(12+15+9+20)/4']},
+'m-prob':{t:'Olasılıkları çarp: geri koymadan çekişte payı ve paydayı 1 azalt.',x:['(3/8)*(2/7)']},
+'m-geo':{t:'Alan ve çevre: pi*5^2, sqrt(3^2+4^2). Birimleri ve kare/küp ilişkisini kontrol et.',x:['pi*5^2','sqrt(3^2+4^2)']},
+'m-tri':{t:'Pisagor’u doğrudan yaz: sqrt(6^2+8^2). Ezber üçlüleri tanı ama emin değilsen hesapla.',x:['sqrt(6^2+8^2)']},
+'m-quad':{t:'Parabolü çiz: kökler, tepe noktası ve y-kesişimi noktalar olarak görünür.',x:['y=x^2-6x+5']},
+'m-exp':{t:'Üstel büyümeyi doğrudan hesapla: başlangıç * çarpan^(süre/periyot).',x:['500*2^(9/3)','1250*(1+0.08)^5']},
+'m-func':{t:'Şıkları tek tek satıra yaz ve verilen noktadan geçeni seç.',x:['y=x^2-4','(2,0)']},
+'m-abs':{t:'İki tarafı ayrı çiz; kesişimlerin x değerleri çözümdür.',x:['y=abs(x-2)','y=5']},
+'m-circle':{t:'Çemberin denklemini olduğu gibi yaz: merkez ve yarıçap grafikten okunur. r için sqrt(25) gibi hesapları da yapabilirsin.',x:['(x-3)^2+(y+2)^2=25','sqrt(25)']},
+'m-trig':{t:'Önce derece ya da radyan! Burada radyan çalışır; derece için sin(30*pi/180) yaz.',x:['sin(30*pi/180)','cos(60*pi/180)']},
+'m-tangent':{t:'İki ifadeyi eşitle, diskriminantı hesapla: b^2-4*a*c. Tek ortak nokta için sonuç 0 olmalı.',x:['(-2)^2-4*1*1']},
+'m-inf':{t:'İki tarafı çiz: üst üste biniyorsa sonsuz çözüm, paralel ise çözümsüz.',x:['y=3x+6','y=3(x+2)']},
+'m-rad':{t:'Köklü denklemde çözümü yerine koyup kontrol et: sqrt(9+7).',x:['sqrt(9+7)','2^(1/2)']},
+'m-poly':{t:'Kalan için p(a) değerini hesapla: x yerine a’yı yaz.',x:['2^3-4*2^2+2*2-5']}
+};

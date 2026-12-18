@@ -344,7 +344,8 @@ const BADGES=[
   ['sk39','Hepsi','Tüm konuları bitir.','👑',()=>S.done.length>=SKILLS.length],
   ['clean','Defter Temiz','5+ ders yaptıktan sonra hata defterini boşalt.','🧹',()=>S.lessons>=5&&S.mistakes.length===0],
   ['xp1000','Bin XP','Toplam 1000 XP kazan.','💎',()=>S.xp>=1000],
-  ['respect','Ayının Saygısı','Acımasız modda 7 gün seri yap.','🤝',()=>S.tone===2&&S.best>=7]
+  ['respect','Ayının Saygısı','Acımasız modda 7 gün seri yap.','🤝',()=>S.tone===2&&S.best>=7],
+  ['calc','Hesap Ustası','Hesap makinesini 10 kez kullan.','🧮',()=>(S.calcUses||0)>=10]
 ];
 function checkBadges(){S.badges=S.badges||{};S.stat=S.stat||{};const out=[];BADGES.forEach(b=>{if(!S.badges[b[0]]){let ok=false;try{ok=b[4]()}catch(e){}if(ok){S.badges[b[0]]=dk();out.push(b)}}});return out}
 function exportBackup(){

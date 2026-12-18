@@ -5,6 +5,9 @@ All notable changes are documented here, newest first. The format follows [Keep 
 ## Unreleased
 
 ### Added
+- **Built-in calculator and grapher (Desmos style, works offline):** a "Calculator" button on every Math question and in the Tactics tab. Type `1234*5678`, `y=x^2-4`, `3x+y=13`, `(x-3)^2+(y+2)^2=25` or a point `(2,5)`; it shows results, draws graphs, and lists roots, vertices and intersections. Pan, zoom, copy rows, link to the real Desmos
+- **Desmos tips everywhere:** every Math skill lesson has a "With Desmos" tip with ready-made rows, and wrong answers (or questions with big numbers) show the matching tip in the feedback
+- New Desmos lesson "Calculating with big numbers"; "Calculator Pro" badge for using the calculator 10 times
 - **Challenge a friend:** any generated question can be shared as a link; whoever opens it gets that exact question, even without an account
 - **Teacher plan link:** share your target university, score, exam date, focus and daily goal as one link (no name or progress inside); the app asks before applying it to an existing profile
 - **Progress report:** send streak, lessons, XP, estimated score and weak topics as text
@@ -18,7 +21,7 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ### Changed
 - Translation packs load per language (`data/i18n_content.<lang>.js`) instead of one large file
-- English translation grew from 587 to 1,184 strings (answer explanations, tactics, Misha and Pamuk lines)
+- English translation grew from 587 to 1,254 strings (answer explanations, tactics, Misha and Pamuk lines)
 - Distribution is the web app and the APK on GitHub Releases; Google Play is not planned
 
 ## 0.9.1

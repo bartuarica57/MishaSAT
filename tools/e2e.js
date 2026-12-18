@@ -65,6 +65,18 @@ startLesson('daily');if(view!=='quiz')errs.push('daily start');Z.pick=0;check();
 {const q=dailyQ();CH=window.regenById(q.id);if(!CH||CH.q!==q.q)errs.push('regenById günün sorusunu üretmedi');startChallenge(CH);if(view!=='quiz')errs.push('challenge start');Z.pick=0;check();next();if(view!=='challengeres')errs.push('challenge end '+view);chk('challengeres',()=>challengeres());CH=null;
  const pl=b64d(planLink().split('#p=')[1]);if(pl.u!==S.uni)errs.push('plan bağlantısı');const cp=cleanPlan(pl);if(!cp||cp.uni!==S.uni)errs.push('cleanPlan');if(cleanPlan({u:'<x>',t:1})!==null)errs.push('cleanPlan doğrulama');
  chk('shareCard',()=>shareCard());if(!reportText().includes('Misha SAT'))errs.push('reportText')}
+{const ck=(s,v,x)=>{let g;try{g=calcParse(s).f(x||0)}catch(e){g='HATA '+e.message}if(!(Math.abs(g-v)<1e-9))errs.push('calc '+s+' = '+g+', beklenen '+v)};
+ ck('2+3*4',14);ck('(2+3)*4',20);ck('2^3^2',512);ck('-2^2',-4);ck('2x+1',7,3);ck('3(x+1)',12,3);ck('(x+1)(x-1)',8,3);ck('|x-5|',2,3);ck('sqrt(16)+abs(-3)',7);ck('1234*5678',7006652);ck('2pi',2*Math.PI);ck('x^2-4',5,3);ck('1/2x',1/6,3);ck('2^-1',0.5);ck('1/2*x',1.5,3);ck('sin(0)+cos(0)',1);ck('6/2(1+2)',1);
+ const kinds=[['y=x^2-4','fn'],['x=3','vl'],['(2,5)','pt'],['1234*5678','val'],['2+','err'],['y=','err'],['x^2+y^2=25','imp'],['3x+y=13','fn'],['y=2x+3','fn'],['','empty'],['abc','err']];
+ kinds.forEach(([s,k])=>{if(calcRow(s).k!==k)errs.push('calcRow '+s+' -> '+calcRow(s).k+', beklenen '+k)});
+ const P=calcPoints([calcRow('y=x^2-4'),calcRow('y=2x+3'),calcRow('y=-x+6')],-10,10),has=(x,y)=>P.some(p=>Math.abs(p.x-x)<1e-3&&Math.abs(p.y-y)<1e-3);
+ if(!has(2,0)||!has(-2,0)||!has(0,-4)||!has(1,5))errs.push('calcPoints eksik: '+JSON.stringify(P.map(p=>[+p.x.toFixed(2),+p.y.toFixed(2)])));
+ if(calcFmt(1/3)!=='0.3333333333'||calcFmt(7006652)!=='7006652')errs.push('calcFmt');
+ Object.keys(DTIPS).forEach(k=>{if(!SK[k])errs.push('DTIPS beceri yok '+k);DTIPS[k].x.forEach(r=>{if(calcRow(r).k==='err')errs.push('DTIPS satırı hatalı: '+r)})});
+ if(DESMOS.filter(d=>d.type.every(r=>calcRow(r).k!=='err')).length<7)errs.push('hesap makinesi çok az Desmos dersini destekliyor');
+ if(Math.abs(calcRow('3x+y=13').f(3)-4)>1e-9)errs.push('3x+y=13 çözümü');
+ {const r=calcRow('x^2+y^2=25');if(Math.abs(r.g(3,4))>1e-9||r.g(0,0)>=0)errs.push('çember g')}
+ chk('desmosHint',()=>desmosHint({c:'M',skill:'m-sys',q:'x 1234',o:[]},false));chk('skillDesmos',()=>skillDesmos('m-quad'))}
 console.log(errs.length?'HATALAR ('+errs.length+'):\n'+errs.slice(0,15).join('\n'):'HATA YOK');
 process.exit(errs.length?1:0);
 `;
