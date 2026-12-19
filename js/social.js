@@ -71,19 +71,22 @@ function shareCard(){
   <button class="btn sec" onclick="shareText('${esc((PLTXT[lang()]||PLTXT.en))}\\n'+planLink())">Planımı bağlantı olarak paylaş</button><button class="btn sec" onclick="shareText(reportText())">İlerleme raporumu gönder</button>${NATIVE?'':'<button class="btn sec" onclick="downloadICS()">Takvime ekle (.ics)</button>'}</div>`;
 }
 const vcmp=(a,b)=>{for(let i=0;i<3;i++){const x=a[i]||0,y=b[i]||0;if(x!==y)return x>y?1:-1}return 0};
-async function checkUpdate(){   // sadece kullanıcı dokununca: GitHub'daki son sürüm etiketine bakar
+async function checkUpdate(silent){   // GitHub'daki son sürüm etiketine bakar. silent: açılışta günde en fazla bir kez, otomatik güncelleme açıksa
+  if(silent&&(S.noAuto||S.updAt===dk()))return;
   try{
     const r=await fetch('https://api.github.com/repos/bartuarica57/MishaSAT/releases/latest',{headers:{Accept:'application/vnd.github+json'}});
     if(!r.ok)throw 0;
     const v=((await r.json()).tag_name||'').replace(/^v/,''),newer=vcmp(v.split('.').map(Number),APP_V.split('.').map(Number))>0;
+    if(silent){S.updAt=dk();save();if(newer&&S.apkSeen!==v){S.apkSeen=v;save();updBar('Yeni uygulama sürümü var.','İndir',()=>window.open(APK_URL,'_blank'))}return}
     toast(newer?'Yeni sürüm var: '+v:'Güncelsin');if(newer)window.open(APK_URL,'_blank');
-  }catch(e){toast('Kontrol edilemedi')}
+  }catch(e){if(!silent)toast('Kontrol edilemedi')}
 }
 function bootLinks(){   // #c=soru, #p=plan, #daily, #tactics
   const h=(location.hash||'').slice(1);if(!h)return;
   try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
   try{
     if(h.startsWith('c=')){const q=window.regenById(decodeURIComponent(h.slice(2)));if(q)startChallenge(q)}
+    else if(h.startsWith('j='))rxJoin(decodeURIComponent(h.slice(2)));
     else if(h.startsWith('p='))applyPlan(b64d(h.slice(2)));
     else if(h==='daily'&&S.grade&&S.placed&&!dailyDone())startDaily();
     else if(h==='tactics'&&S.grade&&S.placed)go('tactics');

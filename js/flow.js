@@ -148,10 +148,15 @@ function startMock(){
   MK={size,mods:MOCK_PLANS[size].map(p=>Object.assign({},p,{done:false,ok:[],list:null,mode:null})),mi:0,touched:{},active:true};
   runModule(0);
 }
+function modMode(mi){   // ilk modül karışık; ikincisi ilkindeki doğruluğa göre zor/kolay
+  const m=MK.mods[mi],first=!MK.mods.slice(0,mi).some(x=>x.sec===m.sec);
+  if(first)return 'mix';
+  const pm=MK.mods.filter(x=>x.sec===m.sec&&x.done)[0],acc=pm.ok.filter(Boolean).length/pm.list.length;
+  return acc>=.65?'hard':'easy';
+}
 function runModule(mi){
   const m=MK.mods[mi];MK.mi=mi;
-  const first=!MK.mods.slice(0,mi).some(x=>x.sec===m.sec);
-  if(first)m.mode='mix';else{const pm=MK.mods.filter(x=>x.sec===m.sec&&x.done)[0];const acc=pm.ok.filter(Boolean).length/pm.list.length;m.mode=acc>=.65?'hard':'easy'}
+  m.mode=modMode(mi);
   m.list=mockQs(m.sec,m.n,m.mode);
   Z={kind:'mock',list:m.list,i:0,correct:0,pick:null,sel:null,combo:0,bestCombo:0,missed:[],opts:null,mood:'normal',said:'',hinted:false,showHint:false,okMap:[],tleft:m.min*60};
   clearInterval(TM);
@@ -196,7 +201,7 @@ function mockres(){
   ${MK.newRem&&MK.newRem.length?`<div class="card flat" style="border-left:4px solid var(--warn)"><div class="gap">${bear('worried',54)}<div><b>Yolunu değiştirdim.</b><br><span class="mut">${MK.newRem.map(i=>SK[i].name).join(', ')} için tekrar ünitesi ekledim.</span></div></div></div>`:''}
   ${MK.rankUp?`<div class="card flat" style="border-left:4px solid var(--pri)"><b>Yeni rütbe: ${MK.rankUp}</b></div>`:''}${(MK.newBadges||[]).map(b=>`<div class="card flat badge-new"><span class="bi">${b[3]}</span><div><b>Yeni rozet: ${b[1]}</b><br><span class="mut">${b[2]}</span></div></div>`).join('')}
   <p class="sm">Yanlış yaptığın sorular hata defterine eklendi.</p>
-  <button class="btn" onclick="MK=null;HM=null;go('home')">Yola dön</button>`;
+  <button class="btn" onclick="rxHostClose();MK=null;HM=null;go('home')">Yola dön</button>`;
 }
 /* ---- klavye (PC): 1-4 şık, Enter ---- */
 document.addEventListener('keydown',e=>{
@@ -217,7 +222,8 @@ if(!S.grade)S.seenV=APP_V;
 applyTheme();
 function boot(){view=initView();render();bootLinks()}
 loadLang(lang(),boot);
-if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&!NATIVE)navigator.serviceWorker.register('sw.js').catch(()=>{});
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register(NATIVE?'sw.js?native=1':'sw.js').catch(()=>{});
+otaBoot();
 
 scheduleNags();
 pingStats();

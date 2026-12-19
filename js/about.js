@@ -1,5 +1,5 @@
 // Hakkında kartı, paylaşım, GitHub bağlantıları ve tek seferlik (en fazla iki) yıldız hatırlatması
-const APP_V='0.9.1',REPO='https://github.com/bartuarica57/MishaSAT',SITE='https://bartuarica57.github.io/MishaSAT/';
+const APP_V='0.9.2',REPO='https://github.com/bartuarica57/MishaSAT',SITE='https://bartuarica57.github.io/MishaSAT/';
 const APK_URL=REPO+'/releases/download/apk-latest/Misha-SAT.apk';
 const isAndroidWeb=()=>!NATIVE&&typeof navigator!=='undefined'&&/Android/i.test(navigator.userAgent||'');
 const SHARE_TXT={tr:'SAT için ücretsiz, açık kaynak bir çalışma uygulaması: Rus ayısı Misha ve Türk kedisi Pamuk seni hedef üniversiteye hazırlıyor.',en:'A free, open source SAT study app with a Russian bear and a Turkish cat as your coaches.',ru:'Бесплатное приложение с открытым кодом для подготовки к SAT: тренеры — русский медведь и турецкая кошка.'};
@@ -16,7 +16,7 @@ function reportGithub(){   // biriken hatalı soru bildirimlerini hazır dolduru
 const extLink=(u,t,cls,on)=>`<a class="btn ${cls||'sec'}" href="${u}" target="_blank" rel="noopener"${on?` onclick="${on}"`:''}>${t}</a>`;
 function aboutCard(){
   return `<div class="card"><h3>Misha SAT hakkında</h3><p class="sm mt">Açık kaynak ve ücretsiz. İlerlemen sadece cihazında durur. Sürüm ${APP_V}</p>
-  ${extLink(REPO,"GitHub'da yıldız ver",'','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="shareApp()">Arkadaşına gönder</button>${NATIVE?'':extLink(APK_URL,'Android uygulamasını indir (APK)')}${extLink(REPO+'/issues/new/choose','Hata ya da öneri bildir')}${extLink(REPO+'/blob/main/CONTRIBUTING.md','Çeviriye yardım et')}<p class="sm mt">${extLinkT(REPO+'/blob/main/docs/PRIVACY.md','Gizlilik')} · ${extLinkT(REPO+'/blob/main/LICENSE','Lisans (MIT)')}</p>${NATIVE?'<button class="btn sec" onclick="checkUpdate()">Güncellemeleri denetle</button>':''}${statsToggle()}</div>`;
+  ${extLink(REPO,"GitHub'da yıldız ver",'','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="shareApp()">Arkadaşına gönder</button>${NATIVE?'':extLink(APK_URL,'Android uygulamasını indir (APK)')}${extLink(REPO+'/issues/new/choose','Hata ya da öneri bildir')}${extLink(REPO+'/blob/main/CONTRIBUTING.md','Çeviriye yardım et')}<p class="sm mt">${extLinkT(REPO+'/blob/main/docs/PRIVACY.md','Gizlilik')} · ${extLinkT(REPO+'/blob/main/LICENSE','Lisans (MIT)')}</p>${NATIVE?`<button class="btn sec" onclick="checkUpdate()">Güncellemeleri denetle</button><button class="btn sec" onclick="S.noAuto=!S.noAuto;save();render()">${S.noAuto?'Otomatik güncelleme kapalı':'Otomatik güncelleme açık'}</button><p class="sm mt">Açıkken uygulama, yeni sürümü arka planda indirir ve sana haber verir. Günde birkaç kez GitHub'a sürüm numarası sorulur.</p>`:''}${statsToggle()}</div>`;
 }
 function starPrompt(){
   const a=S.starAsk||0;if(a>=9||S.fb!=='up'||S.lessons<(a?30:7))return '';
@@ -52,7 +52,7 @@ function feedbackCard(){   // 3. dersten sonra bir kez: iki cevap da aynı ciddi
   if(f==='up')return `<div class="card mt"><div class="gap">${cat('happy',54)}<div class="bubble">Teşekkürler, bunu duymak çok iyi geldi! Sence işe yarıyorsa arkadaşlarına da söyle, bir de yorum bırakırsan çok sevinirim.</div></div>${extLink(REPO,'Yıldız ver','','S.starAsk=9;save();thx()')}<button class="btn sec" onclick="shareApp()">Arkadaşına gönder</button>${extLink(REPO+'/discussions','Yorum yaz')}<button class="btn sec" onclick="S.fbDone=1;save();render()">Tamam</button></div>`;
   return `<div class="card mt"><div class="gap">${cat('sad',54)}<div class="bubble">Üzgünüm, daha iyisini yapabiliriz. Neyi geliştirelim? Yazdıklarını okuyorum.</div></div>${extLink(REPO+'/issues/new/choose','Geri bildirim yaz')}<button class="btn sec" onclick="S.fbDone=1;save();render()">Tamam</button></div>`;
 }
-const WHATSNEW={'0.9.1':['Android uygulaması: web sürümünden tek tıkla indir','Kişisel plan: şu anki puanın, çalışma saatin ve seni motive eden cümle','İngilizce çeviri sürüyor: soru açıklamaları adım adım geliyor']};
+const WHATSNEW={'0.9.2':['Denemeyi bilgisayarda başlat, QR kodla telefonda çöz; sonuçlar iki cihaza akar','Android uygulaması artık yeni sürümü kendi indirir (Ayarlar’dan kapatılır)','İngilizce çeviri tamamlandı: tüm ders ve açıklamalar'],'0.9.1':['Android uygulaması: web sürümünden tek tıkla indir','Kişisel plan: şu anki puanın, çalışma saatin ve seni motive eden cümle','İngilizce çeviri sürüyor: soru açıklamaları adım adım geliyor']};
 function whatsNewCard(){   // sürüm değişince bir kez
   const w=WHATSNEW[APP_V];if(!S.grade||S.seenV===APP_V||!w)return '';
   return `<div class="card mt"><h3>Yenilikler · ${APP_V}</h3><ul class="pl mt">${w.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn sec" onclick="S.seenV='${APP_V}';save();render()">Tamam</button></div>`;

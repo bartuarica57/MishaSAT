@@ -190,3 +190,8 @@ ul.pl{padding-left:20px;margin:6px 0}ul.pl li{margin:6px 0}
 .calc{position:fixed;inset:0;background:#000a;z-index:80;display:flex;align-items:flex-end;justify-content:center}.calc-in{background:var(--card);width:100%;max-width:640px;max-height:92vh;overflow:auto;border-radius:20px 20px 0 0;padding:16px 16px calc(24px + env(safe-area-inset-bottom))}
 .crow{display:flex;align-items:center;gap:8px;margin:6px 0}.crow i{width:12px;height:12px;border-radius:50%;flex:none}.crow input{flex:1;min-width:0;font:600 16px ui-monospace,Consolas,monospace}.cres{min-width:84px;text-align:right;font:700 14px ui-monospace,Consolas,monospace;color:var(--pri)}.cres.bad{color:var(--bad)}
 #cg{width:100%;display:block;margin:10px 0;border-radius:12px;touch-action:none;background:var(--soft)}.cbtns{display:flex;gap:8px;flex-wrap:wrap}.cbtns .btn{flex:1;margin:4px 0;text-align:center}.cpts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}.cpts span{background:var(--soft);border-radius:8px;padding:4px 8px;font:600 13px ui-monospace,Consolas,monospace}
+
+/* uzaktan deneme */
+.qrbox{background:#fff;border-radius:16px;padding:10px;width:240px;max-width:100%;margin:8px auto 12px;box-sizing:border-box}.qrbox svg{display:block;width:100%;height:auto}
+.code{font:700 34px/1.1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.18em;text-align:center;color:var(--pri)}
+.updbar{position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:70;display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);padding:10px 12px;border-radius:14px;box-shadow:0 6px 20px #0006;font-weight:700}.updbar span{flex:1}.updbar .btn{margin:0;width:auto}.updbar .x{color:var(--bg)}

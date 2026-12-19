@@ -5,6 +5,9 @@ All notable changes are documented here, newest first. The format follows [Keep 
 ## Unreleased
 
 ### Added
+- **Solve the mock test on your phone:** start a mock test on the computer, scan the QR code (or type the 6-character code) and answer on the phone. The computer scores it and keeps your progress; the live status shows on the computer and the full result (score, modules, weak topics, missed questions) opens on the phone, which can also save it to its own progress. Direct device-to-device connection (PeerJS/WebRTC); reconnects automatically if the connection drops, the timer keeps running on the phone
+- **Automatic updates in the Android app:** new web content (questions, screens, fixes) is downloaded in the background from GitHub Pages and applied with one tap, no new APK needed. A new APK is only needed when native plugins change, and the app tells you. Can be switched off in Settings
+- English translation is now complete: all 2,847 lesson and explanation strings
 - **Built-in calculator and grapher (Desmos style, works offline):** a "Calculator" button on every Math question and in the Tactics tab. Type `1234*5678`, `y=x^2-4`, `3x+y=13`, `(x-3)^2+(y+2)^2=25` or a point `(2,5)`; it shows results, draws graphs, and lists roots, vertices and intersections. Pan, zoom, copy rows, link to the real Desmos
 - **Desmos tips everywhere:** every Math skill lesson has a "With Desmos" tip with ready-made rows, and wrong answers (or questions with big numbers) show the matching tip in the feedback
 - New Desmos lesson "Calculating with big numbers"; "Calculator Pro" badge for using the calculator 10 times

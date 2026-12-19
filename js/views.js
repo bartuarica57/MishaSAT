@@ -16,7 +16,7 @@ const STAT={new:'Yeni',weak:'Zayıf',learning:'Öğreniyor',strong:'Güçlü'};
 const go=v=>{view=v;render()};
 function render(){
   let h='';
-  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres};
+  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres,rhost,rjoin:rjoinView,rexam:rexamView};
   h=(V[view]||home)();
   $('#app').innerHTML=h+(view==='home'?homeFooter():'');i18nApply($('#app'));
   if(view!==lastView){window.scrollTo(0,0);lastView=view;const a=$('#app');a.classList.remove('enter');void a.offsetWidth;a.classList.add('enter')}
@@ -112,6 +112,7 @@ function mockMenu(){
   <div class="card"><h3>Gerçek dijital SAT</h3><ul class="pl"><li>Reading &amp; Writing: 2 modül (27 soru, 32 dk)</li><li>Math: 2 modül (22 soru, 35 dk)</li><li>Her bölümde ikinci modülün zorluğu, ilk modüldeki performansa göre belirlenir</li><li>Bölüm puanı 200–800, toplam 400–1600</li></ul><p class="sm">Kaynak: College Board resmî format sayfası.</p></div>
   <div class="card"><h3>Deneme boyutu</h3><div class="goals mt" style="grid-template-columns:1fr">${Object.keys(MOCK_INFO).map(k=>`<button class="${sz===k?'on':''}" onclick="S.mockSize='${k}';save();render()"><b>${MOCK_INFO[k][0]}</b> <span class="sm">${MOCK_INFO[k][1]} · ${MOCK_INFO[k][2]}</span></button>`).join('')}</div>
   <p class="sm mt">${sz==='full'?'Tam deneme gerçek sınavın süre ve soru sayısıdır. Kafanı boşalt, telefonu sessize al, bir oturuşta bitir.':'Kısa denemeler daha kaba bir puan tahmini verir. Tam deneme daha güvenilirdir.'} Sonunda kaba bir puan aralığı çıkar.</p><button class="btn" onclick="startMock()">${inf[0]} denemeyi başlat</button></div>
+  ${remoteCard()}
   ${L.length?`<div class="card"><h3>Son denemeler</h3>${L.map(m=>`<div class="row mt"><span class="sm">${m.date}${m.size?' · '+MOCK_INFO[m.size][0]:''}</span><b>${m.total?`${m.total[0]}–${m.total[1]}`:'tamamlanmadı'}</b></div>`).join('')}</div>`:''}`;
 }
 /* ---- hedef ---- */

@@ -7,7 +7,7 @@
 const fs=require('fs'),path=require('path'),{extract}=require('./i18n-extract.js');
 const dir=path.join(__dirname,'i18n-cache'),LANGS=['en','ru'],[cmd,lang,n]=process.argv.slice(2);
 const rd=f=>fs.existsSync(f)?JSON.parse(fs.readFileSync(f,'utf8')):{},wr=(f,o)=>fs.writeFileSync(f,JSON.stringify(o,null,1));
-const ph=s=>(s.match(/\{[^{}]*\}/g)||[]).sort().join('|');
+const ph=s=>(s.match(/\{[^{}]*\}/g)||[]).map(x=>x.replace(/"[^"]*"/g,'""')).sort().join('|');   // {=a?"x":"y"} içindeki metinler çevrilebilir
 fs.mkdirSync(dir,{recursive:true});
 const src=extract(),cache=l=>rd(path.join(dir,l+'.json'));
 if(cmd==='fill'){   // fill <dil> <dosya.json>: JSON dizisindeki çevirileri todo dosyasındaki metinlere sırayla yazar

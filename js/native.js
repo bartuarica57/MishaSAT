@@ -28,3 +28,27 @@ if(NATIVE){const A=NP('App');A&&A.addListener('backButton',()=>{
   if(view!=='home'&&view!=='onboard'){HM=null;return go('home')}
   A.exitApp();
 })}
+
+// Otomatik güncelleme (sadece uygulama): sw.js GitHub Pages'teki yeni web sürümünü arka planda indirir (APK kurmadan),
+// bu dosya kullanıcıya haber verir. Yeni APK gerekiyorsa (eklenti değişti) indirme bağlantısını gösterir.
+function updBar(text,btn,fn){
+  const old=document.querySelector('.updbar');if(old)old.remove();
+  const d=document.createElement('div');d.className='updbar';
+  const s=document.createElement('span');s.textContent=trStr(text);
+  const b=document.createElement('button');b.className='btn sm2';b.textContent=trStr(btn);b.onclick=()=>{d.remove();fn()};
+  const x=document.createElement('button');x.className='x';x.textContent='×';x.setAttribute('aria-label',trStr('Kapat'));x.onclick=()=>d.remove();
+  d.appendChild(s);d.appendChild(b);d.appendChild(x);document.body.appendChild(d);
+}
+function otaBoot(){
+  if(!NATIVE||typeof navigator==='undefined'||!navigator.serviceWorker)return;
+  navigator.serviceWorker.addEventListener('message',e=>{
+    const d=e.data||{};
+    if(d.t==='ota')updBar('Yeni sürüm indirildi.','Yenile',()=>location.reload());
+    else if(d.t==='apk-needed'&&S.apkSeen!==d.v){S.apkSeen=d.v;save();updBar('Yeni uygulama sürümü var.','İndir',()=>window.open(APK_URL,'_blank'))}
+  });
+  navigator.serviceWorker.ready.then(r=>{
+    if(S.noAuto)return;
+    if(Date.now()-(S.otaAt||0)>6*36e5){S.otaAt=Date.now();save();r.active&&r.active.postMessage({t:'ota-check'})}
+    checkUpdate(true);
+  }).catch(()=>{});
+}
