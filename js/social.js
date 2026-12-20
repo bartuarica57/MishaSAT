@@ -86,6 +86,8 @@ function bootLinks(){   // #c=soru, #p=plan, #daily, #tactics
   try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
   try{
     if(h.startsWith('c=')){const q=window.regenById(decodeURIComponent(h.slice(2)));if(q)startChallenge(q)}
+    else if(h==='m')go(S.placed?'mock':'onboard');
+    else if(h.startsWith('t='))xfJoin(decodeURIComponent(h.slice(2)));
     else if(h.startsWith('j='))rxJoin(decodeURIComponent(h.slice(2)));
     else if(h.startsWith('p='))applyPlan(b64d(h.slice(2)));
     else if(h==='daily'&&S.grade&&S.placed&&!dailyDone())startDaily();

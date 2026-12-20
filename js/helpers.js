@@ -61,7 +61,7 @@ function joke(){
 function jk(who,key,v,p){
   if(p!=null&&Math.random()>=p)return null;
   const o=(window.JK_L||{})[lang()];let a=(o&&o[who]&&o[who][key])||(JK[who]||{})[key];if(a)a=a.filter(x=>S.dream||!/\{dream\}/.test(x));if(!a||!a.length)return null;
-  if(who==='M'&&key==='idle'&&JOKES.by[S.uni]&&(lang()==='tr'||CL()[JOKES.by[S.uni]]!=null)&&Math.random()<.25)a=[JOKES.by[S.uni]];
+  if(who==='M'&&key==='idle'&&Math.random()<.25){const bl=lang()==='tr'?JOKES.by[S.uni]:((window.JOKES_BY_L||{})[lang()]||{})[S.uni];if(bl)a=[bl]}
   const alt=(S.alts||[]).filter(k=>UNI[k]),un=alt.length&&Math.random()<.2?pick(alt):S.uni&&S.uni!=='Genel'?uni().n:'hayalindeki okul';
   v=Object.assign({n:S.name||'Şampiyon',uni:un,target:uni().target,dream:esc(S.dream||'')},v||{});
   let s=pick(a);if(lang()!=='tr'){const c=trC(s);if(c===s&&/[çğıöşüÇĞİÖŞÜ]/.test(s))return null;s=c}
@@ -105,9 +105,9 @@ function mishaHome(){
   if(S.rem.length)return['worried',jk('M','rem',{skill:SK[S.rem[0].id].name},.4)||say('rem',{skill:SK[S.rem[0].id].name})];
   if(doneToday()){
     if((S.tone||0)>0&&live>=7&&Math.random()<.5)return['proud',say('respect',{streak:live})];
-    return[pick(['proud','cool','happy']),jk('M','done',{xp:S.todayXp},.5)||say('done',{xp:S.todayXp})];
+    return[pick(['proud','cool','happy','smug']),jk('M','done',{xp:S.todayXp},.5)||say('done',{xp:S.todayXp})];
   }
-  if(live>0&&h>=18)return['angry',jk('M','risk',{h,streak:live},.5)||say('risk',{h,streak:live})];
+  if(live>0&&h>=18)return[pick(['angry','smug']),jk('M','risk',{h,streak:live},.5)||say('risk',{h,streak:live})];
   const due=dueSkills().length;
   if(due&&Math.random()<.6)return['thinking',jk('M','due',{due},.5)||say('due',{due})];
   if(live===0&&S.lessons>0){
@@ -115,7 +115,7 @@ function mishaHome(){
     return days>=3?['sad',jk('M','comeback',{days},.5)||say('comeback',{days})]:['sad',jk('M','lost',{days},.5)||say('lost',{days})];
   }
   if(inWin()&&!doneToday()){const p=jk('M','prime',{},.5);if(p)return['wink',p]}
-  return[t===0?pick(['happy','wink','normal','reading']):pick(['focus','angry','normal','cool']),jk('M','idle',{},.55)||(t===0?trOr(pick(uni().lines),say('idle')):say('idle'))];
+  return[t===0?pick(['happy','wink','normal','reading']):pick(['focus','angry','normal','cool','smug']),jk('M','idle',{},.55)||(t===0?trOr(pick(uni().lines),say('idle')):say('idle'))];
 }
 function reaction(Z,good,rep){
   const q=Z.list[Z.i]||{},who=Z.kind==='tutor'||noFb()?'M':(Z.pw||[])[Z.i]||'M';
@@ -131,7 +131,8 @@ function reaction(Z,good,rep){
 }
 
 /* ---- tema, ses, titreşim ---- */
-function applyTheme(){setTimeout(()=>nativeTheme(),0);const t=S.theme||'auto';if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+function applyTheme(){applyReading();setTimeout(()=>nativeTheme(),0);const t=S.theme||'auto';if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+function applyReading(){try{const d=document.documentElement;d.style.setProperty('--fz',[1,1.12,1.25][S.fs||0]||1);d.classList.toggle('easy',!!S.easy)}catch(e){}}
   const m=document.querySelector('meta[name="theme-color"]');if(m&&m.setAttribute)m.setAttribute('content',t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)?'#000000':'#ffffff')}
 let AC=null;
 function sfx(k){

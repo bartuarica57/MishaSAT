@@ -144,6 +144,7 @@ function placeres(){
 /* ---- mini deneme ---- */
 const fmt=s=>{s=Math.max(0,s);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
 function startMock(){
+  if(isPhone()){go('mock');toast('Denemeler bilgisayarda çözülür');return}
   const size=MOCK_PLANS[S.mockSize]?S.mockSize:'mini';
   MK={size,mods:MOCK_PLANS[size].map(p=>Object.assign({},p,{done:false,ok:[],list:null,mode:null})),mi:0,touched:{},active:true};
   runModule(0);
@@ -154,14 +155,12 @@ function modMode(mi){   // ilk modül karışık; ikincisi ilkindeki doğruluğa
   const pm=MK.mods.filter(x=>x.sec===m.sec&&x.done)[0],acc=pm.ok.filter(Boolean).length/pm.list.length;
   return acc>=.65?'hard':'easy';
 }
-function runModule(mi){
+function runModule(mi){   // modülü hazırla; sınav ekranı ve araçları js/remote.js içinde (exReady)
   const m=MK.mods[mi];MK.mi=mi;
   m.mode=modMode(mi);
   m.list=mockQs(m.sec,m.n,m.mode);
-  Z={kind:'mock',list:m.list,i:0,correct:0,pick:null,sel:null,combo:0,bestCombo:0,missed:[],opts:null,mood:'normal',said:'',hinted:false,showHint:false,okMap:[],tleft:m.min*60};
-  clearInterval(TM);
-  TM=setInterval(()=>{if(!Z||Z.kind!=='mock'){clearInterval(TM);return}Z.tleft--;const el=$('#tm');if(el){el.textContent=fmt(Z.tleft);el.classList.toggle('low',Z.tleft<=60)}if(Z.tleft<=0){endLesson()}},1000);
-  go('quiz');
+  clearInterval(TM);Z=null;
+  exReady(mi);
 }
 function endModule(){
   const m=MK.mods[MK.mi];
@@ -179,6 +178,7 @@ function finishMock(){
   const sc=mockScore(MK.mods);
   const tot=sc.RW&&sc.M?[sc.RW.lo+sc.M.lo,sc.RW.hi+sc.M.hi]:null;
   MK.res={sc,tot};
+  setTimeout(()=>{try{rxHostFinish()}catch(e){}},0);
   const bySk={};
   MK.mods.forEach(m=>m.list.forEach((q,i)=>{if(!SK[q.skill])return;const b=bySk[q.skill]||(bySk[q.skill]={n:0,ok:0});b.n++;if(m.ok[i])b.ok++}));
   MK.worst=Object.keys(bySk).map(id=>({id,p:bySk[id].ok/bySk[id].n,n:bySk[id].n})).filter(x=>x.p<.6).sort((a,b)=>a.p-b.p).slice(0,4);
@@ -200,6 +200,7 @@ function mockres(){
   <div class="card"><h3>Çalışılacak konular</h3>${MK.worst.length?MK.worst.map(w=>`<div class="row mt"><span>${SK[w.id].name}</span><span class="sm">%${Math.round(w.p*100)} doğru</span></div>`).join(''):'<p class="mut mt">Bu denemede belirgin bir zayıf konu çıkmadı.</p>'}</div>
   ${MK.newRem&&MK.newRem.length?`<div class="card flat" style="border-left:4px solid var(--warn)"><div class="gap">${bear('worried',54)}<div><b>Yolunu değiştirdim.</b><br><span class="mut">${MK.newRem.map(i=>SK[i].name).join(', ')} için tekrar ünitesi ekledim.</span></div></div></div>`:''}
   ${MK.rankUp?`<div class="card flat" style="border-left:4px solid var(--pri)"><b>Yeni rütbe: ${MK.rankUp}</b></div>`:''}${(MK.newBadges||[]).map(b=>`<div class="card flat badge-new"><span class="bi">${b[3]}</span><div><b>Yeni rozet: ${b[1]}</b><br><span class="mut">${b[2]}</span></div></div>`).join('')}
+  ${mockReview()}
   <p class="sm">Yanlış yaptığın sorular hata defterine eklendi.</p>
   <button class="btn" onclick="rxHostClose();MK=null;HM=null;go('home')">Yola dön</button>`;
 }
@@ -227,3 +228,25 @@ otaBoot();
 
 scheduleNags();
 pingStats();
+
+/* ---- deneme sonrası inceleme: yanlışlar, senin cevabın, doğrusu, açıklama ---- */
+function mockReview(){
+  const items=[];
+  MK.mods.forEach((m,mi)=>m.list.forEach((q,i)=>{if(!m.ok[i])items.push({q,mi,i,v:(m.given||[])[i]})}));
+  if(!items.length)return `<div class="card"><h3>Yanlışların</h3><p class="mut mt">Bu denemede yanlışın yok.</p></div>`;
+  const mine=(q,v)=>v==null?'boş bıraktın':q.t==='fill'?esc(String(v)):esc(q.o[v]);
+  const right=q=>q.t==='fill'?esc(String((q.ans||[''])[0])):esc(q.o[q.a]);
+  return `<div class="card"><h3>Yanlışların (${items.length})</h3><p class="sm mt">Bir soruya dokun, cevabını ve açıklamasını gör.</p>${items.map(x=>`<details class="mrev mt"><summary>Modül ${x.mi+1} · Soru ${x.i+1} · ${SK[x.q.skill]?SK[x.q.skill].name:''}</summary>
+    ${x.q.p?`<div class="passage">${wrap(x.q.p)}</div>`:''}<p class="mt">${wrap(x.q.q)}</p>
+    <p class="sm mt"><b>Senin cevabın:</b> ${mine(x.q,x.v)}</p><p class="sm"><b>Doğru cevap:</b> ${right(x.q)}</p><p class="sm mt">${esc(x.q.e||'')}</p></details>`).join('')}</div>`;
+}
+/* ---- klavye (PC): sınav sırasında 1-4 şık, ok tuşları, F işaretle ---- */
+document.addEventListener('keydown',e=>{
+  if(view!=='exam'||!EX||EX.st!=='run'||EX.review)return;
+  const tag=(e.target&&e.target.tagName)||'';if(tag==='INPUT'||tag==='TEXTAREA')return;
+  const q=EX.qs[EX.i];
+  if(['1','2','3','4'].includes(e.key)&&q.t!=='fill'){const k=+e.key-1;if(EX.opts[EX.i]&&k<EX.opts[EX.i].length)exSel(k)}
+  else if(e.key==='ArrowRight'||e.key==='Enter')exNext();
+  else if(e.key==='ArrowLeft')exPrev();
+  else if(e.key==='f'||e.key==='F')exFlag();
+});

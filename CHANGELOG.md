@@ -5,7 +5,16 @@ All notable changes are documented here, newest first. The format follows [Keep 
 ## Unreleased
 
 ### Added
-- **Solve the mock test on your phone:** start a mock test on the computer, scan the QR code (or type the 6-character code) and answer on the phone. The computer scores it and keeps your progress; the live status shows on the computer and the full result (score, modules, weak topics, missed questions) opens on the phone, which can also save it to its own progress. Direct device-to-device connection (PeerJS/WebRTC); reconnects automatically if the connection drops, the timer keeps running on the phone
+- **New mascots:** Misha and Pamuk redrawn with gradients, outlines and a consistent style guide. 16 expressions for Misha and 11 for Pamuk (new: smug, cheer, sweat, surprised, sleepy, worried), eye blink animation, and rank accessories for Misha (gold badge, scarf stripes, medal, sparkles). Preview page: `docs/maskotlar.html` (`node tools/gallery.js`)
+- **Mascot lines rewritten:** the jokes are gone. Misha now teases (about behavior and results, never about the person) and Pamuk makes gentle references to student life, SAT culture and apps. Written in Turkish, English and Russian, with a university-specific line for each of the nine featured universities
+- **Transfer progress by QR:** Settings > “Transfer to another device”. Scan the QR (or type the code), send, confirm on the other device. The old progress is kept and can be restored
+- **Exam tools on the phone:** previous/next, flag for review, eliminate an answer choice, and a review screen with a question grid before submitting a module
+- **Reading settings:** text size (normal, large, extra large) and an “easier reading” mode with wider spacing and a more legible font
+- **After a mock test:** a collapsible review of every missed question with your answer, the correct answer and the explanation, plus a score curve over your last mock tests (with your target line)
+- **Exam day checklist** in the Goal tab, and keyboard shortcuts during a mock test on the computer (1-4 to answer, arrows to move, F to flag)
+- Home screen: a big “Continue” button for the current lesson; wider layout on desktop
+- Russian translation started: 260 lesson and tip strings (9%)
+- **Mock tests are solved on a computer, like the real digital SAT.** Full exam tools: previous/next, flag a question, eliminate answer choices, a review screen with a question grid, per-module timer. On phones the mock test is not available; the app explains why and lets you send the link to your computer. Your phone can be a companion: scan the QR on the computer to see live progress (module, question, time left) and receive the result when it ends, with an option to save it to the phone's own progress. Direct device-to-device connection (PeerJS/WebRTC), reconnects automatically
 - **Automatic updates in the Android app:** new web content (questions, screens, fixes) is downloaded in the background from GitHub Pages and applied with one tap, no new APK needed. A new APK is only needed when native plugins change, and the app tells you. Can be switched off in Settings
 - English translation is now complete: all 2,847 lesson and explanation strings
 - **Built-in calculator and grapher (Desmos style, works offline):** a "Calculator" button on every Math question and in the Tactics tab. Type `1234*5678`, `y=x^2-4`, `3x+y=13`, `(x-3)^2+(y+2)^2=25` or a point `(2,5)`; it shows results, draws graphs, and lists roots, vertices and intersections. Pan, zoom, copy rows, link to the real Desmos

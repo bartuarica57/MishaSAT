@@ -16,7 +16,7 @@ const STAT={new:'Yeni',weak:'Zayıf',learning:'Öğreniyor',strong:'Güçlü'};
 const go=v=>{view=v;render()};
 function render(){
   let h='';
-  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres,rhost,rjoin:rjoinView,rexam:rexamView};
+  const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres,exam:examView,rhost,rjoin:rjoinView,rexam:rexamView,xfsend:xfSendView,xfrecv:xfRecvView};
   h=(V[view]||home)();
   $('#app').innerHTML=h+(view==='home'?homeFooter():'');i18nApply($('#app'));
   if(view!==lastView){window.scrollTo(0,0);lastView=view;const a=$('#app');a.classList.remove('enter');void a.offsetWidth;a.classList.add('enter')}
@@ -70,7 +70,8 @@ function home(){
   if(!units.length)body=`<div class="card center mt">${bear('proud',110)}<h2 class="mt">Müfredat tamam</h2><p class="mut mt">Tüm becerileri bitirdin. Deneme sınavı çöz, günlük tekrarla seviyeni koru.</p></div>`;
   return `${topbar()}<div class="card gap" onclick="HM=mishaHome();render()" style="cursor:pointer"><div class="float">${bear(HM[0],92)}</div><div class="bubble">${HM[1]}</div></div>
   ${dailyCard()}${whatsNewCard()}${apkBanner()}${iosBanner()}${qrBanner()}
-  <button class="btn" onclick="openTutor()">${ico('cap',18)} Misha’dan özel ders iste</button>
+  ${units.length?`<button class="btn cta" onclick="openNode('${units[0].kind}','${units[0].id}',${units[0].step})">${ico('play',20)} <span>Devam et</span> <small>${SK[units[0].id].name}</small></button>`:''}
+  <button class="btn sec" onclick="openTutor()">${ico('cap',18)} Misha’dan özel ders iste</button>
   ${body}
   <div class="card"><div class="row"><h3>Günlük hedef</h3><span class="sm">${S.todayXp} / ${S.goal} XP</span></div><div class="bar mt"><i style="width:${pct}%"></i></div></div>
   <button class="btn sec" ${due||S.mistakes.length?'':'disabled'} onclick="startLesson('review')">${ico('refresh',18)} Günlük tekrar (${due} konu)</button>
@@ -106,6 +107,7 @@ function skillMap(){
 }
 /* ---- deneme ---- */
 function mockMenu(){
+  if(isPhone())return mockMenuPhone();
   const L=S.mocks.slice(-3).reverse(),sz=MOCK_PLANS[S.mockSize]?S.mockSize:'mini',inf=MOCK_INFO[sz];
   return `<div class="top"><h1>Deneme</h1></div>
   <div class="card"><div class="gap">${bear('focus',84)}<div class="bubble">Deneme: gerçek SAT'ın süreli hâli. İkinci modülün zorluğu ilk modüldeki performansına göre değişir.</div></div></div>
@@ -113,6 +115,13 @@ function mockMenu(){
   <div class="card"><h3>Deneme boyutu</h3><div class="goals mt" style="grid-template-columns:1fr">${Object.keys(MOCK_INFO).map(k=>`<button class="${sz===k?'on':''}" onclick="S.mockSize='${k}';save();render()"><b>${MOCK_INFO[k][0]}</b> <span class="sm">${MOCK_INFO[k][1]} · ${MOCK_INFO[k][2]}</span></button>`).join('')}</div>
   <p class="sm mt">${sz==='full'?'Tam deneme gerçek sınavın süre ve soru sayısıdır. Kafanı boşalt, telefonu sessize al, bir oturuşta bitir.':'Kısa denemeler daha kaba bir puan tahmini verir. Tam deneme daha güvenilirdir.'} Sonunda kaba bir puan aralığı çıkar.</p><button class="btn" onclick="startMock()">${inf[0]} denemeyi başlat</button></div>
   ${remoteCard()}
+  ${scoreTrend()}
+  ${L.length?`<div class="card"><h3>Son denemeler</h3>${L.map(m=>`<div class="row mt"><span class="sm">${m.date}${m.size?' · '+MOCK_INFO[m.size][0]:''}</span><b>${m.total?`${m.total[0]}–${m.total[1]}`:'tamamlanmadı'}</b></div>`).join('')}</div>`:''}`;
+}
+function mockMenuPhone(){
+  const L=S.mocks.slice(-3).reverse();
+  return `<div class="top"><h1>Deneme</h1></div>${phoneMockCard()}
+  ${scoreTrend()}
   ${L.length?`<div class="card"><h3>Son denemeler</h3>${L.map(m=>`<div class="row mt"><span class="sm">${m.date}${m.size?' · '+MOCK_INFO[m.size][0]:''}</span><b>${m.total?`${m.total[0]}–${m.total[1]}`:'tamamlanmadı'}</b></div>`).join('')}</div>`:''}`;
 }
 /* ---- hedef ---- */
@@ -124,7 +133,7 @@ function profile(){
   const dn=['Paz','Pzt','Sal','Çar','Per','Cum','Cmt'];
   return `<div class="top"><h1>Hedef</h1></div>
   <div class="card gap">${bear('proud',84)}<div><span class="tag">Hedefin</span><h2>${U.n} · ${U.target}+</h2><div class="sm">${U.prog}</div>${daysLeft()!==null?`<b>Sınava ${daysLeft()} gün</b>`:''}${(S.alts||[]).length?`<div class="sm">Diğer tercihlerin: ${S.alts.join(', ')}</div>`:''}</div></div>
-  ${scoreCard()}${weekCard()}
+  ${scoreCard()}${weekCard()}${examCard()}
   <div class="card"><p>${U.desc}</p><div class="mt2">${bar('Math',aM,U.accM)}</div><div class="mt2">${bar('Reading & Writing',aR,U.accR)}</div><p class="sm mt">Doğruluk yüzdeleri son cevaplarından hesaplanır. Hedef çizgisi kendi çalışma hedefindir, resmî şart değildir.</p></div>
   ${(()=>{const r=rankOf(),nb=Object.keys(S.badges||{}).length;return `<div class="card"><div class="row"><h3>Rütben: ${r.name}</h3><span class="sm">${S.xp} XP</span></div><div class="bar mt"><i style="width:${r.pct}%"></i></div><p class="sm mt">${r.next?`${r.next} rütbesine ${r.to-S.xp} XP kaldı.`:'En yüksek rütbedesin.'}</p>
   <h3 class="mt2">Rozetler (${nb} / ${BADGES.length})</h3><div class="badges mt">${BADGES.map(b=>{const got=!!(S.badges||{})[b[0]];return `<div class="bd ${got?'got':''}" title="${esc(b[2])}"><span class="bi">${got?b[3]:'🔒'}</span><b>${b[1]}</b><span class="sm">${b[2]}</span></div>`}).join('')}</div></div>`})()}
@@ -149,11 +158,14 @@ function settings(){
   <div class="card"><h3>Misha'nın sertliği</h3><p class="sm mt">Sadece üslubu değiştirir. Üst üste kötü dersler yaparsan Misha kendiliğinden bir kademe yumuşar.</p><div class="mt">${toneBtns(S.tone==null?1:S.tone,i=>`S.tone=${i};save();HM=null;render()`)}</div></div>
   <div class="card"><h3>Görünüm ve ses</h3><div class="goals mt" style="grid-template-columns:repeat(3,1fr)">${[['auto','Otomatik'],['light','Açık'],['dark','Koyu']].map(x=>`<button class="${(S.theme||'auto')===x[0]?'on':''}" onclick="S.theme='${x[0]}';save();applyTheme();render()"><b>${x[1]}</b></button>`).join('')}</div>
   <div class="goals mt"><button class="${S.sound!==false?'on':''}" onclick="S.sound=S.sound===false;save();if(S.sound!==false)sfx('ok');render()"><b>Ses</b> <span class="sm">${S.sound!==false?'açık':'kapalı'}</span></button><button class="${S.vibe!==false?'on':''}" onclick="S.vibe=S.vibe===false;save();if(S.vibe!==false)sfx('ok');render()"><b>Titreşim</b> <span class="sm">${S.vibe!==false?'açık':'kapalı'}</span></button></div></div>
+  <div class="card"><h3>Yazı ve okuma</h3><p class="sm mt">Yazı boyutu</p><div class="goals" style="grid-template-columns:repeat(3,1fr)">${[['Normal',0],['Büyük',1],['Çok büyük',2]].map(x=>`<button class="${(S.fs||0)===x[1]?'on':''}" onclick="S.fs=${x[1]};save();applyReading();render()"><b>${x[0]}</b></button>`).join('')}</div>
+  <div class="goals mt"><button class="${S.easy?'on':''}" onclick="S.easy=!S.easy;save();applyReading();render()"><b>Okumayı kolaylaştır</b> <span class="sm">${S.easy?'açık':'kapalı'}</span></button></div><p class="sm mt">Açıkken harf ve satır aralığı açılır, daha okunaklı bir yazı tipi kullanılır.</p></div>
   <div class="card"><h3>Seviye</h3><p class="mut mt">Tanı sınavını yeniden çözebilir ya da yolu baştan kurabilirsin. Hâkimiyet verilerin silinmez.</p><button class="btn sec" onclick="OB.step=3;go('onboard')">Tanı sınavını yenile</button></div>
   <div class="card"><h3>Bildirimler</h3><p class="sm mt">Ders yapmadığın sürece Misha seni hatırlatır. Gece 23:00 ile sabah 09:00 arası susar.</p>
   <label class="sm">Hatırlatma sıklığı</label><select onchange="S.nagMin=+this.value;save();scheduleNags()">${[[30,'30 dakikada bir'],[60,'1 saatte bir'],[90,'1,5 saatte bir'],[180,'3 saatte bir']].map(x=>`<option value="${x[0]}" ${S.nagMin===x[0]?'selected':''}>${x[1]}</option>`).join('')}</select>
   ${S.notif?`<button class="btn sec" onclick="notify('Misha SAT','Test bildirimi')">Test bildirimi gönder</button><button class="btn sec" onclick="S.notif=false;save();render()">Bildirimleri kapat</button>`:`<button class="btn" onclick="enableNotif()">Bildirimleri aç</button>`}
   <p class="sm mt">Web sürümünde bildirimler uygulama ya da sekme açıkken çalışır. Kapalıyken de gelmesi için mobil uygulama sürümü gerekir.</p></div>
+  ${transferCard()}
   <div class="card"><h3>Yedek</h3><p class="sm mt">İlerlemen sadece bu tarayıcıda saklanır. Tarayıcı verisi silinirse ya da başka cihaza geçersen kaybolur. Düzenli olarak yedek indir.</p><button class="btn sec" onclick="exportBackup()">Yedeği indir</button><label class="btn sec" style="display:block;text-align:center;cursor:pointer">Yedeği yükle<input type="file" accept="application/json,.json" style="display:none" onchange="importBackup(this)"></label></div>
   ${shareCard()}${aboutCard()}
   <div class="card"><h3>Hatalı soru bildirimleri</h3><p class="sm mt">Soru çözerken “Soru hatalı mı?” dediklerin burada birikir (${(S.reports||[]).length}). Kopyalayıp geliştiriciye gönderebilirsin.</p>${(S.reports||[]).length?`<button class="btn" onclick="reportGithub()">GitHub'da gönder</button><button class="btn sec" onclick="copyReports(this)">Bildirimleri kopyala</button>`:''}</div>
@@ -161,3 +173,29 @@ function settings(){
 }
 function copyReports(b){const t=JSON.stringify(S.reports||[],null,1);try{navigator.clipboard.writeText(t).then(()=>{b.textContent='Kopyalandı'},()=>prompt('Kopyala:',t))}catch(e){prompt('Kopyala:',t)}}
 function saveSet(){S.name=$('#nm').value.trim()||S.name;S.grade=+$('#gr').value;const u=$('#un').value,t=+$('#tg').value;S.target=u!==S.uni&&t===uni().target?UNI[u].target:t;S.uni=u;S.exam=$('#ex').value;S.focus=$('#fc').value;S.alts=[...new Set([$('#al0').value,$('#al1').value])].filter(k=>k&&k!==u);S.cur=+$('#cu').value||0;S.studyAt=$('#sa').value;S.dream=$('#dr').value.trim().slice(0,40);S.goal=+$('#gl').value;replan();save();scheduleNags();HM=null;go('home')}
+
+/* ---- puan eğrisi: denemelerden tahmini toplam puanın zaman içindeki seyri ---- */
+function scoreTrend(){
+  const P=(S.mocks||[]).filter(m=>m.total).slice(-8).map(m=>({d:m.date,v:Math.round((m.total[0]+m.total[1])/2)}));
+  if(P.length<2)return '';
+  const W=300,H=130,L=34,R=10,T=12,B=22,tg=uni().target;
+  const vals=P.map(p=>p.v).concat(tg?[tg]:[]),mn=Math.floor((Math.min(...vals)-40)/50)*50,mx=Math.ceil((Math.max(...vals)+40)/50)*50;
+  const x=i=>L+i*(W-L-R)/(P.length-1),y=v=>T+(mx-v)*(H-T-B)/(mx-mn);
+  const pts=P.map((p,i)=>`${x(i).toFixed(1)},${y(p.v).toFixed(1)}`).join(' ');
+  const delta=P[P.length-1].v-P[0].v;
+  return `<div class="card"><h3>Puan eğrin</h3><svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Deneme puanları" style="max-width:420px">
+  <line x1="${L}" y1="${y(mn)}" x2="${W-R}" y2="${y(mn)}" stroke="var(--line,#ddd)"/><line x1="${L}" y1="${y(mx)}" x2="${W-R}" y2="${y(mx)}" stroke="var(--line,#ddd)"/>
+  ${tg?`<line x1="${L}" y1="${y(tg)}" x2="${W-R}" y2="${y(tg)}" stroke="var(--warn)" stroke-dasharray="4 4"/><text x="${L}" y="${y(tg)-3}" font-size="9" fill="var(--warn)">hedef ${tg}</text>`:''}
+  <polyline points="${pts}" fill="none" stroke="var(--pri)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  ${P.map((p,i)=>`<circle cx="${x(i)}" cy="${y(p.v)}" r="4" fill="var(--pri)"/>${i===P.length-1||i===0?`<text x="${x(i)}" y="${y(p.v)-8}" font-size="10" font-weight="700" fill="currentColor" text-anchor="${i===0?'start':'end'}">${p.v}</text>`:''}`).join('')}
+  <text x="2" y="${y(mx)+3}" font-size="9" fill="currentColor" opacity=".6">${mx}</text><text x="2" y="${y(mn)+3}" font-size="9" fill="currentColor" opacity=".6">${mn}</text>
+  </svg><p class="sm"><span>Son ${P.length} denemenin tahmini orta puanı.</span> <span>${delta>0?'Bu aralıkta +'+delta+' puan':delta<0?'Bu aralıkta '+delta+' puan':'Puan aynı kaldı'}</span> <span>Kısa denemeler kaba bir tahmindir.</span></p></div>`;
+}
+/* ---- sınav günü hazırlık listesi ---- */
+const EXAM_CHK=[['bb','Bluebook uygulamasını kur, cihazında bir deneme yap'],['id','Kayıt onayını ve kimliğini hazırla'],['ch','Şarj aleti ve yedek cihaz planı'],['rt','Sınav yerine yolu bir gün önce kontrol et'],['sl','Sınavdan önceki gece uyku: gece geç çalışma yok'],['pc','En az bir tam deneme çöz (süreli, bilgisayarda)']];
+function examCard(){
+  const c=S.chk||{},n=EXAM_CHK.filter(x=>c[x[0]]).length,dl=daysLeft();
+  return `<div class="card"><div class="row"><h3>Sınav günü hazırlığı</h3><span class="sm">${n} / ${EXAM_CHK.length}</span></div>${dl!==null?`<p class="sm mt">Sınava ${dl} gün kaldı.</p>`:''}
+  ${EXAM_CHK.map(x=>`<label class="chk mt"><input type="checkbox" ${c[x[0]]?'checked':''} onchange="S.chk=S.chk||{};S.chk['${x[0]}']=this.checked;save();render()"> <span>${x[1]}</span></label>`).join('')}
+  <p class="sm mt">Tarih, yer ve izin verilen eşyalar için resmî kaynağa (collegeboard.org) bak, kurallar değişebilir.</p></div>`;
+}

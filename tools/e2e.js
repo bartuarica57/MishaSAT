@@ -29,7 +29,7 @@ startLesson('placement');let n=0;while(view==='quiz'&&n<60){n++;chk('dg',()=>qui
 console.log('tanı sınavı:',n,'soru ->',view);chk('placeres',()=>placeres());
 // 3) tam deneme
 S.mockSize='full';startMock();
-for(let m=0;m<4;m++){const L=Z.list.length;for(let i=0;i<L;i++){chk('mockq',()=>quiz());answer(Z.list[Z.i],true);check()}if(view==='modbreak'){chk('modbreak',()=>modbreak());runModule(MK.mi+1)}}
+for(let m=0;m<4;m++){chk('modül hazır',()=>examView());exStart();const L=EX.qs;for(let i=0;i<L.length;i++){chk('mockq',()=>examView());const q=L[i];if(q.t==='fill')exFill({value:String(q.ans[0])});else exSel(EX.opts[EX.i].findIndex(o=>o.i===q.a));if(i<L.length-1)exNext()}exNext();chk('gözden geçir',()=>examView());exFinish()}
 console.log('deneme:',view);chk('mockres',()=>mockres());
 // 4) özel ders
 chk('tutorMenu',()=>{openTutor();return tutorMenu()});

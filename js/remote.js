@@ -1,9 +1,9 @@
-// Uzaktan deneme: sınavı bir cihazda (ör. bilgisayar) başlat, QR ile bağlanan telefonda çöz.
-// Bilgisayar "ev sahibi": soruları üretir, cevapları puanlar, ilerlemeni kaydeder. Telefon sadece soruları gösterir.
-// Sınav bitince sonuç telefona akar. Bağlantı cihazlar arasında doğrudan (WebRTC); PeerJS sunucusu sadece iki cihazı tanıştırır,
-// soru ve cevaplar ondan geçmez. Ayrıntı: docs/PRIVACY.md
+// Deneme sınavı bilgisayarda çözülür (gerçek dijital SAT'a en yakın deneyim). Telefon eş cihazdır:
+// QR/kodla bağlanır, sınav sürerken canlı durumu (modül, soru, kalan süre) gösterir, bitince sonuç telefona akar
+// ve istersen telefondaki ilerlemene de kaydedilir. Telefonda deneme çözülmez.
+// Bağlantı cihazlar arasında doğrudan (WebRTC); PeerJS sunucusu sadece iki cihazı tanıştırır. Ayrıntı: docs/PRIVACY.md
 const RX_CFG={prefix:'mishasat-',peer:{},ice:[{urls:'stun:stun.l.google.com:19302'},{urls:'stun:global.stun.twilio.com:3478'},
-  {urls:['turn:eu-0.turn.peerjs.com:3478','turn:us-0.turn.peerjs.com:3478'],username:'peerjs',credential:'peerjsp'}]}   // TURN: doğrudan bağlantı kurulamazsa (okul/iş ağı) trafik şifreli olarak buradan geçer;
+  {urls:['turn:eu-0.turn.peerjs.com:3478','turn:us-0.turn.peerjs.com:3478'],username:'peerjs',credential:'peerjsp'}]};   // TURN: doğrudan bağlantı kurulamazsa trafik şifreli olarak buradan geçer
 const RX_AL='23456789ABCDEFGHJKLMNPQRSTUVWXYZ';
 const rxCode=()=>{const a=new Uint8Array(6);crypto.getRandomValues(a);return Array.from(a,x=>RX_AL[x%32]).join('')};
 const rxClean=s=>String(s||'').toUpperCase().replace(/[^A-Z0-9]/g,'');
@@ -18,13 +18,111 @@ function rxQR(t){try{const q=qrcode(0,'M');q.addData(t);q.make();return q.create
 let RX_WL=null;
 async function rxWake(on){try{if(on&&navigator.wakeLock){RX_WL=await navigator.wakeLock.request('screen')}else if(RX_WL){RX_WL.release();RX_WL=null}}catch(e){}}
 const rxClose=c=>{try{c&&c.close()}catch(e){}};
+// Telefon mu? (dokunmatik ve dar ekran). Denemeler telefonda çözülmez, bilgisayara yönlendirilir.
+function isPhone(){
+  try{if(typeof NATIVE!=='undefined'&&NATIVE)return true;return !!(window.matchMedia&&matchMedia('(pointer:coarse)').matches&&Math.min(screen.width,screen.height)<700)}catch(e){return false}
+}
+function rxCopy(t){try{navigator.clipboard.writeText(t);toast('Bağlantı kopyalandı')}catch(e){prompt('Bağlantı:',t)}}
+// Telefondan: denemeyi bilgisayarda açacak bağlantıyı paylaş
+function rxSendLink(){
+  const u=rxBase()+'#m',t='Misha SAT: denemeyi bilgisayarda çöz';
+  try{if(navigator.share){navigator.share({title:t,text:t,url:u}).catch(()=>{});return}}catch(e){}
+  rxCopy(u);
+}
 
-/* =============== EV SAHİBİ (bilgisayar) =============== */
+/* =============== SINAV MOTORU (bu cihazda) =============== */
+// Gerçek dijital SAT gibi: modül başına süre, önceki/sonraki, soruyu işaretle, şık ele, gözden geçirme ekranı.
+// Cevaplar modül bitince puanlanır (ilk modül sonucu ikinci modülün zorluğunu belirler).
+let EX=null,EX_TICK=null;
+const exLeft=e=>Math.max(0,Math.ceil((e.end-Date.now())/1000));
+function exReady(mi){
+  const m=MK.mods[mi];clearInterval(EX_TICK);
+  EX={mi,of:MK.mods.length,sec:m.sec,min:m.min,mode:m.mode,qs:m.list,n:m.list.length,st:'ready',i:0,ans:m.list.map(()=>null),opts:[],flag:{},strike:{},review:false};
+  rxNote();go('exam');
+}
+function exStart(){
+  const e=EX;if(!e||e.st!=='ready')return;
+  e.st='run';e.end=Date.now()+e.min*60000;rxWake(true);let k=0;
+  EX_TICK=setInterval(()=>{
+    if(EX!==e||e.st!=='run'){clearInterval(EX_TICK);return}
+    const t=exLeft(e),el=$('#tm');if(el){el.textContent=fmt(t);el.classList.toggle('low',t<=60)}
+    if(++k%10===0)rxNote();
+    if(t<=0)exSubmit();
+  },1000);
+  rxNote();go('exam');
+}
+const exE=()=>EX&&EX.st==='run'?EX:null;
+function exSel(k){const e=exE();if(!e)return;e.ans[e.i]=e.opts[e.i][k].i;rxNote();render()}
+function exFill(el){const e=exE();if(!e)return;const v=(el.value||'').trim();e.ans[e.i]=v||null;rxNote()}
+function exFlag(){const e=exE();if(!e)return;e.flag[e.i]=!e.flag[e.i];render()}
+function exStrike(k){const e=exE();if(!e)return;const o=e.opts[e.i][k].i,s=e.strike[e.i]=e.strike[e.i]||{};s[o]=!s[o];if(s[o]&&e.ans[e.i]===o)e.ans[e.i]=null;render()}
+function exGo(i){const e=exE();if(!e||i<0||i>=e.n)return;e.i=i;e.review=false;rxNote();window.scrollTo(0,0);render()}
+function exNext(){const e=exE();if(!e)return;if(e.i<e.n-1){e.i++;ANIM=true;window.scrollTo(0,0)}else e.review=true;rxNote();render()}
+function exPrev(){const e=exE();if(!e||e.i<=0)return;e.i--;window.scrollTo(0,0);rxNote();render()}
+function exReview(){const e=exE();if(!e)return;e.review=true;window.scrollTo(0,0);render()}
+function exFinish(){
+  const e=exE();if(!e)return;
+  const left=e.ans.filter(v=>v===null).length;
+  if(left&&!confirm('Boş bıraktığın '+left+' soru var. Modül bitirilsin mi?'))return;
+  exSubmit();
+}
+function exSubmit(){
+  const e=EX;if(!e||e.st!=='run')return;
+  e.st='done';clearInterval(EX_TICK);rxWake(false);mockModuleDone(e.mi,e.ans);
+}
+// Modülü puanla, ilerlemeye işle, sonraki modüle ya da sonuca geç
+function mockModuleDone(mi,ans){
+  const mod=MK.mods[mi],Zp={kind:'mock',skillsTouched:{}};
+  mod.ok=mod.list.map((q,i)=>{
+    const v=ans[i];let g=false;
+    if(v!=null)g=q.t==='fill'?fillOk(q,String(v)):v===q.a;
+    recordAnswer(Zp,q,g,false);MK.touched[q.skill]=1;return g;
+  });
+  mod.done=true;mod.given=ans.slice();
+  if(mi+1<MK.mods.length)runModule(mi+1);else{EX=null;finishMock()}
+}
+function exQuit(){
+  if(!confirm('Çıkılsın mı? Bu modüldeki cevapların kaydedilmez, deneme sona erer.'))return;
+  clearInterval(EX_TICK);rxWake(false);EX=null;MK=null;HM=null;rxSendH({t:'cancel'});go('mock');
+}
+function examView(){
+  const e=EX;if(!e)return `<div class="top"><h1>Deneme</h1></div><button class="btn" onclick="go('mock')">Geri</button>`;
+  if(e.st==='ready'){
+    const first=e.mi===0;
+    return `<div class="top"><h1>Modül ${e.mi+1} / ${e.of}</h1></div><div class="card center">${bear('focus',110)}<h2 class="mt">${secName(e.sec)}</h2><p class="mut mt">${e.n} soru · ${e.min} dakika</p>
+    <p class="sm mt">Hazır olunca “Başla”ya bas, süre o an başlar. Süre dolunca modül kendiliğinden biter. Soruyu işaretleyip sonra dönebilir, şıkları eleyebilir ve bitirmeden önce gözden geçirme ekranına bakabilirsin.</p>
+    ${first?'':`<p class="sm mt">Gerçek SAT’ta bu modülün zorluğu önceki modüldeki performansına göre ayarlanır. Burada da öyle.</p>`}</div>
+    <button class="btn" onclick="exStart()">Başla</button><button class="btn sec" onclick="exQuit()">Vazgeç</button>`;
+  }
+  if(e.st!=='run')return `<div class="top"><h1>Deneme</h1></div><div class="card center">${bear('thinking',110)}<p class="mut mt">Sonraki adım hazırlanıyor…</p></div>`;
+  return e.review?exReviewView():exQView();
+}
+function exQView(){
+  const e=EX,q=e.qs[e.i],isFill=q.t==='fill',cur=e.ans[e.i],st=e.strike[e.i]||{};
+  if(!isFill&&!e.opts[e.i])e.opts[e.i]=shuf(q.o.map((t,i)=>({t,i})));
+  const opts=isFill?'':e.opts[e.i].map((o,k)=>`<div class="opt ${o.i===cur?'pick':''} ${st[o.i]?'struck':''}" role="button" tabindex="0" onclick="exSel(${k})"><span class="key">${k+1}</span><span class="otx">${q.tr?esc(o.t):wrap(o.t)}</span><button class="elim" aria-label="Şıkkı ele" title="Şıkkı ele" onclick="event.stopPropagation();exStrike(${k})">${st[o.i]?'↺':'✕'}</button></div>`).join('');
+  const fill=isFill?`<div class="fillbox"><input id="fi" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cevabını yaz (örn. 12, −3, 5/4, 0.75)" value="${esc(cur==null?'':String(cur))}" oninput="exFill(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();exNext()}"></div><p class="sm">Kesir ya da ondalık yazabilirsin. 1/2 ile 0.5 aynı sayılır.</p>`:'';
+  const pct=Math.round(e.ans.filter(v=>v!==null).length/e.n*100),last=e.i===e.n-1;
+  return `<div style="padding-bottom:100px"><div class="top"><button class="x" onclick="exQuit()" aria-label="Çık">${ico('x',24)}</button><div class="bar" style="flex:1"><i style="width:${pct}%"></i></div><span class="timer" id="tm">${fmt(exLeft(e))}</span></div>
+  <div class="qtools"><span class="tag">${secName(q.c)} · Modül ${e.mi+1}/${e.of} · Soru ${e.i+1}/${e.n}</span><span style="flex:1"></span><button class="chip ${e.flag[e.i]?'on':''}" onclick="exFlag()" aria-pressed="${!!e.flag[e.i]}">${e.flag[e.i]?'🚩 İşaretli':'⚑ İşaretle'}</button><button class="chip" onclick="exReview()">Gözden geçir</button></div>${q.c==='M'?calcBtn():''}
+  ${q.p?`<div class="passage">${wrap(q.p)}</div>`:''}<div class="qrow"><div>${bear('focus',68)}</div><div class="qb">${wrap(q.q)}</div></div>${isFill?fill:opts}</div>
+  <div class="bottom"><div class="in" style="display:flex;gap:10px"><button class="btn sec" style="margin:0;flex:1" ${e.i===0?'disabled':''} onclick="exPrev()">Önceki</button><button class="btn" id="chk" style="margin:0;flex:2" onclick="exNext()">${last?'Gözden geçir':'Sonraki'}</button></div></div>`;
+}
+function exReviewView(){
+  const e=EX,left=e.ans.filter(v=>v===null).length,fl=Object.keys(e.flag).filter(k=>e.flag[k]).length;
+  const cells=e.qs.map((q,i)=>`<button class="qcell ${e.ans[i]!==null?'ans':''} ${e.flag[i]?'flg':''}" onclick="exGo(${i})" aria-label="Soru ${i+1}">${i+1}${e.flag[i]?'<i>⚑</i>':''}</button>`).join('');
+  return `<div class="top"><button class="x" onclick="exGo(${e.i})" aria-label="Geri">${ico('x',24)}</button><h1 style="flex:1">Gözden geçir</h1><span class="timer" id="tm">${fmt(exLeft(e))}</span></div>
+  <div class="card"><div class="qgrid">${cells}</div><div class="row mt"><span class="sm">Cevaplanmış: ${e.n-left} / ${e.n}</span><span class="sm">İşaretli: ${fl}</span></div><p class="sm mt">Bir numaraya dokunarak o soruya dön. Dolu kutu cevaplanmış, boş kutu cevapsız demek.</p></div>
+  <button class="btn" onclick="exFinish()">Modülü bitir ve gönder</button><button class="btn sec" onclick="exGo(${e.i})">Sorulara dön</button>`;
+}
+
+/* =============== EŞ CİHAZ BAĞLANTISI: BİLGİSAYAR TARAFI =============== */
+// Bilgisayar kod ve QR gösterir, telefon bağlanır. Telefon canlı durumu görür, sınav bitince sonucu alır.
 let RH=null;
 function rxHostOpen(){
   if(!rxOk()){alert('Bu özellik için gereken bileşen yüklenemedi. Sayfayı yenile.');return}
   rxHostClose();
-  RH={code:rxCode(),st:'open',linked:false,conn:null,peer:null,prog:null,tries:0,sid:null};
+  RH={code:rxCode(),st:'open',linked:false,conn:null,peer:null,tries:0,sid:null,last:null,res:null};
   rxHostPeer(RH);go('rhost');
 }
 function rxHostPeer(h){
@@ -50,42 +148,19 @@ function rxHostMsg(h,c,m){
   if(m.t==='hello'){
     if(h.sid&&m.sid!==h.sid){try{c.send({t:'busy'})}catch(e){}setTimeout(()=>rxClose(c),400);return}
     if(h.conn&&h.conn!==c)rxClose(h.conn);
-    h.sid=m.sid;h.conn=c;h.linked=true;h.left=false;if(h.st==='open')h.st='ready';
-    rxSendH({t:'welcome',v:APP_V,size:S.mockSize});
-    if(h.st==='run'&&MK&&!MK.mods[MK.mi].done&&m.run!==MK.mi)rxSendMod(MK.mi);
-    else if(h.st==='done'&&h.res)rxSendH({t:'res',res:h.res});
+    h.sid=m.sid;h.conn=c;h.linked=true;if(h.st==='open')h.st='ready';
+    rxSendH({t:'welcome',v:APP_V});
+    if(h.res)rxSendH({t:'res',res:h.res});else if(h.last)rxSendH(h.last);
     render();return;
   }
   if(h.conn!==c)return;
-  if(m.t==='prog'&&h.st==='run'&&MK&&m.mi===MK.mi){h.prog={mi:m.mi,i:m.i,n:m.n,tleft:m.tleft};if(view==='rhost')render()}
-  else if(m.t==='modDone')rxHostDone(m);
-  else if(m.t==='bye'){h.left=true;h.linked=false;render()}
+  if(m.t==='bye'){h.linked=false;render()}
 }
-function rxHostStart(){
-  const h=RH;if(!h||!h.linked||h.st!=='ready')return;
-  const size=MOCK_PLANS[S.mockSize]?S.mockSize:'mini';
-  MK={size,mods:MOCK_PLANS[size].map(p=>Object.assign({},p,{done:false,ok:[],list:null,mode:null})),mi:0,touched:{},active:true,remote:true};
-  h.st='run';rxHostMod(0);
-}
-function rxHostMod(mi){
-  const m=MK.mods[mi];MK.mi=mi;m.mode=modMode(mi);m.list=mockQs(m.sec,m.n,m.mode);
-  RH.prog={mi,i:-1,n:m.list.length,tleft:m.min*60};rxSendMod(mi);render();
-}
-function rxSendMod(mi){
-  const m=MK.mods[mi];
-  rxSendH({t:'mod',mi,of:MK.mods.length,sec:m.sec,min:m.min,mode:m.mode,qs:m.list.map(q=>({id:q.id,skill:q.skill,c:q.c,d:q.d,t:q.t,q:q.q,o:q.o,p:q.p,tr:q.tr}))});
-}
-function rxHostDone(m){
-  const h=RH;if(!h||h.st!=='run'||!MK||m.mi!==MK.mi)return;
-  const mod=MK.mods[m.mi];if(mod.done)return;
-  const Zp={kind:'mock',skillsTouched:{}},ans=Array.isArray(m.ans)?m.ans:[];
-  mod.ok=mod.list.map((q,i)=>{
-    const v=ans[i];let g=false;
-    if(v!=null)g=q.t==='fill'?fillOk(q,String(v)):v===q.a;
-    recordAnswer(Zp,q,g,false);MK.touched[q.skill]=1;return g;
-  });
-  mod.done=true;
-  if(m.mi+1<MK.mods.length)rxHostMod(m.mi+1);else{finishMock();rxHostFinish()}
+// Sınavın durumunu telefona bildir (hazır, çözülüyor, modül ilerlemesi, kalan süre)
+function rxNote(){
+  const h=RH;if(!h||!EX)return;
+  const m={t:'st',ph:EX.st,mi:EX.mi,of:EX.of,sec:EX.sec,n:EX.n,min:EX.min,i:EX.i,done:EX.ans.filter(v=>v!==null).length,tleft:EX.st==='run'?exLeft(EX):EX.min*60};
+  h.last=m;rxSendH(m);
 }
 function rxHostFinish(){
   const h=RH;if(!h||!MK||!MK.res)return;h.st='done';
@@ -94,48 +169,36 @@ function rxHostFinish(){
   h.res={date:dk(),size:MK.size,tot:MK.res.tot,sc:{RW:pk(sc.RW),M:pk(sc.M)},
     mods:MK.mods.map(m=>({sec:m.sec,mode:m.mode,ok:m.ok.filter(Boolean).length,n:m.list.length})),
     worst:(MK.worst||[]).map(w=>({id:w.id,name:SK[w.id].name,p:w.p})),miss,rank:MK.rankUp||null};
-  rxSendH({t:'res',res:h.res});
+  h.last=null;rxSendH({t:'res',res:h.res});
 }
-function rxHostCancel(){
-  if(RH&&RH.st==='run'&&!confirm('Sınav iptal edilsin mi? Bu denemenin ilerlemesi kaybolur.'))return;
-  rxSendH({t:'cancel'});rxHostClose();MK=null;HM=null;go('mock');
+function rxHostCancel(){rxSendH({t:'cancel'});rxHostClose();go('mock')}
+function rxHostStart(){   // eşleşme ekranından denemeyi başlat
+  if(isPhone()){toast('Denemeler bilgisayarda çözülür');return}
+  startMock();
 }
-function rxCopy(t){try{navigator.clipboard.writeText(t);toast('Bağlantı kopyalandı')}catch(e){prompt('Bağlantı:',t)}}
 function rhost(){
   const h=RH;
   if(!h)return `<div class="top"><h1>Deneme</h1></div><button class="btn" onclick="go('mock')">Geri</button>`;
   const link=rxLink(h.code),info=MOCK_INFO[MOCK_PLANS[S.mockSize]?S.mockSize:'mini'];
-  const head=`<div class="top"><h1>Telefonda çöz</h1></div>`;
+  const head=`<div class="top"><h1>Telefonunu bağla</h1></div>`;
   const cancel=`<button class="btn sec" onclick="rxHostCancel()">Vazgeç</button>`;
   if(h.st==='err')return head+`<div class="card"><div class="gap">${bear('worried',64)}<div class="bubble">Bağlantı kurulamadı. İnternetin açık mı? Bazı okul ve iş ağları bu bağlantıyı engeller.</div></div></div><button class="btn" onclick="rxHostOpen()">Tekrar dene</button>${cancel}`;
-  if(h.st==='open'||h.st==='ready'){
-    const ready=h.st==='ready'&&h.linked;
-    return head+`<div class="card center">
-      ${ready?`<div class="gap" style="justify-content:center">${bear('proud',64)}<b>Telefon bağlandı</b></div><p class="mut mt">${info[0]} deneme: ${info[1]} · ${info[2]}</p><p class="sm mt">Hazır olunca başlat. Soruları telefonda göreceksin.</p>`
-      :`<div class="qrbox">${rxQR(link)}</div><div class="code">${h.code}</div>
-      <p class="sm mt">${h.ready?'Telefonunun kamerasıyla QR kodu okut.':'Bağlantı hazırlanıyor…'}</p>
-      <ol class="pl mt" style="text-align:left"><li>Telefonda kamerayı aç ve QR kodu okut</li><li>Açılan sayfada bağlanmasını bekle</li><li>Burada “Başlat”a bas</li></ol>
-      <p class="sm mt">QR çalışmazsa telefonda Misha SAT’ı aç: Deneme sekmesinde yukarıdaki kodu yaz.</p>
-      <button class="btn sec" onclick="rxCopy('${link}')">Bağlantıyı kopyala</button>`}
-    </div>${ready?`<button class="btn" onclick="rxHostStart()">Denemeyi başlat</button>`:''}${cancel}`;
-  }
-  if(h.st==='run'){
-    const p=h.prog||{mi:MK.mi,i:-1,n:1,tleft:0},m=MK.mods[MK.mi],pct=p.i<0?0:Math.round(p.i/p.n*100);
-    return head+`<div class="card"><div class="gap">${bear('focus',64)}<div><span class="tag">Telefonda çözülüyor</span><h2>Modül ${MK.mi+1} / ${MK.mods.length}</h2><span class="sm">${secName(m.sec)}</span></div></div>
-      <div class="bar mt"><i style="width:${pct}%"></i></div>
-      <div class="row mt"><span>Soru</span><b>${p.i<0?'—':(p.i+1)+' / '+p.n}</b></div>
-      <div class="row mt"><span>Kalan süre</span><b class="timer">${fmt(p.tleft)}</b></div>
-      ${p.i<0?`<p class="sm mt">Modül telefonda hazır, başlaması bekleniyor.</p>`:''}
-      ${h.linked?'':`<p class="sm mt" style="color:var(--warn)">${h.left?'Telefon sınavdan ayrıldı.':'Bağlantı koptu. Telefon yeniden bağlanmayı deniyor, sınav telefonda sürüyor.'}</p>`}</div>
-      <p class="sm">Sonuçlar sınav bitince burada ve telefonda açılır. Bu ekranı kapatma.</p>${cancel}`;
-  }
-  return head+`<button class="btn" onclick="go('mock')">Geri</button>`;
+  const ready=h.st==='ready'&&h.linked;
+  return head+`<div class="card center">
+    ${ready?`<div class="gap" style="justify-content:center">${bear('proud',64)}<b>Telefon bağlandı</b></div><p class="mut mt">${info[0]} deneme: ${info[1]} · ${info[2]}</p><p class="sm mt">Denemeyi bu bilgisayarda çözeceksin. Telefonda canlı durumu göreceksin, sonuç bitince oraya da gelecek.</p>`
+    :`<div class="qrbox">${rxQR(link)}</div><div class="code">${h.code}</div>
+    <p class="sm mt">${h.ready?'Telefonunun kamerasıyla QR kodu okut.':'Bağlantı hazırlanıyor…'}</p>
+    <ol class="pl mt" style="text-align:left"><li>Telefonda kamerayı aç ve QR kodu okut</li><li>Açılan sayfada bağlanmasını bekle</li><li>Burada “Denemeyi başlat”a bas</li></ol>
+    <p class="sm mt">QR çalışmazsa telefonda Misha SAT’ı aç: Deneme sekmesinde yukarıdaki kodu yaz.</p>
+    <button class="btn sec" onclick="rxCopy('${link}')">Bağlantıyı kopyala</button>`}
+  </div><button class="btn" onclick="rxHostStart()">Denemeyi başlat</button>${cancel}`;
 }
 
-/* =============== TELEFON (katılan cihaz) =============== */
+/* =============== EŞ CİHAZ BAĞLANTISI: TELEFON TARAFI =============== */
+// Telefon sadece izler: canlı durum, sonuç, isteğe bağlı kaydetme. Telefonda deneme çözülmez.
 let RC=null;
 function rxClientClose(){
-  const c=RC;RC=null;if(!c)return;clearInterval(c.tick);clearTimeout(c.tm);clearTimeout(c.rt);rxWake(false);
+  const c=RC;RC=null;if(!c)return;clearInterval(c.tick);clearTimeout(c.tm);clearTimeout(c.rt);
   rxClose(c.conn);try{c.peer&&c.peer.destroy()}catch(e){}
 }
 function rxJoin(code){
@@ -143,7 +206,7 @@ function rxJoin(code){
   if(code.length!==6){toast('Kod 6 karakter olmalı');return}
   if(!rxOk()){alert('Bu özellik için gereken bileşen yüklenemedi. Sayfayı yenile.');return}
   rxClientClose();
-  RC={code,sid:Math.random().toString(36).slice(2,10)+Date.now().toString(36),st:'conn',tries:0,out:[],ex:null,next:null,lost:false,info:null,res:null};
+  RC={code,sid:Math.random().toString(36).slice(2,10)+Date.now().toString(36),st:'conn',tries:0,lost:false,live:null,res:null,imported:false};
   go('rjoin');rxClientPeer(RC);
 }
 function rxClientPeer(c0){
@@ -155,7 +218,7 @@ function rxClientPeer(c0){
 function rxClientFail(c0,why){
   if(RC!==c0||c0.st==='res'||c0.st==='cancel')return;
   if(c0.st==='conn'){c0.st='err';c0.err=why;clearTimeout(c0.tm);render();return}
-  rxClientLost(c0);   // sınav sürerken kopma: pes etme, yeniden dene
+  rxClientLost(c0);   // bağlandıktan sonra kopma: pes etme, yeniden dene
 }
 function rxClientConnect(c0){
   rxClose(c0.conn);
@@ -165,8 +228,7 @@ function rxClientConnect(c0){
   c.on('open',()=>{
     if(RC!==c0||c0.conn!==c)return;
     clearTimeout(c0.tm);c0.lost=false;c0.tries=0;c0.gaveUp=false;
-    c.send({t:'hello',sid:c0.sid,v:APP_V,run:c0.ex&&!c0.ex.done?c0.ex.mi:-1});
-    c0.out.splice(0).forEach(m=>c.send(m));render();
+    c.send({t:'hello',sid:c0.sid,v:APP_V});render();
   });
   c.on('data',m=>rxClientMsg(c0,m));
   c.on('close',()=>{if(RC===c0&&c0.conn===c)rxClientLost(c0)});
@@ -185,55 +247,18 @@ function rxClientLost(c0){
   },3000);
 }
 function rxRetry(){if(RC){RC.tries=0;RC.gaveUp=false;rxClientLost(RC)}}
-function rxSendC(m,queue){const c=RC;if(!c)return;if(c.conn&&c.conn.open){try{c.conn.send(m);return}catch(e){}}if(queue)c.out.push(m)}
-const rxValidMod=m=>Array.isArray(m.qs)&&m.qs.length&&m.qs.every(q=>q&&typeof q.q==='string'&&(q.t==='fill'||(Array.isArray(q.o)&&q.o.length)));
 function rxClientMsg(c0,m){
   if(RC!==c0||!m||typeof m!=='object')return;
-  if(m.t==='welcome'){if(c0.st==='conn')c0.st='lobby';c0.info=m;render()}
-  else if(m.t==='mod'){
-    if(!rxValidMod(m)||(c0.ex&&c0.ex.mi>=m.mi)||(c0.next&&c0.next.mi===m.mi))return;
-    c0.next=m;if(c0.st!=='run')c0.st='ready';render();
+  if(m.t==='welcome'){if(c0.st==='conn')c0.st='lobby';render()}
+  else if(m.t==='st'&&typeof m.mi==='number'){
+    c0.live=Object.assign({at:Date.now()},m);if(c0.st!=='res')c0.st='live';
+    clearInterval(c0.tick);
+    if(m.ph==='run')c0.tick=setInterval(()=>{const el=$('#lt');if(RC!==c0||!el||!c0.live){clearInterval(c0.tick);return}el.textContent=fmt(Math.max(0,c0.live.tleft-Math.floor((Date.now()-c0.live.at)/1000)))},1000);
+    render();
   }
-  else if(m.t==='res'){clearInterval(c0.tick);rxWake(false);c0.res=m.res;c0.st='res';c0.ex=null;c0.next=null;render()}
-  else if(m.t==='cancel'){clearInterval(c0.tick);rxWake(false);c0.st='cancel';c0.ex=null;render()}
+  else if(m.t==='res'){clearInterval(c0.tick);c0.res=m.res;c0.st='res';render()}
+  else if(m.t==='cancel'){clearInterval(c0.tick);c0.st='cancel';render()}
   else if(m.t==='busy'){c0.st='err';c0.err='busy';render()}
-}
-const rxLeft=e=>Math.max(0,Math.ceil((e.end-Date.now())/1000));
-function rxProg(c0){const e=c0.ex;if(e)rxSendC({t:'prog',mi:e.mi,i:e.i,n:e.n,tleft:rxLeft(e)})}
-function rxClientStart(){
-  const c0=RC;if(!c0||!c0.next||c0.st!=='ready')return;
-  const m=c0.next;c0.next=null;
-  c0.ex={mi:m.mi,of:m.of,sec:m.sec,qs:m.qs,n:m.qs.length,min:m.min,mode:m.mode,i:0,ans:m.qs.map(()=>null),opts:[],pick:null,val:'',end:Date.now()+m.min*60000,done:false};
-  c0.st='run';clearInterval(c0.tick);rxWake(true);
-  let k=0;
-  c0.tick=setInterval(()=>{
-    const e=c0.ex;if(RC!==c0||!e||e.done){clearInterval(c0.tick);return}
-    const t=rxLeft(e),el=$('#tm');if(el){el.textContent=fmt(t);el.classList.toggle('low',t<=60)}
-    if(++k%10===0)rxProg(c0);
-    if(t<=0)rxClientSubmit(c0,true);
-  },1000);
-  rxProg(c0);go('rexam');
-}
-function rxPickOpt(k){const e=RC&&RC.ex;if(!e||e.done)return;e.pick=k;render()}
-function rxFill(el){const e=RC&&RC.ex;if(!e)return;e.val=el.value;const b=document.getElementById('chk');if(b)b.disabled=!el.value.trim()}
-function rxCur(e){const q=e.qs[e.i];if(q.t==='fill')return(e.val||'').trim()||null;return e.pick===null?null:e.opts[e.i][e.pick].i}
-function rxNext(){
-  const c0=RC,e=c0&&c0.ex;if(!e||e.done)return;
-  const v=rxCur(e);if(v===null)return;
-  e.ans[e.i]=v;e.i++;e.pick=null;e.val='';
-  if(e.i>=e.n){rxClientSubmit(c0);return}
-  ANIM=true;rxProg(c0);render();window.scrollTo(0,0);
-}
-function rxClientSubmit(c0,timeout){
-  const e=c0&&c0.ex;if(!e||e.done)return;
-  if(timeout&&e.i<e.n){const v=rxCur(e);if(v!==null)e.ans[e.i]=v}
-  e.done=true;clearInterval(c0.tick);
-  rxSendC({t:'modDone',mi:e.mi,ans:e.ans},true);
-  c0.st='wait';render();
-}
-function rxQuit(){
-  if(!confirm('Çıkılsın mı? Bilgisayardaki deneme de durur.'))return;
-  rxSendC({t:'bye'});rxClientClose();HM=null;go('mock');
 }
 function rxImport(){
   const c0=RC;if(!c0||!c0.res||c0.imported||!S.placed)return;
@@ -250,33 +275,26 @@ function rxJoinBox(){
 const RX_ERR={nohost:'Bu kodlu bir sınav bulunamadı. Kodu kontrol et ve bilgisayardaki ekranın açık olduğundan emin ol.',net:'Bağlantı kurulamadı. İki cihazda da internet açık olmalı. Bazı okul ve iş ağları bu bağlantıyı engeller.',busy:'Bu sınava başka bir cihaz zaten bağlı.',lost:'Bağlantı koptu.'};
 function rjoinView(){
   const c=RC;
-  if(!c||c.st==='err')return `<div class="top"><h1>Sınava katıl</h1></div><div class="card"><div class="gap">${bear(c?'worried':'focus',64)}<div class="bubble">${c?RX_ERR[c.err]||RX_ERR.net:'Bilgisayardaki sınav ekranında görünen 6 karakterlik kodu yaz.'}</div></div>${rxJoinBox()}</div><button class="btn sec" onclick="rxClientClose();go(S.placed?'mock':'onboard')">Geri</button>`;
-  return `<div class="top"><h1>Sınava katıl</h1></div><div class="card center">${bear('focus',96)}<h2 class="mt">Bilgisayara bağlanıyor…</h2><div class="code mt">${c.code}</div></div><button class="btn sec" onclick="rxClientClose();go(S.placed?'mock':'onboard')">Vazgeç</button>`;
+  if(!c||c.st==='err')return `<div class="top"><h1>Bilgisayara bağlan</h1></div><div class="card"><div class="gap">${bear(c?'worried':'focus',64)}<div class="bubble">${c?RX_ERR[c.err]||RX_ERR.net:'Bilgisayardaki ekranda görünen 6 karakterlik kodu yaz.'}</div></div>${rxJoinBox()}</div><button class="btn sec" onclick="rxClientClose();go(S.placed?'mock':'onboard')">Geri</button>`;
+  return `<div class="top"><h1>Bilgisayara bağlan</h1></div><div class="card center">${bear('focus',96)}<h2 class="mt">Bilgisayara bağlanıyor…</h2><div class="code mt">${c.code}</div></div><button class="btn sec" onclick="rxClientClose();go(S.placed?'mock':'onboard')">Vazgeç</button>`;
 }
 function rexamView(){
-  const c=RC;if(!c)return rjoinView();
-  if(c.st==='conn'||c.st==='err')return rjoinView();
-  const banner=c.lost?`<div class="card flat" style="border-left:4px solid var(--warn)"><b>Bağlantı koptu.</b> <span class="sm">${c.gaveUp?'Yeniden bağlanılamadı.':'Yeniden bağlanılıyor, sınav sürüyor.'}</span>${c.gaveUp?`<button class="btn sec sm2" onclick="rxRetry()">Tekrar dene</button>`:''}</div>`:'';
-  if(c.st==='lobby')return `<div class="top"><h1>Bağlandın</h1></div>${banner}<div class="card center">${bear('proud',110)}<h2 class="mt">Bilgisayara bağlandın</h2><p class="mut mt">Bilgisayarda “Denemeyi başlat”a bas. Sorular burada açılacak.</p></div><button class="btn sec" onclick="rxQuit()">Ayrıl</button>`;
-  if(c.st==='ready'){
-    const m=c.next;
-    return `<div class="top"><h1>Modül ${m.mi+1} / ${m.of}</h1></div>${banner}<div class="card center">${bear('focus',110)}<h2 class="mt">${secName(m.sec)}</h2><p class="mut mt">${m.qs.length} soru · ${m.min} dakika</p><p class="sm mt">Hazır olunca “Başla”ya dokun, süre o an başlar. Telefonu sessize al.</p></div><button class="btn" onclick="rxClientStart()">Başla</button>`;
+  const c=RC;if(!c||c.st==='conn'||c.st==='err')return rjoinView();
+  const banner=c.lost?`<div class="card flat" style="border-left:4px solid var(--warn)"><b>Bağlantı koptu.</b> <span class="sm">${c.gaveUp?'Yeniden bağlanılamadı.':'Yeniden bağlanılıyor.'}</span>${c.gaveUp?`<button class="btn sec sm2" onclick="rxRetry()">Tekrar dene</button>`:''}</div>`:'';
+  const leave=`<button class="btn sec" onclick="rxClientClose();go(S.placed?'mock':'onboard')">Ayrıl</button>`;
+  if(c.st==='lobby')return `<div class="top"><h1>Bağlandın</h1></div>${banner}<div class="card center">${bear('proud',110)}<h2 class="mt">Bilgisayara bağlandın</h2><p class="mut mt">Denemeyi bilgisayarda çözeceksin. Burada canlı durumu göreceksin, bitince sonuç da buraya gelecek.</p></div>${leave}`;
+  if(c.st==='live'){
+    const l=c.live,t=l.ph==='run'?Math.max(0,l.tleft-Math.floor((Date.now()-l.at)/1000)):l.tleft;
+    return `<div class="top"><h1>Deneme sürüyor</h1></div>${banner}<div class="card"><div class="gap">${bear(l.ph==='run'?'focus':'reading',64)}<div><span class="tag">${l.ph==='run'?'Bilgisayarda çözülüyor':'Bilgisayarda hazırlanıyor'}</span><h2>Modül ${l.mi+1} / ${l.of}</h2><span class="sm">${secName(l.sec)}</span></div></div>
+      <div class="bar mt"><i style="width:${l.ph==='run'?Math.round(l.done/l.n*100):0}%"></i></div>
+      <div class="row mt"><span>Soru</span><b>${l.ph==='run'?(l.i+1)+' / '+l.n:'—'}</b></div>
+      <div class="row mt"><span>Cevaplanan</span><b>${l.ph==='run'?l.done+' / '+l.n:'—'}</b></div>
+      <div class="row mt"><span>Kalan süre</span><b class="timer" id="lt">${fmt(t)}</b></div></div>
+      <p class="sm">Sonuçlar deneme bitince burada açılır. Telefonla ilgilenme, bilgisayara odaklan.</p>${leave}`;
   }
-  if(c.st==='wait')return `<div class="top"><h1>Cevapların gönderildi</h1></div>${banner}<div class="card center">${bear('thinking',110)}<p class="mut mt">Bilgisayar bir sonraki adımı hazırlıyor…</p></div>`;
-  if(c.st==='cancel')return `<div class="top"><h1>Deneme iptal edildi</h1></div><div class="card center">${bear('worried',96)}<p class="mut mt">Bilgisayar sınavı iptal etti.</p></div><button class="btn" onclick="rxEnd()">Tamam</button>`;
+  if(c.st==='cancel')return `<div class="top"><h1>Deneme sona erdi</h1></div><div class="card center">${bear('worried',96)}<p class="mut mt">Bilgisayarda deneme iptal edildi ya da bırakıldı.</p></div><button class="btn" onclick="rxEnd()">Tamam</button>`;
   if(c.st==='res')return rxResView(banner);
-  return rxQView(banner);
-}
-function rxQView(banner){
-  const e=RC.ex,q=e.qs[e.i],isFill=q.t==='fill';
-  if(!isFill&&!e.opts[e.i])e.opts[e.i]=shuf(q.o.map((t,i)=>({t,i})));
-  const opts=isFill?'':e.opts[e.i].map((o,k)=>`<div class="opt ${k===e.pick?'pick':''}" role="button" tabindex="0" onclick="rxPickOpt(${k})"><span class="key">${k+1}</span><span>${q.tr?esc(o.t):wrap(o.t)}</span></div>`).join('');
-  const fill=isFill?`<div class="fillbox"><input id="fi" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cevabını yaz (örn. 12, −3, 5/4, 0.75)" value="${esc(e.val||'')}" oninput="rxFill(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();rxNext()}"></div><p class="sm">Kesir ya da ondalık yazabilirsin. 1/2 ile 0.5 aynı sayılır.</p>`:'';
-  const ready=isFill?!!(e.val||'').trim():e.pick!==null,pct=Math.round(e.i/e.n*100);
-  return `<div style="padding-bottom:100px"><div class="top"><button class="x" onclick="rxQuit()" aria-label="Çık">${ico('x',24)}</button><div class="bar" style="flex:1"><i style="width:${pct}%"></i></div><span class="timer" id="tm">${fmt(rxLeft(e))}</span></div>${banner}
-  <span class="tag">${secName(q.c)} · Modül ${e.mi+1}/${e.of} · Soru ${e.i+1}/${e.n}</span>${q.c==='M'?calcBtn():''}
-  ${q.p?`<div class="passage">${wrap(q.p)}</div>`:''}<div class="qrow"><div>${bear('focus',68)}</div><div class="qb">${wrap(q.q)}</div></div>${isFill?fill:opts}</div>
-  <div class="bottom"><div class="in"><button class="btn" id="chk" style="margin:0" ${ready?'':'disabled'} onclick="rxNext()">${e.i===e.n-1?'Bitir':'Sonraki'}</button></div></div>`;
+  return rjoinView();
 }
 function rxResView(banner){
   const r=RC.res,row=(l,x)=>x?`<div class="row mt"><span>${l}</span><b>${x.lo}–${x.hi}</b></div>`:'';
@@ -289,9 +307,17 @@ function rxResView(banner){
   ${S.placed?(RC.imported?`<p class="sm">Sonuç bu cihazdaki ilerlemene kaydedildi.</p>`:`<button class="btn sec" onclick="rxImport()">Sonucu bu cihazda da kaydet</button>`):''}
   <button class="btn" onclick="rxEnd()">Bitti</button>`;
 }
-// Deneme sekmesindeki kart
+/* =============== MENÜ KARTLARI =============== */
+// Bilgisayarda: telefonu bağlama kartı
 function remoteCard(){
-  return `<div class="card"><h3>Telefonda çöz</h3><p class="sm mt">Denemeyi bilgisayarda başlat, QR kodu telefonunla okut ve soruları telefonda çöz. Bitince sonuçlar iki cihazda da açılır, ilerlemen bilgisayarında kayıtlı kalır.</p>
+  return `<div class="card"><h3>Telefonunu bağla</h3><p class="sm mt">Denemeyi bilgisayarda çöz, telefonun eş cihaz olsun. QR kodu okut: telefonda canlı durumu (modül, soru, kalan süre) görürsün ve sonuç bitince oraya da gelir. Telefondaki ilerlemeyi bilgisayara almak için Ayarlar’daki “Başka cihazdan al” bölümünü kullan.</p>
   <button class="btn" onclick="rxHostOpen()">QR kodu göster</button>
-  <p class="sm mt">Başka bir cihazdaki sınava katılmak için kodu yaz:</p>${rxJoinBox()}</div>`;
+  <p class="sm mt">Telefondaysan ve bilgisayardaki kodu biliyorsan buraya yaz:</p>${rxJoinBox()}</div>`;
+}
+// Telefonda: denemelerin neden bilgisayarda çözüldüğünü anlat ve bağlantıyı paylaştır
+function phoneMockCard(){
+  return `<div class="card"><div class="gap">${bear('smug',72)}<div class="bubble">Denemeleri bilgisayarda çözüyoruz. Gerçek SAT bilgisayarda, uzun ve kesintisiz bir sınav. Telefonda çözersen gerçek sınavı çalışmış olmazsın.</div></div>
+  <button class="btn" onclick="rxSendLink()">Bağlantıyı bilgisayarına gönder</button>
+  <p class="sm mt">Bağlantıyı kendine gönder ve bilgisayarda aç. Orada telefonunu bağlarsan sonuçlar telefona da gelir.</p></div>
+  <div class="card"><h3>Bilgisayardaki sınava bağlan</h3><p class="sm mt">Bilgisayarda “QR kodu göster”e bastıysan telefonunla kodu okut ya da buraya yaz:</p>${rxJoinBox()}</div>`;
 }

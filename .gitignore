@@ -12,3 +12,5 @@ ios/
 test-results/
 playwright-report/
 notes.md
+
+tools/gallery/
