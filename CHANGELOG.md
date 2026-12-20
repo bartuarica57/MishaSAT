@@ -4,6 +4,9 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ## Unreleased
 
+### Changed
+- **Math is shown like real math.** Fractions are stacked (numerator over denominator), exponents are real superscripts, square roots get a bar, and `×` `÷` `−` `≤` `≥` `π` replace `*`, `/`, `-`, `<=`, `>=`, `pi`. Applies to questions, answer choices, explanations, worked examples and the mock test review. Plain text like “and/or” or “km/h” is left alone. Desmos lessons now show both what to type and how it looks on screen
+
 ## 0.9.3 (2026-12-20)
 
 ### Added

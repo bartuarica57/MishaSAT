@@ -64,10 +64,10 @@ function tutorTeach(){
     if(!q){h+=`<div class="card"><p class="mut">Bu konuda örnek soru üretilemedi.</p></div><button class="btn" onclick="startTutorPractice()">Alıştırmaya geç</button>`;return h}
     const isFill=q.t==='fill';
     const opts=isFill?'<p class="sm mt">Bu soruda şık yok, cevabı kendin yazarsın.</p>':`<ul class="plainopts mt">${q.o.map((o,i)=>`<li class="${TS.rev&&i===q.a?'right':''}">${wrap(o)}</li>`).join('')}</ul>`;
-    const traps=TS.rev?(q.w||[]).map((w,i)=>i===q.a||!w?'':`<div class="trap"><b>${isFill?'':esc(q.o[i])+' '}</b>${isFill?'':'seçtiysen: '}${esc(w)}</div>`).join(''):'';
+    const traps=TS.rev?(q.w||[]).map((w,i)=>i===q.a||!w?'':`<div class="trap"><b>${isFill?'':mth(q.o[i])+' '}</b>${isFill?'':'seçtiysen: '}${mth(w)}</div>`).join(''):'';
     h+=`<div class="card gap"><div class="float">${bear('thinking',84)}</div><div class="bubble">${TS.lines.trap}</div></div>
     ${q.p?`<div class="passage">${wrap(q.p)}</div>`:''}
-    <div class="card"><p>${wrap(q.q)}</p>${opts}${TS.rev?`<div class="ex mt"><p><b>Doğru cevap:</b> ${esc(q.o[q.a])}</p><p class="mt">${esc(q.e)}</p></div>${traps?`<h3 class="mt2">Tuzaklar</h3>${traps}`:''}`:''}</div>
+    <div class="card"><p>${wrap(q.q)}</p>${opts}${TS.rev?`<div class="ex mt"><p><b>Doğru cevap:</b> ${mth(q.o[q.a])}</p><p class="mt">${mth(q.e)}</p></div>${traps?`<h3 class="mt2">Tuzaklar</h3>${traps}`:''}`:''}</div>
     ${TS.rev?'':`<button class="btn" onclick="TS.rev=true;render()">Çözümü aç</button>`}
     <button class="btn ${TS.rev?'':'sec'}" onclick="startTutorPractice()">Alıştırmaya geç</button>
     <button class="btn sec" onclick="TS.exq=qFor(TS.id,Math.min(2,(SK[TS.id]?2:1)),new Set([TS.exq.q]),true)||TS.exq;TS.rev=false;render()">Başka bir örnek</button>`;

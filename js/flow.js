@@ -24,7 +24,7 @@ function quiz(){
   const opts=Z.opts.map((o,k)=>{
     let cls='';
     if(checked){if(o.i===q.a)cls='ok';else if(k===Z.sel)cls='no';else cls='dim'}else if(k===Z.pick)cls='pick';
-    return `<div class="opt ${cls}" role="button" tabindex="0" onclick="pickOpt(${k})"><span class="key">${k+1}</span><span>${q.tr?esc(o.t):wrap(o.t)}</span></div>`;
+    return `<div class="opt ${cls}" role="button" tabindex="0" onclick="pickOpt(${k})"><span class="key">${k+1}</span><span>${q.tr?mth(o.t):wrap(o.t)}</span></div>`;
   }).join('');
   const fillHtml=isFill?`<div class="fillbox ${checked?(Z.okMap[Z.i]?'ok':'no'):''}"><input id="fi" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cevabını yaz (örn. 12, −3, 5/4, 0.75)" value="${esc(Z.val||'')}" ${checked?'disabled':''} oninput="fillIn(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();event.stopPropagation();check()}"></div>${checked?'':'<p class="sm">Kesir ya da ondalık yazabilirsin. 1/2 ile 0.5 aynı sayılır.</p>'}`:'';
   const ready=isFill?!!(Z.val||'').trim():Z.pick!==null;
@@ -33,7 +33,7 @@ function quiz(){
     bottom=`<div class="bottom"><div class="in"><button class="btn" id="chk" style="margin:0" ${ready?'':'disabled'} onclick="check()">${nf?(!Z.dg&&Z.i===Z.list.length-1?'Bitir':'Sonraki'):'Kontrol et'}</button>${Z.dg?`<button class="btn sec" style="margin:8px 0 0" onclick="dgIdk()">Bilmiyorum, tahmin etmeyeceğim</button>`:''}</div></div>`;
   }else{
     const good=isFill?!!Z.okMap[Z.i]:Z.opts[Z.sel].i===q.a,wt=isFill?'':(q.w||[])[Z.opts[Z.sel].i];
-    const det=good?`<p>${esc(q.e)}</p>`:`<p><b>Doğru cevap:</b> ${esc(q.o[q.a])}</p>${wt?`<p><b>Seçtiğin neden olmaz:</b> ${esc(wt)}</p>`:''}<p><b>Çözüm:</b> ${esc(q.e)}</p>${q.r?`<p class="rule"><b>${SK[q.skill]?esc(SK[q.skill].tr):'Kural'}</b>${SK[q.skill]?'':': '+esc(q.r)}</p>`:''}`;
+    const det=good?`<p>${mth(q.e)}</p>`:`<p><b>Doğru cevap:</b> ${mth(q.o[q.a])}</p>${wt?`<p><b>Seçtiğin neden olmaz:</b> ${mth(wt)}</p>`:''}<p><b>Çözüm:</b> ${mth(q.e)}</p>${q.r?`<p class="rule"><b>${SK[q.skill]?esc(SK[q.skill].tr):'Kural'}</b>${SK[q.skill]?'':': '+esc(q.r)}</p>`:''}`;
     bottom=`<div class="bottom ${good?'ok':'no'}"><div class="in"><div class="gap">${face(Z.who||WH,Z.mood,60)}<div><b style="font-size:18px;color:${good?'var(--pri)':'var(--bad)'}">${good?'Doğru':'Yanlış'}</b><br><span>${Z.said}</span></div></div><div class="det">${det}${desmosHint(q,good)}</div>${challengeBtn(Z.list[Z.i])}<button class="rep" onclick="reportQ(this,Z.list[Z.i])">Soru hatalı mı?</button><button class="btn ${good?'':'bad'}" onclick="next()">${Z.tutor&&!good&&Z.tutor.redo&&Z.tutor.n<Z.tutor.max?'Aynı kalıptan bir tane daha':'Devam'}</button></div></div>`;
   }
   const sname=SK[q.skill]?SK[q.skill].name:'Vocabulary';
@@ -234,11 +234,11 @@ function mockReview(){
   const items=[];
   MK.mods.forEach((m,mi)=>m.list.forEach((q,i)=>{if(!m.ok[i])items.push({q,mi,i,v:(m.given||[])[i]})}));
   if(!items.length)return `<div class="card"><h3>Yanlışların</h3><p class="mut mt">Bu denemede yanlışın yok.</p></div>`;
-  const mine=(q,v)=>v==null?'boş bıraktın':q.t==='fill'?esc(String(v)):esc(q.o[v]);
-  const right=q=>q.t==='fill'?esc(String((q.ans||[''])[0])):esc(q.o[q.a]);
+  const mine=(q,v)=>v==null?'boş bıraktın':q.t==='fill'?esc(String(v)):mth(q.o[v]);
+  const right=q=>q.t==='fill'?esc(String((q.ans||[''])[0])):mth(q.o[q.a]);
   return `<div class="card"><h3>Yanlışların (${items.length})</h3><p class="sm mt">Bir soruya dokun, cevabını ve açıklamasını gör.</p>${items.map(x=>`<details class="mrev mt"><summary>Modül ${x.mi+1} · Soru ${x.i+1} · ${SK[x.q.skill]?SK[x.q.skill].name:''}</summary>
     ${x.q.p?`<div class="passage">${wrap(x.q.p)}</div>`:''}<p class="mt">${wrap(x.q.q)}</p>
-    <p class="sm mt"><b>Senin cevabın:</b> ${mine(x.q,x.v)}</p><p class="sm"><b>Doğru cevap:</b> ${right(x.q)}</p><p class="sm mt">${esc(x.q.e||'')}</p></details>`).join('')}</div>`;
+    <p class="sm mt"><b>Senin cevabın:</b> ${mine(x.q,x.v)}</p><p class="sm"><b>Doğru cevap:</b> ${right(x.q)}</p><p class="sm mt">${mth(x.q.e||'')}</p></details>`).join('')}</div>`;
 }
 /* ---- klavye (PC): sınav sırasında 1-4 şık, ok tuşları, F işaretle ---- */
 document.addEventListener('keydown',e=>{

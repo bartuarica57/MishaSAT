@@ -24,8 +24,14 @@ function dlesson(){
   return `<div class="top"><button class="x" onclick="go('tactics')" aria-label="Geri">${ico('back',24)}</button><span class="tag">Desmos dersi</span><span style="width:30px"></span></div>
   <div class="card gap"><div class="float">${cat('think',84)}</div><div class="bubble">${d.say}</div></div>
   <div class="card learn"><h2>${d.title}</h2><p class="mt">${d.what}</p><ol>${d.steps.map(s=>`<li>${s}</li>`).join('')}</ol>
-  <h3 class="mt">Desmos’a şunu yaz (dokununca kopyalanır)</h3>${d.type.map(t=>`<code class="kb" data-c="${esc(t)}" onclick="cp(this)">${esc(t)}</code>`).join('')}
+  <h3 class="mt">Desmos’a şunu yaz (dokununca kopyalanır)</h3><p class="sm">Tuşlara bastığın hâli (soldaki) ve Desmos’ta ekranda görünen hâli (altındaki):</p>${d.type.map(t=>`<code class="kb" data-c="${esc(t)}" onclick="cp(this)">${esc(t)}</code><div class="dshow">${dmShow(t)}</div>`).join('')}
   <div class="trbox"><b>Dikkat:</b> ${d.trap}</div></div>
   <a class="btn" href="https://www.desmos.com/calculator" target="_blank" rel="noopener">Desmos’u aç</a>
   ${d.type.every(x=>calcRow(x).k!=='err')?`<button class="btn sec" onclick="openCalc(DESMOS.find(x=>x.id==='${d.id}').type)">Hesap makinesinde dene</button>`:''}<button class="btn sec" onclick="startLesson('free','${d.skill}',0)">Bu konudan 8 soru çöz (Desmos açık dursun)</button>`;
+}
+
+// Desmos'a yazdığın metnin ekranda nasıl görüneceği: / kesir olur, ^ üs olur, sqrt kök olur, * çarpma işareti olur
+function dmShow(t){
+  const s=t.replace(/([0-9a-z)])-(?=[0-9a-z(])/g,'$1−').replace(/\s*([=+−~])\s*/g,' $1 ').trim();
+  return mth(s).replace(/\b([xy])([0-9])(?![0-9])/g,'$1<sub>$2</sub>');
 }

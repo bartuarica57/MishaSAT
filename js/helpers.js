@@ -8,7 +8,42 @@ function norm(w){
   for(const x of c)if(x!==w&&DICT[x])return x;
   return w;
 }
-const wrap=s=>esc(s).replace(/[A-Za-z]+(?:’[a-z]+)?/g,m=>m.length<3?m:`<span class="w" data-w="${m}">${m}</span>`);
+/* ---- matematik gösterimi ----
+   Kesirler pay/payda alt alta, üsler gerçek üst simge, kökler çizgili, × ÷ − ≤ ≥ ≠ π gerçek semboller.
+   Metin kodda "3/4", "x^2", "sqrt(5)", "4 * 7" gibi yazılır; ekranda gerçek matematik gibi görünür.
+   Düz Türkçe/İngilizce metinde (ör. "and/or", "km/h", "w/o") bir şey değişmez. */
+const _SUPM={'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁺':'+','⁻':'−','ⁿ':'n','ˣ':'x'};
+const _SUPR=/[⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿˣ]+/g;
+const _sup=t=>`<sup>${t}</sup>`;
+function _inl(x){   // kesrin pay/paydası ve benzeri küçük parçalar: üst simge ve kök
+  return x.replace(_SUPR,m=>_sup([...m].map(c=>_SUPM[c]).join('')))
+    .replace(/\^\(([^()]+)\)|\^(−?[0-9a-z]+)/g,(m,a,b)=>_sup(a||b))
+    .replace(/√(\d+(?:\.\d+)?|\([^()]+\)|[a-zπ])/g,(m,a)=>`<span class="rad">√<span class="rb">${a.replace(/^\(([^()]+)\)$/,'$1')}</span></span>`);
+}
+const _fr=(n,d)=>`<span class="fr"><span class="n">${_inl(n)}</span><span class="d">${_inl(d)}</span></span>`;
+function mathTok(t,P){   // t: kaçışlı metin, P: yer tutucu HTML listesi
+  const put=h=>{P.push(h);return '\uE000'+(P.length-1)+'\uE001'};
+  const mathy=/[=+−×÷≤≥]/.test(t);
+  t=t.replace(/&lt;=/g,'≤').replace(/&gt;=/g,'≥').replace(/!=/g,'≠').replace(/sqrt\(/g,'√(').replace(/(^|[^A-Za-z])pi(?![A-Za-z])/g,'$1π');
+  // çarpma: 4 * 7 ve 4 · 7 → 4 × 7 (sadece sayı, parantez ya da tek harf arasında)
+  t=t.replace(/([0-9)]|(?:^|[^A-Za-z])[a-z])\s?[*·]\s?(?=[0-9(]|[a-z](?![A-Za-z]))/g,'$1 × ');
+  // boşluklu bölme: 12 / 4 → 12 ÷ 4
+  t=t.replace(/([0-9)])\s\/\s(?=[0-9(])/g,'$1 ÷ ');
+  // kesirler (boşluksuz): (x+1)/(x−3), 3/4, 2x/5, x/y
+  t=t.replace(/\(([^()]+)\)\/(\([^()]+\)|\d+(?:\.\d+)?[a-zπ]?|[a-zπ])(?![A-Za-z0-9])/g,(m,a,b)=>put(_fr(a,b.replace(/^\(([^()]+)\)$/,'$1'))));
+  t=t.replace(/(^|[^A-Za-z0-9./)])(\d+(?:\.\d+)?[a-zπ]?|[a-zπ])\/(\([^()]+\)|\d+(?:\.\d+)?[a-zπ]?|[a-zπ])(?![A-Za-z0-9/(])/g,(m,pre,a,b)=>{
+    if(!/\d|\(/.test(a+b)&&!mathy)return m;               // x/y gibi harf-harf: sadece = ya da işlem işareti olan metinde
+    return pre+put(_fr(a,b.replace(/^\(([^()]+)\)$/,'$1')));
+  });
+  // üsler ve kökler
+  t=t.replace(_SUPR,m=>put(_sup([...m].map(c=>_SUPM[c]).join(''))));
+  t=t.replace(/\^\(([^()]+)\)|\^(−?[0-9a-z]+)/g,(m,a,b)=>put(_sup(a||b)));
+  t=t.replace(/√(\d+(?:\.\d+)?|\([^()]+\)|[a-zπ])/g,(m,a)=>put(`<span class="rad">√<span class="rb">${a.replace(/^\(([^()]+)\)$/,'$1')}</span></span>`));
+  return t;
+}
+const _unP=(t,P)=>{for(let k=0;k<4&&/\uE000/.test(t);k++)t=t.replace(/\uE000(\d+)\uE001/g,(_,i)=>P[i]);return t};   // iç içe yer tutucular (kök içinde üs) için tekrarlı
+const mth=s=>{const P=[];return _unP(mathTok(esc(s),P),P)};
+const wrap=s=>{const P=[];const t=mathTok(esc(s),P).replace(/[A-Za-z]+(?:’[a-z]+)?/g,m=>m.length<3?m:`<span class="w" data-w="${m}">${m}</span>`);return _unP(t,P)};
 let DC=null;
 function addVocab(k,raw,tr){const v=S.vocab[k]=S.vocab[k]||{w:k,tr,n:0,ok:0};v.n++;v.tr=tr;v.l=dictLang();save();return v.n}
 function showDict(raw,tr,note){

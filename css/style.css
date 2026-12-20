@@ -214,3 +214,9 @@ html.easy body{font-family:Verdana,Tahoma,'Trebuchet MS',system-ui,sans-serif;le
 /* deneme incelemesi ve sınav günü listesi */
 details.mrev{border-top:1px solid var(--line,#ddd);padding-top:8px}details.mrev summary{cursor:pointer;font-weight:700}
 label.chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer}label.chk input{margin-top:3px;width:20px;height:20px;flex:none}
+/* matematik gösterimi: kesir, üs, kök */
+.fr{display:inline-block;vertical-align:middle;text-align:center;margin:0 .18em;line-height:1.2;font-size:.95em}
+.fr>.n,.fr>.d{display:block;padding:0 .25em}.fr>.n{border-bottom:1.5px solid currentColor}
+sup{font-size:.72em;line-height:0;vertical-align:.5em}sub{font-size:.72em;line-height:0;vertical-align:-.3em}
+.rad{white-space:nowrap}.rad .rb{border-top:1.5px solid currentColor;padding:0 .12em;margin-left:-.04em}
+.dshow{font-size:1.2em;margin:2px 0 10px;padding:6px 10px;background:var(--pri-t);border-radius:10px;display:inline-block}

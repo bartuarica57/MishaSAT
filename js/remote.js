@@ -100,7 +100,7 @@ function examView(){
 function exQView(){
   const e=EX,q=e.qs[e.i],isFill=q.t==='fill',cur=e.ans[e.i],st=e.strike[e.i]||{};
   if(!isFill&&!e.opts[e.i])e.opts[e.i]=shuf(q.o.map((t,i)=>({t,i})));
-  const opts=isFill?'':e.opts[e.i].map((o,k)=>`<div class="opt ${o.i===cur?'pick':''} ${st[o.i]?'struck':''}" role="button" tabindex="0" onclick="exSel(${k})"><span class="key">${k+1}</span><span class="otx">${q.tr?esc(o.t):wrap(o.t)}</span><button class="elim" aria-label="Şıkkı ele" title="Şıkkı ele" onclick="event.stopPropagation();exStrike(${k})">${st[o.i]?'↺':'✕'}</button></div>`).join('');
+  const opts=isFill?'':e.opts[e.i].map((o,k)=>`<div class="opt ${o.i===cur?'pick':''} ${st[o.i]?'struck':''}" role="button" tabindex="0" onclick="exSel(${k})"><span class="key">${k+1}</span><span class="otx">${q.tr?mth(o.t):wrap(o.t)}</span><button class="elim" aria-label="Şıkkı ele" title="Şıkkı ele" onclick="event.stopPropagation();exStrike(${k})">${st[o.i]?'↺':'✕'}</button></div>`).join('');
   const fill=isFill?`<div class="fillbox"><input id="fi" type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Cevabını yaz (örn. 12, −3, 5/4, 0.75)" value="${esc(cur==null?'':String(cur))}" oninput="exFill(this)" onkeydown="if(event.key==='Enter'){event.preventDefault();exNext()}"></div><p class="sm">Kesir ya da ondalık yazabilirsin. 1/2 ile 0.5 aynı sayılır.</p>`:'';
   const pct=Math.round(e.ans.filter(v=>v!==null).length/e.n*100),last=e.i===e.n-1;
   return `<div style="padding-bottom:100px"><div class="top"><button class="x" onclick="exQuit()" aria-label="Çık">${ico('x',24)}</button><div class="bar" style="flex:1"><i style="width:${pct}%"></i></div><span class="timer" id="tm">${fmt(exLeft(e))}</span></div>
@@ -298,7 +298,7 @@ function rexamView(){
 }
 function rxResView(banner){
   const r=RC.res,row=(l,x)=>x?`<div class="row mt"><span>${l}</span><b>${x.lo}–${x.hi}</b></div>`:'';
-  const miss=(r.miss||[]).slice(0,10).map(q=>`<div class="card flat"><p>${wrap(q.q)}</p><p class="sm mt"><b>Doğru cevap:</b> ${esc(q.t==='fill'?(q.ans||[''])[0]:q.o[q.a])}</p><p class="sm mt">${esc(q.e||'')}</p></div>`).join('');
+  const miss=(r.miss||[]).slice(0,10).map(q=>`<div class="card flat"><p>${wrap(q.q)}</p><p class="sm mt"><b>Doğru cevap:</b> ${(q.t==='fill'?esc((q.ans||[''])[0]):mth(q.o[q.a]))}</p><p class="sm mt">${mth(q.e||'')}</p></div>`).join('');
   return `<div class="center mt"><div class="tada" style="display:flex;justify-content:center">${bear('proud',130)}</div><h1 class="mt">Deneme bitti</h1></div>${banner}
   <div class="card center mt"><span class="tag">Tahmini toplam</span><div class="score">${r.tot?r.tot[0]+'–'+r.tot[1]:'—'}</div><p class="sm">Bu, kaba bir tahmindir. Gerçek SAT puanı değildir.</p></div>
   <div class="card"><h3>Bölümler</h3>${row('Reading &amp; Writing',r.sc.RW)}${row('Math',r.sc.M)}${r.mods.map((m,i)=>`<div class="row mt"><span class="sm">Modül ${i+1} · ${secName(m.sec)} · ${m.mode==='mix'?'karışık':m.mode==='hard'?'zor':'kolay'}</span><b>${m.ok}/${m.n}</b></div>`).join('')}</div>

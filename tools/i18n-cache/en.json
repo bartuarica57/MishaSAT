@@ -3035,5 +3035,6 @@
  "Bilgisayarda “QR kodu göster”e bastıysan telefonunla kodu okut ya da buraya yaz:": "If you pressed “Show QR code” on the computer, scan it with your phone or type the code here:",
  "Bu aralıkta +": "Over this span +",
  "Bu aralıkta": "Over this span",
- "Son {17} denemenin tahmini orta puanı.": "Estimated average score of your last {17} mock tests."
+ "Son {17} denemenin tahmini orta puanı.": "Estimated average score of your last {17} mock tests.",
+ "Tuşlara bastığın hâli (soldaki) ve Desmos’ta ekranda görünen hâli (altındaki):": "What you type (left) and how it looks on screen in Desmos (below):"
 }

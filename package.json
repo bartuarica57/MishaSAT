@@ -5,7 +5,7 @@
   "description": "Misha SAT: gamified SAT prep (web + Android/iOS via Capacitor)",
   "license": "MIT",
   "scripts": {
-    "test": "node tools/e2e.js && node tools/e2e-remote.js && node tools/e2e-xfer.js && node tools/e2e-sw.js && node tools/e2e-lines.js && node tools/audit.js && node tools/i18n-check.js",
+    "test": "node tools/e2e.js && node tools/e2e-remote.js && node tools/e2e-xfer.js && node tools/e2e-sw.js && node tools/e2e-lines.js && node tools/e2e-math.js && node tools/audit.js && node tools/i18n-check.js",
     "build:web": "node tools/build-web.js",
     "sync": "npm run build:web && cap sync",
     "android": "npm run sync && cap open android",

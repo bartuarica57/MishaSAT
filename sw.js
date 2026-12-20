@@ -1,4 +1,4 @@
-const CACHE='misha-v23';
+const CACHE='misha-v24';
 const FILES=['./','index.html','manifest.webmanifest','icon.svg','css/style.css',
  'data/dict.js','data/dict2.js','data/unis.js','data/skills.js','data/gen_a.js','data/gen_b.js','data/gen_c.js','data/tpl.js','data/tpl_m1.js','data/tpl_m2.js','data/tpl_m3.js','data/tpl_m4.js','data/tpl_m5.js','data/tpl_r1.js','data/tpl_r2.js','data/tpl_r3.js','data/tpl_r4.js','data/tpl_r5.js','data/q_legacy.js','data/q_rw.js','data/q_rw2.js','data/q_rw3.js','data/lines.js','data/tactics.js','data/desmos_tips.js','data/i18n.js','data/i18n_content.en.js','data/i18n_content.ru.js','js/i18n.js','js/native.js','js/tactics.js','js/about.js','js/personal.js','js/daily.js','js/stats.js','js/social.js','js/calc.js','js/remote.js','js/transfer.js','vendor/qrcode.js','vendor/peerjs.min.js',
  'js/icons.js','js/mascot.js','js/engine.js','js/helpers.js','js/views.js','js/tutor.js','js/flow.js'];
