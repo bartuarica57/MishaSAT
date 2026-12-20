@@ -4,6 +4,8 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ## Unreleased
 
+## 0.9.3 (2026-12-20)
+
 ### Added
 - **New mascots:** Misha and Pamuk redrawn with gradients, outlines and a consistent style guide. 16 expressions for Misha and 11 for Pamuk (new: smug, cheer, sweat, surprised, sleepy, worried), eye blink animation, and rank accessories for Misha (gold badge, scarf stripes, medal, sparkles). Preview page: `docs/maskotlar.html` (`node tools/gallery.js`)
 - **Mascot lines rewritten:** the jokes are gone. Misha now teases (about behavior and results, never about the person) and Pamuk makes gentle references to student life, SAT culture and apps. Written in Turkish, English and Russian, with a university-specific line for each of the nine featured universities

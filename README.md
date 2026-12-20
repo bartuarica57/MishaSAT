@@ -6,15 +6,17 @@
 
 A free app for studying for the digital SAT. It runs in a browser and as an Android app, works offline, and has no accounts, ads or tracking.
 
-You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also joke about your streak when you skip a day.
+You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also tease you about your streak when you skip a day.
 
 <!-- latest:start -->
-**Latest release: [v0.9.1](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.1)**
+**Latest release: [v0.9.3](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.3)** (2026-12-20)
 
-- Android app with one-click APK download and local notifications
-- Deeper personalisation: current score, study time, a motivation line
-- Daily question with a shareable result, weekly summary, streak sharing
-- English translation, optional visit counter, repo automation
+- Mock tests are solved on a computer, like the real digital SAT: flag questions, eliminate choices, review screen, per-module timer. Your phone can follow along as a companion
+- Transfer your progress between devices with a QR code
+- The Android app downloads new versions in the background
+- Redrawn mascots with more expressions, and new teasing and reference-style lines in Turkish, English and Russian
+- After a mock test: a review of every missed question and a score curve
+- English translation complete, Russian started
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 <!-- latest:end -->
@@ -33,13 +35,13 @@ Full list: [CHANGELOG.md](CHANGELOG.md)
 
 ## What it does
 
-There are 39 skills in four stages, Math and Reading & Writing mixed according to your target. Each skill has a short lesson, then practice. You can only move on after answering enough questions correctly, and topics you keep missing get a repair unit added to your path. A diagnostic test at the start skips what you already know. Later there are timed mock tests that follow the real two-module format, a mistake book, a word book (tap any English word), and private lessons where Misha solves an example step by step.
+There are 39 skills in four stages, Math and Reading & Writing mixed according to your target. Each skill has a short lesson, then practice. You can only move on after answering enough questions correctly, and topics you keep missing get a repair unit added to your path. A diagnostic test at the start skips what you already know. Later there are timed mock tests that follow the real two-module format and are solved on a computer, as on the real exam (your phone can follow along as a companion), a mistake book, a word book (tap any English word), and private lessons where Misha solves an example step by step.
 
 The Tactics tab has nine Desmos lessons and a list of test-taking tactics. Everything is stored on your device.
 
 ## Status
 
-Turkish is complete. English is partly translated and Russian only has the menus so far, so some explanations still show up in Turkish. Translation is the biggest open job, see [CONTRIBUTING.md](CONTRIBUTING.md).
+Turkish and English are complete. Russian has the menus, the mascot lines and about a tenth of the lessons so far, so some explanations still show up in Turkish. Translation is the biggest open job, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 The questions are original, not real SAT questions, and a few are probably wrong. Score estimates are rough guides, not predictions. If you find a bad question, please open an issue. This project is not affiliated with College Board. SAT is their trademark, and Desmos belongs to Desmos Studio.
 
@@ -61,11 +63,11 @@ No framework and no build step for the web version: plain JavaScript files loade
 
 ## Roadmap
 
-Finish the English and Russian translation, an offline Russian word list, keyboard shortcuts on desktop, an iOS build. The list of starter tasks is in [docs/good-first-issues.md](docs/good-first-issues.md).
+Finish the Russian translation, an offline Russian word list, spaced repetition for the mistake book, an iOS build. The list of starter tasks is in [docs/good-first-issues.md](docs/good-first-issues.md).
 
 ## Help wanted
 
-Translating English and Russian, finding wrong questions, adding university profiles, writing more Desmos lessons, and an iOS build (needs a Mac). Small pull requests are easiest to review.
+Translating Russian, finding wrong questions, adding university profiles, writing more Desmos lessons, and an iOS build (needs a Mac). Small pull requests are easiest to review.
 
 ## Thanks
 
