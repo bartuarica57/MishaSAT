@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:r-tense:1:468222",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEvery morning, Omar ___ to school.",
+  "o": [
+   "walks",
+   "walked",
+   "will walk",
+   "walking"
+  ],
+  "a": 0,
+  "e": "“Every morning” düzenli bir alışkanlık: simple present → “walks”.",
+  "w": [
+   "",
+   "“Every morning” alışkanlığı anlatır; geçmiş zaman uymaz.",
+   "Alışkanlık için gelecek zaman kullanılmaz.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:476141",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIn 1999, the students ___ its findings.",
+  "o": [
+   "published",
+   "have published",
+   "will publish",
+   "publish"
+  ],
+  "a": 0,
+  "e": "“In 1999” bitmiş ve belirli bir geçmiş zaman: simple past → “published”.",
+  "w": [
+   "",
+   "“In 1999” bitmiş, belirli bir zamandır; present perfect kullanılmaz.",
+   "“In 1999” geçmiş; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:484060",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIn 2003, the company ___ an unknown species.",
+  "o": [
+   "discovered",
+   "has discovered",
+   "will discover",
+   "discovers"
+  ],
+  "a": 0,
+  "e": "“In 2003” bitmiş ve belirli bir geçmiş zaman: simple past → “discovered”.",
+  "w": [
+   "",
+   "“In 2003” bitmiş, belirli bir zamandır; present perfect kullanılmaz.",
+   "“In 2003” geçmiş; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:491979",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIn 1998, the students ___ a more efficient engine.",
+  "o": [
+   "designed",
+   "have designed",
+   "will design",
+   "design"
+  ],
+  "a": 0,
+  "e": "“In 1998” bitmiş ve belirli bir geçmiş zaman: simple past → “designed”.",
+  "w": [
+   "",
+   "“In 1998” bitmiş, belirli bir zamandır; present perfect kullanılmaz.",
+   "“In 1998” geçmiş; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:499898",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nYesterday, Elena ___ the garden.",
+  "o": [
+   "watered",
+   "waters",
+   "will water",
+   "has watered"
+  ],
+  "a": 0,
+  "e": "“Yesterday” belirli bir geçmiş zaman: simple past → “watered”.",
+  "w": [
+   "",
+   "“Yesterday” geçmişi gösterir; şimdiki zaman uymaz.",
+   "“Yesterday” geçmiş; gelecek zaman uymaz.",
+   "Belirli bir geçmiş zamanla present perfect kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:507817",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nLast winter, the researchers ___ a more efficient engine.",
+  "o": [
+   "designed",
+   "have designed",
+   "will design",
+   "design"
+  ],
+  "a": 0,
+  "e": "“Last winter” bitmiş ve belirli bir geçmiş zaman: simple past. Doğru: “designed” (simple past).",
+  "w": [
+   "",
+   "“Last winter” bitmiş, belirli bir zamandır; present perfect belirli geçmiş zamanla kullanılmaz.",
+   "“Last” geçmişe işaret eder; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:523655",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nYesterday, Mei ___ the cat.",
+  "o": [
+   "fed",
+   "feeds",
+   "will feed",
+   "has fed"
+  ],
+  "a": 0,
+  "e": "“Yesterday” belirli bir geçmiş zaman: simple past → “fed”.",
+  "w": [
+   "",
+   "“Yesterday” geçmişi gösterir; şimdiki zaman uymaz.",
+   "“Yesterday” geçmiş; gelecek zaman uymaz.",
+   "Belirli bir geçmiş zamanla present perfect kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:531574",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEvery morning, Maya ___ to school.",
+  "o": [
+   "walks",
+   "walked",
+   "will walk",
+   "walking"
+  ],
+  "a": 0,
+  "e": "“Every morning” düzenli bir alışkanlık: simple present → “walks”.",
+  "w": [
+   "",
+   "“Every morning” alışkanlığı anlatır; geçmiş zaman uymaz.",
+   "Alışkanlık için gelecek zaman kullanılmaz.",
+   "Çekimli fiil gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:539493",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2006, the research team ___ a new study.",
+  "o": [
+   "has begun",
+   "began",
+   "will begin",
+   "begins"
+  ],
+  "a": 0,
+  "e": "“Since 2006” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has begun” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:547412",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2019, the city council ___ its findings.",
+  "o": [
+   "has published",
+   "published",
+   "will publish",
+   "publishes"
+  ],
+  "a": 0,
+  "e": "“Since 2019” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has published” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:555331",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIn 1998, the research team ___ its findings.",
+  "o": [
+   "published",
+   "has published",
+   "will publish",
+   "publishes"
+  ],
+  "a": 0,
+  "e": "“In 1998” bitmiş ve belirli bir geçmiş zaman: simple past → “published”.",
+  "w": [
+   "",
+   "“In 1998” bitmiş, belirli bir zamandır; present perfect kullanılmaz.",
+   "“In 1998” geçmiş; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:571169",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIn 1994, the students ___ its findings.",
+  "o": [
+   "published",
+   "have published",
+   "will publish",
+   "publish"
+  ],
+  "a": 0,
+  "e": "“In 1994” bitmiş ve belirli bir geçmiş zaman: simple past → “published”.",
+  "w": [
+   "",
+   "“In 1994” bitmiş, belirli bir zamandır; present perfect kullanılmaz.",
+   "“In 1994” geçmiş; gelecek zaman uyuşmaz.",
+   "Zaman ifadesi geçmiş; simple present uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:579088",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2013, the museum ___ a stricter safety rule.",
+  "o": [
+   "has introduced",
+   "introduced",
+   "will introduce",
+   "introduces"
+  ],
+  "a": 0,
+  "e": "“Since 2013” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has introduced” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:587007",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2015, the museum ___ a new study.",
+  "o": [
+   "has begun",
+   "began",
+   "will begin",
+   "begins"
+  ],
+  "a": 0,
+  "e": "“Since 2015” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has begun” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:594926",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2016, the city council ___ a leading role in the project.",
+  "o": [
+   "has taken",
+   "took",
+   "will take",
+   "takes"
+  ],
+  "a": 0,
+  "e": "“Since 2016” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has taken” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:610764",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2007, the engineers ___ a more efficient engine.",
+  "o": [
+   "have designed",
+   "designed",
+   "will design",
+   "design"
+  ],
+  "a": 0,
+  "e": "“Since 2007” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “have designed” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:626602",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nYesterday, Leo ___ the weather forecast.",
+  "o": [
+   "checked",
+   "checks",
+   "will check",
+   "has checked"
+  ],
+  "a": 0,
+  "e": "“Yesterday” belirli bir geçmiş zaman: simple past → “checked”.",
+  "w": [
+   "",
+   "“Yesterday” geçmişi gösterir; şimdiki zaman uymaz.",
+   "“Yesterday” geçmiş; gelecek zaman uymaz.",
+   "Belirli bir geçmiş zamanla present perfect kullanılmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:634521",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2009, the engineers ___ the renovation.",
+  "o": [
+   "have completed",
+   "completed",
+   "will complete",
+   "complete"
+  ],
+  "a": 0,
+  "e": "“Since 2009” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “have completed” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:642440",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2009, the company ___ a new location for the festival.",
+  "o": [
+   "has chosen",
+   "chose",
+   "will choose",
+   "chooses"
+  ],
+  "a": 0,
+  "e": "“Since 2009” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has chosen” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
+  "id": "g:r-tense:1:650359",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSince 2003, the city council ___ a recycling program.",
+  "o": [
+   "has launched",
+   "launched",
+   "will launch",
+   "launches"
+  ],
+  "a": 0,
+  "e": "“Since 2003” geçmişte başlayıp şimdiye uzanan bir süreç belirtir: present perfect. Doğru: “has launched” (present perfect (has/have + V3)).",
+  "w": [
+   "",
+   "“Since” geçmişte başlayıp şimdiye uzanan süreci anlatır; basit geçmiş zaman bunu karşılamaz.",
+   "“Since” geçmişten gelir; gelecek zaman uyuşmaz.",
+   "“Since” ile süreç vurgusu için present perfect gerekir; simple present yetmez."
+  ]
+ },
+ {
   "id": "g:r-tense:2:8921",
   "skill": "r-tense",
   "sec": "RW",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:r-tense:2:460304",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy 2040, the museum ___ an unknown species.",
+  "o": [
+   "will have discovered",
+   "has discovered",
+   "had discovered",
+   "will discover"
+  ],
+  "a": 0,
+  "e": "“By 2040” gelecekte bir noktaya kadar tamamlanmayı belirtir: will have + V3 → “will have discovered”.",
+  "w": [
+   "",
+   "“By 2040” gelecekteki bir tarihtir; present perfect uymaz.",
+   "Past perfect geçmişi anlatır; “by 2040” gelecek.",
+   "“By + gelecek tarih” bitmişliği vurgular: future perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:468223",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the guests arrived, Mei ___ to school.",
+  "o": [
+   "had walked",
+   "having walked",
+   "has walked",
+   "will walk"
+  ],
+  "a": 0,
+  "e": "Misafirler gelmeden önce biten eylem: past perfect → “had walked”.",
+  "w": [
+   "",
+   "Çekimli fiil gerekir; “having + V3” tek başına yüklem olamaz.",
+   "Geçmişteki bir an için present perfect uymaz.",
+   "“Arrived” geçmiş; gelecek zaman uymaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:484061",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRight now, Maya ___ the cat.",
+  "o": [
+   "is feeding",
+   "fed",
+   "will feed",
+   "feeds"
+  ],
+  "a": 0,
+  "e": "“Right now” süren eylem: present continuous → “is feeding”.",
+  "w": [
+   "",
+   "“Right now” şu anı gösterir; geçmiş zaman uymaz.",
+   "“Right now” gelecek değil, şimdiyi gösterir.",
+   "Şu an devam eden eylem için present continuous gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:491980",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext year, the museum ___ its annual data.",
+  "o": [
+   "will release",
+   "released",
+   "has released",
+   "had released"
+  ],
+  "a": 0,
+  "e": "“Next year” gelecek zaman belirtir: will + fiil. Doğru: “will release” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:499899",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext month, local volunteers ___ a new study.",
+  "o": [
+   "will begin",
+   "began",
+   "have begun",
+   "had begun"
+  ],
+  "a": 0,
+  "e": "“Next month” gelecek zaman belirtir: will + fiil. Doğru: “will begin” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:515737",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the guests arrived, Leo ___ the fence.",
+  "o": [
+   "had painted",
+   "having painted",
+   "has painted",
+   "will paint"
+  ],
+  "a": 0,
+  "e": "Misafirler gelmeden önce biten eylem: past perfect → “had painted”.",
+  "w": [
+   "",
+   "Çekimli fiil gerekir; “having + V3” tek başına yüklem olamaz.",
+   "Geçmişteki bir an için present perfect uymaz.",
+   "“Arrived” geçmiş; gelecek zaman uymaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:523656",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext spring, the company ___ a course on local history.",
+  "o": [
+   "will teach",
+   "taught",
+   "has taught",
+   "had taught"
+  ],
+  "a": 0,
+  "e": "“Next spring” gelecek zaman belirtir: will + fiil. Doğru: “will teach” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:531575",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSo far this month, Priya ___ the cat three times.",
+  "o": [
+   "has fed",
+   "fed",
+   "will feed",
+   "feeds"
+  ],
+  "a": 0,
+  "e": "“So far this month” şu ana kadarki dönem: present perfect → “has fed”.",
+  "w": [
+   "",
+   "“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.",
+   "“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.",
+   "“So far” ile present perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:539494",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSo far this month, Diego ___ the kitchen three times.",
+  "o": [
+   "has cleaned",
+   "cleaned",
+   "will clean",
+   "cleans"
+  ],
+  "a": 0,
+  "e": "“So far this month” şu ana kadarki dönem: present perfect → “has cleaned”.",
+  "w": [
+   "",
+   "“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.",
+   "“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.",
+   "“So far” ile present perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:555332",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRight now, Priya ___ the fence.",
+  "o": [
+   "is painting",
+   "painted",
+   "will paint",
+   "paints"
+  ],
+  "a": 0,
+  "e": "“Right now” süren eylem: present continuous → “is painting”.",
+  "w": [
+   "",
+   "“Right now” şu anı gösterir; geçmiş zaman uymaz.",
+   "“Right now” gelecek değil, şimdiyi gösterir.",
+   "Şu an devam eden eylem için present continuous gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:563251",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSo far this month, Diego ___ to school three times.",
+  "o": [
+   "has walked",
+   "walked",
+   "will walk",
+   "walks"
+  ],
+  "a": 0,
+  "e": "“So far this month” şu ana kadarki dönem: present perfect → “has walked”.",
+  "w": [
+   "",
+   "“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.",
+   "“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.",
+   "“So far” ile present perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:579089",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSo far this month, Jamal ___ the weather forecast three times.",
+  "o": [
+   "has checked",
+   "checked",
+   "will check",
+   "checks"
+  ],
+  "a": 0,
+  "e": "“So far this month” şu ana kadarki dönem: present perfect → “has checked”.",
+  "w": [
+   "",
+   "“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.",
+   "“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.",
+   "“So far” ile present perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:602846",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nSo far this month, Leo ___ to school three times.",
+  "o": [
+   "has walked",
+   "walked",
+   "will walk",
+   "walks"
+  ],
+  "a": 0,
+  "e": "“So far this month” şu ana kadarki dönem: present perfect → “has walked”.",
+  "w": [
+   "",
+   "“So far this month” şu ana uzanan bir süreç; basit geçmiş uymaz.",
+   "“So far” geçmişten şimdiye bakar; gelecek zaman uymaz.",
+   "“So far” ile present perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:610765",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy 2040, the researchers ___ a new research station.",
+  "o": [
+   "will have built",
+   "have built",
+   "had built",
+   "will build"
+  ],
+  "a": 0,
+  "e": "“By 2040” gelecekte bir noktaya kadar tamamlanmayı belirtir: will have + V3 → “will have built”.",
+  "w": [
+   "",
+   "“By 2040” gelecekteki bir tarihtir; present perfect uymaz.",
+   "Past perfect geçmişi anlatır; “by 2040” gelecek.",
+   "“By + gelecek tarih” bitmişliği vurgular: future perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:618684",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRight now, Priya ___ the garden.",
+  "o": [
+   "is watering",
+   "watered",
+   "will water",
+   "waters"
+  ],
+  "a": 0,
+  "e": "“Right now” süren eylem: present continuous → “is watering”.",
+  "w": [
+   "",
+   "“Right now” şu anı gösterir; geçmiş zaman uymaz.",
+   "“Right now” gelecek değil, şimdiyi gösterir.",
+   "Şu an devam eden eylem için present continuous gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:626603",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRight now, Mei ___ the cat.",
+  "o": [
+   "is feeding",
+   "fed",
+   "will feed",
+   "feeds"
+  ],
+  "a": 0,
+  "e": "“Right now” süren eylem: present continuous → “is feeding”.",
+  "w": [
+   "",
+   "“Right now” şu anı gösterir; geçmiş zaman uymaz.",
+   "“Right now” gelecek değil, şimdiyi gösterir.",
+   "Şu an devam eden eylem için present continuous gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:634522",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy 2034, the researchers ___ the renovation.",
+  "o": [
+   "will have completed",
+   "have completed",
+   "had completed",
+   "will complete"
+  ],
+  "a": 0,
+  "e": "“By 2034” gelecekte bir noktaya kadar tamamlanmayı belirtir: will have + V3 → “will have completed”.",
+  "w": [
+   "",
+   "“By 2034” gelecekteki bir tarihtir; present perfect uymaz.",
+   "Past perfect geçmişi anlatır; “by 2034” gelecek.",
+   "“By + gelecek tarih” bitmişliği vurgular: future perfect gerekir."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:642441",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the guests arrived, Jamal ___ the garden.",
+  "o": [
+   "had watered",
+   "having watered",
+   "has watered",
+   "will water"
+  ],
+  "a": 0,
+  "e": "Misafirler gelmeden önce biten eylem: past perfect → “had watered”.",
+  "w": [
+   "",
+   "Çekimli fiil gerekir; “having + V3” tek başına yüklem olamaz.",
+   "Geçmişteki bir an için present perfect uymaz.",
+   "“Arrived” geçmiş; gelecek zaman uymaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:650360",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext spring, the students ___ a leading role in the project.",
+  "o": [
+   "will take",
+   "took",
+   "have taken",
+   "had taken"
+  ],
+  "a": 0,
+  "e": "“Next spring” gelecek zaman belirtir: will + fiil. Doğru: “will take” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:2:658279",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nRight now, Diego ___ to school.",
+  "o": [
+   "is walking",
+   "walked",
+   "will walk",
+   "walks"
+  ],
+  "a": 0,
+  "e": "“Right now” süren eylem: present continuous → “is walking”.",
+  "w": [
+   "",
+   "“Right now” şu anı gösterir; geçmiş zaman uymaz.",
+   "“Right now” gelecek değil, şimdiyi gösterir.",
+   "Şu an devam eden eylem için present continuous gerekir."
+  ]
+ },
+ {
   "id": "g:r-tense:3:8922",
   "skill": "r-tense",
   "sec": "RW",
@@ -3147,6 +3987,426 @@
    "İki geçmiş eylem arasında sıralama vurgusu var; önce biten eylem için past perfect gerekir.",
    "Present perfect geçmişteki bir anı referans alamaz.",
    "“Arrived” geçmiş; gelecek zaman uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:967121",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the guests arrived, the museum ___ an unknown species.",
+  "o": [
+   "had discovered",
+   "discovered",
+   "has discovered",
+   "will discover"
+  ],
+  "a": 0,
+  "e": "“By the time … arrived” der ki: gelişten önce biten eylem. Önce biten eylem past perfect olur. Doğru: “had discovered” (past perfect (had + V3)).",
+  "w": [
+   "",
+   "İki geçmiş eylem arasında sıralama vurgusu var; önce biten eylem için past perfect gerekir.",
+   "Present perfect geçmişteki bir anı referans alamaz.",
+   "“Arrived” geçmiş; gelecek zaman uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:998797",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext week, the research team ___ a leading role in the project.",
+  "o": [
+   "will take",
+   "took",
+   "has taken",
+   "had taken"
+  ],
+  "a": 0,
+  "e": "“Next week” gelecek zaman belirtir: will + fiil. Doğru: “will take” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1046311",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the company ___ an unknown species, funding will begin next week.",
+  "o": [
+   "discovers",
+   "will discover",
+   "would discover",
+   "discovered"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “discovers” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1070068",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the company ___ a leading role in the project, funding will begin next week.",
+  "o": [
+   "takes",
+   "will take",
+   "would take",
+   "took"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “takes” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1093825",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the guests arrived, the city council ___ a more efficient engine.",
+  "o": [
+   "had designed",
+   "designed",
+   "has designed",
+   "will design"
+  ],
+  "a": 0,
+  "e": "“By the time … arrived” der ki: gelişten önce biten eylem. Önce biten eylem past perfect olur. Doğru: “had designed” (past perfect (had + V3)).",
+  "w": [
+   "",
+   "İki geçmiş eylem arasında sıralama vurgusu var; önce biten eylem için past perfect gerekir.",
+   "Present perfect geçmişteki bir anı referans alamaz.",
+   "“Arrived” geçmiş; gelecek zaman uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1117582",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext spring, the company ___ the migration patterns.",
+  "o": [
+   "will record",
+   "recorded",
+   "has recorded",
+   "had recorded"
+  ],
+  "a": 0,
+  "e": "“Next spring” gelecek zaman belirtir: will + fiil. Doğru: “will record” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1141339",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the reporters arrived, the researchers ___ the migration patterns.",
+  "o": [
+   "had recorded",
+   "recorded",
+   "have recorded",
+   "will record"
+  ],
+  "a": 0,
+  "e": "“By the time … arrived” der ki: gelişten önce biten eylem. Önce biten eylem past perfect olur. Doğru: “had recorded” (past perfect (had + V3)).",
+  "w": [
+   "",
+   "İki geçmiş eylem arasında sıralama vurgusu var; önce biten eylem için past perfect gerekir.",
+   "Present perfect geçmişteki bir anı referans alamaz.",
+   "“Arrived” geçmiş; gelecek zaman uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1157177",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the students ___ a more efficient engine, funding will begin next week.",
+  "o": [
+   "design",
+   "will design",
+   "would design",
+   "designed"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “design” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1180934",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext year, the engineers ___ its findings.",
+  "o": [
+   "will publish",
+   "published",
+   "have published",
+   "had published"
+  ],
+  "a": 0,
+  "e": "“Next year” gelecek zaman belirtir: will + fiil. Doğru: “will publish” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1204691",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the students ___ a recycling program, funding will begin next week.",
+  "o": [
+   "launch",
+   "will launch",
+   "would launch",
+   "launched"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “launch” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1268043",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the engineers ___ the contract earlier, the launch would have gone smoothly.",
+  "o": [
+   "had reviewed",
+   "reviewed",
+   "would review",
+   "have reviewed"
+  ],
+  "a": 0,
+  "e": "“Would have gone” sonucu, geçmişte gerçekleşmemiş koşulu gösterir. If cümleciği past perfect olur: “had reviewed”.",
+  "w": [
+   "",
+   "Üçüncü tip koşulda (would have + V3) if cümleciği past perfect alır.",
+   "If cümleciğinde “would” kullanılmaz.",
+   "If cümleciği “had + V3” olmalı."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1291800",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext year, the city council ___ a recycling program.",
+  "o": [
+   "will launch",
+   "launched",
+   "has launched",
+   "had launched"
+  ],
+  "a": 0,
+  "e": "“Next year” gelecek zaman belirtir: will + fiil. Doğru: “will launch” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1299719",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext spring, the museum ___ samples from the river.",
+  "o": [
+   "will collect",
+   "collected",
+   "has collected",
+   "had collected"
+  ],
+  "a": 0,
+  "e": "“Next spring” gelecek zaman belirtir: will + fiil. Doğru: “will collect” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1394747",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nNext spring, the researchers ___ samples from the river.",
+  "o": [
+   "will collect",
+   "collected",
+   "have collected",
+   "had collected"
+  ],
+  "a": 0,
+  "e": "“Next spring” gelecek zaman belirtir: will + fiil. Doğru: “will collect” (gelecek zaman (will + fiil)).",
+  "w": [
+   "",
+   "“Next” geleceğe işaret eder; geçmiş zaman uyuşmaz.",
+   "“Next” ile present perfect uyuşmaz.",
+   "Past perfect geçmişi anlatır; “next” gelecek."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1481856",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf local volunteers ___ the renovation, funding will begin next week.",
+  "o": [
+   "complete",
+   "will complete",
+   "would complete",
+   "completed"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “complete” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1537289",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the students ___ a new study, funding will begin next week.",
+  "o": [
+   "begin",
+   "will begin",
+   "would begin",
+   "began"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “begin” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1545208",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the museum ___ samples from the river, funding will begin next week.",
+  "o": [
+   "collects",
+   "will collect",
+   "would collect",
+   "collected"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “collects” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1576884",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBy the time the visitors arrived, the research team ___ a new research station.",
+  "o": [
+   "had built",
+   "built",
+   "has built",
+   "will build"
+  ],
+  "a": 0,
+  "e": "“By the time … arrived” der ki: gelişten önce biten eylem. Önce biten eylem past perfect olur. Doğru: “had built” (past perfect (had + V3)).",
+  "w": [
+   "",
+   "İki geçmiş eylem arasında sıralama vurgusu var; önce biten eylem için past perfect gerekir.",
+   "Present perfect geçmişteki bir anı referans alamaz.",
+   "“Arrived” geçmiş; gelecek zaman uyuşmaz."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1592722",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the researchers ___ a leading role in the project, funding will begin next week.",
+  "o": [
+   "take",
+   "will take",
+   "would take",
+   "took"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “take” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
+  ]
+ },
+ {
+  "id": "g:r-tense:3:1600641",
+  "skill": "r-tense",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nIf the researchers ___ an unknown species, funding will begin next week.",
+  "o": [
+   "discover",
+   "will discover",
+   "would discover",
+   "discovered"
+  ],
+  "a": 0,
+  "e": "Gerçek koşul cümlesinde (If + present, … will …) if cümleciği simple present alır. Doğru: “discover” (simple present).",
+  "w": [
+   "",
+   "If cümleciğinde gelecek zaman (will) kullanılmaz; şimdiki zaman kullanılır.",
+   "“would” sonuç cümleciğinde “will” ile karışır; bu kalıpta yanlış.",
+   "Ana cümle gelecek (will begin); if cümleciği geçmişe kayarsa zaman uyumu bozulur."
   ]
  }
 ]

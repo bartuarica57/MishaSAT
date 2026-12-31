@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-frac:1:412789",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 2/20 expressed as a percent?",
+  "o": [
+   "10%",
+   "1%",
+   "5%",
+   "0.1%"
+  ],
+  "a": 0,
+  "e": "2/20 = 0.1. 100 ile çarp: %10.",
+  "w": [
+   "",
+   "Ondalığı yanlış kaydırmışsın.",
+   "Payı hesaba katmamışsın.",
+   "100 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:428627",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 2/3 + 3/4 in simplest form?",
+  "o": [
+   "17/12",
+   "5/7",
+   "5/12",
+   "17/7"
+  ],
+  "a": 0,
+  "e": "Ortak payda 12: 8/12 + 9/12 = 17/12.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı toplamışsın; ortak payda gerekir.",
+   "Ortak paydada payları dönüştürmemişsin.",
+   "Paydaları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:444465",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/25 written as a decimal?",
+  "o": [
+   "0.04",
+   "25",
+   "0.4",
+   "0.96"
+  ],
+  "a": 0,
+  "e": "Payı paydaya böl: 1 ÷ 25 = 0.04.",
+  "w": [
+   "",
+   "Payı ve paydayı ters yazmışsın.",
+   "Ondalık noktayı yanlış yerleştirmişsin.",
+   "Tümleyen kesri vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:452384",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 4 × 0.3?",
+  "o": [
+   "1.2",
+   "12",
+   "0.12",
+   "4.3"
+  ],
+  "a": 0,
+  "e": "0.3 = 3/10 olduğundan 4 · 3/10 = 12/10 = 1.2.",
+  "w": [
+   "",
+   "Ondalık noktasını unutmuşsun.",
+   "Ondalık noktasını bir basamak fazla kaydırmışsın.",
+   "Çarpma yerine toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:460303",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/5 + 1/3?",
+  "o": [
+   "8/15",
+   "1/4",
+   "1/15",
+   "4/15"
+  ],
+  "a": 0,
+  "e": "Ortak payda 15. 3/15 + 5/15 = 8/15 = 8/15.",
+  "w": [
+   "",
+   "Pay ile payı, payda ile paydayı toplamışsın; paydalar eşitlenmeli.",
+   "Çarpmışsın; soru toplama.",
+   "Sadece ilk kesrin payını genişletmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:468222",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 3/5 written as a decimal?",
+  "o": [
+   "0.6",
+   "6",
+   "0.06",
+   "0.4"
+  ],
+  "a": 0,
+  "e": "Payı paydaya böl: 3 ÷ 5 = 0.6.",
+  "w": [
+   "",
+   "Ondalık noktayı yanlış yerleştirmişsin.",
+   "Ondalık noktayı yanlış yerleştirmişsin.",
+   "Tümleyen kesri vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:476141",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 4/8 + 1/8 in simplest form?",
+  "o": [
+   "5/8",
+   "5/16",
+   "1/2",
+   "5/17"
+  ],
+  "a": 0,
+  "e": "Paydalar aynı olduğu için payları topla: 4 + 1 = 5. Sonuç: 5/8.",
+  "w": [
+   "",
+   "Paydaları da toplamışsın; paydalar aynıysa sadece paylar toplanır.",
+   "Payları çarpmışsın.",
+   "Paydayı yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:491979",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 4/7 + 4/7 in simplest form?",
+  "o": [
+   "8/7",
+   "4/7",
+   "16/7",
+   "8/15"
+  ],
+  "a": 0,
+  "e": "Paydalar aynı olduğu için payları topla: 4 + 4 = 8. Sonuç: 8/7.",
+  "w": [
+   "",
+   "Paydaları da toplamışsın; paydalar aynıysa sadece paylar toplanır.",
+   "Payları çarpmışsın.",
+   "Paydayı yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:499898",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 0.6 + 0.2?",
+  "o": [
+   "0.8",
+   "0.08",
+   "8",
+   "1.2"
+  ],
+  "a": 0,
+  "e": "0.6 + 0.2 = 6/10 + 2/10 = 0.8.",
+  "w": [
+   "",
+   "Ondalık noktasını bir basamak fazla kaydırmışsın.",
+   "Ondalık noktasını unutmuşsun.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:507817",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 3/5 + 1/2?",
+  "o": [
+   "11/10",
+   "4/7",
+   "3/10",
+   "7/10"
+  ],
+  "a": 0,
+  "e": "Ortak payda 10. 6/10 + 5/10 = 11/10 = 11/10.",
+  "w": [
+   "",
+   "Pay ile payı, payda ile paydayı toplamışsın; paydalar eşitlenmeli.",
+   "Çarpmışsın; soru toplama.",
+   "Sadece ilk kesrin payını genişletmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:515736",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 2/5 + 3/6 in simplest form?",
+  "o": [
+   "9/10",
+   "5/11",
+   "1/6",
+   "27/11"
+  ],
+  "a": 0,
+  "e": "Ortak payda 30: 12/30 + 15/30 = 9/10.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı toplamışsın; ortak payda gerekir.",
+   "Ortak paydada payları dönüştürmemişsin.",
+   "Paydaları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:523655",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 0.8 + 0.6?",
+  "o": [
+   "1.4",
+   "0.14",
+   "14",
+   "4.8"
+  ],
+  "a": 0,
+  "e": "0.8 + 0.6 = 8/10 + 6/10 = 1.4.",
+  "w": [
+   "",
+   "Ondalık noktasını bir basamak fazla kaydırmışsın.",
+   "Ondalık noktasını unutmuşsun.",
+   "Toplama yerine çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:539493",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 3/20 expressed as a percent?",
+  "o": [
+   "15%",
+   "1.5%",
+   "5%",
+   "0.15%"
+  ],
+  "a": 0,
+  "e": "3/20 = 0.15. 100 ile çarp: %15.",
+  "w": [
+   "",
+   "Ondalığı yanlış kaydırmışsın.",
+   "Payı hesaba katmamışsın.",
+   "100 ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:555331",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/8 + 1/8 in simplest form?",
+  "o": [
+   "1/4",
+   "1/8",
+   "2/17",
+   "3/8"
+  ],
+  "a": 0,
+  "e": "Paydalar aynı olduğu için payları topla: 1 + 1 = 2. Sonuç: 1/4.",
+  "w": [
+   "",
+   "Paydaları da toplamışsın; paydalar aynıysa sadece paylar toplanır.",
+   "Paydayı yanlış kullanmışsın.",
+   "Pay toplamında hata yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:563250",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 4/5 + 3/3 in simplest form?",
+  "o": [
+   "9/5",
+   "7/8",
+   "7/15",
+   "27/8"
+  ],
+  "a": 0,
+  "e": "Ortak payda 15: 12/15 + 15/15 = 9/5.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı toplamışsın; ortak payda gerekir.",
+   "Ortak paydada payları dönüştürmemişsin.",
+   "Paydaları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:571169",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 4/6 + 1/6 in simplest form?",
+  "o": [
+   "5/6",
+   "5/12",
+   "2/3",
+   "5/13"
+  ],
+  "a": 0,
+  "e": "Paydalar aynı olduğu için payları topla: 4 + 1 = 5. Sonuç: 5/6.",
+  "w": [
+   "",
+   "Paydaları da toplamışsın; paydalar aynıysa sadece paylar toplanır.",
+   "Payları çarpmışsın.",
+   "Paydayı yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:579088",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 2/6 + 2/3?",
+  "o": [
+   "1",
+   "4/9",
+   "2/9",
+   "19/18"
+  ],
+  "a": 0,
+  "e": "Ortak payda 18. 6/18 + 12/18 = 18/18 = 1.",
+  "w": [
+   "",
+   "Pay ile payı, payda ile paydayı toplamışsın; paydalar eşitlenmeli.",
+   "Çarpmışsın; soru toplama.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:587007",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/4 + 2/3?",
+  "o": [
+   "11/12",
+   "3/7",
+   "1/6",
+   "5/12"
+  ],
+  "a": 0,
+  "e": "Ortak payda 12. 3/12 + 8/12 = 11/12 = 11/12.",
+  "w": [
+   "",
+   "Pay ile payı, payda ile paydayı toplamışsın; paydalar eşitlenmeli.",
+   "Çarpmışsın; soru toplama.",
+   "Sadece ilk kesrin payını genişletmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:594926",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/4 + 4/6?",
+  "o": [
+   "11/12",
+   "1/2",
+   "1/6",
+   "5/12"
+  ],
+  "a": 0,
+  "e": "Ortak payda 24. 6/24 + 16/24 = 22/24 = 11/12.",
+  "w": [
+   "",
+   "Pay ile payı, payda ile paydayı toplamışsın; paydalar eşitlenmeli.",
+   "Çarpmışsın; soru toplama.",
+   "Sadece ilk kesrin payını genişletmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:1:602845",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 1,
+  "q": "What is 1/3 + 4/2 in simplest form?",
+  "o": [
+   "7/3",
+   "1",
+   "5/6",
+   "14/5"
+  ],
+  "a": 0,
+  "e": "Ortak payda 6: 2/6 + 12/6 = 7/3.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı toplamışsın; ortak payda gerekir.",
+   "Ortak paydada payları dönüştürmemişsin.",
+   "Paydaları toplamışsın."
+  ]
+ },
+ {
   "id": "g:m-frac:2:8921",
   "skill": "m-frac",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-frac:2:404871",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (5/3) ÷ (5/5)?",
+  "o": [
+   "5/3",
+   "3/5",
+   "26/15",
+   "2"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (5/3)·(5/5) = 25/15 = 5/3.",
+  "w": [
+   "",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:412790",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (1/2) ÷ (3/5)?",
+  "o": [
+   "5/6",
+   "3/10",
+   "6/5",
+   "1/2"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (1/2)·(5/3) = 5/6 = 5/6.",
+  "w": [
+   "",
+   "Bölmeyi çarpma gibi yapmışsın; ikinci kesri ters çevirmelisin.",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Paydaları karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:420709",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "If 6/7 of a number is 24, what is the number?",
+  "o": [
+   "28",
+   "144",
+   "31",
+   "24"
+  ],
+  "a": 0,
+  "e": "Sayı x ise (6/7)x = 24. x = 24 · 7/6 = 28.",
+  "w": [
+   "",
+   "Payla çarpmışsın; ters işlem gerekir.",
+   "Toplama yapmışsın.",
+   "Verilen değeri aynen yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:428628",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (2/7) ÷ (5/3)?",
+  "o": [
+   "6/35",
+   "10/21",
+   "35/6",
+   "2/7"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (2/7)·(3/5) = 6/35 = 6/35.",
+  "w": [
+   "",
+   "Bölmeyi çarpma gibi yapmışsın; ikinci kesri ters çevirmelisin.",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Paydaları karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:436547",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 2/6 of 12?",
+  "o": [
+   "4",
+   "14",
+   "6",
+   "2"
+  ],
+  "a": 0,
+  "e": "“Kesrin sayısı” çarpmadır: 2/6 · 12 = 4.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çarpma yerine bölme yapmışsın.",
+   "Payı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:444466",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 2/8 of 40?",
+  "o": [
+   "10",
+   "42",
+   "20",
+   "5"
+  ],
+  "a": 0,
+  "e": "“Kesrin sayısı” çarpmadır: 2/8 · 40 = 10.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çarpma yerine bölme yapmışsın.",
+   "Payı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:452385",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (3/4) ÷ (5/5)?",
+  "o": [
+   "3/4",
+   "4/3",
+   "4/5",
+   "1"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (3/4)·(5/5) = 15/20 = 3/4.",
+  "w": [
+   "",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:460304",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 4/6 ÷ 1/3?",
+  "o": [
+   "2",
+   "2/9",
+   "1/2",
+   "2/3"
+  ],
+  "a": 0,
+  "e": "Bölme, ikinci kesrin tersiyle çarpmaktır: 4/6 · 3/1 = 12/6. Sadeleşmiş hali: 2.",
+  "w": [
+   "",
+   "Bölme yerine çarpma yapmışsın.",
+   "Ters çevirmeyi yanlış kesire uygulamışsın.",
+   "Çapraz çarpımı eksik uygulamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:468223",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2/7 of a number is 6, what is the number?",
+  "o": [
+   "21",
+   "12",
+   "13",
+   "6"
+  ],
+  "a": 0,
+  "e": "Sayı x ise (2/7)x = 6. x = 6 · 7/2 = 21.",
+  "w": [
+   "",
+   "Payla çarpmışsın; ters işlem gerekir.",
+   "Toplama yapmışsın.",
+   "Verilen değeri aynen yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:476142",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 4/4 − 2/5 in simplest form?",
+  "o": [
+   "3/5",
+   "−2",
+   "7/5",
+   "1/10"
+  ],
+  "a": 0,
+  "e": "Ortak payda 20: 20/20 − 8/20 = 3/5.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı çıkarmışsın; ortak payda gerekir.",
+   "Çıkarma yerine toplamışsın.",
+   "Payı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:484061",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 2/3 of 9?",
+  "o": [
+   "6",
+   "11",
+   "4.5",
+   "3"
+  ],
+  "a": 0,
+  "e": "“Kesrin sayısı” çarpmadır: 2/3 · 9 = 6.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çarpma yerine bölme yapmışsın.",
+   "Payı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:491980",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (3/3) ÷ (5/5)?",
+  "o": [
+   "1",
+   "16/15",
+   "2",
+   "0"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (3/3)·(5/5) = 15/15 = 1.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:499899",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (3/4) ÷ (4/3)?",
+  "o": [
+   "9/16",
+   "1",
+   "16/9",
+   "3/4"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (3/4)·(3/4) = 9/16 = 9/16.",
+  "w": [
+   "",
+   "Bölmeyi çarpma gibi yapmışsın; ikinci kesri ters çevirmelisin.",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Paydaları karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:507818",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 3/5 − 1/3 in simplest form?",
+  "o": [
+   "4/15",
+   "1",
+   "14/15",
+   "2/15"
+  ],
+  "a": 0,
+  "e": "Ortak payda 15: 9/15 − 5/15 = 4/15.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı çıkarmışsın; ortak payda gerekir.",
+   "Çıkarma yerine toplamışsın.",
+   "Payı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:523656",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is (4/5) ÷ (5/7)?",
+  "o": [
+   "28/25",
+   "4/7",
+   "25/28",
+   "4/5"
+  ],
+  "a": 0,
+  "e": "Bölme = ters çevirip çarpma: (4/5)·(7/5) = 28/25 = 28/25.",
+  "w": [
+   "",
+   "Bölmeyi çarpma gibi yapmışsın; ikinci kesri ters çevirmelisin.",
+   "Ters çevirdiğin kesri karıştırmışsın.",
+   "Paydaları karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:531575",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 2/5 − 1/3 in simplest form?",
+  "o": [
+   "1/15",
+   "1/2",
+   "11/15",
+   "2/15"
+  ],
+  "a": 0,
+  "e": "Ortak payda 15: 6/15 − 5/15 = 1/15.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı çıkarmışsın; ortak payda gerekir.",
+   "Çıkarma yerine toplamışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:539494",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 5/3 − 4/7 in simplest form?",
+  "o": [
+   "23/21",
+   "−1/4",
+   "47/21",
+   "1/21"
+  ],
+  "a": 0,
+  "e": "Ortak payda 21: 35/21 − 12/21 = 23/21.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı çıkarmışsın; ortak payda gerekir.",
+   "Çıkarma yerine toplamışsın.",
+   "Payı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:555332",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 2/5 of 20?",
+  "o": [
+   "8",
+   "22",
+   "10",
+   "4"
+  ],
+  "a": 0,
+  "e": "“Kesrin sayısı” çarpmadır: 2/5 · 20 = 8.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çarpma yerine bölme yapmışsın.",
+   "Payı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:563251",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 5/2 − 1/7 in simplest form?",
+  "o": [
+   "33/14",
+   "−4/5",
+   "37/14",
+   "2/7"
+  ],
+  "a": 0,
+  "e": "Ortak payda 14: 35/14 − 2/14 = 33/14.",
+  "w": [
+   "",
+   "Payları ve paydaları ayrı ayrı çıkarmışsın; ortak payda gerekir.",
+   "Çıkarma yerine toplamışsın.",
+   "Payı yanlış hesaplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:2:571170",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 4/5 × 2/6 in simplest form?",
+  "o": [
+   "4/15",
+   "12/5",
+   "6/11",
+   "8/11"
+  ],
+  "a": 0,
+  "e": "Paylar çarpılır, paydalar çarpılır: 8/30 = 4/15.",
+  "w": [
+   "",
+   "Bölme gibi çapraz çarpmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Paydaları toplamışsın."
+  ]
+ },
+ {
   "id": "g:m-frac:3:8922",
   "skill": "m-frac",
   "sec": "M",
@@ -3147,6 +3987,426 @@
    "Paydaları toplamışsın; ortak payda alınmalı.",
    "Paydaları toplamışsın.",
    "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:555333",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 2/5 of 80?",
+  "o": [
+   "24",
+   "32",
+   "25",
+   "23"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 80·3/4·2/5 = 24.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:563252",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 1/6 of 96?",
+  "o": [
+   "12",
+   "28.8",
+   "38.4",
+   "768"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 96·3/4·1/6 = 12.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Kesirleri ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:587009",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/4 + 1/9 in simplest form?",
+  "o": [
+   "13/36",
+   "2/13",
+   "1/13",
+   "36/13"
+  ],
+  "a": 0,
+  "e": "Ortak payda 36: 9/36 + 4/36 = 13/36.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:594928",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 2/7 of 56?",
+  "o": [
+   "12",
+   "17.6",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 56·3/4·2/7 = 12.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:634523",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/9 + 1/8 in simplest form?",
+  "o": [
+   "17/72",
+   "2/17",
+   "1/17",
+   "72/17"
+  ],
+  "a": 0,
+  "e": "Ortak payda 72: 8/72 + 9/72 = 17/72.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:689956",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/8 + 1/3 in simplest form?",
+  "o": [
+   "11/24",
+   "2/11",
+   "1/11",
+   "24/11"
+  ],
+  "a": 0,
+  "e": "Ortak payda 24: 3/24 + 8/24 = 11/24.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:729551",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 1/6 of 24?",
+  "o": [
+   "3",
+   "7.2",
+   "9.6",
+   "192"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 24·3/4·1/6 = 3.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Kesirleri ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:745389",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/2 + 1/7 in simplest form?",
+  "o": [
+   "9/14",
+   "2/9",
+   "1/9",
+   "14/9"
+  ],
+  "a": 0,
+  "e": "Ortak payda 14: 7/14 + 2/14 = 9/14.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:761227",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/4 + 1/3 in simplest form?",
+  "o": [
+   "7/12",
+   "2/7",
+   "1/7",
+   "12/7"
+  ],
+  "a": 0,
+  "e": "Ortak payda 12: 3/12 + 4/12 = 7/12.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:769146",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 3/7 of 56?",
+  "o": [
+   "18",
+   "23.6",
+   "19",
+   "17"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 56·3/4·3/7 = 18.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:777065",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 2/6 of 96?",
+  "o": [
+   "24",
+   "57.6",
+   "48",
+   "384"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 96·3/4·2/6 = 24.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Kesirleri ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:792903",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/5 + 1/6 in simplest form?",
+  "o": [
+   "11/30",
+   "2/11",
+   "1/11",
+   "30/11"
+  ],
+  "a": 0,
+  "e": "Ortak payda 30: 6/30 + 5/30 = 11/30.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:800822",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 1/7 of 28?",
+  "o": [
+   "3",
+   "5.8",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 28·3/4·1/7 = 3.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:824579",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 3/4 of 48?",
+  "o": [
+   "27",
+   "54",
+   "36",
+   "31.8"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 48·3/4·3/4 = 27.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:864174",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 3/5 of 60?",
+  "o": [
+   "27",
+   "60",
+   "40",
+   "33"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 60·3/4·3/5 = 27.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:880012",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/2 + 1/11 in simplest form?",
+  "o": [
+   "13/22",
+   "2/13",
+   "1/13",
+   "22/13"
+  ],
+  "a": 0,
+  "e": "Ortak payda 22: 11/22 + 2/22 = 13/22.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:887931",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the value of 1/6 + 1/5 in simplest form?",
+  "o": [
+   "11/30",
+   "2/11",
+   "1/11",
+   "30/11"
+  ],
+  "a": 0,
+  "e": "Ortak payda 30: 5/30 + 6/30 = 11/30.",
+  "w": [
+   "",
+   "Paydaları toplamışsın; ortak payda alınmalı.",
+   "Paydaları toplamışsın.",
+   "Sonucu ters yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:951283",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 2/6 of 48?",
+  "o": [
+   "12",
+   "28.8",
+   "24",
+   "192"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 48·3/4·2/6 = 12.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Kesirleri ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:975040",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 3/6 of 96?",
+  "o": [
+   "36",
+   "86.4",
+   "57.6",
+   "256"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 96·3/4·3/6 = 36.",
+  "w": [
+   "",
+   "Paydaları toplamışsın.",
+   "Kesirleri toplamışsın; \"of\" çarpma demektir.",
+   "Kesirleri ters çevirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-frac:3:990878",
+  "skill": "m-frac",
+  "sec": "M",
+  "d": 3,
+  "q": "What is 3/4 of 1/7 of 56?",
+  "o": [
+   "6",
+   "11.6",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "\"of\" çarpma demek: 56·3/4·1/7 = 6.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
   ]
  }
 ]

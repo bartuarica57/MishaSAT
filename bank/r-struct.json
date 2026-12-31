@@ -4,21 +4,21 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
-  "p": "Everyone assumes that sharks are constant threats to swimmers. In fact, attacks are rare, and most are not fatal.",
-  "q": "Which choice best describes the function of the first sentence?",
+  "p": "The town library was losing visitors. Staff responded by lending tools, musical instruments, and camping gear alongside books. Within a year, visits had risen by a third.",
+  "q": "Which choice best describes the overall structure of the text?",
   "o": [
-   "It states a common belief that the rest of the text challenges.",
-   "It provides evidence that sharks are dangerous.",
-   "It defines the word “shark.”",
-   "It introduces a new species."
+   "It presents a problem, a response to it, and the result.",
+   "It ranks the items a library lends.",
+   "It questions whether libraries should exist.",
+   "It compares two towns."
   ],
   "a": 0,
-  "e": "İlk cümle, devamında çürütülen yaygın bir inanışı veriyor.",
+  "e": "Sorun → çözüm → sonuç.",
   "w": [
    "",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
   ]
  },
  {
@@ -26,16 +26,16 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
-  "p": "Few people think about the humble paper clip, but its design has barely changed in over a century. Its looped wire holds sheets together without damaging them, and it can be removed and reused. That balance of simplicity and function explains its endurance.",
-  "q": "Which choice best describes the main purpose of the text?",
+  "p": "The village of Arden has no traffic lights, no chain stores, and one road in or out. That isolation, residents say, is exactly what they cherish about it.",
+  "q": "Which choice best describes the function of the first sentence?",
   "o": [
-   "To explain why a simple object has lasted.",
-   "To argue that paper clips should be redesigned.",
-   "To describe how paper clips are manufactured.",
-   "To compare paper clips with staples."
+   "It introduces a description of the village’s defining features.",
+   "It argues that the village should modernize.",
+   "It criticizes the residents.",
+   "It compares Arden with a city."
   ],
   "a": 0,
-  "e": "Metin, basit bir nesnenin neden dayandığını açıklıyor.",
+  "e": "İlk cümle köyün belirleyici özelliklerini tanıtıyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -88,7 +88,7 @@
   ]
  },
  {
-  "id": "g:r-struct:1:48515",
+  "id": "g:r-struct:1:56434",
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
@@ -114,21 +114,21 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
-  "p": "The village of Arden has no traffic lights, no chain stores, and one road in or out. That isolation, residents say, is exactly what they cherish about it.",
-  "q": "Which choice best describes the function of the first sentence?",
+  "p": "A good map leaves things out. A subway map ignores street names, and a hiking map ignores bus routes. Each is useful because it keeps only what its reader needs.",
+  "q": "Which choice best describes the overall structure of the text?",
   "o": [
-   "It introduces a description of the village’s defining features.",
-   "It argues that the village should modernize.",
-   "It criticizes the residents.",
-   "It compares Arden with a city."
+   "It makes a claim, gives examples, and explains why the claim holds.",
+   "It narrates how a particular map was drawn.",
+   "It compares digital and paper maps.",
+   "It criticizes maps for being incomplete."
   ],
   "a": 0,
-  "e": "İlk cümle köyün belirleyici özelliklerini tanıtıyor.",
+  "e": "İddia → örnekler → gerekçe.",
   "w": [
    "",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
   ]
  },
  {
@@ -198,20 +198,42 @@
   ]
  },
  {
+  "id": "g:r-struct:1:103948",
+  "skill": "r-struct",
+  "sec": "RW",
+  "d": 1,
+  "p": "Many gardeners water at noon, when plants look most wilted. However, much of that water evaporates before reaching the roots. Watering early in the morning lets more of it soak into the soil.",
+  "q": "Which choice best describes the overall structure of the text?",
+  "o": [
+   "It describes a common practice, notes a drawback, and suggests a better one.",
+   "It compares two kinds of plants.",
+   "It tells the history of irrigation.",
+   "It argues that plants should never be watered."
+  ],
+  "a": 0,
+  "e": "Alışkanlık → sorun → daha iyi yol.",
+  "w": [
+   "",
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
+  ]
+ },
+ {
   "id": "g:r-struct:1:111867",
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
-  "p": "Why do cats purr? Veterinarians offer several answers. Purring may soothe kittens, signal contentment, or even help cats heal, since the vibrations fall in a range linked to tissue repair. Yet cats also purr when frightened or injured, which suggests the sound serves more than one purpose.",
-  "q": "Which choice best describes the function of the last sentence?",
+  "p": "Few people think about the humble paper clip, but its design has barely changed in over a century. Its looped wire holds sheets together without damaging them, and it can be removed and reused. That balance of simplicity and function explains its endurance.",
+  "q": "Which choice best describes the main purpose of the text?",
   "o": [
-   "It complicates the explanations offered earlier by noting a situation they do not cover.",
-   "It repeats the first sentence.",
-   "It introduces an unrelated animal.",
-   "It proves that purring signals contentment."
+   "To explain why a simple object has lasted.",
+   "To argue that paper clips should be redesigned.",
+   "To describe how paper clips are manufactured.",
+   "To compare paper clips with staples."
   ],
   "a": 0,
-  "e": "Son cümle, önceki açıklamaların kapsamadığı bir durumu gösteriyor.",
+  "e": "Metin, basit bir nesnenin neden dayandığını açıklıyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -220,7 +242,51 @@
   ]
  },
  {
-  "id": "g:r-struct:1:167300",
+  "id": "g:r-struct:1:119786",
+  "skill": "r-struct",
+  "sec": "RW",
+  "d": 1,
+  "p": "Octopuses are often described as solitary. Yet divers off one coast have watched dozens of them living within a few meters of one another. The sightings suggest that the animals can be more social than once assumed.",
+  "q": "Which choice best describes the overall structure of the text?",
+  "o": [
+   "It states a common view, presents conflicting observations, and draws a conclusion.",
+   "It explains how divers are trained.",
+   "It lists several species of octopus.",
+   "It defends the common view against critics."
+  ],
+  "a": 0,
+  "e": "Yaygın görüş → karşı gözlem → sonuç.",
+  "w": [
+   "",
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
+  ]
+ },
+ {
+  "id": "g:r-struct:1:151462",
+  "skill": "r-struct",
+  "sec": "RW",
+  "d": 1,
+  "p": "Everyone assumes that sharks are constant threats to swimmers. In fact, attacks are rare, and most are not fatal.",
+  "q": "Which choice best describes the function of the first sentence?",
+  "o": [
+   "It states a common belief that the rest of the text challenges.",
+   "It provides evidence that sharks are dangerous.",
+   "It defines the word “shark.”",
+   "It introduces a new species."
+  ],
+  "a": 0,
+  "e": "İlk cümle, devamında çürütülen yaygın bir inanışı veriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-struct:1:191057",
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
@@ -246,6 +312,28 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 1,
+  "p": "Why do cats purr? Veterinarians offer several answers. Purring may soothe kittens, signal contentment, or even help cats heal, since the vibrations fall in a range linked to tissue repair. Yet cats also purr when frightened or injured, which suggests the sound serves more than one purpose.",
+  "q": "Which choice best describes the function of the last sentence?",
+  "o": [
+   "It complicates the explanations offered earlier by noting a situation they do not cover.",
+   "It repeats the first sentence.",
+   "It introduces an unrelated animal.",
+   "It proves that purring signals contentment."
+  ],
+  "a": 0,
+  "e": "Son cümle, önceki açıklamaların kapsamadığı bir durumu gösteriyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-struct:1:729549",
+  "skill": "r-struct",
+  "sec": "RW",
+  "d": 1,
   "p": "Biologists once classified fungi as plants. But fungi do not photosynthesize; they absorb nutrients from their surroundings, and their cell walls contain chitin, a substance found in insects, not plants. Today fungi are placed in a kingdom of their own.",
   "q": "Which choice best describes the function of the second sentence?",
   "o": [
@@ -268,16 +356,16 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 3,
-  "p": "Not every ancient structure was built by powerful rulers. The terraced farms of the Andes, for instance, were shaped over centuries by ordinary farmers who adapted the slopes to grow crops at high altitude.",
-  "q": "Which choice best describes the function of the second sentence?",
+  "p": "Every winter, the town’s reservoir froze, cutting off the water supply. Engineers proposed burying deeper pipes, but the cost was high. Instead, volunteers insulated the existing pipes with straw and clay, a cheap fix that has worked for ten winters.",
+  "q": "Which choice best describes the overall structure of the text?",
   "o": [
-   "It supports the claim that ordinary people built some ancient structures.",
-   "It shows that rulers built terraces.",
-   "It argues that farming was easy.",
-   "It describes modern agriculture."
+   "It presents a problem, considers an expensive option, and describes a cheaper solution.",
+   "It argues that engineers are unreliable.",
+   "It describes the history of the reservoir.",
+   "It compares straw and clay."
   ],
   "a": 0,
-  "e": "İkinci cümle, her yapıyı yöneticilerin yapmadığı iddiasına örnek veriyor.",
+  "e": "Sorun → pahalı seçenek → ucuz çözüm.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -334,21 +422,21 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 3,
-  "p": "Every winter, the town’s reservoir froze, cutting off the water supply. Engineers proposed burying deeper pipes, but the cost was high. Instead, volunteers insulated the existing pipes with straw and clay, a cheap fix that has worked for ten winters.",
+  "p": "It is tempting to call the invention an overnight success. The sales figures for its first month certainly invite the phrase. But its maker had spent eleven years on versions nobody bought.",
   "q": "Which choice best describes the overall structure of the text?",
   "o": [
-   "It presents a problem, considers an expensive option, and describes a cheaper solution.",
-   "It argues that engineers are unreliable.",
-   "It describes the history of the reservoir.",
-   "It compares straw and clay."
+   "It raises an appealing interpretation and then complicates it with background.",
+   "It lists monthly sales in order.",
+   "It compares two inventors.",
+   "It rejects the sales figures as false."
   ],
   "a": 0,
-  "e": "Sorun → pahalı seçenek → ucuz çözüm.",
+  "e": "Çekici yorum → onu zorlaştıran arka plan.",
   "w": [
    "",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
   ]
  },
  {
@@ -356,16 +444,16 @@
   "skill": "r-struct",
   "sec": "RW",
   "d": 3,
-  "p": "In public, the senator praised the bill. In private, according to two aides, she told colleagues it would be “a gift to lobbyists.” The contrast raises a question the senator has so far declined to answer: which statement represents her actual view?",
-  "q": "Which choice best describes the overall structure of the text?",
+  "p": "Not every ancient structure was built by powerful rulers. The terraced farms of the Andes, for instance, were shaped over centuries by ordinary farmers who adapted the slopes to grow crops at high altitude.",
+  "q": "Which choice best describes the function of the second sentence?",
   "o": [
-   "It presents a contradiction in a person’s statements and then poses a question about it.",
-   "It narrates the passage of a bill through committee.",
-   "It defends the senator’s consistency.",
-   "It compares two senators."
+   "It supports the claim that ordinary people built some ancient structures.",
+   "It shows that rulers built terraces.",
+   "It argues that farming was easy.",
+   "It describes modern agriculture."
   ],
   "a": 0,
-  "e": "Çelişki gösterilip bir soruyla bitiyor.",
+  "e": "İkinci cümle, her yapıyı yöneticilerin yapmadığı iddiasına örnek veriyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -374,7 +462,7 @@
   ]
  },
  {
-  "id": "g:r-struct:3:96031",
+  "id": "g:r-struct:3:111869",
   "skill": "r-struct",
   "sec": "RW",
   "d": 3,
@@ -388,6 +476,28 @@
   ],
   "a": 0,
   "e": "İkinci cümle, ilk cümledeki avantajı boşa çıkaran bir kusur ekliyor.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-struct:3:206897",
+  "skill": "r-struct",
+  "sec": "RW",
+  "d": 3,
+  "p": "In public, the senator praised the bill. In private, according to two aides, she told colleagues it would be “a gift to lobbyists.” The contrast raises a question the senator has so far declined to answer: which statement represents her actual view?",
+  "q": "Which choice best describes the overall structure of the text?",
+  "o": [
+   "It presents a contradiction in a person’s statements and then poses a question about it.",
+   "It narrates the passage of a bill through committee.",
+   "It defends the senator’s consistency.",
+   "It compares two senators."
+  ],
+  "a": 0,
+  "e": "Çelişki gösterilip bir soruyla bitiyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",

@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-circle:1:444465",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the radius of the circle (x + 4)² + (y − 5)² = 4?",
+  "o": [
+   "2",
+   "4",
+   "3",
+   "9"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r². Sağ taraf 4 = 2², yarıçap 2.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın.",
+   "Merkez koordinatlarını kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:452384",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the center of the circle (x + 2)² + (y + 5)² = 49?",
+  "o": [
+   "(−2, −5)",
+   "(2, 5)",
+   "(−5, −2)",
+   "(−2, 5)"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r² biçiminde merkez (h, k). Burada merkez (−2, −5).",
+  "w": [
+   "",
+   "Parantez içindeki işareti ters almışsın; merkez (h, k).",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:460303",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 3)² + (y − 3)² = 4 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "2",
+   "4",
+   "6",
+   "3"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 4, r = 2.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:468222",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the center of the circle (x + 3)² + (y − 1)² = 16?",
+  "o": [
+   "(−3, 1)",
+   "(3, −1)",
+   "(1, −3)",
+   "(−3, −1)"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r² biçiminde merkez (h, k). Burada merkez (−3, 1).",
+  "w": [
+   "",
+   "Parantez içindeki işareti ters almışsın; merkez (h, k).",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:476141",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the radius of the circle (x + 1)² + (y − 5)² = 9?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r². Sağ taraf 9 = 3², yarıçap 3.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Çapı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:484060",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the radius of the circle (x − 1)² + (y − 3)² = 25?",
+  "o": [
+   "5",
+   "25",
+   "10",
+   "6"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r². Sağ taraf 25 = 5², yarıçap 5.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Çapı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:491979",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the radius of the circle (x + 2)² + (y − 5)² = 64?",
+  "o": [
+   "8",
+   "64",
+   "16",
+   "9"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r². Sağ taraf 64 = 8², yarıçap 8.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Çapı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:507817",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 4)² + (y + 3)² = 36 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "6",
+   "36",
+   "1",
+   "12"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 36, r = 6.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Çapı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:523655",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "A circle has a diameter of 26. What is its radius?",
+  "o": [
+   "13",
+   "26",
+   "52",
+   "169"
+  ],
+  "a": 0,
+  "e": "Yarıçap = çap ÷ 2 = 26 ÷ 2 = 13.",
+  "w": [
+   "",
+   "Çapı yazmışsın.",
+   "Çapı ikiye katlamışsın.",
+   "Yarıçapın karesini yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:531574",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the center of the circle (x + 5)² + (y + 3)² = 49?",
+  "o": [
+   "(−5, −3)",
+   "(5, 3)",
+   "(−3, −5)",
+   "(−5, 3)"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r² biçiminde merkez (h, k). Burada merkez (−5, −3).",
+  "w": [
+   "",
+   "Parantez içindeki işareti ters almışsın; merkez (h, k).",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:539493",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 1)² + (y + 5)² = 9 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "3",
+   "9",
+   "−4",
+   "6"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 9, r = 3.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Çapı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:547412",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x + 4)² + (y − 5)² = 25 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "5",
+   "25",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 25, r = 5.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Çapı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:555331",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the radius of the circle (x + 1)² + (y + 6)² = 9?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "(x − h)² + (y − k)² = r². Sağ taraf 9 = 3², yarıçap 3.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Çapı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:579088",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 6)² + (y + 2)² = 9 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "3",
+   "9",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 9, r = 3.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Çapı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:587007",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 2)² + (y + 2)² = 9 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 9, r = 3.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Çapı bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:594926",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 2)² + (y − 5)² = 9 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "3",
+   "9",
+   "7",
+   "6"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 9, r = 3.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Çapı bulmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:610764",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 4)² + (y − 5)² = 9 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "3",
+   "9",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 9, r = 3.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Çapı bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:634521",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x + 5)² + (y − 6)² = 4 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 4, r = 2.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:642440",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x − 6)² + (y − 1)² = 4 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "2",
+   "4",
+   "7",
+   "3"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 4, r = 2.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Merkezin koordinatlarını toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:1:650359",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 1,
+  "q": "The equation (x + 1)² + (y − 5)² = 16 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "4",
+   "16",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "Standart form (x − h)² + (y − k)² = r². r² = 16, r = 4.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Çapı bulmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
   "id": "g:m-circle:2:8921",
   "skill": "m-circle",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-circle:2:428628",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² + 2x − 12y = 44 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "9",
+   "81",
+   "11",
+   "7"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x + 1)² + (y − 6)² = 44 + 1 + 36 = 81. r = 9.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:436547",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (4, −5) and radius 2?",
+  "o": [
+   "(x − 4)² + (y + 5)² = 4",
+   "(x + 4)² + (y − 5)² = 4",
+   "(x − 4)² + (y + 5)² = 2",
+   "(x + 5)² + (y − 4)² = 4"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (4, −5), r² = 4.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:444466",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (−3, 5) and radius 6?",
+  "o": [
+   "(x + 3)² + (y − 5)² = 36",
+   "(x − 3)² + (y + 5)² = 36",
+   "(x + 3)² + (y − 5)² = 6",
+   "(x − 5)² + (y + 3)² = 36"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (−3, 5), r² = 36.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:452385",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² − 2x + 2y = 62 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "8",
+   "64",
+   "10",
+   "2"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 1)² + (y + 1)² = 62 + 1 + 1 = 64. r = 8.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:460304",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (3, 5) and radius 5?",
+  "o": [
+   "(x − 3)² + (y − 5)² = 25",
+   "(x + 3)² + (y + 5)² = 25",
+   "(x − 3)² + (y − 5)² = 5",
+   "(x − 5)² + (y − 3)² = 25"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (3, 5), r² = 25.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:468223",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a diameter with endpoints (−5, 2) and (1, 4). What is the center of the circle?",
+  "o": [
+   "(−2, 3)",
+   "(6, 2)",
+   "(3, −2)",
+   "(−2, −3)"
+  ],
+  "a": 0,
+  "e": "Merkez, çap uç noktalarının orta noktasıdır: ((−5 + 1)/2, (2 + 4)/2) = (−2, 3).",
+  "w": [
+   "",
+   "Fark almışsın; merkez uç noktaların ortalamasıdır.",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:484061",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (−5, 1) and radius 3?",
+  "o": [
+   "(x + 5)² + (y − 1)² = 9",
+   "(x − 5)² + (y + 1)² = 9",
+   "(x + 5)² + (y − 1)² = 3",
+   "(x − 1)² + (y + 5)² = 9"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (−5, 1), r² = 9.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:491980",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² − 4x + 4y = 73 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "9",
+   "81",
+   "11",
+   "4"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 2)² + (y + 2)² = 73 + 4 + 4 = 81. r = 9.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:515737",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a diameter with endpoints (−9, −2) and (1, 6). What is the center of the circle?",
+  "o": [
+   "(−4, 2)",
+   "(10, 8)",
+   "(2, −4)",
+   "(−4, −2)"
+  ],
+  "a": 0,
+  "e": "Merkez, çap uç noktalarının orta noktasıdır: ((−9 + 1)/2, (−2 + 6)/2) = (−4, 2).",
+  "w": [
+   "",
+   "Fark almışsın; merkez uç noktaların ortalamasıdır.",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:523656",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² − 6x − 2y = 54 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "8",
+   "64",
+   "10",
+   "4"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 3)² + (y − 1)² = 54 + 9 + 1 = 64. r = 8.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:547413",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (−6, 1) and radius 4?",
+  "o": [
+   "(x + 6)² + (y − 1)² = 16",
+   "(x − 6)² + (y + 1)² = 16",
+   "(x + 6)² + (y − 1)² = 4",
+   "(x − 1)² + (y + 6)² = 16"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (−6, 1), r² = 16.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:555332",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a diameter with endpoints (−3, 4) and (1, 6). What is the center of the circle?",
+  "o": [
+   "(−1, 5)",
+   "(4, 2)",
+   "(5, −1)",
+   "(−1, −5)"
+  ],
+  "a": 0,
+  "e": "Merkez, çap uç noktalarının orta noktasıdır: ((−3 + 1)/2, (4 + 6)/2) = (−1, 5).",
+  "w": [
+   "",
+   "Fark almışsın; merkez uç noktaların ortalamasıdır.",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:571170",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² − 2x − 8y = 32 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "7",
+   "49",
+   "9",
+   "5"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 1)² + (y − 4)² = 32 + 1 + 16 = 49. r = 7.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:579089",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The circumference of a circle is 16π. What is the area of the circle, in terms of π?",
+  "o": [
+   "64π",
+   "16π",
+   "256π",
+   "8π"
+  ],
+  "a": 0,
+  "e": "2πr = 16π → r = 8. Alan = πr² = 64π.",
+  "w": [
+   "",
+   "Çevreyi alan sanmışsın.",
+   "Çapı yarıçap yerine kullanmışsın.",
+   "Yarıçapın karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:587008",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The equation x² + y² − 10x − 6y = 15 represents a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "7",
+   "49",
+   "9",
+   "8"
+  ],
+  "a": 0,
+  "e": "Tam kareye tamamla: (x − 5)² + (y − 3)² = 15 + 25 + 9 = 49. r = 7.",
+  "w": [
+   "",
+   "r² değerini yarıçap sanmışsın.",
+   "Hesap hatası.",
+   "Merkezi kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:602846",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "The circumference of a circle is 6π. What is the area of the circle, in terms of π?",
+  "o": [
+   "9π",
+   "6π",
+   "36π",
+   "3π"
+  ],
+  "a": 0,
+  "e": "2πr = 6π → r = 3. Alan = πr² = 9π.",
+  "w": [
+   "",
+   "Çevreyi alan sanmışsın.",
+   "Çapı yarıçap yerine kullanmışsın.",
+   "Yarıçapın karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:610765",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (2, −3) and radius 4?",
+  "o": [
+   "(x − 2)² + (y + 3)² = 16",
+   "(x + 2)² + (y − 3)² = 16",
+   "(x − 2)² + (y + 3)² = 4",
+   "(x + 3)² + (y − 2)² = 16"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (2, −3), r² = 16.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:618684",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (−2, −6) and radius 3?",
+  "o": [
+   "(x + 2)² + (y + 6)² = 9",
+   "(x − 2)² + (y − 6)² = 9",
+   "(x + 2)² + (y + 6)² = 3",
+   "(x + 6)² + (y + 2)² = 9"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (−2, −6), r² = 9.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:626603",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a diameter with endpoints (0, −7) and (8, 3). What is the center of the circle?",
+  "o": [
+   "(4, −2)",
+   "(8, 10)",
+   "(−2, 4)",
+   "(4, 2)"
+  ],
+  "a": 0,
+  "e": "Merkez, çap uç noktalarının orta noktasıdır: ((0 + 8)/2, (−7 + 3)/2) = (4, −2).",
+  "w": [
+   "",
+   "Fark almışsın; merkez uç noktaların ortalamasıdır.",
+   "x ile y’yi yer değiştirmişsin.",
+   "y’nin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:2:634522",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is an equation of the circle with center (−2, −4) and radius 2?",
+  "o": [
+   "(x + 2)² + (y + 4)² = 4",
+   "(x − 2)² + (y − 4)² = 4",
+   "(x + 2)² + (y + 4)² = 2",
+   "(x + 4)² + (y + 2)² = 4"
+  ],
+  "a": 0,
+  "e": "Çember denklemi (x − h)² + (y − k)² = r². Merkez (−2, −4), r² = 4.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın.",
+   "Yarıçapın karesini yazmamışsın.",
+   "Merkez koordinatlarını yer değiştirmişsin."
+  ]
+ },
+ {
   "id": "g:m-circle:3:8922",
   "skill": "m-circle",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "x ve y için tam kareye tamamla. Merkez (3, 2). Toplam 5.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:412791",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 10x − 10y = −1 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "10",
+   "−10",
+   "−20",
+   "11"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (5, 5). Toplam 10.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:420710",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 6x + 2y = 6 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "2",
+   "−2",
+   "−4",
+   "3"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (3, −1). Toplam 2.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:428629",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² + 6x + 2y = 71 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "−4",
+   "4",
+   "8",
+   "−3"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (−3, −1). Toplam −4.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:436548",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle with center (5, 7) is tangent to the x-axis. What is the radius of the circle?",
+  "o": [
+   "7",
+   "5",
+   "12",
+   "14"
+  ],
+  "a": 0,
+  "e": "Merkezin x eksenine uzaklığı |7| = 7. Teğet olduğu için yarıçap budur.",
+  "w": [
+   "",
+   "x koordinatını yarıçap sanmışsın; x eksenine uzaklık |y|’dir.",
+   "İki koordinatı toplamışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:444467",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 4x − 6y = 23 defines a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "6",
+   "36",
+   "23",
+   "12"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: (x − 2)² + (y − 3)² = 23 + 4 + 9 = 36. Yarıçap 6.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Sağ taraftaki sabiti yarıçap sanmışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:452386",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 10x + 6y = −9 defines a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "5",
+   "25",
+   "9",
+   "10"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: (x − 5)² + (y + 3)² = −9 + 25 + 9 = 25. Yarıçap 5.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Sağ taraftaki sabiti yarıçap sanmışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:460305",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 4x + 8y = −4 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "−2",
+   "2",
+   "4",
+   "−1"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (2, −4). Toplam −2.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:468224",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle with center (5, −6) is tangent to the x-axis. What is the radius of the circle?",
+  "o": [
+   "6",
+   "5",
+   "11",
+   "12"
+  ],
+  "a": 0,
+  "e": "Merkezin x eksenine uzaklığı |−6| = 6. Teğet olduğu için yarıçap budur.",
+  "w": [
+   "",
+   "x koordinatını yarıçap sanmışsın; x eksenine uzaklık |y|’dir.",
+   "İki koordinatı toplamışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:476143",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle with center (−4, −5) is tangent to the x-axis. What is the radius of the circle?",
+  "o": [
+   "5",
+   "4",
+   "9",
+   "10"
+  ],
+  "a": 0,
+  "e": "Merkezin x eksenine uzaklığı |−5| = 5. Teğet olduğu için yarıçap budur.",
+  "w": [
+   "",
+   "x koordinatını yarıçap sanmışsın; x eksenine uzaklık |y|’dir.",
+   "İki koordinatı toplamışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:484062",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle with center (3, 1) is tangent to the x-axis. What is the radius of the circle?",
+  "o": [
+   "1",
+   "3",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "Merkezin x eksenine uzaklığı |1| = 1. Teğet olduğu için yarıçap budur.",
+  "w": [
+   "",
+   "x koordinatını yarıçap sanmışsın; x eksenine uzaklık |y|’dir.",
+   "İki koordinatı toplamışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:491981",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² + 10x + 2y = 10 defines a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "6",
+   "36",
+   "10",
+   "12"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: (x + 5)² + (y + 1)² = 10 + 25 + 1 = 36. Yarıçap 6.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Sağ taraftaki sabiti yarıçap sanmışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:499900",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 6x − 10y = −30 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "8",
+   "−8",
+   "−16",
+   "9"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (3, 5). Toplam 8.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:507819",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 6x + 8y = 39 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "−1",
+   "1",
+   "2",
+   "−2"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (3, −4). Toplam −1.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:515738",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 4x + 4y = 17 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "0",
+   "1",
+   "−1",
+   "2"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (2, −2). Toplam 0.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:523657",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 10x − 12y = 3 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "11",
+   "−11",
+   "−22",
+   "12"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (5, 6). Toplam 11.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Katsayıları toplamışsın; yarısını almalısın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:531576",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² + 2x + 8y = −1 defines a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "4",
+   "16",
+   "1",
+   "8"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: (x + 1)² + (y + 4)² = −1 + 1 + 16 = 16. Yarıçap 4.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Sağ taraftaki sabiti yarıçap sanmışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:539495",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle with center (−3, −5) is tangent to the x-axis. What is the radius of the circle?",
+  "o": [
+   "5",
+   "3",
+   "8",
+   "10"
+  ],
+  "a": 0,
+  "e": "Merkezin x eksenine uzaklığı |−5| = 5. Teğet olduğu için yarıçap budur.",
+  "w": [
+   "",
+   "x koordinatını yarıçap sanmışsın; x eksenine uzaklık |y|’dir.",
+   "İki koordinatı toplamışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:547414",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² + 4x + 4y = 17 defines a circle in the xy-plane. What is the radius of the circle?",
+  "o": [
+   "5",
+   "25",
+   "17",
+   "10"
+  ],
+  "a": 0,
+  "e": "Kareyi tamamla: (x + 2)² + (y + 2)² = 17 + 4 + 4 = 25. Yarıçap 5.",
+  "w": [
+   "",
+   "Yarıçapın karesini yazmışsın.",
+   "Sağ taraftaki sabiti yarıçap sanmışsın.",
+   "Çapı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:555333",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² − 2x + 2y = 79 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "0",
+   "1",
+   "−1",
+   "2"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (1, −1). Toplam 0.",
+  "w": [
+   "",
+   "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-circle:3:563252",
+  "skill": "m-circle",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation x² + y² + 4x − 6y = 68 represents a circle in the xy-plane. What is the sum of the x- and y-coordinates of the center?",
+  "o": [
+   "1",
+   "−1",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "x ve y için tam kareye tamamla. Merkez (−2, 3). Toplam 1.",
   "w": [
    "",
    "Merkezin işaretlerini ters yazmışsın: x² − 6x için merkez +3.",

@@ -754,5 +754,137 @@
    "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var.",
    "Aynı anlam daha az sözcükle verilebilir; gereksiz uzatma var."
   ]
+ },
+ {
+  "id": "g:r-concise:3:48517",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "______, the bridge is inspected.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "Annually",
+   "On an annual basis each year",
+   "Every single year on a yearly basis",
+   "Once per year annually"
+  ],
+  "a": 0,
+  "e": "Tekrarsız tek sözcük.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
+ },
+ {
+  "id": "g:r-concise:3:96031",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "The team will ______ the data next week.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "analyze",
+   "conduct an analysis of",
+   "carry out an analytical study of",
+   "perform the act of analyzing"
+  ],
+  "a": 0,
+  "e": "Fiil yeterli.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
+ },
+ {
+  "id": "g:r-concise:3:111869",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "The two findings ______.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "conflict",
+   "are in conflict with one another",
+   "conflict with each other mutually",
+   "stand in a state of conflict"
+  ],
+  "a": 0,
+  "e": "“conflict” tek başına yeter.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
+ },
+ {
+  "id": "g:r-concise:3:135626",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "The museum closed early ______ the power failed.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "because",
+   "due to the fact that",
+   "for the reason that",
+   "on account of the fact that"
+  ],
+  "a": 0,
+  "e": "“because” yeterli.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
+ },
+ {
+  "id": "g:r-concise:3:206897",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "The guide ______ speak three languages.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "can",
+   "has the ability to",
+   "is in a position to be able to",
+   "possesses the capability to"
+  ],
+  "a": 0,
+  "e": "“can” yeterli.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
+ },
+ {
+  "id": "g:r-concise:3:286087",
+  "skill": "r-concise",
+  "sec": "RW",
+  "d": 3,
+  "p": "The results were ______ unexpected.",
+  "q": "Which choice most effectively completes the text with concise wording while keeping the meaning?",
+  "o": [
+   "completely",
+   "completely and totally",
+   "entirely and in every way",
+   "totally, fully, and completely"
+  ],
+  "a": 0,
+  "e": "Eş anlamlı tekrar yok.",
+  "w": [
+   "",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor.",
+   "Metin bunu desteklemiyor."
+  ]
  }
 ]

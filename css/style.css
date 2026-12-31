@@ -220,3 +220,13 @@ label.chk{display:flex;gap:10px;align-items:flex-start;cursor:pointer}label.chk 
 sup{font-size:.72em;line-height:0;vertical-align:.5em}sub{font-size:.72em;line-height:0;vertical-align:-.3em}
 .rad{white-space:nowrap}.rad .rb{border-top:1.5px solid currentColor;padding:0 .12em;margin-left:-.04em}
 .dshow{font-size:1.2em;margin:2px 0 10px;padding:6px 10px;background:var(--pri-t);border-radius:10px;display:inline-block}
+
+/* kış + yılbaşı + Ortodoks Noeli */
+:root[data-season="winter"]{--pri:#1f6f54;--pri-d:#124634;--pri-t:#e0f1ea;--soft:#eef4f8;--line:#d5e2ea;--math:#1d5f8a;--math-t:#e1eef7;--warn:#b4232f;--warn-t:#fbe3e5;--good-t:#e0f1ea}
+@media (prefers-color-scheme:dark){:root[data-season="winter"]:not([data-theme="light"]){--bg:#050a12;--card:#0e1622;--soft:#172234;--line:#2b3b52;--pri:#2f9d76;--pri-d:#1f6f54;--pri-t:#12352a;--math:#3282b8;--math-t:#12304a;--warn:#d9505c;--warn-t:#43181d;--good-t:#12352a}}
+:root[data-season="winter"][data-theme="dark"]{--bg:#050a12;--card:#0e1622;--soft:#172234;--line:#2b3b52;--pri:#2f9d76;--pri-d:#1f6f54;--pri-t:#12352a;--math:#3282b8;--math-t:#12304a;--warn:#d9505c;--warn-t:#43181d;--good-t:#12352a}
+html[data-season="winter"] #app::before{content:attr(data-none);display:block;height:8px;background:repeating-linear-gradient(90deg,#b4232f 0 24px,#d4a53a 24px 32px,#1f6f54 32px 56px)}
+html[data-season="winter"][data-greet]::after{content:attr(data-greet);position:fixed;right:10px;bottom:calc(72px + env(safe-area-inset-bottom,0px));font-size:12px;padding:3px 10px;border-radius:99px;background:var(--pri-t);color:var(--ink);pointer-events:none;z-index:30}
+html[data-season="winter"] body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:29;opacity:.55;background-image:radial-gradient(circle,#9cc3e0 2px,transparent 3px),radial-gradient(circle,#b9d4ea 1.5px,transparent 2.5px);background-size:170px 190px,110px 130px;animation:snow 14s linear infinite}
+@keyframes snow{to{background-position:40px 380px,-20px 260px}}
+@media (prefers-reduced-motion:reduce){html[data-season="winter"] body::after{animation:none;display:none}}

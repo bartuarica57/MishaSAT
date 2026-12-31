@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-poly:1:436546",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the constant term in the expansion of (2x − 4)²?",
+  "o": [
+   "16",
+   "−16",
+   "4",
+   "−8"
+  ],
+  "a": 0,
+  "e": "(2x − 4)² = 4x² − 16x + 16. Sabit terim 16.",
+  "w": [
+   "",
+   "Ortadaki terimi yazmışsın.",
+   "x² teriminin katsayısını yazmışsın.",
+   "Çarpımı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:444465",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the constant term in the expansion of (2x + 5)²?",
+  "o": [
+   "25",
+   "20",
+   "4",
+   "10"
+  ],
+  "a": 0,
+  "e": "(2x + 5)² = 4x² + 20x + 25. Sabit terim 25.",
+  "w": [
+   "",
+   "Ortadaki terimi yazmışsın.",
+   "x² teriminin katsayısını yazmışsın.",
+   "Çarpımı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:452384",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the coefficient of x in (3x² − 6x + 3) − (2x² + 4x + 8)?",
+  "o": [
+   "−10",
+   "−2",
+   "10",
+   "1"
+  ],
+  "a": 0,
+  "e": "x’li terimler: −6 − (4) = −10.",
+  "w": [
+   "",
+   "Çıkarmayı toplama olarak yapmışsın.",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "x² terimlerini çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:460303",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the remainder when x²  + 3x − 5 is divided by x − 2?",
+  "o": [
+   "5",
+   "−7",
+   "−2",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(2) = 4 + 6 − 5 = 5.",
+  "w": [
+   "",
+   "Kalan p(a)'dır; x − a ile bölerken x yerine a yazılır, −a değil.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:468222",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the coefficient of x in (4x² − 4x + 1) − (2x² + 3x − 7)?",
+  "o": [
+   "−7",
+   "−1",
+   "7",
+   "2"
+  ],
+  "a": 0,
+  "e": "x’li terimler: −4 − (3) = −7.",
+  "w": [
+   "",
+   "Çıkarmayı toplama olarak yapmışsın.",
+   "Çıkarmayı ters sırada yapmışsın.",
+   "x² terimlerini çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:484060",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the constant term in the expansion of (4x + 3)²?",
+  "o": [
+   "9",
+   "24",
+   "16",
+   "12"
+  ],
+  "a": 0,
+  "e": "(4x + 3)² = 16x² + 24x + 9. Sabit terim 9.",
+  "w": [
+   "",
+   "Ortadaki terimi yazmışsın.",
+   "x² teriminin katsayısını yazmışsın.",
+   "Çarpımı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:491979",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "When (x − 2)(x + 6) is expanded, what is the coefficient of x?",
+  "o": [
+   "4",
+   "−12",
+   "−8",
+   "−4"
+  ],
+  "a": 0,
+  "e": "(x − 2)(x + 6) = x² + 4x − 12. x’in katsayısı 4.",
+  "w": [
+   "",
+   "Sabit terimi yazmışsın.",
+   "Çıkarma yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:499898",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "If p(x) = 4x² − 8x + 4, what is the value of p(−1)?",
+  "o": [
+   "16",
+   "8",
+   "−8",
+   "17"
+  ],
+  "a": 0,
+  "e": "x = −1: 4(−1)² − 8(−1) + 4 = 16.",
+  "w": [
+   "",
+   "Negatif sayının karesini negatif almışsın.",
+   "İşaretleri karıştırmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:507817",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the remainder when x²  − 3x + 1 is divided by x − 3?",
+  "o": [
+   "1",
+   "19",
+   "−2",
+   "4"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(3) = 9 − 9 + 1 = 1.",
+  "w": [
+   "",
+   "Kalan p(a)'dır; x − a ile bölerken x yerine a yazılır, −a değil.",
+   "x yerine 1 yazmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:515736",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "When (4x² − 6x) + (x² + 2x) is simplified, what is the coefficient of x²?",
+  "o": [
+   "5",
+   "4",
+   "3",
+   "−4"
+  ],
+  "a": 0,
+  "e": "x² terimleri: 4 + 1 = 5.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; toplanır.",
+   "Çıkarma yapmışsın.",
+   "x’in katsayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:523655",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "Which expression is equivalent to (x + 8)(x − 8)?",
+  "o": [
+   "x² − 64",
+   "x² + 64",
+   "x² − 16",
+   "x² − 8"
+  ],
+  "a": 0,
+  "e": "İki kare farkı: (x + 8)(x − 8) = x² − 64.",
+  "w": [
+   "",
+   "Orta terim sadeleşir; iki kare farkı çıkar.",
+   "Karenin yerine 2 ile çarpmışsın.",
+   "a’nın karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:531574",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the constant term in the expansion of (2x − 3)²?",
+  "o": [
+   "9",
+   "−12",
+   "4",
+   "−6"
+  ],
+  "a": 0,
+  "e": "(2x − 3)² = 4x² − 12x + 9. Sabit terim 9.",
+  "w": [
+   "",
+   "Ortadaki terimi yazmışsın.",
+   "x² teriminin katsayısını yazmışsın.",
+   "Çarpımı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:539493",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the degree of the polynomial (x³ + 2)(x³ − 3x)?",
+  "o": [
+   "6",
+   "9",
+   "3",
+   "5"
+  ],
+  "a": 0,
+  "e": "Çarpımın derecesi, çarpanların derecelerinin toplamıdır: 3 + 3 = 6.",
+  "w": [
+   "",
+   "Dereceleri çarpmışsın; çarpımda toplanır.",
+   "Yalnızca ikinci çarpanın derecesini yazmışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:547412",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the degree of the polynomial (x² + 5)(x⁵ − 9x)?",
+  "o": [
+   "7",
+   "10",
+   "5",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çarpımın derecesi, çarpanların derecelerinin toplamıdır: 2 + 5 = 7.",
+  "w": [
+   "",
+   "Dereceleri çarpmışsın; çarpımda toplanır.",
+   "Yalnızca ikinci çarpanın derecesini yazmışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:555331",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "When (x − 2)(x − 7) is expanded, what is the coefficient of x?",
+  "o": [
+   "−9",
+   "14",
+   "5",
+   "9"
+  ],
+  "a": 0,
+  "e": "(x − 2)(x − 7) = x² − 9x + 14. x’in katsayısı −9.",
+  "w": [
+   "",
+   "Sabit terimi yazmışsın.",
+   "Çıkarma yapmışsın.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:563250",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "If p(x) = 3x² − 4x − 3, what is the value of p(−1)?",
+  "o": [
+   "4",
+   "−4",
+   "−2",
+   "10"
+  ],
+  "a": 0,
+  "e": "x = −1: 3(−1)² − 4(−1) − 3 = 4.",
+  "w": [
+   "",
+   "p(1) hesaplamışsın.",
+   "Negatif sayının karesini negatif almışsın.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:579088",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the remainder when x²  − 2x − 4 is divided by x − 4?",
+  "o": [
+   "4",
+   "20",
+   "−6",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(4) = 16 − 8 − 4 = 4.",
+  "w": [
+   "",
+   "Kalan p(a)'dır; x − a ile bölerken x yerine a yazılır, −a değil.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:587007",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the remainder when x²  − 2x − 4 is divided by x − 2?",
+  "o": [
+   "−4",
+   "4",
+   "−6",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(2) = 4 − 4 − 4 = -4.",
+  "w": [
+   "",
+   "Kalan p(a)'dır; x − a ile bölerken x yerine a yazılır, −a değil.",
+   "x yerine 1 yazmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:594926",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the remainder when x²  + 5x − 4 is divided by x − 2?",
+  "o": [
+   "10",
+   "−10",
+   "1",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(2) = 4 + 10 − 4 = 10.",
+  "w": [
+   "",
+   "Kalan p(a)'dır; x − a ile bölerken x yerine a yazılır, −a değil.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:1:602845",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 1,
+  "q": "When (3x² − 4x) + (x² + 4x) is simplified, what is the coefficient of x²?",
+  "o": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "a": 0,
+  "e": "x² terimleri: 3 + 1 = 4.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; toplanır.",
+   "Çıkarma yapmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
   "id": "g:m-poly:2:8921",
   "skill": "m-poly",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-poly:2:404871",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ − 3x² + 6 is divided by x − 4?",
+  "o": [
+   "22",
+   "−106",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "p(4) = 64 − 48 + 6 = 22.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:412790",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ − 4x² + 1 is divided by x + 3?",
+  "o": [
+   "−62",
+   "−8",
+   "−2",
+   "1"
+  ],
+  "a": 0,
+  "e": "p(−3) = -27 − 36 + 1 = -62.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:420709",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "When the polynomial p(x) is divided by x − 3, the remainder is −4. What is the value of p(3)?",
+  "o": [
+   "−4",
+   "3",
+   "4",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(x) ÷ (x − k) kalanı p(k)’dır. Cevap −4.",
+  "w": [
+   "",
+   "Bölenin kökünü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:428628",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ + 6x² + 7 is divided by x + 1?",
+  "o": [
+   "12",
+   "14",
+   "7",
+   "18"
+  ],
+  "a": 0,
+  "e": "p(−1) = -1 + 6 + 7 = 12.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "Sadece sabit terim.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:436547",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x − 4 is a factor of x² − 7x + c, what is the value of c?",
+  "o": [
+   "12",
+   "−12",
+   "−28",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(4) = 0. 16 − 28 + c = 0. c = 12.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b terimini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:444466",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + 2 is a factor of x² + 7x + c, what is the value of c?",
+  "o": [
+   "10",
+   "−10",
+   "−14",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(−2) = 0. 4 − 14 + c = 0. c = 10.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b terimini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:452385",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ − 1x² + 6 is divided by x − 1?",
+  "o": [
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "a": 0,
+  "e": "p(1) = 1 − 1 + 6 = 6.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:460304",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when p(x) = x² + 6x − 3 is divided by x − 3?",
+  "o": [
+   "24",
+   "−12",
+   "15",
+   "12"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: kalan p(3) = 3² + 18 − 3 = 24.",
+  "w": [
+   "",
+   "p(−k) hesaplamışsın; kalan p(k)’dir.",
+   "x² terimini unutmuşsun.",
+   "Katsayıyı k ile çarpmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:468223",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "When the polynomial p(x) is divided by x − 5, the remainder is −4. What is the value of p(5)?",
+  "o": [
+   "−4",
+   "5",
+   "4",
+   "1"
+  ],
+  "a": 0,
+  "e": "Kalan teoremi: p(x) ÷ (x − k) kalanı p(k)’dır. Cevap −4.",
+  "w": [
+   "",
+   "Bölenin kökünü yazmışsın.",
+   "İşareti ters almışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:476142",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the constant term in the expansion of (x + 7)(x + 2)?",
+  "o": [
+   "14",
+   "9",
+   "−14",
+   "5"
+  ],
+  "a": 0,
+  "e": "Sabit terim iki sabitin çarpımıdır: 7 · 2 = 14.",
+  "w": [
+   "",
+   "x’in katsayısını yazmışsın.",
+   "İşareti ters almışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:484061",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + 4 is a factor of x² + x + c, what is the value of c?",
+  "o": [
+   "−12",
+   "12",
+   "−4",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(−4) = 0. 16 − 4 + c = 0. c = −12.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b terimini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:491980",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ − 2x² + 6 is divided by x − 1?",
+  "o": [
+   "5",
+   "3",
+   "6",
+   "4"
+  ],
+  "a": 0,
+  "e": "p(1) = 1 − 2 + 6 = 5.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "Sadece sabit terim.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:499899",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ − 1x² + 4 is divided by x − 1?",
+  "o": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "a": 0,
+  "e": "p(1) = 1 − 1 + 4 = 4.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:507818",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the constant term in the expansion of (x + 6)(x + 1)?",
+  "o": [
+   "6",
+   "7",
+   "−6",
+   "5"
+  ],
+  "a": 0,
+  "e": "Sabit terim iki sabitin çarpımıdır: 6 · 1 = 6.",
+  "w": [
+   "",
+   "x’in katsayısını yazmışsın.",
+   "İşareti ters almışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:515737",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x − 6 is a factor of x² + 2x + c, what is the value of c?",
+  "o": [
+   "−48",
+   "48",
+   "12",
+   "−36"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(6) = 0. 36 + 12 + c = 0. c = −48.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b terimini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:523656",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the remainder when x³ + 1x² + 5 is divided by x − 2?",
+  "o": [
+   "17",
+   "1",
+   "7",
+   "5"
+  ],
+  "a": 0,
+  "e": "p(2) = 8 + 4 + 5 = 17.",
+  "w": [
+   "",
+   "x yerine a yazılmalı; işareti ters uygulamışsın.",
+   "x yerine 1 yazmışsın.",
+   "Sadece sabit terim."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:531575",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the constant term in the expansion of (x − 3)(x + 2)?",
+  "o": [
+   "−6",
+   "−1",
+   "6",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Sabit terim iki sabitin çarpımıdır: (−3) · 2 = −6.",
+  "w": [
+   "",
+   "x’in katsayısını yazmışsın.",
+   "İşareti ters almışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:539494",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the constant term in the expansion of (x + 7)(x + 6)?",
+  "o": [
+   "42",
+   "13",
+   "−42",
+   "1"
+  ],
+  "a": 0,
+  "e": "Sabit terim iki sabitin çarpımıdır: 7 · 6 = 42.",
+  "w": [
+   "",
+   "x’in katsayısını yazmışsın.",
+   "İşareti ters almışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:547413",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + 5 is a factor of x² + x + c, what is the value of c?",
+  "o": [
+   "−20",
+   "20",
+   "−5",
+   "−25"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(−5) = 0. 25 − 5 + c = 0. c = −20.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b terimini unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-poly:2:555332",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 2,
+  "q": "If x + 2 is a factor of x² + 4x + c, what is the value of c?",
+  "o": [
+   "4",
+   "−4",
+   "−8",
+   "12"
+  ],
+  "a": 0,
+  "e": "Çarpan teoremi: p(−2) = 0. 4 − 8 + c = 0. c = 4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "x² terimini unutmuşsun.",
+   "b teriminin işaretini ters almışsın."
+  ]
+ },
+ {
   "id": "g:m-poly:3:8922",
   "skill": "m-poly",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 2+12+6 = 20.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Sabit terimi yazmışsın.",
+   "Bir çarpımı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:484062",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 2)(x + 5)(x + 4) is expanded, what is the coefficient of x?",
+  "o": [
+   "38",
+   "11",
+   "40",
+   "30"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 10+20+8 = 38.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Sabit terimi yazmışsın.",
+   "Bir çarpımı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:523657",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x − 3 is a factor of x² + kx − 18, what is the value of k?",
+  "o": [
+   "3",
+   "−3",
+   "−18",
+   "4"
+  ],
+  "a": 0,
+  "e": "p(3) = 0: 9 + 3k − 18 = 0, k = 3.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:531576",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "The polynomial p(x) = x³ + 8x² + 19x + 12 has three roots. What is the sum of the roots?",
+  "o": [
+   "−8",
+   "8",
+   "19",
+   "−12"
+  ],
+  "a": 0,
+  "e": "Viète formülü: x³ + bx² + … için kökler toplamı −b = −8.",
+  "w": [
+   "",
+   "İşareti ters almışsın; kökler toplamı −b’dir.",
+   "Kökler çarpımlarının toplamını yazmışsın.",
+   "Kökler çarpımını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:539495",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 1)(x + 6)(x + 2) is expanded, what is the coefficient of x?",
+  "o": [
+   "20",
+   "9",
+   "12",
+   "18"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 6+12+2 = 20.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Sabit terimi yazmışsın.",
+   "Bir çarpımı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:547414",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "The polynomial p(x) = x³ + 5x² + 2x − 8 has three roots. What is the sum of the roots?",
+  "o": [
+   "−5",
+   "5",
+   "2",
+   "8"
+  ],
+  "a": 0,
+  "e": "Viète formülü: x³ + bx² + … için kökler toplamı −b = −5.",
+  "w": [
+   "",
+   "İşareti ters almışsın; kökler toplamı −b’dir.",
+   "Kökler çarpımlarının toplamını yazmışsın.",
+   "Kökler çarpımını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:555333",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x − 1 is a factor of x² + kx − 5, what is the value of k?",
+  "o": [
+   "4",
+   "−4",
+   "−5",
+   "5"
+  ],
+  "a": 0,
+  "e": "p(1) = 0: 1 + 1k − 5 = 0, k = 4.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:571171",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x + 1 is a factor of x² + kx + 4, what is the value of k?",
+  "o": [
+   "5",
+   "−5",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "p(−1) = 0: 1 + −1k + 4 = 0, k = 5.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:579090",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x + 2 is a factor of x² + kx − 6, what is the value of k?",
+  "o": [
+   "−1",
+   "1",
+   "−6",
+   "−2"
+  ],
+  "a": 0,
+  "e": "p(−2) = 0: 4 + −2k − 6 = 0, k = −1.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "a'yı vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:587009",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "The polynomial p(x) = x³ − 9x² + 23x − 15 has three roots. What is the sum of the roots?",
+  "o": [
+   "9",
+   "−9",
+   "23",
+   "15"
+  ],
+  "a": 0,
+  "e": "Viète formülü: x³ + bx² + … için kökler toplamı −b = 9.",
+  "w": [
+   "",
+   "İşareti ters almışsın; kökler toplamı −b’dir.",
+   "Kökler çarpımlarının toplamını yazmışsın.",
+   "Kökler çarpımını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:610766",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x − 3 is a factor of x² + kx − 15, what is the value of k?",
+  "o": [
+   "2",
+   "−2",
+   "−15",
+   "3"
+  ],
+  "a": 0,
+  "e": "p(3) = 0: 9 + 3k − 15 = 0, k = 2.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:626604",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x − 4 is a factor of x² + kx − 32, what is the value of k?",
+  "o": [
+   "4",
+   "−4",
+   "−32",
+   "5"
+  ],
+  "a": 0,
+  "e": "p(4) = 0: 16 + 4k − 32 = 0, k = 4.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:634523",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "The polynomial p(x) = x³ − x² − 10x − 8 has three roots. What is the sum of the roots?",
+  "o": [
+   "1",
+   "−1",
+   "−10",
+   "8"
+  ],
+  "a": 0,
+  "e": "Viète formülü: x³ + bx² + … için kökler toplamı −b = 1.",
+  "w": [
+   "",
+   "İşareti ters almışsın; kökler toplamı −b’dir.",
+   "Kökler çarpımlarının toplamını yazmışsın.",
+   "Kökler çarpımını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:650361",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x − 2 is a factor of x² + kx − 12, what is the value of k?",
+  "o": [
+   "4",
+   "−4",
+   "−12",
+   "5"
+  ],
+  "a": 0,
+  "e": "p(2) = 0: 4 + 2k − 12 = 0, k = 4.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:666199",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x + 3 is a factor of x² + kx + 0, what is the value of k?",
+  "o": [
+   "3",
+   "−3",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "p(−3) = 0: 9 + −3k + 0 = 0, k = 3.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:674118",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 6)(x + 4)(x + 3) is expanded, what is the coefficient of x?",
+  "o": [
+   "54",
+   "13",
+   "72",
+   "36"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 24+12+18 = 54.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Sabit terimi yazmışsın.",
+   "Bir çarpımı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:697875",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 2)(x + 6)(x + 3) is expanded, what is the coefficient of x?",
+  "o": [
+   "36",
+   "11",
+   "30",
+   "47"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 12+18+6 = 36.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Bir çarpımı atlamışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:713713",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "The polynomial p(x) = x³ − 5x² − x + 5 has three roots. What is the sum of the roots?",
+  "o": [
+   "5",
+   "−5",
+   "−1",
+   "6"
+  ],
+  "a": 0,
+  "e": "Viète formülü: x³ + bx² + … için kökler toplamı −b = 5.",
+  "w": [
+   "",
+   "İşareti ters almışsın; kökler toplamı −b’dir.",
+   "Kökler çarpımlarının toplamını yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:729551",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "If x + 2 is a factor of x² + kx + 8, what is the value of k?",
+  "o": [
+   "6",
+   "−6",
+   "8",
+   "7"
+  ],
+  "a": 0,
+  "e": "p(−2) = 0: 4 + −2k + 8 = 0, k = 6.",
+  "w": [
+   "",
+   "İşaret hatası: p(a) = 0.",
+   "c değerini vermişsin.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:737470",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 1)(x + 5)(x + 2) is expanded, what is the coefficient of x?",
+  "o": [
+   "17",
+   "8",
+   "10",
+   "15"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 5+10+2 = 17.",
+  "w": [
+   "",
+   "x² terimin katsayısını yazmışsın.",
+   "Sabit terimi yazmışsın.",
+   "Bir çarpımı atlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-poly:3:745389",
+  "skill": "m-poly",
+  "sec": "M",
+  "d": 3,
+  "q": "When (x + 1)(x + 4)(x + 6) is expanded, what is the coefficient of x?",
+  "o": [
+   "34",
+   "11",
+   "24",
+   "28"
+  ],
+  "a": 0,
+  "e": "x’in katsayısı, ikişerli çarpımların toplamıdır: 4+24+6 = 34.",
   "w": [
    "",
    "x² terimin katsayısını yazmışsın.",

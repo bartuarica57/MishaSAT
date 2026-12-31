@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-tangent:1:468222",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² − 3x + 1 = 0?",
+  "o": [
+   "1",
+   "17",
+   "5",
+   "−1"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (−3)² − 4·2·(1) = 1.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:476141",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² + 5x − 4 = 0?",
+  "o": [
+   "57",
+   "−7",
+   "41",
+   "−57"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (5)² − 4·2·(−4) = 57.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:484060",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² + 3x − 1 = 0?",
+  "o": [
+   "17",
+   "1",
+   "13",
+   "−17"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (3)² − 4·2·(−1) = 17.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:491979",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² + 5x + 5 = 0?",
+  "o": [
+   "−15",
+   "65",
+   "5",
+   "15"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (5)² − 4·2·(5) = −15.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:507817",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 3x² − 5x + 5 = 0?",
+  "o": [
+   "−35",
+   "85",
+   "−5",
+   "−85"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 25 − 60 = -35.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:515736",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² − 8x + 1 = 0?",
+  "o": [
+   "56",
+   "72",
+   "60",
+   "−72"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 64 − 8 = 56.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:531574",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of x² − 3x + 3 = 0?",
+  "o": [
+   "−3",
+   "21",
+   "3",
+   "−15"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (−3)² − 4·1·(3) = −3.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Çıkarmayı ters yapmışsın.",
+   "b’nin karesini almamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:539493",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² − 8x + 2 = 0?",
+  "o": [
+   "48",
+   "80",
+   "56",
+   "−80"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 64 − 16 = 48.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:555331",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² − 6x − 4 = 0?",
+  "o": [
+   "68",
+   "4",
+   "52",
+   "−68"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (−6)² − 4·2·(−4) = 68.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:563250",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² − 3x + 4 = 0?",
+  "o": [
+   "−23",
+   "41",
+   "−7",
+   "−41"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 9 − 32 = -23.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:579088",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 3x² − 4x + 2 = 0?",
+  "o": [
+   "−8",
+   "40",
+   "4",
+   "−40"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 16 − 24 = -8.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:587007",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² − 4x + 2 = 0?",
+  "o": [
+   "0",
+   "32",
+   "8",
+   "−32"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 16 − 16 = 0.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:594926",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² + 7x + 2 = 0?",
+  "o": [
+   "33",
+   "65",
+   "41",
+   "−65"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 49 − 16 = 33.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:610764",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 3x² + 7x + 2 = 0?",
+  "o": [
+   "25",
+   "73",
+   "37",
+   "−73"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 49 − 24 = 25.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:618683",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² + 4x + 5 = 0?",
+  "o": [
+   "−24",
+   "56",
+   "−4",
+   "−56"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 16 − 40 = -24.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:634521",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 1x² + 9x + 2 = 0?",
+  "o": [
+   "73",
+   "89",
+   "77",
+   "−89"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 81 − 8 = 73.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:642440",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 3x² + 1x + 2 = 0?",
+  "o": [
+   "−23",
+   "25",
+   "−11",
+   "−25"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 1 − 24 = -23.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:650359",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of the equation 2x² + 7x + 4 = 0?",
+  "o": [
+   "17",
+   "81",
+   "33",
+   "−81"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = 49 − 32 = 17.",
+  "w": [
+   "",
+   "4ac'yi çıkarmak yerine eklemişsin.",
+   "4 yerine 2 kullanmışsın.",
+   "b² işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:658278",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of the discriminant of 2x² − 6x + 5 = 0?",
+  "o": [
+   "−4",
+   "76",
+   "16",
+   "4"
+  ],
+  "a": 0,
+  "e": "Δ = b² − 4ac = (−6)² − 4·2·(5) = −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın; diskriminant b² − 4ac.",
+   "Katsayıyı unutmuşsun.",
+   "Çıkarmayı ters yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:1:674116",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 1,
+  "q": "The discriminant of a quadratic equation is 1. How many distinct real solutions does the equation have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Δ > 0: iki, Δ = 0: bir, Δ < 0: sıfır gerçek çözüm. Δ = 1 için 2.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
   "id": "g:m-tangent:2:8921",
   "skill": "m-tangent",
   "sec": "M",
@@ -2096,6 +2516,426 @@
    "",
    "b değerini vermişsin.",
    "b²'yi vermişsin; Δ = 0 için c = b²/(4a).",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:602846",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many points of intersection do the graphs of y = x² and y = −2 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "x² = −2: pozitifse iki, sıfırsa bir, negatifse sıfır çözüm. Cevap 0.",
+  "w": [
+   "",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:610765",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² − 2x + 7 = 0 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Δ = −24. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 0.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:618684",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² − 2x − 4 = 0 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Δ = 20. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 2.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:626603",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of c does x² + 10x + c = 0 have exactly one real solution?",
+  "o": [
+   "25",
+   "100",
+   "50",
+   "−25"
+  ],
+  "a": 0,
+  "e": "Tek çözüm için Δ = 0: (10)² − 4c = 0. c = 25.",
+  "w": [
+   "",
+   "4’e bölmeyi unutmuşsun.",
+   "Yanlış bölenle bölmüşsün.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:634522",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² − 2x − 2 = 0 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Δ = 12. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 2.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:658279",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² + 4x + 9 = 0 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Δ = −20. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 0.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:674117",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many x-intercepts does the graph of y = (x + 1)² − 2 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Parabol yukarı açılıyor, tepe noktası y = −2. Tepe x ekseninin altında: 2 kesişim.",
+  "w": [
+   "",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:705793",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many points of intersection do the graphs of y = x² and y = 5 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² = 5: pozitifse iki, sıfırsa bir, negatifse sıfır çözüm. Cevap 2.",
+  "w": [
+   "",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:713712",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of c does x² − 6x + c = 0 have exactly one real solution?",
+  "o": [
+   "9",
+   "36",
+   "18",
+   "−9"
+  ],
+  "a": 0,
+  "e": "Tek çözüm için Δ = 0: (−6)² − 4c = 0. c = 9.",
+  "w": [
+   "",
+   "4’e bölmeyi unutmuşsun.",
+   "Yanlış bölenle bölmüşsün.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:721631",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many points of intersection do the graphs of y = x² and y = 6 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² = 6: pozitifse iki, sıfırsa bir, negatifse sıfır çözüm. Cevap 2.",
+  "w": [
+   "",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:745388",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² + 4x + 5 = 0 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Δ = −4. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 0.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:753307",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "For what positive value of c does the equation 3x² + 30x + c = 0 have exactly one real solution?",
+  "o": [
+   "75",
+   "30",
+   "78",
+   "900"
+  ],
+  "a": 0,
+  "e": "Tek çözüm için Δ = 0: 900 − 12c = 0, c = 900/12 = 75.",
+  "w": [
+   "",
+   "b değerini vermişsin.",
+   "Hesap hatası.",
+   "b²'yi vermişsin; Δ = 0 için c = b²/(4a)."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:777064",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "For what positive value of c does the equation 3x² + 18x + c = 0 have exactly one real solution?",
+  "o": [
+   "27",
+   "18",
+   "30",
+   "324"
+  ],
+  "a": 0,
+  "e": "Tek çözüm için Δ = 0: 324 − 12c = 0, c = 324/12 = 27.",
+  "w": [
+   "",
+   "b değerini vermişsin.",
+   "Hesap hatası.",
+   "b²'yi vermişsin; Δ = 0 için c = b²/(4a)."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:784983",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many real solutions does x² − 8x + 7 = 0 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Δ = 36. Δ > 0 ise iki, Δ = 0 ise bir, Δ < 0 ise sıfır gerçek çözüm vardır. Cevap: 2.",
+  "w": [
+   "",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Diskriminantın işaretine bakmadan sayı vermişsin.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:824578",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many x-intercepts does the graph of y = (x − 6)² + 1 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Parabol yukarı açılıyor, tepe noktası y = 1. Tepe x ekseninin üstünde: 0 kesişim.",
+  "w": [
+   "",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:848335",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many x-intercepts does the graph of y = (x − 2)² − 1 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Parabol yukarı açılıyor, tepe noktası y = −1. Tepe x ekseninin altında: 2 kesişim.",
+  "w": [
+   "",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:864173",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many points of intersection do the graphs of y = x² and y = −4 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "x² = −4: pozitifse iki, sıfırsa bir, negatifse sıfır çözüm. Cevap 0.",
+  "w": [
+   "",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın.",
+   "Sağ taraftaki sayının işaretine bakmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:872092",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of c does x² + 8x + c = 0 have exactly one real solution?",
+  "o": [
+   "16",
+   "64",
+   "32",
+   "−16"
+  ],
+  "a": 0,
+  "e": "Tek çözüm için Δ = 0: (8)² − 4c = 0. c = 16.",
+  "w": [
+   "",
+   "4’e bölmeyi unutmuşsun.",
+   "Yanlış bölenle bölmüşsün.",
+   "İşareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:911687",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many x-intercepts does the graph of y = (x + 2)² + 2 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Parabol yukarı açılıyor, tepe noktası y = 2. Tepe x ekseninin üstünde: 0 kesişim.",
+  "w": [
+   "",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:2:927525",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 2,
+  "q": "How many x-intercepts does the graph of y = (x + 4)² − 3 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Parabol yukarı açılıyor, tepe noktası y = −3. Tepe x ekseninin altında: 2 kesişim.",
+  "w": [
+   "",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
+   "Parabolün tepe noktasına ve yönüne bakmamışsın.",
    "Hesap hatası: değeri yeniden kontrol et."
   ]
  },
@@ -3147,6 +3987,426 @@
    "2 ile çarpmayı unutmuşsun.",
    "Katsayıları toplamışsın.",
    "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:753308",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "For what positive value of k does 4x² + kx + 9 = 0 have exactly one real solution?",
+  "o": [
+   "12",
+   "6",
+   "13",
+   "24"
+  ],
+  "a": 0,
+  "e": "Δ = k² − 4·4·9 = 0. k² = 144. k = 12.",
+  "w": [
+   "",
+   "2 ile çarpmayı unutmuşsun.",
+   "Katsayıları toplamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:800822",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 2x + k is tangent to the parabola y = x² + 6 in the xy-plane. What is the value of k?",
+  "o": [
+   "5",
+   "6",
+   "7",
+   "1"
+  ],
+  "a": 0,
+  "e": "x² + 6 = 2x + k → x² − 2x + (6 − k) = 0. Δ = 4 − 4(6 − k) = 0 → k = 6 − 1 = 5.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:895850",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 6x + k is tangent to the parabola y = x² + 0 in the xy-plane. What is the value of k?",
+  "o": [
+   "−9",
+   "9",
+   "−7",
+   "−8"
+  ],
+  "a": 0,
+  "e": "x² + 0 = 6x + k → x² − 6x + (0 − k) = 0. Δ = 36 − 4(0 − k) = 0 → k = 0 − 9 = −9.",
+  "w": [
+   "",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:911688",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 4x + k is tangent to the parabola y = x² − 3 in the xy-plane. What is the value of k?",
+  "o": [
+   "−7",
+   "−3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² + -3 = 4x + k → x² − 4x + (-3 − k) = 0. Δ = 16 − 4(-3 − k) = 0 → k = -3 − 4 = −7.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:919607",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 6x + k is tangent to the parabola y = x² in the xy-plane. What is the value of k?",
+  "o": [
+   "−9",
+   "9",
+   "−18",
+   "6"
+  ],
+  "a": 0,
+  "e": "x² = 6x + k → x² − 6x − k = 0. Teğet için Δ = 0: (−6)² + 4k = 0. k = −9.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yanlış bölenle bölmüşsün.",
+   "Eğimi yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1014635",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "For what positive value of k does 4x² + kx + 1 = 0 have exactly one real solution?",
+  "o": [
+   "4",
+   "2",
+   "5",
+   "8"
+  ],
+  "a": 0,
+  "e": "Δ = k² − 4·4·1 = 0. k² = 16. k = 4.",
+  "w": [
+   "",
+   "2 ile çarpmayı unutmuşsun.",
+   "Katsayıları toplamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1062149",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "For what positive value of k does 9x² + kx + 1 = 0 have exactly one real solution?",
+  "o": [
+   "6",
+   "3",
+   "10",
+   "12"
+  ],
+  "a": 0,
+  "e": "Δ = k² − 4·9·1 = 0. k² = 36. k = 6.",
+  "w": [
+   "",
+   "2 ile çarpmayı unutmuşsun.",
+   "Katsayıları toplamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1275962",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "For what positive value of k does 16x² + kx + 25 = 0 have exactly one real solution?",
+  "o": [
+   "40",
+   "20",
+   "41",
+   "80"
+  ],
+  "a": 0,
+  "e": "Δ = k² − 4·16·25 = 0. k² = 1600. k = 40.",
+  "w": [
+   "",
+   "2 ile çarpmayı unutmuşsun.",
+   "Katsayıları toplamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1481856",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 4x + k is tangent to the parabola y = x² + 5 in the xy-plane. What is the value of k?",
+  "o": [
+   "1",
+   "5",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² + 5 = 4x + k → x² − 4x + (5 − k) = 0. Δ = 16 − 4(5 − k) = 0 → k = 5 − 4 = 1.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1513532",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = −8x + k is tangent to the parabola y = x² in the xy-plane. What is the value of k?",
+  "o": [
+   "−16",
+   "16",
+   "−32",
+   "−8"
+  ],
+  "a": 0,
+  "e": "x² = −8x + k → x² + 8x − k = 0. Teğet için Δ = 0: (8)² + 4k = 0. k = −16.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yanlış bölenle bölmüşsün.",
+   "Eğimi yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1592722",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 4x + k is tangent to the parabola y = x² − 1 in the xy-plane. What is the value of k?",
+  "o": [
+   "−5",
+   "−1",
+   "3",
+   "4"
+  ],
+  "a": 0,
+  "e": "x² + -1 = 4x + k → x² − 4x + (-1 − k) = 0. Δ = 16 − 4(-1 − k) = 0 → k = -1 − 4 = −5.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1648155",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 8x + k is tangent to the parabola y = x² − 1 in the xy-plane. What is the value of k?",
+  "o": [
+   "−17",
+   "−1",
+   "15",
+   "16"
+  ],
+  "a": 0,
+  "e": "x² + -1 = 8x + k → x² − 8x + (-1 − k) = 0. Δ = 64 − 4(-1 − k) = 0 → k = -1 − 16 = −17.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1711507",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 2x + k is tangent to the parabola y = x² + 0 in the xy-plane. What is the value of k?",
+  "o": [
+   "−1",
+   "1",
+   "−2",
+   "−3"
+  ],
+  "a": 0,
+  "e": "x² + 0 = 2x + k → x² − 2x + (0 − k) = 0. Δ = 4 − 4(0 − k) = 0 → k = 0 − 1 = −1.",
+  "w": [
+   "",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Hesap hatası: değeri yeniden kontrol et.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1822373",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "For what positive value of k does x² + kx + 25 = 0 have exactly one real solution?",
+  "o": [
+   "10",
+   "5",
+   "26",
+   "20"
+  ],
+  "a": 0,
+  "e": "Δ = k² − 4·1·25 = 0. k² = 100. k = 10.",
+  "w": [
+   "",
+   "2 ile çarpmayı unutmuşsun.",
+   "Katsayıları toplamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:1988672",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 2x + k is tangent to the parabola y = x² in the xy-plane. What is the value of k?",
+  "o": [
+   "−1",
+   "1",
+   "−2",
+   "2"
+  ],
+  "a": 0,
+  "e": "x² = 2x + k → x² − 2x − k = 0. Teğet için Δ = 0: (−2)² + 4k = 0. k = −1.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yanlış bölenle bölmüşsün.",
+   "Eğimi yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:2107457",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 8x + k is tangent to the parabola y = x² + 5 in the xy-plane. What is the value of k?",
+  "o": [
+   "−11",
+   "5",
+   "21",
+   "16"
+  ],
+  "a": 0,
+  "e": "x² + 5 = 8x + k → x² − 8x + (5 − k) = 0. Δ = 64 − 4(5 − k) = 0 → k = 5 − 16 = −11.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:2154971",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 4x + k is tangent to the parabola y = x² in the xy-plane. What is the value of k?",
+  "o": [
+   "−4",
+   "4",
+   "−8",
+   "−16"
+  ],
+  "a": 0,
+  "e": "x² = 4x + k → x² − 4x − k = 0. Teğet için Δ = 0: (−4)² + 4k = 0. k = −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yanlış bölenle bölmüşsün.",
+   "4’e bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:2558840",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 2x + k is tangent to the parabola y = x² + 1 in the xy-plane. What is the value of k?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "−1"
+  ],
+  "a": 0,
+  "e": "x² + 1 = 2x + k → x² − 2x + (1 − k) = 0. Δ = 4 − 4(1 − k) = 0 → k = 1 − 1 = 0.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:3184441",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 6x + k is tangent to the parabola y = x² + 1 in the xy-plane. What is the value of k?",
+  "o": [
+   "−8",
+   "1",
+   "10",
+   "9"
+  ],
+  "a": 0,
+  "e": "x² + 1 = 6x + k → x² − 6x + (1 − k) = 0. Δ = 36 − 4(1 − k) = 0 → k = 1 − 9 = −8.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Sadece m²/4."
+  ]
+ },
+ {
+  "id": "g:m-tangent:3:3485363",
+  "skill": "m-tangent",
+  "sec": "M",
+  "d": 3,
+  "q": "The line y = 4x + k is tangent to the parabola y = x² + 4 in the xy-plane. What is the value of k?",
+  "o": [
+   "0",
+   "4",
+   "8",
+   "2"
+  ],
+  "a": 0,
+  "e": "x² + 4 = 4x + k → x² − 4x + (4 − k) = 0. Δ = 16 − 4(4 − k) = 0 → k = 4 − 4 = 0.",
+  "w": [
+   "",
+   "Parabolün sabitini kullanmışsın.",
+   "İşaret hatası: Δ = 0 koşulundan k = c − m²/4.",
+   "Hesap hatası."
   ]
  }
 ]

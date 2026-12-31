@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-geo:1:476141",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has length 11 and width 7. What is its area?",
+  "o": [
+   "77",
+   "36",
+   "18",
+   "38.5"
+  ],
+  "a": 0,
+  "e": "Alan = uzunluk · genişlik = 11 · 7 = 77.",
+  "w": [
+   "",
+   "Çevreyi hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Üçgen alanı gibi yarıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:484060",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has perimeter 38 and width 8. What is its length?",
+  "o": [
+   "11",
+   "30",
+   "19",
+   "22"
+  ],
+  "a": 0,
+  "e": "Yarım çevre 19. Uzunluk = 19 − 8 = 11.",
+  "w": [
+   "",
+   "Çevreden yalnızca genişliği çıkarmışsın.",
+   "Yarım çevreyi yazmışsın.",
+   "İki uzun kenarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:491979",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has length 14 and width 7. What is its area?",
+  "o": [
+   "98",
+   "42",
+   "21",
+   "49"
+  ],
+  "a": 0,
+  "e": "Alan = uzunluk · genişlik = 14 · 7 = 98.",
+  "w": [
+   "",
+   "Çevreyi hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Üçgen alanı gibi yarıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:499898",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangular box has dimensions 6 by 2 by 7. What is its volume?",
+  "o": [
+   "84",
+   "136",
+   "15",
+   "19"
+  ],
+  "a": 0,
+  "e": "Hacim = 6 · 2 · 7 = 84.",
+  "w": [
+   "",
+   "Yüzey alanını hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:515736",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A square has side length 10. What is its perimeter?",
+  "o": [
+   "40",
+   "100",
+   "20",
+   "14"
+  ],
+  "a": 0,
+  "e": "Çevre = 4 · 10 = 40.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "İki kenarı toplamışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:523655",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangular box has dimensions 8 by 6 by 2. What is its volume?",
+  "o": [
+   "96",
+   "152",
+   "16",
+   "50"
+  ],
+  "a": 0,
+  "e": "Hacim = 8 · 6 · 2 = 96.",
+  "w": [
+   "",
+   "Yüzey alanını hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:531574",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has perimeter 20 and width 4. What is its length?",
+  "o": [
+   "6",
+   "16",
+   "10",
+   "12"
+  ],
+  "a": 0,
+  "e": "Yarım çevre 10. Uzunluk = 10 − 4 = 6.",
+  "w": [
+   "",
+   "Çevreden yalnızca genişliği çıkarmışsın.",
+   "Yarım çevreyi yazmışsın.",
+   "İki uzun kenarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:539493",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has an area of 18 and a width of 3. What is its length?",
+  "o": [
+   "6",
+   "18",
+   "9",
+   "12"
+  ],
+  "a": 0,
+  "e": "Uzunluk = alan ÷ genişlik = 18 ÷ 3 = 6.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Toplama yapmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:547412",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has an area of 48 and a width of 8. What is its length?",
+  "o": [
+   "6",
+   "48",
+   "14",
+   "12"
+  ],
+  "a": 0,
+  "e": "Uzunluk = alan ÷ genişlik = 48 ÷ 8 = 6.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Toplama yapmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:555331",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has perimeter 22 and width 2. What is its length?",
+  "o": [
+   "9",
+   "20",
+   "11",
+   "18"
+  ],
+  "a": 0,
+  "e": "Yarım çevre 11. Uzunluk = 11 − 2 = 9.",
+  "w": [
+   "",
+   "Çevreden yalnızca genişliği çıkarmışsın.",
+   "Yarım çevreyi yazmışsın.",
+   "İki uzun kenarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:571169",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has length 6 and width 9. What is its area?",
+  "o": [
+   "54",
+   "30",
+   "15",
+   "27"
+  ],
+  "a": 0,
+  "e": "Alan = uzunluk · genişlik = 6 · 9 = 54.",
+  "w": [
+   "",
+   "Çevreyi hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Üçgen alanı gibi yarıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:626602",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangular box has dimensions 3 by 5 by 7. What is its volume?",
+  "o": [
+   "105",
+   "142",
+   "15",
+   "22"
+  ],
+  "a": 0,
+  "e": "Hacim = 3 · 5 · 7 = 105.",
+  "w": [
+   "",
+   "Yüzey alanını hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:634521",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has an area of 45 and a width of 9. What is its length?",
+  "o": [
+   "5",
+   "45",
+   "14",
+   "10"
+  ],
+  "a": 0,
+  "e": "Uzunluk = alan ÷ genişlik = 45 ÷ 9 = 5.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Toplama yapmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:642440",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has an area of 90 and a width of 6. What is its length?",
+  "o": [
+   "15",
+   "90",
+   "21",
+   "30"
+  ],
+  "a": 0,
+  "e": "Uzunluk = alan ÷ genişlik = 90 ÷ 6 = 15.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Toplama yapmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:650359",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has an area of 72 and a width of 8. What is its length?",
+  "o": [
+   "9",
+   "72",
+   "17",
+   "18"
+  ],
+  "a": 0,
+  "e": "Uzunluk = alan ÷ genişlik = 72 ÷ 8 = 9.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "Toplama yapmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:658278",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has length 11 and width 2. What is its area?",
+  "o": [
+   "22",
+   "26",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "Alan = uzunluk · genişlik = 11 · 2 = 22.",
+  "w": [
+   "",
+   "Çevreyi hesaplamışsın.",
+   "Toplama yapmışsın.",
+   "Üçgen alanı gibi yarıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:666197",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A circle has radius 12. What is its circumference, in terms of π?",
+  "o": [
+   "24π",
+   "144π",
+   "12π",
+   "288π"
+  ],
+  "a": 0,
+  "e": "Çevre = 2πr = 2π · 12 = 24π.",
+  "w": [
+   "",
+   "Alan formülünü kullanmışsın.",
+   "Yarıçapı çapa çevirmeyi unutmuşsun.",
+   "Formülleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:674116",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A circle has radius 8. What is its circumference, in terms of π?",
+  "o": [
+   "16π",
+   "64π",
+   "8π",
+   "128π"
+  ],
+  "a": 0,
+  "e": "Çevre = 2πr = 2π · 8 = 16π.",
+  "w": [
+   "",
+   "Alan formülünü kullanmışsın.",
+   "Yarıçapı çapa çevirmeyi unutmuşsun.",
+   "Formülleri karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:682035",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A square has side length 6. What is its perimeter?",
+  "o": [
+   "24",
+   "36",
+   "12",
+   "10"
+  ],
+  "a": 0,
+  "e": "Çevre = 4 · 6 = 24.",
+  "w": [
+   "",
+   "Alanı yazmışsın.",
+   "İki kenarı toplamışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:1:697873",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 1,
+  "q": "A rectangle has perimeter 38 and width 4. What is its length?",
+  "o": [
+   "15",
+   "34",
+   "19",
+   "30"
+  ],
+  "a": 0,
+  "e": "Yarım çevre 19. Uzunluk = 19 − 4 = 15.",
+  "w": [
+   "",
+   "Çevreden yalnızca genişliği çıkarmışsın.",
+   "Yarım çevreyi yazmışsın.",
+   "İki uzun kenarı yazmışsın."
+  ]
+ },
+ {
   "id": "g:m-geo:2:8921",
   "skill": "m-geo",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-geo:2:618684",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A cylinder has radius 4 and height 2. What is its volume, in terms of π?",
+  "o": [
+   "32π",
+   "16π",
+   "8π",
+   "(32/3)π"
+  ],
+  "a": 0,
+  "e": "Hacim = πr²h = π · 16 · 2 = 32π.",
+  "w": [
+   "",
+   "Yanal yüzey alanı formülünü kullanmışsın.",
+   "Yarıçapın karesini almamışsın.",
+   "Koni hacmi formülünü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:634522",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A cylinder has radius 4 and height 4. What is its volume, in terms of π?",
+  "o": [
+   "64π",
+   "32π",
+   "16π",
+   "(64/3)π"
+  ],
+  "a": 0,
+  "e": "Hacim = πr²h = π · 16 · 4 = 64π.",
+  "w": [
+   "",
+   "Yanal yüzey alanı formülünü kullanmışsın.",
+   "Yarıçapın karesini almamışsın.",
+   "Koni hacmi formülünü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:650360",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A rectangle has a perimeter of 24 and a length of 7. What is its area?",
+  "o": [
+   "35",
+   "84",
+   "168",
+   "42"
+  ],
+  "a": 0,
+  "e": "2(l + w) = 24, buradan w = 12 − 7 = 5. Alan = 7·5 = 35.",
+  "w": [
+   "",
+   "Yarım çevreyi genişlik sanmışsın.",
+   "Çevre ile uzunluğu çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:658279",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A cylinder has radius 8 and height 4. What is its volume, in terms of π?",
+  "o": [
+   "256π",
+   "64π",
+   "32π",
+   "(256/3)π"
+  ],
+  "a": 0,
+  "e": "Hacim = πr²h = π · 64 · 4 = 256π.",
+  "w": [
+   "",
+   "Yanal yüzey alanı formülünü kullanmışsın.",
+   "Yarıçapın karesini almamışsın.",
+   "Koni hacmi formülünü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:666198",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "The area of a circle is 49π. What is its radius?",
+  "o": [
+   "7",
+   "49",
+   "14",
+   "24.5"
+  ],
+  "a": 0,
+  "e": "πr² = 49π. r² = 49, r = 7.",
+  "w": [
+   "",
+   "Alanı yarıçap sanmışsın.",
+   "Çapı yazmışsın.",
+   "Alanı ikiye bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:705793",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 10 and 6 and a height of 12. What is its area?",
+  "o": [
+   "96",
+   "192",
+   "60",
+   "14"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(10 + 6) · 12 = 96.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:721631",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 10 and 11 and a height of 8. What is its area?",
+  "o": [
+   "84",
+   "168",
+   "110",
+   "14.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(10 + 11) · 8 = 84.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:729550",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 9 and 11 and a height of 6. What is its area?",
+  "o": [
+   "60",
+   "120",
+   "99",
+   "13"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(9 + 11) · 6 = 60.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:737469",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 6 and 5 and a height of 10. What is its area?",
+  "o": [
+   "55",
+   "110",
+   "30",
+   "10.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(6 + 5) · 10 = 55.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:745388",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A cylinder has radius 7 and height 6. What is its volume, in terms of π?",
+  "o": [
+   "294π",
+   "84π",
+   "42π",
+   "98π"
+  ],
+  "a": 0,
+  "e": "Hacim = πr²h = π · 49 · 6 = 294π.",
+  "w": [
+   "",
+   "Yanal yüzey alanı formülünü kullanmışsın.",
+   "Yarıçapın karesini almamışsın.",
+   "Koni hacmi formülünü kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:784983",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A cylinder has radius 6 and height 10. What is its volume, in terms of π?",
+  "o": [
+   "360π",
+   "120π",
+   "60π",
+   "720π"
+  ],
+  "a": 0,
+  "e": "Hacim = πr²h = π · 36 · 10 = 360π.",
+  "w": [
+   "",
+   "Yanal yüzey alanı formülünü kullanmışsın.",
+   "Yarıçapın karesini almamışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:792902",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A rectangle has a perimeter of 24 and a length of 8. What is its area?",
+  "o": [
+   "32",
+   "96",
+   "192",
+   "40"
+  ],
+  "a": 0,
+  "e": "2(l + w) = 24, buradan w = 12 − 8 = 4. Alan = 8·4 = 32.",
+  "w": [
+   "",
+   "Yarım çevreyi genişlik sanmışsın.",
+   "Çevre ile uzunluğu çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:800821",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 9 and 4 and a height of 6. What is its area?",
+  "o": [
+   "39",
+   "78",
+   "36",
+   "9.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(9 + 4) · 6 = 39.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:840416",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 12 and 5 and a height of 4. What is its area?",
+  "o": [
+   "34",
+   "68",
+   "60",
+   "10.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(12 + 5) · 4 = 34.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:864173",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 4 and 5 and a height of 10. What is its area?",
+  "o": [
+   "45",
+   "90",
+   "20",
+   "9.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(4 + 5) · 10 = 45.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:887930",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 6 and 5 and a height of 8. What is its area?",
+  "o": [
+   "44",
+   "88",
+   "30",
+   "9.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(6 + 5) · 8 = 44.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:895849",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A trapezoid has parallel sides of length 8 and 7 and a height of 6. What is its area?",
+  "o": [
+   "45",
+   "90",
+   "56",
+   "10.5"
+  ],
+  "a": 0,
+  "e": "Alan = ½(b₁ + b₂)h = ½(8 + 7) · 6 = 45.",
+  "w": [
+   "",
+   "Yarıya bölmeyi unutmuşsun.",
+   "Tabanları çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:951282",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A rectangle has a perimeter of 24 and a length of 10. What is its area?",
+  "o": [
+   "20",
+   "120",
+   "240",
+   "30"
+  ],
+  "a": 0,
+  "e": "2(l + w) = 24, buradan w = 12 − 10 = 2. Alan = 10·2 = 20.",
+  "w": [
+   "",
+   "Yarım çevreyi genişlik sanmışsın.",
+   "Çevre ile uzunluğu çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:967120",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A rectangle has a perimeter of 20 and a length of 6. What is its area?",
+  "o": [
+   "24",
+   "60",
+   "120",
+   "30"
+  ],
+  "a": 0,
+  "e": "2(l + w) = 20, buradan w = 10 − 6 = 4. Alan = 6·4 = 24.",
+  "w": [
+   "",
+   "Yarım çevreyi genişlik sanmışsın.",
+   "Çevre ile uzunluğu çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-geo:2:975039",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 2,
+  "q": "A rectangle has a perimeter of 26 and a length of 7. What is its area?",
+  "o": [
+   "42",
+   "91",
+   "182",
+   "49"
+  ],
+  "a": 0,
+  "e": "2(l + w) = 26, buradan w = 13 − 7 = 6. Alan = 7·6 = 42.",
+  "w": [
+   "",
+   "Yarım çevreyi genişlik sanmışsın.",
+   "Çevre ile uzunluğu çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
   "id": "g:m-geo:3:8922",
   "skill": "m-geo",
   "sec": "M",
@@ -3147,6 +3987,426 @@
    "Kesilen alanı eklemişsin; çıkarılmalı.",
    "Karenin çevresini çıkarmışsın.",
    "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1355152",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 10 and width 7 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "66",
+   "74",
+   "62",
+   "68"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 70. Kesilen kare 4. Kalan alan 66.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1418504",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 15 and width 8 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "111",
+   "129",
+   "108",
+   "117"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 120. Kesilen kare 9. Kalan alan 111.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1450180",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 8 and width 7 has a square of side 4 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "40",
+   "72",
+   "52",
+   "14"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 56. Kesilen kare 16. Kalan alan 40.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin kenarını çıkarmışsın.",
+   "Çevre ile karışmış."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1473937",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 15 and width 10 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "146",
+   "154",
+   "142",
+   "148"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 150. Kesilen kare 4. Kalan alan 146.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1513532",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 14 and width 6 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "75",
+   "93",
+   "72",
+   "81"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 84. Kesilen kare 9. Kalan alan 75.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1679831",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A circle has radius 4. A sector of the circle has a central angle of 270°. What is the area of the sector, in terms of π?",
+  "o": [
+   "12π",
+   "16π",
+   "24π",
+   "6π"
+  ],
+  "a": 0,
+  "e": "Daire dilimi alanı = (açı/360) · πr² = (270/360) · 16π = 12π.",
+  "w": [
+   "",
+   "Tüm dairenin alanını yazmışsın.",
+   "360 yerine 180’e bölmüşsün.",
+   "Fazla bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1727345",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 15 and width 10 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "141",
+   "159",
+   "138",
+   "147"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 150. Kesilen kare 9. Kalan alan 141.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1877806",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 13 and width 10 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "121",
+   "139",
+   "118",
+   "127"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 130. Kesilen kare 9. Kalan alan 121.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1956996",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 15 and width 7 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "96",
+   "114",
+   "93",
+   "102"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 105. Kesilen kare 9. Kalan alan 96.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1972834",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 10 and width 6 has a square of side 3 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "51",
+   "69",
+   "48",
+   "57"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 60. Kesilen kare 9. Kalan alan 51.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1980753",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 11 and width 10 has a square of side 5 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "85",
+   "135",
+   "90",
+   "105"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 110. Kesilen kare 25. Kalan alan 85.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:1988672",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 8 and width 9 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "68",
+   "76",
+   "64",
+   "70"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 72. Kesilen kare 4. Kalan alan 68.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2162890",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 14 and width 7 has a square of side 5 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "73",
+   "123",
+   "78",
+   "93"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 98. Kesilen kare 25. Kalan alan 73.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2337108",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 9 and width 6 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "50",
+   "58",
+   "46",
+   "52"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 54. Kesilen kare 4. Kalan alan 50.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2368784",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 10 and width 8 has a square of side 4 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "64",
+   "96",
+   "76",
+   "20"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 80. Kesilen kare 16. Kalan alan 64.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin kenarını çıkarmışsın.",
+   "Çevre ile karışmış."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2384622",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 11 and width 10 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "106",
+   "114",
+   "102",
+   "108"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 110. Kesilen kare 4. Kalan alan 106.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2392541",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 12 and width 10 has a square of side 4 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "104",
+   "136",
+   "116",
+   "28"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 120. Kesilen kare 16. Kalan alan 104.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin kenarını çıkarmışsın.",
+   "Çevre ile karışmış."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2400460",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 10 and width 9 has a square of side 2 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "86",
+   "94",
+   "82",
+   "88"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 90. Kesilen kare 4. Kalan alan 86.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin çevresini çıkarmışsın.",
+   "Karenin kenarını çıkarmışsın."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2408379",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 8 and width 10 has a square of side 4 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "64",
+   "96",
+   "76",
+   "20"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 80. Kesilen kare 16. Kalan alan 64.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin kenarını çıkarmışsın.",
+   "Çevre ile karışmış."
+  ]
+ },
+ {
+  "id": "g:m-geo:3:2424217",
+  "skill": "m-geo",
+  "sec": "M",
+  "d": 3,
+  "q": "A rectangle with length 14 and width 8 has a square of side 4 cut out of one corner. What is the area of the remaining figure?",
+  "o": [
+   "96",
+   "128",
+   "108",
+   "28"
+  ],
+  "a": 0,
+  "e": "Dikdörtgen alanı 112. Kesilen kare 16. Kalan alan 96.",
+  "w": [
+   "",
+   "Kesilen alanı eklemişsin; çıkarılmalı.",
+   "Karenin kenarını çıkarmışsın.",
+   "Çevre ile karışmış."
   ]
  }
 ]

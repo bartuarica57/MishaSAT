@@ -1100,6 +1100,446 @@
   ]
  },
  {
+  "id": "g:r-main:1:468222",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 37 grams and can live for up to 11 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "11 years",
+   "37 years",
+   "13 years",
+   "9 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 11 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:476141",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 82 grams and can live for up to 6 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "82 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:484060",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 74 grams and can live for up to 9 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "9 years",
+   "74 years",
+   "11 years",
+   "7 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 9 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:491979",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 81 grams and can live for up to 14 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "14 years",
+   "81 years",
+   "16 years",
+   "12 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 14 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:499898",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Cedar Library opened in 1950. It holds about 68,000 books and is open 7 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "7 days",
+   "6 days",
+   "68 days",
+   "8 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 7 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:515736",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 137 students, 20 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "117 students",
+   "20 students",
+   "137 students",
+   "157 students"
+  ],
+  "a": 0,
+  "e": "137 − 20 = 117 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:523655",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1981. It holds about 22,000 books and is open 4 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "4 days",
+   "3 days",
+   "22 days",
+   "5 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 4 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:531574",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 41 grams and can live for up to 13 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "13 years",
+   "41 years",
+   "15 years",
+   "11 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 13 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:539493",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 130 students, 22 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "108 students",
+   "22 students",
+   "130 students",
+   "152 students"
+  ],
+  "a": 0,
+  "e": "130 − 22 = 108 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:547412",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 77 students, 57 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "20 students",
+   "57 students",
+   "77 students",
+   "134 students"
+  ],
+  "a": 0,
+  "e": "77 − 57 = 20 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:555331",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The northern marsh frog is a small amphibian found in shallow wetlands. An adult weighs about 25 grams and can live for up to 6 years in the wild. It feeds mainly at night.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "25 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:563250",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 115 students, 42 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "73 students",
+   "42 students",
+   "115 students",
+   "157 students"
+  ],
+  "a": 0,
+  "e": "115 − 42 = 73 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:571169",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The ridge-backed lizard is a small reptile found in dry grasslands. An adult weighs about 87 grams and can live for up to 6 years in the wild. It feeds mainly at dawn.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "6 years",
+   "87 years",
+   "8 years",
+   "4 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 6 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:602845",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 114 students, 20 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "94 students",
+   "20 students",
+   "114 students",
+   "134 students"
+  ],
+  "a": 0,
+  "e": "114 − 20 = 94 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:618683",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 116 students, 76 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "40 students",
+   "76 students",
+   "116 students",
+   "192 students"
+  ],
+  "a": 0,
+  "e": "116 − 76 = 40 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:626602",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Harbor Library opened in 1973. It holds about 68,000 books and is open 6 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "6 days",
+   "5 days",
+   "68 days",
+   "7 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 6 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:634521",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 68 students, 53 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "15 students",
+   "53 students",
+   "68 students",
+   "121 students"
+  ],
+  "a": 0,
+  "e": "68 − 53 = 15 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:650359",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "In a survey of 112 students, 86 said they prefer reading on paper, and the rest prefer screens.",
+  "q": "According to the text, how many students prefer reading on screens?",
+  "o": [
+   "26 students",
+   "86 students",
+   "112 students",
+   "198 students"
+  ],
+  "a": 0,
+  "e": "112 − 86 = 26 öğrenci ekranı tercih ediyor.",
+  "w": [
+   "",
+   "Kâğıdı tercih edenleri yazmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:r-main:1:658278",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The crested hill finch is a small bird found in mountain meadows. An adult weighs about 20 grams and can live for up to 14 years in the wild. It feeds mainly at midday.",
+  "q": "According to the text, how long can an adult live in the wild?",
+  "o": [
+   "14 years",
+   "20 years",
+   "16 years",
+   "12 years"
+  ],
+  "a": 0,
+  "e": "Metin açıkça “up to 14 years” diyor.",
+  "w": [
+   "",
+   "Ağırlığı (gram) yaşam süresi sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
+  "id": "g:r-main:1:666197",
+  "skill": "r-main",
+  "sec": "RW",
+  "d": 1,
+  "p": "The Hill Library opened in 1962. It holds about 51,000 books and is open 4 days a week.",
+  "q": "According to the text, how many days a week is the library open?",
+  "o": [
+   "4 days",
+   "3 days",
+   "51 days",
+   "5 days"
+  ],
+  "a": 0,
+  "e": "Metin “open 4 days a week” diyor.",
+  "w": [
+   "",
+   "Metindeki sayıyı yanlış okumuşsun.",
+   "Kitap sayısını gün sanmışsın.",
+   "Metindeki sayıyı yanlış okumuşsun."
+  ]
+ },
+ {
   "id": "g:r-main:2:8921",
   "skill": "r-main",
   "sec": "RW",

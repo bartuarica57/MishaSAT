@@ -128,7 +128,7 @@ window.UNI={
 };
 
 // Ek üniversiteler: [ad, hedef puan, math ağırlığı]. Hedefler çalışma hedefidir, resmî şart değil.
-[['Caltech',1560,.7],['CMU',1540,.65],['Columbia',1540,.5],['Penn',1540,.55],['UChicago',1540,.5],['Duke',1530,.5],['Dartmouth',1520,.5],['Brown',1520,.45],['Cornell',1510,.55],['NYU',1500,.5],['Georgia Tech',1470,.65],['Michigan',1450,.5]].forEach(([n,t,m])=>{
+[['Caltech',1560,.7],['CMU',1540,.65],['Columbia',1540,.5],['Penn',1540,.55],['UChicago',1540,.5],['Duke',1530,.5],['Dartmouth',1520,.5],['Brown',1520,.45],['Cornell',1510,.55],['NYU',1500,.5],['Georgia Tech',1470,.65],['Michigan',1450,.5],['Johns Hopkins',1540,.55],['Northwestern',1540,.5],['Vanderbilt',1540,.5],['Rice',1530,.6],['USC',1500,.5],['Notre Dame',1500,.5]].forEach(([n,t,m])=>{
  const a=m>.55?'Math ağırlıklı':m<.5?'Reading & Writing ağırlıklı':'Dengeli';
  UNI[n]={n,target:t,mix:m,bias:1,accM:Math.round(90+(m-.5)*20),accR:Math.round(90-(m-.5)*20),prog:n+' Yolu',desc:a+' çalışma programı.',weekly:['Hata defterini haftada bir boşalt','Süreli en az bir tur çöz'],lines:[n+' seni bekliyor. Bir ders!']};
 });

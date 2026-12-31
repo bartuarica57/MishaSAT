@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-inf:1:444465",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −3x + 8 and y = −3x + k have infinitely many solutions?",
+  "o": [
+   "8",
+   "−8",
+   "−3",
+   "−24"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = 8.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:452384",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 2x + 2 and y = 2x + 4 have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 2 ve 2, sabitler 2 ve 4. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:460303",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5x + 3 = 5x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "3",
+   "5",
+   "15",
+   "8"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki taraf birebir aynı olmalı: k = 3.",
+  "w": [
+   "",
+   "Katsayıyı vermişsin.",
+   "Çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:468222",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −3x + 1 and y = −3x + k have infinitely many solutions?",
+  "o": [
+   "1",
+   "−1",
+   "−3",
+   "2"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = 1.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:484060",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = x + 5 and y = x + k have infinitely many solutions?",
+  "o": [
+   "5",
+   "−5",
+   "1",
+   "6"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = 5.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:499898",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 2x + 2 and y = 2x + 6 have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 2 ve 2, sabitler 2 ve 6. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:523655",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 4x − 6 and y = 5x − 6 have?",
+  "o": [
+   "Exactly one solution",
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 4 ve 5, sabitler −6 ve −6. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:531574",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = 3x − 7 and y = 3x + k have infinitely many solutions?",
+  "o": [
+   "−7",
+   "7",
+   "3",
+   "−21"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = −7.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:555331",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −x − 8 and y = −x + k have infinitely many solutions?",
+  "o": [
+   "−8",
+   "8",
+   "−1",
+   "−7"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = −8.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:563250",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3x + 2 = 3x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "2",
+   "3",
+   "6",
+   "5"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki taraf birebir aynı olmalı: k = 2.",
+  "w": [
+   "",
+   "Katsayıyı vermişsin.",
+   "Çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:571169",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −3x + 9 and y = −3x + k have infinitely many solutions?",
+  "o": [
+   "9",
+   "−9",
+   "−3",
+   "−27"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = 9.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:602845",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3x + 1 = 3x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "1",
+   "3",
+   "4",
+   "0"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki taraf birebir aynı olmalı: k = 1.",
+  "w": [
+   "",
+   "Katsayıyı vermişsin.",
+   "Hesap hatası.",
+   "k = 0 olursa çözüm kalmaz (b ≠ 0)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:610764",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5x + 7 = 5x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "7",
+   "5",
+   "35",
+   "12"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki taraf birebir aynı olmalı: k = 7.",
+  "w": [
+   "",
+   "Katsayıyı vermişsin.",
+   "Çarpmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:626602",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 3x + 2 and y = 3x + 2 have?",
+  "o": [
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 3 ve 3, sabitler 2 ve 2. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:658278",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = 2x − 9 and y = 2x + k have infinitely many solutions?",
+  "o": [
+   "−9",
+   "9",
+   "2",
+   "−18"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = −9.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:666197",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 2x − 1 and y = 3x − 1 have?",
+  "o": [
+   "Exactly one solution",
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 2 ve 3, sabitler −1 ve −1. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:674116",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 4x − 2 and y = 4x + 1 have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 4 ve 4, sabitler −2 ve 1. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:689954",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −5x − 4 and y = −5x + k have infinitely many solutions?",
+  "o": [
+   "−4",
+   "4",
+   "−5",
+   "20"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = −4.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:697873",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "For what value of k does the system y = −3x + 7 and y = −3x + k have infinitely many solutions?",
+  "o": [
+   "7",
+   "−7",
+   "−3",
+   "−21"
+  ],
+  "a": 0,
+  "e": "Sonsuz çözüm için iki doğru aynı olmalı. k = 7.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Eğimi yazmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:1:705792",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the system y = 5x − 5 and y = 5x − 3 have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Eğimler 5 ve 5, sabitler −5 ve −3. Aynı doğru: sonsuz; paralel: çözüm yok; farklı eğim: tek çözüm.",
+  "w": [
+   "",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "Eğim ve sabit terimlere bakmamışsın.",
+   "İki doğru en fazla bir noktada kesişir (ya da çakışır)."
+  ]
+ },
+ {
   "id": "g:m-inf:2:8921",
   "skill": "m-inf",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-inf:2:420709",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 6y = 8 and 5x + 3y = 18 have no solution?",
+  "o": [
+   "10",
+   "30",
+   "2",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/5 = 6/3. k = 10. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:436547",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 4y = 5 and 6x + 2y = 19 have no solution?",
+  "o": [
+   "12",
+   "24",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/6 = 4/2. k = 12. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:444466",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 15y = 9 and 3x + 5y = 10 have no solution?",
+  "o": [
+   "9",
+   "45",
+   "3",
+   "15"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/3 = 15/5. k = 9. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:460304",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system 4x + 4y = 5 and 12x + 12y = k have infinitely many solutions?",
+  "o": [
+   "15",
+   "5",
+   "12",
+   "8"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 3 katı olmalı: k = 5 · 3 = 15.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "Katsayıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:468223",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 4y = 5 and 5x + 2y = 6 have no solution?",
+  "o": [
+   "10",
+   "20",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/5 = 4/2. k = 10. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:476142",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + 4y = 9 and 16x + 16y = 37. How many solutions does the system have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 4 katı. Sağ taraf değil: paralel doğrular, çözüm yok.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:484061",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 8y = 2 and 2x + 4y = 3 have no solution?",
+  "o": [
+   "4",
+   "16",
+   "2",
+   "8"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/2 = 8/4. k = 4. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:507818",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + 4y = 4 and 16x + 16y = 16. How many solutions does the system have?",
+  "o": [
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 4 katı. Sağ taraf da: aynı doğru, sonsuz çözüm.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:515737",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 16y = 6 and 2x + 4y = 4 have no solution?",
+  "o": [
+   "8",
+   "32",
+   "4",
+   "16"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/2 = 16/4. k = 8. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:523656",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "If 5(x + 4) = 5x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "20",
+   "4",
+   "9",
+   "25"
+  ],
+  "a": 0,
+  "e": "5x + 20 = 5x + k → k = 20.",
+  "w": [
+   "",
+   "Parantezin dağıtılmasını unutmuşsun.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:531575",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "2x + 4y = 9 and 4x + 8y = 18. How many solutions does the system have?",
+  "o": [
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 2 katı. Sağ taraf da: aynı doğru, sonsuz çözüm.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:539494",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "4x + 5y = 2 and 16x + 20y = 8. How many solutions does the system have?",
+  "o": [
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 4 katı. Sağ taraf da: aynı doğru, sonsuz çözüm.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:547413",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 12y = 3 and 2x + 4y = 17 have no solution?",
+  "o": [
+   "6",
+   "24",
+   "3",
+   "12"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/2 = 12/4. k = 6. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:555332",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system kx + 16y = 4 and 3x + 4y = 14 have no solution?",
+  "o": [
+   "12",
+   "48",
+   "4",
+   "16"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için doğrular paralel olmalı: k/3 = 16/4. k = 12. (Sabit terimler orantılı olmadığı için doğrular çakışmaz.)",
+  "w": [
+   "",
+   "Eğimleri karşılaştırmayı yanlış yapmışsın.",
+   "Ölçek çarpanını yazmışsın.",
+   "Katsayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:563251",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the equation 6(x − 4) = kx − 24 have infinitely many solutions?",
+  "o": [
+   "6",
+   "−6",
+   "−24",
+   "−4"
+  ],
+  "a": 0,
+  "e": "6(x − 4) = 6x − 24. Sonsuz çözüm için iki taraf aynı olmalı: k = 6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabit terimi yazmışsın.",
+   "Sabiti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:571170",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4(x + 6) = 4x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "24",
+   "6",
+   "10",
+   "28"
+  ],
+  "a": 0,
+  "e": "4x + 24 = 4x + k → k = 24.",
+  "w": [
+   "",
+   "Parantezin dağıtılmasını unutmuşsun.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:579089",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "3x + 3y = 9 and 9x + 9y = 27. How many solutions does the system have?",
+  "o": [
+   "Infinitely many solutions",
+   "No solution",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 3 katı. Sağ taraf da: aynı doğru, sonsuz çözüm.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:594927",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2(x + 1) = 2x + k has infinitely many solutions, what is the value of k?",
+  "o": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "a": 0,
+  "e": "2x + 2 = 2x + k → k = 2.",
+  "w": [
+   "",
+   "Parantezin dağıtılmasını unutmuşsun.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:602846",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "x + 2y = 8 and 3x + 6y = 25. How many solutions does the system have?",
+  "o": [
+   "No solution",
+   "Infinitely many solutions",
+   "Exactly one solution",
+   "Exactly two solutions"
+  ],
+  "a": 0,
+  "e": "Katsayılar 3 katı. Sağ taraf değil: paralel doğrular, çözüm yok.",
+  "w": [
+   "",
+   "Denklemlerin birbirinin katı olup olmadığına bakmamışsın.",
+   "Katsayılar orantılı; tek çözüm olamaz.",
+   "Doğrusal sistemde iki çözüm olmaz."
+  ]
+ },
+ {
+  "id": "g:m-inf:2:610765",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 2,
+  "q": "For what value of k does the system 4x + 3y = 4 and 12x + 9y = k have infinitely many solutions?",
+  "o": [
+   "12",
+   "4",
+   "9",
+   "7"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 3 katı olmalı: k = 4 · 3 = 12.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "Katsayıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
   "id": "g:m-inf:3:8922",
   "skill": "m-inf",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "İkinci denklem birincinin 3 katı olmalı. k = 3·4 = 12.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:428629",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 2y = 7 and 8x + 4y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "14",
+   "7",
+   "9",
+   "12"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·7 = 14.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:436548",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "In the system kx − 8y = 4 and 3x − 4y = 2, for what value of k does the system have infinitely many solutions?",
+  "o": [
+   "6",
+   "3",
+   "8",
+   "4"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı. x’in katsayısı da 2 katı: k = 3 · 2 = 6.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "y’nin katsayısını yazmışsın.",
+   "Sağ tarafı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:444467",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation 6x + 6 = kx + 4 has no solution. What is the value of k?",
+  "o": [
+   "6",
+   "−6",
+   "4",
+   "2"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için x’li terimler eşit, sabitler farklı olmalı: k = 6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yazmışsın.",
+   "Sabitlerin farkını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:452386",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation 5x + 9 = kx − 5 has no solution. What is the value of k?",
+  "o": [
+   "5",
+   "−5",
+   "9",
+   "14"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için x’li terimler eşit, sabitler farklı olmalı: k = 5.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yazmışsın.",
+   "Sabitlerin farkını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:460305",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 2x + 3y = 2 and 4x + 6y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "4",
+   "2",
+   "10",
+   "6"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·2 = 4.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Katsayıları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:468224",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "In the system kx − 6y = 21 and 4x − 2y = 7, for what value of k does the system have infinitely many solutions?",
+  "o": [
+   "12",
+   "4",
+   "6",
+   "21"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 3 katı. x’in katsayısı da 3 katı: k = 4 · 3 = 12.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "y’nin katsayısını yazmışsın.",
+   "Sağ tarafı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:476143",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "In the system kx − 4y = 16 and x − 2y = 8, for what value of k does the system have infinitely many solutions?",
+  "o": [
+   "2",
+   "1",
+   "4",
+   "16"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı. x’in katsayısı da 2 katı: k = 1 · 2 = 2.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "y’nin katsayısını yazmışsın.",
+   "Sağ tarafı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:484062",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "In the system kx − 8y = 14 and 3x − 4y = 7, for what value of k does the system have infinitely many solutions?",
+  "o": [
+   "6",
+   "3",
+   "8",
+   "14"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı. x’in katsayısı da 2 katı: k = 3 · 2 = 6.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "y’nin katsayısını yazmışsın.",
+   "Sağ tarafı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:491981",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation 5x − 9 = kx − 2 has no solution. What is the value of k?",
+  "o": [
+   "5",
+   "−5",
+   "−9",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için x’li terimler eşit, sabitler farklı olmalı: k = 5.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yazmışsın.",
+   "Sabiti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:499900",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 1x + 3y = 2 and 3x + 9y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "6",
+   "2",
+   "5",
+   "12"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 3 katı olmalı. k = 3·2 = 6.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:507819",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 3y = 8 and 12x + 9y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "24",
+   "8",
+   "11",
+   "21"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 3 katı olmalı. k = 3·8 = 24.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:515738",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 2x + 1y = 6 and 4x + 2y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "12",
+   "6",
+   "8",
+   "14"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·6 = 12.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:523657",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 3y = 8 and 8x + 6y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "16",
+   "8",
+   "10",
+   "14"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·8 = 16.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:531576",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation 4x − 7 = kx − 4 has no solution. What is the value of k?",
+  "o": [
+   "4",
+   "−4",
+   "−7",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için x’li terimler eşit, sabitler farklı olmalı: k = 4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yazmışsın.",
+   "Sabitlerin farkını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:539495",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "In the system kx − 4y = 6 and x − 2y = 3, for what value of k does the system have infinitely many solutions?",
+  "o": [
+   "2",
+   "1",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı. x’in katsayısı da 2 katı: k = 1 · 2 = 2.",
+  "w": [
+   "",
+   "İkinci denklemin ölçeğini uygulamamışsın.",
+   "y’nin katsayısını yazmışsın.",
+   "Sağ tarafı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:547414",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The equation 4x − 3 = kx + 1 has no solution. What is the value of k?",
+  "o": [
+   "4",
+   "−4",
+   "−3",
+   "1"
+  ],
+  "a": 0,
+  "e": "Çözüm olmaması için x’li terimler eşit, sabitler farklı olmalı: k = 4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yazmışsın.",
+   "Sabiti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:555333",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 4y = 8 and 16x + 16y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "32",
+   "8",
+   "12",
+   "36"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 4 katı olmalı. k = 4·8 = 32.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:563252",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 4y = 9 and 8x + 8y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "18",
+   "9",
+   "11",
+   "16"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·9 = 18.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Toplamışsın.",
+   "Katsayıları toplamışsın."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:571171",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 4x + 4y = 2 and 8x + 8y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "4",
+   "2",
+   "16",
+   "6"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·2 = 4.",
+  "w": [
+   "",
+   "İkinci denklem birincinin m katı olmalı; sabit de m katı.",
+   "Katsayıları toplamışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-inf:3:579090",
+  "skill": "m-inf",
+  "sec": "M",
+  "d": 3,
+  "q": "The system 3x + 2y = 7 and 6x + 4y = k has infinitely many solutions. What is the value of k?",
+  "o": [
+   "14",
+   "7",
+   "9",
+   "10"
+  ],
+  "a": 0,
+  "e": "İkinci denklem birincinin 2 katı olmalı. k = 2·7 = 14.",
   "w": [
    "",
    "İkinci denklem birincinin m katı olmalı; sabit de m katı.",

@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-rad:1:452384",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If 12/x = 4, what is the value of x?",
+  "o": [
+   "3",
+   "48",
+   "12",
+   "7"
+  ],
+  "a": 0,
+  "e": "x = 12 ÷ 4 = 3.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; paydadaki x ile işlem ters yapılır.",
+   "Verilen sayıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:460303",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 4) = 7, what is the value of x?",
+  "o": [
+   "45",
+   "7",
+   "53",
+   "11"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 4 = 49, x = 45. Kontrol: √49 = 7.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:468222",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If 20/x = 5, what is the value of x?",
+  "o": [
+   "4",
+   "100",
+   "20",
+   "9"
+  ],
+  "a": 0,
+  "e": "x = 20 ÷ 5 = 4.",
+  "w": [
+   "",
+   "Çarpma yapmışsın; paydadaki x ile işlem ters yapılır.",
+   "Verilen sayıyı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:484060",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 5) = 6, what is the value of x?",
+  "o": [
+   "31",
+   "1",
+   "41",
+   "11"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 5 = 36. x = 31.",
+  "w": [
+   "",
+   "Karekökü kaldırmak için iki tarafın karesi alınmalı.",
+   "Sabitin işaretini ters almışsın.",
+   "Karesini almamışsın ve işareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:491979",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 7) = 4, what is the value of x?",
+  "o": [
+   "9",
+   "−3",
+   "23",
+   "11"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 7 = 16. x = 9.",
+  "w": [
+   "",
+   "Karekökü kaldırmak için iki tarafın karesi alınmalı.",
+   "Sabitin işaretini ters almışsın.",
+   "Karesini almamışsın ve işareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:499898",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of √36 + √4?",
+  "o": [
+   "8",
+   "12",
+   "40",
+   "9"
+  ],
+  "a": 0,
+  "e": "√36 = 6 ve √4 = 2. Toplam 8.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Karekökleri almamışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:523655",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of √64 + √36?",
+  "o": [
+   "14",
+   "48",
+   "100",
+   "15"
+  ],
+  "a": 0,
+  "e": "√64 = 8 ve √36 = 6. Toplam 14.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Karekökleri almamışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:531574",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x − 4) = 2, what is the value of x?",
+  "o": [
+   "8",
+   "6",
+   "−2",
+   "4"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x − 4 = 4. x = 8.",
+  "w": [
+   "",
+   "Karekökü kaldırmak için iki tarafın karesi alınmalı.",
+   "Karesini almamışsın ve işareti ters almışsın.",
+   "Sabiti hesaba katmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:539493",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 1) = 5, what is the value of x?",
+  "o": [
+   "24",
+   "5",
+   "26",
+   "6"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 1 = 25, x = 24. Kontrol: √25 = 5.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:547412",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 8) = 2, what is the value of x?",
+  "o": [
+   "−4",
+   "2",
+   "12",
+   "10"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 8 = 4, x = -4. Kontrol: √4 = 2.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:555331",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x − 8) = 5, what is the value of x?",
+  "o": [
+   "33",
+   "13",
+   "17",
+   "−3"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x − 8 = 25. x = 33.",
+  "w": [
+   "",
+   "Karekökü kaldırmak için iki tarafın karesi alınmalı.",
+   "Sabitin işaretini ters almışsın.",
+   "Karesini almamışsın ve işareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:563250",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of √25 + √16?",
+  "o": [
+   "9",
+   "20",
+   "41",
+   "10"
+  ],
+  "a": 0,
+  "e": "√25 = 5 ve √16 = 4. Toplam 9.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Karekökleri almamışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:571169",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x − 8) = 3, what is the value of x?",
+  "o": [
+   "17",
+   "11",
+   "1",
+   "−5"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x − 8 = 9. x = 17.",
+  "w": [
+   "",
+   "Karekökü kaldırmak için iki tarafın karesi alınmalı.",
+   "Sabitin işaretini ters almışsın.",
+   "Karesini almamışsın ve işareti ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:579088",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 3) = 8, what is the value of x?",
+  "o": [
+   "61",
+   "8",
+   "67",
+   "11"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 3 = 64, x = 61. Kontrol: √64 = 8.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:587007",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 3) = 5, what is the value of x?",
+  "o": [
+   "22",
+   "5",
+   "28",
+   "8"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 3 = 25, x = 22. Kontrol: √25 = 5.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:594926",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 8) = 5, what is the value of x?",
+  "o": [
+   "17",
+   "5",
+   "33",
+   "13"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 8 = 25, x = 17. Kontrol: √25 = 5.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:618683",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of √25 + √49?",
+  "o": [
+   "12",
+   "35",
+   "74",
+   "13"
+  ],
+  "a": 0,
+  "e": "√25 = 5 ve √49 = 7. Toplam 12.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Karekökleri almamışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:626602",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of √9 + √25?",
+  "o": [
+   "8",
+   "15",
+   "34",
+   "9"
+  ],
+  "a": 0,
+  "e": "√9 = 3 ve √25 = 5. Toplam 8.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Karekökleri almamışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:634521",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 9) = 2, what is the value of x?",
+  "o": [
+   "−5",
+   "2",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 9 = 4, x = -5. Kontrol: √4 = 2.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:1:642440",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 1,
+  "q": "If √(x + 5) = 8, what is the value of x?",
+  "o": [
+   "59",
+   "8",
+   "69",
+   "13"
+  ],
+  "a": 0,
+  "e": "İki tarafın karesini al: x + 5 = 64, x = 59. Kontrol: √64 = 8.",
+  "w": [
+   "",
+   "Karesini almayı unutmuşsun.",
+   "a'yı karşıya atarken işareti değiştirmemişsin.",
+   "Karekökü doğru kaldırmamışsın."
+  ]
+ },
+ {
   "id": "g:m-rad:2:8921",
   "skill": "m-rad",
   "sec": "M",
@@ -2092,6 +2512,426 @@
   ],
   "a": 0,
   "e": "Çapraz çarp: x + 6 = 3(x − 6). 3x − 18 = x + 6. 2x = 24. x = 12.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:452385",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If 12/(x + 7) = 4, what is the value of x?",
+  "o": [
+   "−4",
+   "3",
+   "10",
+   "41"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı (x + 7) ile çarp: 12 = 4(x + 7). x + 7 = 3, x = -4.",
+  "w": [
+   "",
+   "b'yi çıkarmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Bölme yerine çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:460304",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If √x + 7 = 10, what is the value of x?",
+  "o": [
+   "9",
+   "3",
+   "51",
+   "107"
+  ],
+  "a": 0,
+  "e": "√x = 10 − 7 = 3. x = 3² = 9.",
+  "w": [
+   "",
+   "Karesini almamışsın.",
+   "Karesini yanlış almışsın.",
+   "Sabiti yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:476142",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "Which expression is equivalent to √80?",
+  "o": [
+   "4√5",
+   "16√5",
+   "5√4",
+   "4√25"
+  ],
+  "a": 0,
+  "e": "√80 = √(16 · 5) = 4√5.",
+  "w": [
+   "",
+   "Karekökün dışına çıkan çarpanın karesini yazmışsın.",
+   "Sayıları yer değiştirmişsin.",
+   "İçerideki sayıyı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:484061",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x + 4)/(x − 2) = 2, what is the value of x?",
+  "o": [
+   "8",
+   "−8",
+   "10",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x + 4 = 2(x − 2). 2x − 4 = x + 4. x = 8. x = 8.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:515737",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x + 5)/(x − 1) = 3, what is the value of x?",
+  "o": [
+   "4",
+   "−4",
+   "5",
+   "3"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x + 5 = 3(x − 1). 3x − 3 = x + 5. 2x = 8. x = 4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:539494",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "Which expression is equivalent to √252?",
+  "o": [
+   "6√7",
+   "36√7",
+   "7√6",
+   "6√49"
+  ],
+  "a": 0,
+  "e": "√252 = √(36 · 7) = 6√7.",
+  "w": [
+   "",
+   "Karekökün dışına çıkan çarpanın karesini yazmışsın.",
+   "Sayıları yer değiştirmişsin.",
+   "İçerideki sayıyı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:547413",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x − 5)/(x − 9) = 3, what is the value of x?",
+  "o": [
+   "11",
+   "−11",
+   "20",
+   "2"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x − 5 = 3(x − 9). 3x − 27 = x − 5. 2x = 22. x = 11.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:555332",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x − 4)/(x − 8) = 3, what is the value of x?",
+  "o": [
+   "10",
+   "−10",
+   "18",
+   "2"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x − 4 = 3(x − 8). 3x − 24 = x − 4. 2x = 20. x = 10.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:571170",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "Which expression is equivalent to 1/√5?",
+  "o": [
+   "√5/5",
+   "1/5",
+   "√5",
+   "5√5"
+  ],
+  "a": 0,
+  "e": "Pay ve paydayı √5 ile çarp: √5/5.",
+  "w": [
+   "",
+   "Karekökü kaldırmışsın.",
+   "Paydayı hesaba katmamışsın.",
+   "Fazladan çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:587008",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If 24/(x + 6) = 6, what is the value of x?",
+  "o": [
+   "−2",
+   "4",
+   "10",
+   "138"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı (x + 6) ile çarp: 24 = 6(x + 6). x + 6 = 4, x = -2.",
+  "w": [
+   "",
+   "b'yi çıkarmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Bölme yerine çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:610765",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If √x + 7 = 9, what is the value of x?",
+  "o": [
+   "4",
+   "2",
+   "32",
+   "88"
+  ],
+  "a": 0,
+  "e": "√x = 9 − 7 = 2. x = 2² = 4.",
+  "w": [
+   "",
+   "Karesini almamışsın.",
+   "Karesini yanlış almışsın.",
+   "Sabiti yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:618684",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If √x + 4 = 5, what is the value of x?",
+  "o": [
+   "1",
+   "9",
+   "29",
+   "81"
+  ],
+  "a": 0,
+  "e": "√x = 5 − 4 = 1. x = 1² = 1.",
+  "w": [
+   "",
+   "Karesini yanlış almışsın.",
+   "Sabiti yanlış kullanmışsın.",
+   "Sabitin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:626603",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x + 13)/(x − 3) = 5, what is the value of x?",
+  "o": [
+   "7",
+   "−7",
+   "10",
+   "4"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x + 13 = 5(x − 3). 5x − 15 = x + 13. 4x = 28. x = 7.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:634522",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If √x + 4 = 6, what is the value of x?",
+  "o": [
+   "4",
+   "2",
+   "20",
+   "40"
+  ],
+  "a": 0,
+  "e": "√x = 6 − 4 = 2. x = 2² = 4.",
+  "w": [
+   "",
+   "Karesini almamışsın.",
+   "Karesini yanlış almışsın.",
+   "Sabiti yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:642441",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x − 11)/(x − 5) = 4, what is the value of x?",
+  "o": [
+   "3",
+   "−3",
+   "8",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x − 11 = 4(x − 5). 4x − 20 = x − 11. 3x = 9. x = 3.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:650360",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If 20/(x + 7) = 4, what is the value of x?",
+  "o": [
+   "−2",
+   "5",
+   "12",
+   "73"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı (x + 7) ile çarp: 20 = 4(x + 7). x + 7 = 5, x = -2.",
+  "w": [
+   "",
+   "b'yi çıkarmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Bölme yerine çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:658279",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If √x + 9 = 11, what is the value of x?",
+  "o": [
+   "4",
+   "2",
+   "40",
+   "130"
+  ],
+  "a": 0,
+  "e": "√x = 11 − 9 = 2. x = 2² = 4.",
+  "w": [
+   "",
+   "Karesini almamışsın.",
+   "Karesini yanlış almışsın.",
+   "Sabiti yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:666198",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x + 1)/(x − 2) = 4, what is the value of x?",
+  "o": [
+   "3",
+   "−3",
+   "5",
+   "1"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x + 1 = 4(x − 2). 4x − 8 = x + 1. 3x = 9. x = 3.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Sabiti yanlış taşımışsın.",
+   "Sabiti yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:674117",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "Which expression is equivalent to √48?",
+  "o": [
+   "4√3",
+   "16√3",
+   "3√4",
+   "4√9"
+  ],
+  "a": 0,
+  "e": "√48 = √(16 · 3) = 4√3.",
+  "w": [
+   "",
+   "Karekökün dışına çıkan çarpanın karesini yazmışsın.",
+   "Sayıları yer değiştirmişsin.",
+   "İçerideki sayıyı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-rad:2:682036",
+  "skill": "m-rad",
+  "sec": "M",
+  "d": 2,
+  "q": "If (x + 1)/(x − 7) = 3, what is the value of x?",
+  "o": [
+   "11",
+   "−11",
+   "18",
+   "4"
+  ],
+  "a": 0,
+  "e": "Çapraz çarp: x + 1 = 3(x − 7). 3x − 21 = x + 1. 2x = 22. x = 11.",
   "w": [
    "",
    "İşareti ters almışsın.",

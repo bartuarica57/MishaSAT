@@ -1344,6 +1344,426 @@
   ]
  },
  {
+  "id": "g:m-trig:2:682036",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "If sin 34° = cos x°, where 0 < x < 90, what is the value of x?",
+  "o": [
+   "56",
+   "34",
+   "45",
+   "66"
+  ],
+  "a": 0,
+  "e": "sin θ = cos(90° − θ). x = 90 − 34 = 56.",
+  "w": [
+   "",
+   "Aynı açıyı yazmışsın; tümleyen açı gerekir.",
+   "Özel açıyı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:689955",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "If sin 60° = cos x°, where 0 < x < 90, what is the value of x?",
+  "o": [
+   "30",
+   "60",
+   "45",
+   "40"
+  ],
+  "a": 0,
+  "e": "sin θ = cos(90° − θ). x = 90 − 60 = 30.",
+  "w": [
+   "",
+   "Aynı açıyı yazmışsın; tümleyen açı gerekir.",
+   "Özel açıyı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:705793",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 12 and 8, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "24",
+   "48",
+   "96",
+   "32"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 12 · 8 · ½ = 24.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:721631",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 6 and 14, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "21",
+   "42",
+   "84",
+   "28"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 6 · 14 · ½ = 21.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:729550",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 6 and 8, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "12",
+   "24",
+   "48",
+   "16"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 6 · 8 · ½ = 12.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:737469",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 6 and 6, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "9",
+   "18",
+   "36",
+   "12"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 6 · 6 · ½ = 9.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:745388",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 135° expressed in radians?",
+  "o": [
+   "3π/4",
+   "11π/12",
+   "3π/2",
+   "π/4"
+  ],
+  "a": 0,
+  "e": "Radyan = derece · π/180. 135 · π/180 = 3π/4.",
+  "w": [
+   "",
+   "Dönüşüm çarpanını yanlış uygulamışsın.",
+   "Dönüşüm çarpanını yanlış uygulamışsın.",
+   "Tümleyen açının radyanını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:761226",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "What is 3π/4 radians expressed in degrees?",
+  "o": [
+   "135",
+   "165",
+   "270",
+   "45"
+  ],
+  "a": 0,
+  "e": "Derece = radyan · 180/π. 3π/4 · 180/π = 135°.",
+  "w": [
+   "",
+   "Dönüşümü yanlış uygulamışsın.",
+   "Dönüşümü yanlış uygulamışsın.",
+   "Bütünleyen açıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:800821",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 12 and 4, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "12",
+   "24",
+   "48",
+   "16"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 12 · 4 · ½ = 12.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:832497",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a radius of 3. What is the length of an arc with a central angle of 2 radians?",
+  "o": [
+   "6",
+   "18",
+   "5",
+   "12"
+  ],
+  "a": 0,
+  "e": "Yay uzunluğu = r · θ = 3 · 2 = 6.",
+  "w": [
+   "",
+   "Yarıçapın karesini kullanmışsın.",
+   "Toplama yapmışsın.",
+   "Fazladan 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:840416",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 16 and 6, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "24",
+   "48",
+   "96",
+   "32"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 16 · 6 · ½ = 24.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:895849",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 6 and 12, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "18",
+   "36",
+   "72",
+   "24"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 6 · 12 · ½ = 18.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:935444",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "If sin 26° = cos x°, where 0 < x < 90, what is the value of x?",
+  "o": [
+   "64",
+   "26",
+   "45",
+   "74"
+  ],
+  "a": 0,
+  "e": "sin θ = cos(90° − θ). x = 90 − 26 = 64.",
+  "w": [
+   "",
+   "Aynı açıyı yazmışsın; tümleyen açı gerekir.",
+   "Özel açıyı yazmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:982958",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is equal to cos 74°?",
+  "o": [
+   "sin 16°",
+   "cos 16°",
+   "tan 16°",
+   "sin 74°"
+  ],
+  "a": 0,
+  "e": "cos(90° − θ) = sin θ. Burada θ = 16°.",
+  "w": [
+   "",
+   "Tümleyen açı ilişkisini kullanmamışsın.",
+   "Oranları karıştırmışsın.",
+   "Aynı açıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1030472",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a radius of 5. What is the length of an arc with a central angle of 1 radians?",
+  "o": [
+   "5",
+   "25",
+   "6",
+   "10"
+  ],
+  "a": 0,
+  "e": "Yay uzunluğu = r · θ = 5 · 1 = 5.",
+  "w": [
+   "",
+   "Yarıçapın karesini kullanmışsın.",
+   "Toplama yapmışsın.",
+   "Fazladan 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1054229",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a radius of 7. What is the length of an arc with a central angle of 3 radians?",
+  "o": [
+   "21",
+   "147",
+   "10",
+   "42"
+  ],
+  "a": 0,
+  "e": "Yay uzunluğu = r · θ = 7 · 3 = 21.",
+  "w": [
+   "",
+   "Yarıçapın karesini kullanmışsın.",
+   "Toplama yapmışsın.",
+   "Fazladan 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1062148",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is equal to cos 55°?",
+  "o": [
+   "sin 35°",
+   "cos 35°",
+   "tan 35°",
+   "sin 55°"
+  ],
+  "a": 0,
+  "e": "cos(90° − θ) = sin θ. Burada θ = 35°.",
+  "w": [
+   "",
+   "Tümleyen açı ilişkisini kullanmamışsın.",
+   "Oranları karıştırmışsın.",
+   "Aynı açıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1077986",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "A circle has a radius of 8. What is the length of an arc with a central angle of 1 radians?",
+  "o": [
+   "8",
+   "64",
+   "9",
+   "16"
+  ],
+  "a": 0,
+  "e": "Yay uzunluğu = r · θ = 8 · 1 = 8.",
+  "w": [
+   "",
+   "Yarıçapın karesini kullanmışsın.",
+   "Toplama yapmışsın.",
+   "Fazladan 2 ile çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1109662",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Which of the following is equal to cos 54°?",
+  "o": [
+   "sin 36°",
+   "cos 36°",
+   "tan 36°",
+   "sin 54°"
+  ],
+  "a": 0,
+  "e": "cos(90° − θ) = sin θ. Burada θ = 36°.",
+  "w": [
+   "",
+   "Tümleyen açı ilişkisini kullanmamışsın.",
+   "Oranları karıştırmışsın.",
+   "Aynı açıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-trig:2:1117581",
+  "skill": "m-trig",
+  "sec": "M",
+  "d": 2,
+  "q": "Two sides of a triangle have lengths 6 and 4, and the angle between them measures 30°. What is the area of the triangle?",
+  "o": [
+   "6",
+   "12",
+   "24",
+   "8"
+  ],
+  "a": 0,
+  "e": "Alan = ½ab sin C = ½ · 6 · 4 · ½ = 6.",
+  "w": [
+   "",
+   "sin 30° = 1/2 çarpanını unutmuşsun.",
+   "Yarıyı unutmuşsun.",
+   "Çarpanı yanlış almışsın."
+  ]
+ },
+ {
   "id": "g:m-trig:3:8922",
   "skill": "m-trig",
   "sec": "M",

@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-ratio:1:412789",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 80 miles in 2 hours. At the same rate, how many miles does it travel in 6 hours?",
+  "o": [
+   "240",
+   "86",
+   "480",
+   "160"
+  ],
+  "a": 0,
+  "e": "Hız = 80/2 = 40 mil/saat. 40·6 = 240.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:420708",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 140 miles in 4 hours. At the same rate, how many miles does it travel in 7 hours?",
+  "o": [
+   "245",
+   "147",
+   "980",
+   "105"
+  ],
+  "a": 0,
+  "e": "Hız = 140/4 = 35 mil/saat. 35·7 = 245.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:428627",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 280 miles on 8 gallons of gas. How many miles does it travel per gallon?",
+  "o": [
+   "35",
+   "2240",
+   "272",
+   "8"
+  ],
+  "a": 0,
+  "e": "Mil ÷ galon = 280 ÷ 8 = 35.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Galon sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:436546",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 92 miles in 2 hours at a constant speed. What is its speed, in miles per hour?",
+  "o": [
+   "46",
+   "92",
+   "2",
+   "90"
+  ],
+  "a": 0,
+  "e": "Hız = mesafe ÷ süre = 92 ÷ 2 = 46 mph.",
+  "w": [
+   "",
+   "Mesafeyi verdin; hız mesafe ÷ süredir.",
+   "Süreyi yazmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:444465",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "The ratio of boys to girls in a club is 2:7. If there are 4 boys, how many girls are in the club?",
+  "o": [
+   "14",
+   "9",
+   "4",
+   "18"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 4 ÷ 2 = 2. Kız sayısı 7 · 2 = 14.",
+  "w": [
+   "",
+   "Oranı toplamayla uygulamışsın; ölçek çarpandır.",
+   "Erkek sayısını yazmışsın.",
+   "Toplam üye sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:452384",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2 markers cost $8, how much do 11 markers cost, in dollars?",
+  "o": [
+   "44",
+   "22",
+   "15",
+   "8"
+  ],
+  "a": 0,
+  "e": "Birim fiyat $8 ÷ 2 = $4. 11 adet için 11 · 4 = $44.",
+  "w": [
+   "",
+   "Birim fiyatı bulmadan çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Verilen toplam tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:460303",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 185 miles in 5 hours. At the same rate, how many miles does it travel in 7 hours?",
+  "o": [
+   "259",
+   "192",
+   "1295",
+   "74"
+  ],
+  "a": 0,
+  "e": "Hız = 185/5 = 37 mil/saat. 37·7 = 259.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:468222",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A train travels 128 miles in 4 hours at a constant speed. What is its speed, in miles per hour?",
+  "o": [
+   "32",
+   "128",
+   "4",
+   "124"
+  ],
+  "a": 0,
+  "e": "Hız = mesafe ÷ süre = 128 ÷ 4 = 32 mph.",
+  "w": [
+   "",
+   "Mesafeyi verdin; hız mesafe ÷ süredir.",
+   "Süreyi yazmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:484060",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "The ratio of boys to girls in a club is 4:6. If there are 20 boys, how many girls are in the club?",
+  "o": [
+   "30",
+   "11",
+   "20",
+   "50"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 20 ÷ 4 = 5. Kız sayısı 6 · 5 = 30.",
+  "w": [
+   "",
+   "Oranı toplamayla uygulamışsın; ölçek çarpandır.",
+   "Erkek sayısını yazmışsın.",
+   "Toplam üye sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:491979",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "The ratio of boys to girls in a club is 3:7. If there are 24 boys, how many girls are in the club?",
+  "o": [
+   "56",
+   "15",
+   "24",
+   "80"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 24 ÷ 3 = 8. Kız sayısı 7 · 8 = 56.",
+  "w": [
+   "",
+   "Oranı toplamayla uygulamışsın; ölçek çarpandır.",
+   "Erkek sayısını yazmışsın.",
+   "Toplam üye sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:499898",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "If 7 pencils cost $14, what is the cost of one pencil, in dollars?",
+  "o": [
+   "2",
+   "14",
+   "7",
+   "9"
+  ],
+  "a": 0,
+  "e": "Birim fiyat = toplam ÷ adet = 14 ÷ 7 = 2.",
+  "w": [
+   "",
+   "Toplam tutarı yazmışsın.",
+   "Çıkarma yapmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:507817",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 140 miles in 5 hours. At the same rate, how many miles does it travel in 9 hours?",
+  "o": [
+   "252",
+   "149",
+   "1260",
+   "112"
+  ],
+  "a": 0,
+  "e": "Hız = 140/5 = 28 mil/saat. 28·9 = 252.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:515736",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 120 miles on 6 gallons of gas. How many miles does it travel per gallon?",
+  "o": [
+   "20",
+   "720",
+   "114",
+   "6"
+  ],
+  "a": 0,
+  "e": "Mil ÷ galon = 120 ÷ 6 = 20.",
+  "w": [
+   "",
+   "Çarpma yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Galon sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:523655",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4 stickers cost $12, how much do 7 stickers cost, in dollars?",
+  "o": [
+   "21",
+   "28",
+   "10",
+   "12"
+  ],
+  "a": 0,
+  "e": "Birim fiyat $12 ÷ 4 = $3. 7 adet için 7 · 3 = $21.",
+  "w": [
+   "",
+   "Birim fiyatı bulmadan çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Verilen toplam tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:531574",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 175 miles in 5 hours at a constant speed. What is its speed, in miles per hour?",
+  "o": [
+   "35",
+   "175",
+   "5",
+   "170"
+  ],
+  "a": 0,
+  "e": "Hız = mesafe ÷ süre = 175 ÷ 5 = 35 mph.",
+  "w": [
+   "",
+   "Mesafeyi verdin; hız mesafe ÷ süredir.",
+   "Süreyi yazmışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:539493",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 80 miles in 4 hours. At the same rate, how many miles does it travel in 6 hours?",
+  "o": [
+   "120",
+   "86",
+   "480",
+   "40"
+  ],
+  "a": 0,
+  "e": "Hız = 80/4 = 20 mil/saat. 20·6 = 120.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:547412",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 110 miles in 2 hours. At the same rate, how many miles does it travel in 5 hours?",
+  "o": [
+   "275",
+   "115",
+   "550",
+   "165"
+  ],
+  "a": 0,
+  "e": "Hız = 110/2 = 55 mil/saat. 55·5 = 275.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:555331",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "The ratio of boys to girls in a club is 3:2. If there are 9 boys, how many girls are in the club?",
+  "o": [
+   "6",
+   "5",
+   "9",
+   "15"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 9 ÷ 3 = 3. Kız sayısı 2 · 3 = 6.",
+  "w": [
+   "",
+   "Oranı toplamayla uygulamışsın; ölçek çarpandır.",
+   "Erkek sayısını yazmışsın.",
+   "Toplam üye sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:571169",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "The ratio of boys to girls in a club is 2:7. If there are 6 boys, how many girls are in the club?",
+  "o": [
+   "21",
+   "10",
+   "6",
+   "27"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 6 ÷ 2 = 3. Kız sayısı 7 · 3 = 21.",
+  "w": [
+   "",
+   "Oranı toplamayla uygulamışsın; ölçek çarpandır.",
+   "Erkek sayısını yazmışsın.",
+   "Toplam üye sayısını yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:1:579088",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 1,
+  "q": "A car travels 180 miles in 6 hours. At the same rate, how many miles does it travel in 8 hours?",
+  "o": [
+   "240",
+   "188",
+   "1440",
+   "60"
+  ],
+  "a": 0,
+  "e": "Hız = 180/6 = 30 mil/saat. 30·8 = 240.",
+  "w": [
+   "",
+   "Toplamışsın; hız ile orantılı çarpmalısın.",
+   "Saat başına hızı bulmadan çarpmışsın.",
+   "Sadece ek saatlerin yolunu bulmuşsın."
+  ]
+ },
+ {
   "id": "g:m-ratio:2:8921",
   "skill": "m-ratio",
   "sec": "M",
@@ -2092,6 +2512,426 @@
   ],
   "a": 0,
   "e": "Ölçek çarpanı 4. Gerçek uzunluk 9 · 4 = 36 km.",
+  "w": [
+   "",
+   "Fazladan çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Haritadaki uzunluğu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:428628",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "In a mixture, the ratio of flour to sugar is 3 : 7. If the mixture contains 90 cups in total, how many cups of sugar are there?",
+  "o": [
+   "63",
+   "27",
+   "83",
+   "72"
+  ],
+  "a": 0,
+  "e": "Parça sayısı 3+7 = 10. Bir parça 90/10 = 9. Şeker: 7·9 = 63.",
+  "w": [
+   "",
+   "Şekerin değil, unun miktarını bulmuşsun.",
+   "Çıkarma ile bulmaya çalışmışsın.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:444466",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A bus travels at 72 miles per hour. How many miles does it travel in 40 minutes?",
+  "o": [
+   "48",
+   "2880",
+   "288",
+   "480"
+  ],
+  "a": 0,
+  "e": "40 dakika = 40/60 saat. Mesafe = 72 · 40/60 = 48 mil.",
+  "w": [
+   "",
+   "Dakikayı saate çevirmeden çarpmışsın.",
+   "Dönüşümü yanlış yapmışsın.",
+   "Hız değerini yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:452385",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "In a mixture, the ratio of flour to sugar is 4 : 6. If the mixture contains 90 cups in total, how many cups of sugar are there?",
+  "o": [
+   "54",
+   "36",
+   "15",
+   "84"
+  ],
+  "a": 0,
+  "e": "Parça sayısı 4+6 = 10. Bir parça 90/10 = 9. Şeker: 6·9 = 54.",
+  "w": [
+   "",
+   "Şekerin değil, unun miktarını bulmuşsun.",
+   "Toplamı sadece bir orana bölmüşsün.",
+   "Çıkarma ile bulmaya çalışmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:460304",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe uses 5 cups of flour for every 3 cups of sugar. How many cups of flour are needed for 15 cups of sugar?",
+  "o": [
+   "25",
+   "20",
+   "15",
+   "10"
+  ],
+  "a": 0,
+  "e": "Şeker miktarı 3 → 15 ile 5 katına çıkıyor. Un da 5 katına çıkar: 5 → 25.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Şeker miktarını yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:468223",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "On a map, 5 centimeters represent 9 kilometers. A road is 15 centimeters long on the map. What is its actual length, in kilometers?",
+  "o": [
+   "27",
+   "135",
+   "12",
+   "15"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 3. Gerçek uzunluk 9 · 3 = 27 km.",
+  "w": [
+   "",
+   "Fazladan çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Haritadaki uzunluğu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:476142",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "Twelve workers can build a wall in 5 days. At the same rate, how many days would it take 6 workers to build the wall?",
+  "o": [
+   "10",
+   "30",
+   "360",
+   "17"
+  ],
+  "a": 0,
+  "e": "Toplam iş 12 · 5 = 60 işçi-gün. 6 işçi: 60 ÷ 6 = 10 gün.",
+  "w": [
+   "",
+   "Doğru orantı kurmuşsun; işçi artınca süre azalır.",
+   "Fazla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:484061",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A car travels at 54 miles per hour. How many miles does it travel in 20 minutes?",
+  "o": [
+   "18",
+   "1080",
+   "108",
+   "180"
+  ],
+  "a": 0,
+  "e": "20 dakika = 20/60 saat. Mesafe = 54 · 20/60 = 18 mil.",
+  "w": [
+   "",
+   "Dakikayı saate çevirmeden çarpmışsın.",
+   "Dönüşümü yanlış yapmışsın.",
+   "Hız değerini yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:515737",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A bus travels at 60 miles per hour. How many miles does it travel in 50 minutes?",
+  "o": [
+   "50",
+   "3000",
+   "300",
+   "500"
+  ],
+  "a": 0,
+  "e": "50 dakika = 50/60 saat. Mesafe = 60 · 50/60 = 50 mil.",
+  "w": [
+   "",
+   "Dakikayı saate çevirmeden çarpmışsın.",
+   "Dönüşümü yanlış yapmışsın.",
+   "Hız değerini yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:563251",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "The ratio of x to y is 5:3. If x + y = 32, what is the value of x?",
+  "o": [
+   "20",
+   "12",
+   "32",
+   "9"
+  ],
+  "a": 0,
+  "e": "Toplam oran 8. Bir parça 32 ÷ 8 = 4. x = 5 · 4 = 20.",
+  "w": [
+   "",
+   "x ile y’yi karıştırmışsın.",
+   "Toplamı yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:571170",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe makes 8 servings using 5 cups of rice. How many cups of rice are needed to make 24 servings?",
+  "o": [
+   "15",
+   "8",
+   "24",
+   "120"
+  ],
+  "a": 0,
+  "e": "Porsiyon 3 katına çıkıyor; pirinç de 3 katına çıkar: 5 · 3 = 15.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Porsiyon sayısını yazmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:594927",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe makes 4 servings using 2 cups of rice. How many cups of rice are needed to make 12 servings?",
+  "o": [
+   "6",
+   "5",
+   "12",
+   "24"
+  ],
+  "a": 0,
+  "e": "Porsiyon 3 katına çıkıyor; pirinç de 3 katına çıkar: 2 · 3 = 6.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Porsiyon sayısını yazmışsın.",
+   "Fazla çarpmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:602846",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "Twelve workers can build a wall in 2 days. At the same rate, how many days would it take 2 workers to build the wall?",
+  "o": [
+   "12",
+   "4",
+   "48",
+   "14"
+  ],
+  "a": 0,
+  "e": "Toplam iş 12 · 2 = 24 işçi-gün. 2 işçi: 24 ÷ 2 = 12 gün.",
+  "w": [
+   "",
+   "Doğru orantı kurmuşsun; işçi artınca süre azalır.",
+   "Fazla çarpmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:610765",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe uses 5 cups of flour for every 2 cups of sugar. How many cups of flour are needed for 8 cups of sugar?",
+  "o": [
+   "20",
+   "13",
+   "8",
+   "9"
+  ],
+  "a": 0,
+  "e": "Şeker miktarı 2 → 8 ile 4 katına çıkıyor. Un da 4 katına çıkar: 5 → 20.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Şeker miktarını yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:618684",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A train travels at 30 miles per hour. How many miles does it travel in 20 minutes?",
+  "o": [
+   "10",
+   "600",
+   "60",
+   "100"
+  ],
+  "a": 0,
+  "e": "20 dakika = 20/60 saat. Mesafe = 30 · 20/60 = 10 mil.",
+  "w": [
+   "",
+   "Dakikayı saate çevirmeden çarpmışsın.",
+   "Dönüşümü yanlış yapmışsın.",
+   "Hız değerini yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:626603",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A truck travels at 54 miles per hour. How many miles does it travel in 20 minutes?",
+  "o": [
+   "18",
+   "1080",
+   "108",
+   "180"
+  ],
+  "a": 0,
+  "e": "20 dakika = 20/60 saat. Mesafe = 54 · 20/60 = 18 mil.",
+  "w": [
+   "",
+   "Dakikayı saate çevirmeden çarpmışsın.",
+   "Dönüşümü yanlış yapmışsın.",
+   "Hız değerini yanlış kullanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:634522",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe uses 3 cups of flour for every 2 cups of sugar. How many cups of flour are needed for 4 cups of sugar?",
+  "o": [
+   "6",
+   "7",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "e": "Şeker miktarı 2 → 4 ile 2 katına çıkıyor. Un da 2 katına çıkar: 3 → 6.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Şeker miktarını yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:642441",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "On a map, 4 centimeters represent 7 kilometers. A road is 24 centimeters long on the map. What is its actual length, in kilometers?",
+  "o": [
+   "42",
+   "168",
+   "13",
+   "24"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 6. Gerçek uzunluk 7 · 6 = 42 km.",
+  "w": [
+   "",
+   "Fazladan çarpmışsın.",
+   "Toplama yapmışsın.",
+   "Haritadaki uzunluğu yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:650360",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "In a mixture, the ratio of flour to sugar is 3 : 6. If the mixture contains 81 cups in total, how many cups of sugar are there?",
+  "o": [
+   "54",
+   "27",
+   "13.5",
+   "75"
+  ],
+  "a": 0,
+  "e": "Parça sayısı 3+6 = 9. Bir parça 81/9 = 9. Şeker: 6·9 = 54.",
+  "w": [
+   "",
+   "Şekerin değil, unun miktarını bulmuşsun.",
+   "Toplamı sadece bir orana bölmüşsün.",
+   "Çıkarma ile bulmaya çalışmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:658279",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "A recipe uses 6 cups of flour for every 3 cups of sugar. How many cups of flour are needed for 18 cups of sugar?",
+  "o": [
+   "36",
+   "24",
+   "18",
+   "12"
+  ],
+  "a": 0,
+  "e": "Şeker miktarı 3 → 18 ile 6 katına çıkıyor. Un da 6 katına çıkar: 6 → 36.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Şeker miktarını yazmışsın.",
+   "Toplama yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ratio:2:666198",
+  "skill": "m-ratio",
+  "sec": "M",
+  "d": 2,
+  "q": "On a map, 3 centimeters represent 20 kilometers. A road is 24 centimeters long on the map. What is its actual length, in kilometers?",
+  "o": [
+   "160",
+   "480",
+   "28",
+   "24"
+  ],
+  "a": 0,
+  "e": "Ölçek çarpanı 8. Gerçek uzunluk 20 · 8 = 160 km.",
   "w": [
    "",
    "Fazladan çarpmışsın.",

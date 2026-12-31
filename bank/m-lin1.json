@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-lin1:1:412789",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4x + 3 = −17, what is the value of x?",
+  "o": [
+   "−5",
+   "−3.5",
+   "−20",
+   "−4"
+  ],
+  "a": 0,
+  "e": "3 sabitini karşıya at: 4x = −20. 4'ya böl: x = −5. Kontrol: 4·−5 + 3 = −17.",
+  "w": [
+   "",
+   "Sabit terimi yanlış işaretle karşıya atmışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:420708",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4x + 4 = 12, what is the value of x?",
+  "o": [
+   "2",
+   "4",
+   "8",
+   "3"
+  ],
+  "a": 0,
+  "e": "4 sabitini karşıya at: 4x = 8. 4'ya böl: x = 2. Kontrol: 4·2 + 4 = 12.",
+  "w": [
+   "",
+   "Sabit terimi yanlış işaretle karşıya atmışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:428627",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x/8 = 9, what is the value of x?",
+  "o": [
+   "72",
+   "17",
+   "1",
+   "80"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 8 ile çarp: x = 8 · 9 = 72.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:436546",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x = 2, what is the value of 2x − 6?",
+  "o": [
+   "−2",
+   "−8",
+   "10",
+   "−1"
+  ],
+  "a": 0,
+  "e": "x yerine 2 yaz: 2·2 − 6 = −2.",
+  "w": [
+   "",
+   "Sabiti de çarpmışsın.",
+   "Sabitin işaretini değiştirmişsin.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:444465",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 7x + 7 = 56, what is the value of x?",
+  "o": [
+   "7",
+   "9",
+   "49",
+   "15"
+  ],
+  "a": 0,
+  "e": "7x = 56 − (7) = 49. x = 49 ÷ 7 = 7.",
+  "w": [
+   "",
+   "Sabiti karşıya geçirirken işareti değiştirmemişsin.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşlem sırasını karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:452384",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x − 3 = −4, what is the value of x?",
+  "o": [
+   "−1",
+   "−7",
+   "1",
+   "−4"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (−3) çıkar: x = −4 − (−3) = −1.",
+  "w": [
+   "",
+   "Sabitin işaretini taşırken değiştirmemişsin.",
+   "Çıkarmayı ters yapmışsın.",
+   "Sabiti hesaba katmamışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:460303",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4x − 8 = 12, what is the value of x?",
+  "o": [
+   "5",
+   "1",
+   "20",
+   "6"
+  ],
+  "a": 0,
+  "e": "−8 sabitini karşıya at: 4x = 20. 4'ya böl: x = 5. Kontrol: 4·5 − 8 = 12.",
+  "w": [
+   "",
+   "Sabit terimi yanlış işaretle karşıya atmışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:468222",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x = −2, what is the value of 5x + 1?",
+  "o": [
+   "−9",
+   "−5",
+   "4",
+   "−11"
+  ],
+  "a": 0,
+  "e": "x yerine (−2) yaz: 5·(−2) + 1 = −9.",
+  "w": [
+   "",
+   "Sabiti de çarpmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:476141",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5x − 7 = 43, what is the value of x?",
+  "o": [
+   "10",
+   "7.2",
+   "50",
+   "1.6"
+  ],
+  "a": 0,
+  "e": "5x = 43 − (−7) = 50. x = 50 ÷ 5 = 10.",
+  "w": [
+   "",
+   "Sabiti karşıya geçirirken işareti değiştirmemişsin.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşlem sırasını karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:484060",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4x + 5 = 13, what is the value of x?",
+  "o": [
+   "2",
+   "4.5",
+   "8",
+   "8.25"
+  ],
+  "a": 0,
+  "e": "4x = 13 − (5) = 8. x = 8 ÷ 4 = 2.",
+  "w": [
+   "",
+   "Sabiti karşıya geçirirken işareti değiştirmemişsin.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşlem sırasını karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:491979",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 4x + 7 = 47, what is the value of x?",
+  "o": [
+   "10",
+   "13.5",
+   "40",
+   "18.75"
+  ],
+  "a": 0,
+  "e": "4x = 47 − (7) = 40. x = 40 ÷ 4 = 10.",
+  "w": [
+   "",
+   "Sabiti karşıya geçirirken işareti değiştirmemişsin.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşlem sırasını karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:499898",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 6x = −48, what is the value of x?",
+  "o": [
+   "−8",
+   "−48",
+   "−288",
+   "−54"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 6 ile böl: x = −48 ÷ 6 = −8.",
+  "w": [
+   "",
+   "Verilen sayıyı yazmışsın.",
+   "Çarpma yapmışsın; bölme gerekir.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:507817",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 3x + 1 = 19, what is the value of x?",
+  "o": [
+   "6",
+   "18",
+   "7",
+   "−6"
+  ],
+  "a": 0,
+  "e": "1 sabitini karşıya at: 3x = 18. 3'ya böl: x = 6. Kontrol: 3·6 + 1 = 19.",
+  "w": [
+   "",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:515736",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x/6 = 2, what is the value of x?",
+  "o": [
+   "12",
+   "8",
+   "−4",
+   "18"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 6 ile çarp: x = 6 · 2 = 12.",
+  "w": [
+   "",
+   "Toplama yapmışsın.",
+   "Çıkarma yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:523655",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x + 6 = 3, what is the value of x?",
+  "o": [
+   "−3",
+   "9",
+   "3",
+   "18"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (6) çıkar: x = 3 − (6) = −3.",
+  "w": [
+   "",
+   "Sabitin işaretini taşırken değiştirmemişsin.",
+   "Çıkarmayı ters yapmışsın.",
+   "Çarpma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:531574",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If x = −1, what is the value of 2x + 4?",
+  "o": [
+   "2",
+   "6",
+   "5",
+   "−6"
+  ],
+  "a": 0,
+  "e": "x yerine (−1) yaz: 2·(−1) + 4 = 2.",
+  "w": [
+   "",
+   "Sabiti de çarpmışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabitin işaretini değiştirmişsin."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:539493",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 2x − 6 = −2, what is the value of x?",
+  "o": [
+   "2",
+   "−4",
+   "4",
+   "3"
+  ],
+  "a": 0,
+  "e": "−6 sabitini karşıya at: 2x = 4. 2'ya böl: x = 2. Kontrol: 2·2 − 6 = −2.",
+  "w": [
+   "",
+   "Sabit terimi yanlış işaretle karşıya atmışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:547412",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 7x − 1 = −36, what is the value of x?",
+  "o": [
+   "−5",
+   "−35",
+   "−4",
+   "5"
+  ],
+  "a": 0,
+  "e": "−1 sabitini karşıya at: 7x = −35. 7'ya böl: x = −5. Kontrol: 7·−5 − 1 = −36.",
+  "w": [
+   "",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesap hatası.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:555331",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5x − 7 = −32, what is the value of x?",
+  "o": [
+   "−5",
+   "−7.8",
+   "−25",
+   "−13.4"
+  ],
+  "a": 0,
+  "e": "5x = −32 − (−7) = −25. x = −25 ÷ 5 = −5.",
+  "w": [
+   "",
+   "Sabiti karşıya geçirirken işareti değiştirmemişsin.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşlem sırasını karıştırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:1:563250",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 1,
+  "q": "If 5x = −15, what is the value of x?",
+  "o": [
+   "−3",
+   "−15",
+   "−75",
+   "−20"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 5 ile böl: x = −15 ÷ 5 = −3.",
+  "w": [
+   "",
+   "Verilen sayıyı yazmışsın.",
+   "Çarpma yapmışsın; bölme gerekir.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
   "id": "g:m-lin1:2:8921",
   "skill": "m-lin1",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-lin1:2:404871",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If (6x − 3)/3 = −7, what is the value of x?",
+  "o": [
+   "−3",
+   "−4",
+   "−18",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 3 ile çarp: 6x − 3 = −21. 6x = −18. x = −3.",
+  "w": [
+   "",
+   "Sabitin işaretini ters almışsın.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:412790",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 2(x + 4) = 1x + 3, what is the value of x?",
+  "o": [
+   "−5",
+   "−4",
+   "−1",
+   "5"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 2x + 8 = 1x + 3. x'leri bir tarafa: 1x = −5. x = −5.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Parantezi a ile çarpmayı unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:420709",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "A gym charges a one-time fee of $45 plus $15 per month. Jamal paid $165 in total. For how many months was Jamal a member?",
+  "o": [
+   "8",
+   "11",
+   "12",
+   "9"
+  ],
+  "a": 0,
+  "e": "Tek seferlik ücret $45. Kalan $120 aylık ücretlerdir. Süre 120 ÷ 15 = 8 ay.",
+  "w": [
+   "",
+   "Tek seferlik ücreti toplamdan çıkarmamışsın.",
+   "Ücreti ay sayısı olarak saymışsın.",
+   "Bir ay fazla almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:428628",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 5(x + 6) = 2x + 27, what is the value of x?",
+  "o": [
+   "−1",
+   "7",
+   "1",
+   "−2"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 5x + 30 = 2x + 27. x'leri bir tarafa: 3x = −3. x = −1.",
+  "w": [
+   "",
+   "Parantezi a ile çarpmayı unutmuşsun.",
+   "İşaret hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:436547",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 9x − 5 = x + 35, what is the value of x?",
+  "o": [
+   "5",
+   "4",
+   "−5",
+   "3.75"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: 8x = 40. x = 5.",
+  "w": [
+   "",
+   "x’li terimleri toplamışsın; karşıya geçirirken çıkarılır.",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:444466",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 9 = 2x + 23, what is the value of x?",
+  "o": [
+   "7",
+   "−7",
+   "16",
+   "8"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: 2x = 14. x = 7.",
+  "w": [
+   "",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:452385",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3(x + 6) = 2x + 20, what is the value of x?",
+  "o": [
+   "2",
+   "7.6",
+   "3",
+   "14"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 3x + 18 = 2x + 20. x'leri bir tarafa: 1x = 2. x = 2.",
+  "w": [
+   "",
+   "Terimleri karşıya yanlış işaretle atmışsın.",
+   "Hesap hatası.",
+   "Parantezi a ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:460304",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 5(x + 7) = 45, what is the value of x?",
+  "o": [
+   "2",
+   "9",
+   "16",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı 5 ile böl: x + 7 = 9. Buradan x = 2.",
+  "w": [
+   "",
+   "Parantezin içindeki ifadeyi x sanmışsın.",
+   "Sabiti yanlış işaretle çözmüşsün.",
+   "Sabitin işaretini yanlış taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:468223",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "A gym charges a one-time fee of $28 plus $14 per month. Mei paid $98 in total. For how many months was Mei a member?",
+  "o": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "Tek seferlik ücret $28. Kalan $70 aylık ücretlerdir. Süre 70 ÷ 14 = 5 ay.",
+  "w": [
+   "",
+   "Tek seferlik ücreti toplamdan çıkarmamışsın.",
+   "Ücreti ay sayısı olarak saymışsın.",
+   "Bir ay fazla almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:476142",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 9x + 9 = 45, what is the value of 9x?",
+  "o": [
+   "36",
+   "4",
+   "45",
+   "54"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (9) çıkar: 9x = 45 − (9) = 36. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "x’i bulmuşsun; ifade 9x değerini istiyor.",
+   "Sabiti çıkarmamışsın.",
+   "Sabitin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:484061",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x − 5 = 2x − 2, what is the value of x?",
+  "o": [
+   "3",
+   "0.6",
+   "−3",
+   "−7"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: x = 3. x = 3.",
+  "w": [
+   "",
+   "x’li terimleri toplamışsın; karşıya geçirirken çıkarılır.",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:491980",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3(x + 6) = 2x + 21, what is the value of x?",
+  "o": [
+   "3",
+   "7.8",
+   "4",
+   "15"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 3x + 18 = 2x + 21. x'leri bir tarafa: 1x = 3. x = 3.",
+  "w": [
+   "",
+   "Terimleri karşıya yanlış işaretle atmışsın.",
+   "Hesap hatası.",
+   "Parantezi a ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:499899",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3(x + 5) = 1x + 19, what is the value of x?",
+  "o": [
+   "2",
+   "8.5",
+   "3",
+   "7"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 3x + 15 = 1x + 19. x'leri bir tarafa: 2x = 4. x = 2.",
+  "w": [
+   "",
+   "Terimleri karşıya yanlış işaretle atmışsın.",
+   "Hesap hatası.",
+   "Parantezi a ile çarpmayı unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:507818",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 9x − 1 = 26, what is the value of 9x?",
+  "o": [
+   "27",
+   "3",
+   "26",
+   "25"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (−1) çıkar: 9x = 26 − (−1) = 27. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "x’i bulmuşsun; ifade 9x değerini istiyor.",
+   "Sabiti çıkarmamışsın.",
+   "Sabitin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:515737",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 3 = 2x + 23, what is the value of x?",
+  "o": [
+   "10",
+   "−10",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: 2x = 20. x = 10.",
+  "w": [
+   "",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:523656",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4(x + 5) = 3x + 25, what is the value of x?",
+  "o": [
+   "5",
+   "6",
+   "20",
+   "−5"
+  ],
+  "a": 0,
+  "e": "Parantezi aç: 4x + 20 = 3x + 25. x'leri bir tarafa: 1x = 5. x = 5.",
+  "w": [
+   "",
+   "Hesap hatası.",
+   "Parantezi a ile çarpmayı unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:531575",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x + 9 = 25, what is the value of 4x?",
+  "o": [
+   "16",
+   "4",
+   "25",
+   "34"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (9) çıkar: 4x = 25 − (9) = 16. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "x’i bulmuşsun; ifade 4x değerini istiyor.",
+   "Sabiti çıkarmamışsın.",
+   "Sabitin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:539494",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 9x − 6 = 66, what is the value of 9x?",
+  "o": [
+   "72",
+   "8",
+   "66",
+   "60"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan (−6) çıkar: 9x = 66 − (−6) = 72. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "x’i bulmuşsun; ifade 9x değerini istiyor.",
+   "Sabiti çıkarmamışsın.",
+   "Sabitin işaretini ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:547413",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 3x − 4 = 2x + 1, what is the value of x?",
+  "o": [
+   "5",
+   "1",
+   "−5",
+   "−3"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: x = 5. x = 5.",
+  "w": [
+   "",
+   "x’li terimleri toplamışsın; karşıya geçirirken çıkarılır.",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:2:555332",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 2,
+  "q": "If 4x − 3 = 2x + 15, what is the value of x?",
+  "o": [
+   "9",
+   "3",
+   "−9",
+   "6"
+  ],
+  "a": 0,
+  "e": "x’li terimleri bir tarafa topla: 2x = 18. x = 9.",
+  "w": [
+   "",
+   "x’li terimleri toplamışsın; karşıya geçirirken çıkarılır.",
+   "Sabitlerin işaretini ters almışsın.",
+   "Sabiti yanlış işaretle taşımışsın."
+  ]
+ },
+ {
   "id": "g:m-lin1:3:8922",
   "skill": "m-lin1",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "3'yi karşıya at: (x + 13)/5 = 4. 5 ile çarp: x + 13 = 20. x = 7.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:420710",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 5)/3 + 2 = 5, what is the value of x?",
+  "o": [
+   "4",
+   "14",
+   "−2",
+   "7"
+  ],
+  "a": 0,
+  "e": "2'yi karşıya at: (x + 5)/3 = 3. 3 ile çarp: x + 5 = 9. x = 4.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:428629",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 6)/3 + 5 = 10, what is the value of x?",
+  "o": [
+   "9",
+   "21",
+   "−1",
+   "12"
+  ],
+  "a": 0,
+  "e": "5'yi karşıya at: (x + 6)/3 = 5. 3 ile çarp: x + 6 = 15. x = 9.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:436548",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 2)/4 + 6 = 7, what is the value of x?",
+  "o": [
+   "2",
+   "6",
+   "−1",
+   "3"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: (x + 2)/4 = 1. 4 ile çarp: x + 2 = 4. x = 2.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:444467",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 5x − 7 = 33, what is the value of 15x − 21?",
+  "o": [
+   "99",
+   "24",
+   "36",
+   "120"
+  ],
+  "a": 0,
+  "e": "İfade 3 ile çarpılmış hali: 15x − 21 = 3(5x − 7) = 3 · 33 = 99. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:452386",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 4x − 3 = 33, what is the value of 12x − 9?",
+  "o": [
+   "99",
+   "27",
+   "36",
+   "108"
+  ],
+  "a": 0,
+  "e": "İfade 3 ile çarpılmış hali: 12x − 9 = 3(4x − 3) = 3 · 33 = 99. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:460305",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 3)/2 + 1 = 4, what is the value of x?",
+  "o": [
+   "3",
+   "9",
+   "5",
+   "4"
+  ],
+  "a": 0,
+  "e": "1'yi karşıya at: (x + 3)/2 = 3. 2 ile çarp: x + 3 = 6. x = 3.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Hesap hatası.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:468224",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 6x − 7 = 11, what is the value of 18x − 21?",
+  "o": [
+   "33",
+   "9",
+   "14",
+   "54"
+  ],
+  "a": 0,
+  "e": "İfade 3 ile çarpılmış hali: 18x − 21 = 3(6x − 7) = 3 · 11 = 33. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:476143",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 2x − 8 = −2, what is the value of 4x − 16?",
+  "o": [
+   "−4",
+   "6",
+   "12",
+   "4"
+  ],
+  "a": 0,
+  "e": "İfade 2 ile çarpılmış hali: 4x − 16 = 2(2x − 8) = 2 · −2 = −4. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Sabit terimi unutmuşsun.",
+   "Fazladan ekleme yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:484062",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 1)/4 + 6 = 8, what is the value of x?",
+  "o": [
+   "7",
+   "9",
+   "1",
+   "11"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: (x + 1)/4 = 2. 4 ile çarp: x + 1 = 8. x = 7.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:491981",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 4x − 4 = 4, what is the value of 12x − 12?",
+  "o": [
+   "12",
+   "6",
+   "7",
+   "24"
+  ],
+  "a": 0,
+  "e": "İfade 3 ile çarpılmış hali: 12x − 12 = 3(4x − 4) = 3 · 4 = 12. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:499900",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 14)/5 + 1 = 4, what is the value of x?",
+  "o": [
+   "1",
+   "29",
+   "−11",
+   "6"
+  ],
+  "a": 0,
+  "e": "1'yi karşıya at: (x + 14)/5 = 3. 5 ile çarp: x + 14 = 15. x = 1.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:507819",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 4)/2 + 6 = 12, what is the value of x?",
+  "o": [
+   "8",
+   "16",
+   "2",
+   "10"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: (x + 4)/2 = 6. 2 ile çarp: x + 4 = 12. x = 8.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:515738",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 1)/3 + 4 = 6, what is the value of x?",
+  "o": [
+   "5",
+   "7",
+   "1",
+   "8"
+  ],
+  "a": 0,
+  "e": "4'yi karşıya at: (x + 1)/3 = 2. 3 ile çarp: x + 1 = 6. x = 5.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:523657",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 13)/5 + 6 = 10, what is the value of x?",
+  "o": [
+   "7",
+   "33",
+   "−9",
+   "12"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: (x + 13)/5 = 4. 5 ile çarp: x + 13 = 20. x = 7.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:531576",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 4x − 3 = 9, what is the value of 8x − 6?",
+  "o": [
+   "18",
+   "6",
+   "11",
+   "24"
+  ],
+  "a": 0,
+  "e": "İfade 2 ile çarpılmış hali: 8x − 6 = 2(4x − 3) = 2 · 9 = 18. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:539495",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 9)/3 + 4 = 8, what is the value of x?",
+  "o": [
+   "3",
+   "21",
+   "−5",
+   "6"
+  ],
+  "a": 0,
+  "e": "4'yi karşıya at: (x + 9)/3 = 4. 3 ile çarp: x + 9 = 12. x = 3.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:547414",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If 3x − 6 = 6, what is the value of 9x − 18?",
+  "o": [
+   "18",
+   "12",
+   "9",
+   "36"
+  ],
+  "a": 0,
+  "e": "İfade 3 ile çarpılmış hali: 9x − 18 = 3(3x − 6) = 3 · 6 = 18. x’i bulmaya gerek yok.",
+  "w": [
+   "",
+   "Önce x’i bulup yanlış ifadeye taşımışsın.",
+   "Çarpma yerine toplamışsın.",
+   "Sabit terimi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:555333",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 9)/3 + 5 = 11, what is the value of x?",
+  "o": [
+   "9",
+   "27",
+   "−3",
+   "12"
+  ],
+  "a": 0,
+  "e": "5'yi karşıya at: (x + 9)/3 = 6. 3 ile çarp: x + 9 = 18. x = 9.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:563252",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 11)/4 + 6 = 11, what is the value of x?",
+  "o": [
+   "9",
+   "31",
+   "−6",
+   "13"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: (x + 11)/4 = 5. 4 ile çarp: x + 11 = 20. x = 9.",
+  "w": [
+   "",
+   "Sabiti yanlış tarafa atmışsın.",
+   "Paydayla çarpmayı unutmuşsun.",
+   "Hesap hatası."
+  ]
+ },
+ {
+  "id": "g:m-lin1:3:571171",
+  "skill": "m-lin1",
+  "sec": "M",
+  "d": 3,
+  "q": "If (x + 6)/2 + 1 = 8, what is the value of x?",
+  "o": [
+   "8",
+   "20",
+   "1",
+   "10"
+  ],
+  "a": 0,
+  "e": "1'yi karşıya at: (x + 6)/2 = 7. 2 ile çarp: x + 6 = 14. x = 8.",
   "w": [
    "",
    "Sabiti yanlış tarafa atmışsın.",

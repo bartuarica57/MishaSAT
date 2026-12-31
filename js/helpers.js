@@ -166,7 +166,16 @@ function reaction(Z,good,rep){
 }
 
 /* ---- tema, ses, titreşim ---- */
-function applyTheme(){applyReading();setTimeout(()=>nativeTheme(),0);const t=S.theme||'auto';if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
+/* ---- kış teması: 1 Aralık - 14 Ocak ---- */
+function seasonGreet(d){
+  const m=d.getMonth(),n=d.getDate(),l=lang(),g=(tr,en,ru)=>({tr,en,ru})[l]||en;
+  if(!(m===11||(m===0&&n<=14)))return null;
+  if((m===11&&n>=25)||(m===0&&n<=5))return g('Mutlu yıllar!','Happy New Year!','С Новым годом!');
+  if(m===0&&n<=8)return g('Mutlu Noeller!','Merry Christmas!','С Рождеством!');
+  return g('İyi kışlar!','Happy winter!','Тёплой зимы!');
+}
+function applySeason(){try{const e=document.documentElement,t=S.season===false?null:seasonGreet(new Date());if(t){e.dataset.season='winter';e.dataset.greet=t}else{delete e.dataset.season;delete e.dataset.greet}}catch(x){}}
+function applyTheme(){applySeason();applyReading();setTimeout(()=>nativeTheme(),0);const t=S.theme||'auto';if(t==='auto')delete document.documentElement.dataset.theme;else document.documentElement.dataset.theme=t;
 function applyReading(){try{const d=document.documentElement;d.style.setProperty('--fz',[1,1.12,1.25][S.fs||0]||1);d.classList.toggle('easy',!!S.easy)}catch(e){}}
   const m=document.querySelector('meta[name="theme-color"]');if(m&&m.setAttribute)m.setAttribute('content',t==='dark'||(t==='auto'&&window.matchMedia&&matchMedia('(prefers-color-scheme:dark)').matches)?'#000000':'#ffffff')}
 let AC=null;

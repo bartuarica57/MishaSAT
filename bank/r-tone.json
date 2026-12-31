@@ -92,16 +92,16 @@
   "skill": "r-tone",
   "sec": "RW",
   "d": 2,
-  "p": "Every morning the subway is packed, every afternoon it rains, and every evening the rent seems to have gone up again. I keep telling myself it is worth it, though lately I am less convinced.",
-  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "p": "The loggerhead sea turtle nests on warm beaches, laying about one hundred eggs per nest. After about two months, the hatchlings dig out and head for the sea, guided by the light on the horizon.",
+  "q": "Which choice best describes the author’s purpose?",
   "o": [
-   "Weary and doubtful.",
-   "Joyful and carefree.",
-   "Proud and boastful.",
-   "Curious and eager."
+   "To inform readers about the nesting cycle of a species.",
+   "To argue for a ban on beach lighting.",
+   "To criticize turtle researchers.",
+   "To entertain readers with a fictional story."
   ],
   "a": 0,
-  "e": "Yorgun ve kararsız bir ton.",
+  "e": "Metin bilgi veriyor, bir görüş savunmuyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -132,25 +132,25 @@
   ]
  },
  {
-  "id": "g:r-tone:2:40597",
+  "id": "g:r-tone:2:32678",
   "skill": "r-tone",
   "sec": "RW",
   "d": 2,
-  "p": "I have lived in this city for thirty years and still discover a new street almost every week. The noise, the crowds, the endless construction: I would not trade any of it.",
-  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "p": "The new stadium was promised for spring, then for autumn, and now for “a date to be announced.” Residents may be forgiven for no longer marking their calendars.",
+  "q": "Which choice best states the main purpose of the text?",
   "o": [
-   "Affectionate and appreciative.",
-   "Resentful and critical.",
-   "Indifferent and bored.",
-   "Fearful and uneasy."
+   "To express doubt about the project’s schedule",
+   "To celebrate the opening of a stadium",
+   "To describe how stadiums are designed",
+   "To praise officials for their planning"
   ],
   "a": 0,
-  "e": "Anlatıcı kusurlarına rağmen şehri seviyor.",
+  "e": "İronik son cümle takvime güvenilmediğini gösteriyor.",
   "w": [
    "",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
-   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
   ]
  },
  {
@@ -202,16 +202,38 @@
   "skill": "r-tone",
   "sec": "RW",
   "d": 2,
-  "p": "The loggerhead sea turtle nests on warm beaches, laying about one hundred eggs per nest. After about two months, the hatchlings dig out and head for the sea, guided by the light on the horizon.",
-  "q": "Which choice best describes the author’s purpose?",
+  "p": "A sundial has no moving parts. A rod casts a shadow, and as Earth turns, the shadow sweeps across marked hours.",
+  "q": "Which choice best states the main purpose of the text?",
   "o": [
-   "To inform readers about the nesting cycle of a species.",
-   "To argue for a ban on beach lighting.",
-   "To criticize turtle researchers.",
-   "To entertain readers with a fictional story."
+   "To explain how a simple device works",
+   "To argue that sundials should replace clocks",
+   "To recount who invented the sundial",
+   "To mock an outdated tool"
   ],
   "a": 0,
-  "e": "Metin bilgi veriyor, bir görüş savunmuyor.",
+  "e": "Metin yalnızca işleyişi açıklıyor.",
+  "w": [
+   "",
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:72273",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "I have lived in this city for thirty years and still discover a new street almost every week. The noise, the crowds, the endless construction: I would not trade any of it.",
+  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "o": [
+   "Affectionate and appreciative.",
+   "Resentful and critical.",
+   "Indifferent and bored.",
+   "Fearful and uneasy."
+  ],
+  "a": 0,
+  "e": "Anlatıcı kusurlarına rağmen şehri seviyor.",
   "w": [
    "",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
@@ -242,6 +264,50 @@
   ]
  },
  {
+  "id": "g:r-tone:2:127706",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "Before you throw away stale bread, consider the cooks who built whole dishes around it. Bread soup, bread pudding, and crisp croutons all began as ways to waste nothing.",
+  "q": "Which choice best states the main purpose of the text?",
+  "o": [
+   "To encourage readers to see stale bread as useful",
+   "To explain how bread becomes stale",
+   "To compare the bakers of two countries",
+   "To warn that old bread is unsafe"
+  ],
+  "a": 0,
+  "e": "Okuru bayat ekmeği değerlendirmeye yönlendiriyor.",
+  "w": [
+   "",
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:135625",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "Every morning the subway is packed, every afternoon it rains, and every evening the rent seems to have gone up again. I keep telling myself it is worth it, though lately I am less convinced.",
+  "q": "Which choice best describes the narrator’s attitude toward the city?",
+  "o": [
+   "Weary and doubtful.",
+   "Joyful and carefree.",
+   "Proud and boastful.",
+   "Curious and eager."
+  ],
+  "a": 0,
+  "e": "Yorgun ve kararsız bir ton.",
+  "w": [
+   "",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor.",
+   "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
   "id": "g:r-tone:2:206896",
   "skill": "r-tone",
   "sec": "RW",
@@ -261,6 +327,28 @@
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
    "Bu seçenek metnin söylediğiyle örtüşmüyor.",
    "Bu seçenek metnin söylediğiyle örtüşmüyor."
+  ]
+ },
+ {
+  "id": "g:r-tone:2:254410",
+  "skill": "r-tone",
+  "sec": "RW",
+  "d": 2,
+  "p": "For years, Ms. Ortiz arrived before anyone else to unlock the music room, so that students without instruments at home could practice. Many of them now play professionally, and they have not forgotten.",
+  "q": "Which choice best states the main purpose of the text?",
+  "o": [
+   "To pay tribute to a teacher’s dedication",
+   "To request funding for new instruments",
+   "To compare professional musicians",
+   "To criticize the school’s opening hours"
+  ],
+  "a": 0,
+  "e": "Öğretmenin emeğini anıyor.",
+  "w": [
+   "",
+   "Metin bunu yapmıyor.",
+   "Metinde bunu destekleyen bir şey yok.",
+   "Metnin söylediğinden fazlasını ya da tersini iddia ediyor."
   ]
  },
  {

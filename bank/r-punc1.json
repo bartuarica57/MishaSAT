@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:r-punc1:1:1355150",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
+  "o": [
+   "coach’s",
+   "coaches’",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: coach + ’s = “coach’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:1656072",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
+  "o": [
+   "manager’s",
+   "managers’",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: manager + ’s = “manager’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:1671910",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:1838209",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ notebooks were left in the library.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:1893642",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ notebooks were left in the library.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2075779",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ reports were submitted late.",
+  "o": [
+   "coaches’",
+   "coach’s",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul coaches + ’ = “coaches’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2194564",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ notebook was left in the library.",
+  "o": [
+   "student’s",
+   "students’",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: student + ’s = “student’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2297511",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
+  "o": [
+   "player’s",
+   "players’",
+   "players",
+   "player’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: player + ’s = “player’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2329187",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ car was parked behind the school.",
+  "o": [
+   "doctor’s",
+   "doctors’",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: doctor + ’s = “doctor’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2352944",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ car was parked behind the school.",
+  "o": [
+   "coach’s",
+   "coaches’",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: coach + ’s = “coach’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2440053",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ lockers were inspected on Friday.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2503405",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ notebooks were left in the library.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2653866",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ notebook was left in the library.",
+  "o": [
+   "player’s",
+   "players’",
+   "players",
+   "player’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: player + ’s = “player’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2693461",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ locker was inspected on Friday.",
+  "o": [
+   "author’s",
+   "authors’",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: author + ’s = “author’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2796408",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ report was submitted late.",
+  "o": [
+   "driver’s",
+   "drivers’",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: driver + ’s = “driver’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:2867679",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
+  "o": [
+   "student’s",
+   "students’",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: student + ’s = “student’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:3049816",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
+  "o": [
+   "students’",
+   "student’s",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:3152763",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ locker was inspected on Friday.",
+  "o": [
+   "driver’s",
+   "drivers’",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: driver + ’s = “driver’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:3287386",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ car was parked behind the school.",
+  "o": [
+   "teacher’s",
+   "teachers’",
+   "teachers",
+   "teacher’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: teacher + ’s = “teacher’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:1:3374495",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 1,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ lockers were inspected on Friday.",
+  "o": [
+   "teachers’",
+   "teacher’s",
+   "teachers",
+   "teacher’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul teachers + ’ = “teachers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
   "id": "g:r-punc1:2:8921",
   "skill": "r-punc1",
   "sec": "RW",
@@ -1467,27 +1887,6 @@
    "Cümlecik özneyi tanımlıyor (hangi öğrenciler?); virgül konmaz.",
    "Cümlecik özneyi tanımlıyor; virgül konmaz.",
    "Özne ile cümlecik arasında virgül konmaz."
-  ]
- },
- {
-  "id": "g:r-punc1:2:222734",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 2,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
-  "o": [
-   "manager’s",
-   "managers’",
-   "managers",
-   "manager’"
-  ],
-  "a": 0,
-  "e": "Tek kişiye ait: manager + ’s = “manager’s”.",
-  "w": [
-   "",
-   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Tekil isimde sahiplik “’s” ile yapılır."
   ]
  },
  {
@@ -2100,10 +2499,73 @@
   ]
  },
  {
-  "id": "g:r-punc1:3:8922",
+  "id": "g:r-punc1:2:1695668",
   "skill": "r-punc1",
   "sec": "RW",
-  "d": 3,
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ lockers were inspected on Friday.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:1735263",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ notebooks were left in the library.",
+  "o": [
+   "drivers’",
+   "driver’s",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul drivers + ’ = “drivers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:1743182",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAfter the storm ___ the crew resumed work on the bridge.",
+  "o": [
+   "passed,",
+   "passed;",
+   "passed:",
+   "passed"
+  ],
+  "a": 0,
+  "e": "Cümle bir bağımlı yan cümleyle (After / Although / When / Because / If …) başlıyor. Yan cümle bitince virgül konur, ana cümle başlar.",
+  "w": [
+   "",
+   "Noktalı virgül iki bağımsız cümleyi ayırır; baştaki bağımlı yan cümle tek başına cümle değildir.",
+   "İki nokta, bağımsız bir cümleden sonra gelir; yan cümleden sonra gelmez.",
+   "Baştaki yan cümle ile ana cümle arasında virgül gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:1933238",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
   "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nWhen the museum finally ___ crowds lined the street for blocks.",
   "o": [
    "opened,",
@@ -2118,6 +2580,363 @@
    "Noktalı virgül iki bağımsız cümleyi ayırır; baştaki bağımlı yan cümle tek başına cümle değildir.",
    "İki nokta, bağımsız bir cümleden sonra gelir; yan cümleden sonra gelmez.",
    "Baştaki yan cümle ile ana cümle arasında virgül gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2028266",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
+  "o": [
+   "players’",
+   "player’s",
+   "players",
+   "player’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul players + ’ = “players’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2052023",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ notebooks were left in the library.",
+  "o": [
+   "drivers’",
+   "driver’s",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul drivers + ’ = “drivers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2115375",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ car was parked behind the school.",
+  "o": [
+   "student’s",
+   "students’",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: student + ’s = “student’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2242079",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ report was submitted late.",
+  "o": [
+   "manager’s",
+   "managers’",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: manager + ’s = “manager’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2487568",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ car was parked behind the school.",
+  "o": [
+   "author’s",
+   "authors’",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: author + ’s = “author’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2558839",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ locker was inspected on Friday.",
+  "o": [
+   "coach’s",
+   "coaches’",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: coach + ’s = “coach’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:2717219",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ report was submitted late.",
+  "o": [
+   "doctor’s",
+   "doctors’",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: doctor + ’s = “doctor’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:3342820",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe library offers free tutoring ___ and the gym offers free classes.",
+  "o": [
+   ",",
+   ";",
+   ":",
+   "(noktalama yok)"
+  ],
+  "a": 0,
+  "e": "İki bağımsız cümle bağlaçla (and) birleşiyor: bağlaçtan önce virgül.",
+  "w": [
+   "",
+   "“and” ile birlikte noktalı virgül kullanılmaz.",
+   "İki bağımsız cümleyi iki nokta üst üste ile bağlamak burada uygun değil.",
+   "İki bağımsız cümle “and” ile bağlanırken önüne virgül gelir."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:3635823",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ car was parked behind the school.",
+  "o": [
+   "neighbor’s",
+   "neighbors’",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: neighbor + ’s = “neighbor’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:3976340",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ lockers were inspected on Friday.",
+  "o": [
+   "drivers’",
+   "driver’s",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul drivers + ’ = “drivers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:4150558",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ reports were submitted late.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:4372290",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ reports were submitted late.",
+  "o": [
+   "managers’",
+   "manager’s",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul managers + ’ = “managers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:4403966",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ notebooks were left in the library.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:4760321",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ reports were submitted late.",
+  "o": [
+   "students’",
+   "student’s",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:5108757",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ cars were parked behind the school.",
+  "o": [
+   "students’",
+   "student’s",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:5195866",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nUnless the funding is ___ the program will end in June.",
+  "o": [
+   "renewed,",
+   "renewed;",
+   "renewed:",
+   "renewed"
+  ],
+  "a": 0,
+  "e": "Cümle bir bağımlı yan cümleyle (After / Although / When / Because / If …) başlıyor. Yan cümle bitince virgül konur, ana cümle başlar.",
+  "w": [
+   "",
+   "Noktalı virgül iki bağımsız cümleyi ayırır; baştaki bağımlı yan cümle tek başına cümle değildir.",
+   "İki nokta, bağımsız bir cümleden sonra gelir; yan cümleden sonra gelmez.",
+   "Baştaki yan cümle ile ana cümle arasında virgül gerekir."
+  ]
+ },
+ {
+  "id": "g:r-punc1:2:5219623",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 2,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ car was parked behind the school.",
+  "o": [
+   "driver’s",
+   "drivers’",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: driver + ’s = “driver’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
   ]
  },
  {
@@ -2160,27 +2979,6 @@
    "Sahiplik için kesme işareti gerekir.",
    "Düzensiz çoğulda (“men”) sahiplik “’s” ile yapılır; “s’” biçimi çoğul -s alan isimler içindir.",
    "Düzensiz çoğul “men” zaten çoğul; sahiplik için “’s” eklenir."
-  ]
- },
- {
-  "id": "g:r-punc1:3:72274",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAfter the storm ___ the crew resumed work on the bridge.",
-  "o": [
-   "passed,",
-   "passed;",
-   "passed:",
-   "passed"
-  ],
-  "a": 0,
-  "e": "Cümle bir bağımlı yan cümleyle (After / Although / When / Because / If …) başlıyor. Yan cümle bitince virgül konur, ana cümle başlar.",
-  "w": [
-   "",
-   "Noktalı virgül iki bağımsız cümleyi ayırır; baştaki bağımlı yan cümle tek başına cümle değildir.",
-   "İki nokta, bağımsız bir cümleden sonra gelir; yan cümleden sonra gelmez.",
-   "Baştaki yan cümle ile ana cümle arasında virgül gerekir."
   ]
  },
  {
@@ -2265,48 +3063,6 @@
    "Sahiplik için kesme işareti gerekir.",
    "Düzensiz çoğulda (“children”) sahiplik “’s” ile yapılır; “s’” biçimi çoğul -s alan isimler içindir.",
    "Düzensiz çoğul “children” zaten çoğul; sahiplik için “’s” eklenir."
-  ]
- },
- {
-  "id": "g:r-punc1:3:119788",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ reports were submitted late.",
-  "o": [
-   "students’",
-   "student’s",
-   "students",
-   "student’"
-  ],
-  "a": 0,
-  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
-  "w": [
-   "",
-   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
-  ]
- },
- {
-  "id": "g:r-punc1:3:167302",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe library offers free tutoring ___ and the gym offers free classes.",
-  "o": [
-   ",",
-   ";",
-   ":",
-   "(noktalama yok)"
-  ],
-  "a": 0,
-  "e": "İki bağımsız cümle bağlaçla (and) birleşiyor: bağlaçtan önce virgül.",
-  "w": [
-   "",
-   "“and” ile birlikte noktalı virgül kullanılmaz.",
-   "İki bağımsız cümleyi iki nokta üst üste ile bağlamak burada uygun değil.",
-   "İki bağımsız cümle “and” ile bağlanırken önüne virgül gelir."
   ]
  },
  {
@@ -2415,27 +3171,6 @@
   ]
  },
  {
-  "id": "g:r-punc1:3:579090",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ car was parked behind the school.",
-  "o": [
-   "coach’s",
-   "coaches’",
-   "coaches",
-   "coach’"
-  ],
-  "a": 0,
-  "e": "Tek kişiye ait: coach + ’s = “coach’s”.",
-  "w": [
-   "",
-   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Tekil isimde sahiplik “’s” ile yapılır."
-  ]
- },
- {
   "id": "g:r-punc1:3:594928",
   "skill": "r-punc1",
   "sec": "RW",
@@ -2496,48 +3231,6 @@
    "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
    "Sahiplik bildiren bir kesme işareti gerekir.",
    "Tekil isimde sahiplik “’s” ile yapılır."
-  ]
- },
- {
-  "id": "g:r-punc1:3:832498",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ notebook was left in the library.",
-  "o": [
-   "player’s",
-   "players’",
-   "players",
-   "player’"
-  ],
-  "a": 0,
-  "e": "Tek kişiye ait: player + ’s = “player’s”.",
-  "w": [
-   "",
-   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Tekil isimde sahiplik “’s” ile yapılır."
-  ]
- },
- {
-  "id": "g:r-punc1:3:982959",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
-  "o": [
-   "authors’",
-   "author’s",
-   "authors",
-   "author’"
-  ],
-  "a": 0,
-  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
-  "w": [
-   "",
-   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
   ]
  },
  {
@@ -2622,27 +3315,6 @@
    "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
    "Sahiplik bildiren bir kesme işareti gerekir.",
    "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
-  ]
- },
- {
-  "id": "g:r-punc1:3:1363071",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nUnless the funding is ___ the program will end in June.",
-  "o": [
-   "renewed,",
-   "renewed;",
-   "renewed:",
-   "renewed"
-  ],
-  "a": 0,
-  "e": "Cümle bir bağımlı yan cümleyle (After / Although / When / Because / If …) başlıyor. Yan cümle bitince virgül konur, ana cümle başlar.",
-  "w": [
-   "",
-   "Noktalı virgül iki bağımsız cümleyi ayırır; baştaki bağımlı yan cümle tek başına cümle değildir.",
-   "İki nokta, bağımsız bir cümleden sonra gelir; yan cümleden sonra gelmez.",
-   "Baştaki yan cümle ile ana cümle arasında virgül gerekir."
   ]
  },
  {
@@ -2748,27 +3420,6 @@
    "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
    "Sahiplik bildiren bir kesme işareti gerekir.",
    "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
-  ]
- },
- {
-  "id": "g:r-punc1:3:1687750",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
-  "o": [
-   "student’s",
-   "students’",
-   "students",
-   "student’"
-  ],
-  "a": 0,
-  "e": "Tek kişiye ait: student + ’s = “student’s”.",
-  "w": [
-   "",
-   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Tekil isimde sahiplik “’s” ile yapılır."
   ]
  },
  {
@@ -3045,27 +3696,6 @@
   ]
  },
  {
-  "id": "g:r-punc1:3:2463812",
-  "skill": "r-punc1",
-  "sec": "RW",
-  "d": 3,
-  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
-  "o": [
-   "students’",
-   "student’s",
-   "students",
-   "student’"
-  ],
-  "a": 0,
-  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
-  "w": [
-   "",
-   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
-   "Sahiplik bildiren bir kesme işareti gerekir.",
-   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
-  ]
- },
- {
   "id": "g:r-punc1:3:2598435",
   "skill": "r-punc1",
   "sec": "RW",
@@ -3142,6 +3772,615 @@
   ],
   "a": 0,
   "e": "Tek kişiye ait: manager + ’s = “manager’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:2962709",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ cars were parked behind the school.",
+  "o": [
+   "neighbors’",
+   "neighbor’s",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul neighbors + ’ = “neighbors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3002304",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ notebooks were left in the library.",
+  "o": [
+   "neighbors’",
+   "neighbor’s",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul neighbors + ’ = “neighbors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3097332",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ report was submitted late.",
+  "o": [
+   "coach’s",
+   "coaches’",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: coach + ’s = “coach’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3200279",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ report was submitted late.",
+  "o": [
+   "teacher’s",
+   "teachers’",
+   "teachers",
+   "teacher’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: teacher + ’s = “teacher’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3659581",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ car was parked behind the school.",
+  "o": [
+   "student’s",
+   "students’",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: student + ’s = “student’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3683338",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ locker was inspected on Friday.",
+  "o": [
+   "teacher’s",
+   "teachers’",
+   "teachers",
+   "teacher’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: teacher + ’s = “teacher’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3762528",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ notebook was left in the library.",
+  "o": [
+   "doctor’s",
+   "doctors’",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: doctor + ’s = “doctor’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:3928827",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ notebooks were left in the library.",
+  "o": [
+   "teachers’",
+   "teacher’s",
+   "teachers",
+   "teacher’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul teachers + ’ = “teachers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4198073",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ locker was inspected on Friday.",
+  "o": [
+   "student’s",
+   "students’",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: student + ’s = “student’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4221830",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ notebooks were left in the library.",
+  "o": [
+   "authors’",
+   "author’s",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul authors + ’ = “authors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4229749",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ reports were submitted late.",
+  "o": [
+   "students’",
+   "student’s",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4340615",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ reports were submitted late.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4514833",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ report was submitted late.",
+  "o": [
+   "author’s",
+   "authors’",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: author + ’s = “author’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4601942",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ notebooks were left in the library.",
+  "o": [
+   "drivers’",
+   "driver’s",
+   "drivers",
+   "driver’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul drivers + ’ = “drivers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4665294",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nEach ___ locker was inspected on Friday.",
+  "o": [
+   "author’s",
+   "authors’",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: author + ’s = “author’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “Each” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4704889",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nBoth ___ notebooks were left in the library.",
+  "o": [
+   "neighbors’",
+   "neighbor’s",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul neighbors + ’ = “neighbors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “Both” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4815755",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ reports were submitted late.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:4879107",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ report was submitted late.",
+  "o": [
+   "author’s",
+   "authors’",
+   "authors",
+   "author’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: author + ’s = “author’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5156272",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ reports were submitted late.",
+  "o": [
+   "managers’",
+   "manager’s",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul managers + ’ = “managers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5267138",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ cars were parked behind the school.",
+  "o": [
+   "managers’",
+   "manager’s",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul managers + ’ = “managers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5362166",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ cars were parked behind the school.",
+  "o": [
+   "neighbors’",
+   "neighbor’s",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul neighbors + ’ = “neighbors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5473032",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ notebooks were left in the library.",
+  "o": [
+   "neighbors’",
+   "neighbor’s",
+   "neighbors",
+   "neighbor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul neighbors + ’ = “neighbors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5488870",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ lockers were inspected on Friday.",
+  "o": [
+   "students’",
+   "student’s",
+   "students",
+   "student’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul students + ’ = “students’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5496789",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ cars were parked behind the school.",
+  "o": [
+   "coaches’",
+   "coach’s",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul coaches + ’ = “coaches’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5520546",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nAll the ___ reports were submitted late.",
+  "o": [
+   "coaches’",
+   "coach’s",
+   "coaches",
+   "coach’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul coaches + ’ = “coaches’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “All the” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5750197",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ lockers were inspected on Friday.",
+  "o": [
+   "managers’",
+   "manager’s",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul managers + ’ = “managers’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:5908577",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ report was submitted late.",
+  "o": [
+   "manager’s",
+   "managers’",
+   "managers",
+   "manager’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: manager + ’s = “manager’s”.",
+  "w": [
+   "",
+   "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Tekil isimde sahiplik “’s” ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:6494583",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nThe two ___ lockers were inspected on Friday.",
+  "o": [
+   "doctors’",
+   "doctor’s",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Birden fazla kişiye ait: çoğul doctors + ’ = “doctors’”.",
+  "w": [
+   "",
+   "Tekil sahiplik; “The two” birden fazla kişiyi gösteriyor.",
+   "Sahiplik bildiren bir kesme işareti gerekir.",
+   "Çoğul isimde sahiplik çoğul biçim + ’ ile yapılır."
+  ]
+ },
+ {
+  "id": "g:r-punc1:3:6573773",
+  "skill": "r-punc1",
+  "sec": "RW",
+  "d": 3,
+  "q": "Which choice completes the text so that it conforms to the conventions of Standard English?\n\nOne ___ notebook was left in the library.",
+  "o": [
+   "doctor’s",
+   "doctors’",
+   "doctors",
+   "doctor’"
+  ],
+  "a": 0,
+  "e": "Tek kişiye ait: doctor + ’s = “doctor’s”.",
   "w": [
    "",
    "Çoğul sahiplik; “One” tekil bir kişiyi gösteriyor.",

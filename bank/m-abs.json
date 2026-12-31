@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-abs:1:428627",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "On a number line, what is the distance between −4 and 2?",
+  "o": [
+   "6",
+   "2",
+   "−2",
+   "−6"
+  ],
+  "a": 0,
+  "e": "Mesafe = |−4 − (2)| = 6.",
+  "w": [
+   "",
+   "Mutlak değerleri çıkarmışsın; işaretler farklıysa toplanır.",
+   "Toplama yapmışsın.",
+   "Mutlak değeri almamışsın; mesafe negatif olamaz."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:436546",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the equation |x − 4| = 1 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Sağ taraf pozitifse iki çözüm, sıfırsa bir çözüm, negatifse çözüm yoktur. Burada sağ taraf 1: 2 çözüm.",
+  "w": [
+   "",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:444465",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |2 − 11|?",
+  "o": [
+   "9",
+   "−9",
+   "13",
+   "11"
+  ],
+  "a": 0,
+  "e": "2 − 11 = −9. Mutlak değeri 9.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamamışsın; sonuç negatif olamaz.",
+   "Çıkarma yerine toplamışsın.",
+   "İkinci sayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:452384",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the equation |x − 2| = −3 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Sağ taraf pozitifse iki çözüm, sıfırsa bir çözüm, negatifse çözüm yoktur. Burada sağ taraf −3: 0 çözüm.",
+  "w": [
+   "",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:460303",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 7| = 5?",
+  "o": [
+   "14",
+   "7",
+   "5",
+   "10"
+  ],
+  "a": 0,
+  "e": "x − 7 = 5 ya da x − 7 = −5; x = 12 ya da x = 2. Toplam 14.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:468222",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the equation |x − 3| = 2 have?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 0,
+  "e": "Sağ taraf pozitifse iki çözüm, sıfırsa bir çözüm, negatifse çözüm yoktur. Burada sağ taraf 2: 2 çözüm.",
+  "w": [
+   "",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:484060",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |6 − 13|?",
+  "o": [
+   "7",
+   "−7",
+   "19",
+   "13"
+  ],
+  "a": 0,
+  "e": "6 − 13 = −7. Mutlak değeri 7.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamamışsın; sonuç negatif olamaz.",
+   "Çıkarma yerine toplamışsın.",
+   "İkinci sayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:499898",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |6| + |−2|?",
+  "o": [
+   "8",
+   "4",
+   "−8",
+   "−4"
+  ],
+  "a": 0,
+  "e": "|6| = 6 ve |−2| = 2. Toplam 8.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamadan çıkarmışsın.",
+   "Mutlak değer negatif olamaz.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:523655",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |8| + |−6|?",
+  "o": [
+   "14",
+   "2",
+   "−14",
+   "−2"
+  ],
+  "a": 0,
+  "e": "|8| = 8 ve |−6| = 6. Toplam 14.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamadan çıkarmışsın.",
+   "Mutlak değer negatif olamaz.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:531574",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "How many solutions does the equation |x − 4| = −1 have?",
+  "o": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Sağ taraf pozitifse iki çözüm, sıfırsa bir çözüm, negatifse çözüm yoktur. Burada sağ taraf −1: 0 çözüm.",
+  "w": [
+   "",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır.",
+   "Mutlak değer denklemlerinde çözüm sayısı sağ tarafa bağlıdır."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:539493",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 5| = 2?",
+  "o": [
+   "10",
+   "5",
+   "2",
+   "4"
+  ],
+  "a": 0,
+  "e": "x − 5 = 2 ya da x − 5 = −2; x = 7 ya da x = 3. Toplam 10.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:547412",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 2| = 8?",
+  "o": [
+   "4",
+   "2",
+   "8",
+   "16"
+  ],
+  "a": 0,
+  "e": "x − 2 = 8 ya da x − 2 = −8; x = 10 ya da x = -6. Toplam 4.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:555331",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |4 − 5|?",
+  "o": [
+   "1",
+   "−1",
+   "9",
+   "5"
+  ],
+  "a": 0,
+  "e": "4 − 5 = −1. Mutlak değeri 1.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamamışsın; sonuç negatif olamaz.",
+   "Çıkarma yerine toplamışsın.",
+   "İkinci sayıyı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:563250",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "On a number line, what is the distance between −6 and 1?",
+  "o": [
+   "7",
+   "5",
+   "−5",
+   "−7"
+  ],
+  "a": 0,
+  "e": "Mesafe = |−6 − (1)| = 7.",
+  "w": [
+   "",
+   "Mutlak değerleri çıkarmışsın; işaretler farklıysa toplanır.",
+   "Toplama yapmışsın.",
+   "Mutlak değeri almamışsın; mesafe negatif olamaz."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:579088",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 9| = 4?",
+  "o": [
+   "18",
+   "9",
+   "4",
+   "8"
+  ],
+  "a": 0,
+  "e": "x − 9 = 4 ya da x − 9 = −4; x = 13 ya da x = 5. Toplam 18.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:587007",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 5| = 4?",
+  "o": [
+   "10",
+   "5",
+   "4",
+   "8"
+  ],
+  "a": 0,
+  "e": "x − 5 = 4 ya da x − 5 = −4; x = 9 ya da x = 1. Toplam 10.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:594926",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 4| = 8?",
+  "o": [
+   "8",
+   "4",
+   "16",
+   "9"
+  ],
+  "a": 0,
+  "e": "x − 4 = 8 ya da x − 4 = −8; x = 12 ya da x = -4. Toplam 8.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Yanlış toplam.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:618683",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "On a number line, what is the distance between −2 and 6?",
+  "o": [
+   "8",
+   "−4",
+   "4",
+   "−8"
+  ],
+  "a": 0,
+  "e": "Mesafe = |−2 − (6)| = 8.",
+  "w": [
+   "",
+   "Mutlak değerleri çıkarmışsın; işaretler farklıysa toplanır.",
+   "Toplama yapmışsın.",
+   "Mutlak değeri almamışsın; mesafe negatif olamaz."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:626602",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the value of |3| + |−5|?",
+  "o": [
+   "8",
+   "−2",
+   "−8",
+   "2"
+  ],
+  "a": 0,
+  "e": "|3| = 3 ve |−5| = 5. Toplam 8.",
+  "w": [
+   "",
+   "Mutlak değeri uygulamadan çıkarmışsın.",
+   "Mutlak değer negatif olamaz.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:1:634521",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the sum of the solutions of the equation |x − 1| = 9?",
+  "o": [
+   "2",
+   "1",
+   "9",
+   "18"
+  ],
+  "a": 0,
+  "e": "x − 1 = 9 ya da x − 1 = −9; x = 10 ya da x = -8. Toplam 2.",
+  "w": [
+   "",
+   "Merkez değerini bulmuşsun.",
+   "Sağ tarafı cevap sanmışsın.",
+   "Yanlış toplam."
+  ]
+ },
+ {
   "id": "g:m-abs:2:8921",
   "skill": "m-abs",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-abs:2:436547",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x + 4| = 1?",
+  "o": [
+   "2",
+   "1",
+   "8",
+   "5"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 1 birim uzakta, iki yanda. Aralarındaki fark 2 · 1 = 2.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Merkezi kullanmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:444466",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x − 3| = 8?",
+  "o": [
+   "16",
+   "8",
+   "6",
+   "11"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 8 birim uzakta, iki yanda. Aralarındaki fark 2 · 8 = 16.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Merkezi kullanmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:452385",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of the equation |3x + 8| = 12?",
+  "o": [
+   "−16/3",
+   "8",
+   "−8/3",
+   "16/3"
+  ],
+  "a": 0,
+  "e": "3x + 8 = 12 ya da 3x + 8 = −12. Çözümlerin toplamı: (−2·8)/3 = −16/3.",
+  "w": [
+   "",
+   "Sağ tarafı kullanmışsın; toplamda sağ taraf birbirini götürür.",
+   "Sadece bir çözümün değeri.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:468223",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x + 4| = 2?",
+  "o": [
+   "4",
+   "2",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 2 birim uzakta, iki yanda. Aralarındaki fark 2 · 2 = 4.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Merkezi kullanmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:476142",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x − 9| ≤ 6?",
+  "o": [
+   "3",
+   "15",
+   "−6",
+   "4"
+  ],
+  "a": 0,
+  "e": "−6 ≤ x − (9) ≤ 6 → 3 ≤ x ≤ 15. En küçük tam sayı 3.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktayı dışarıda bırakmışsın; eşitlik var."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:491980",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of the equation |3x + 2| = 6?",
+  "o": [
+   "−4/3",
+   "4",
+   "−2/3",
+   "4/3"
+  ],
+  "a": 0,
+  "e": "3x + 2 = 6 ya da 3x + 2 = −6. Çözümlerin toplamı: (−2·2)/3 = −4/3.",
+  "w": [
+   "",
+   "Sağ tarafı kullanmışsın; toplamda sağ taraf birbirini götürür.",
+   "Sadece bir çözümün değeri.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:507818",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x − 8| ≤ 5?",
+  "o": [
+   "3",
+   "13",
+   "−5",
+   "4"
+  ],
+  "a": 0,
+  "e": "−5 ≤ x − (8) ≤ 5 → 3 ≤ x ≤ 13. En küçük tam sayı 3.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktayı dışarıda bırakmışsın; eşitlik var."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:515737",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x − 4| = 6?",
+  "o": [
+   "12",
+   "6",
+   "8",
+   "10"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 6 birim uzakta, iki yanda. Aralarındaki fark 2 · 6 = 12.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Merkezi kullanmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:523656",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of the equation |4x + 1| = 16?",
+  "o": [
+   "−1/2",
+   "8",
+   "−1/4",
+   "1/2"
+  ],
+  "a": 0,
+  "e": "4x + 1 = 16 ya da 4x + 1 = −16. Çözümlerin toplamı: (−2·1)/4 = −1/2.",
+  "w": [
+   "",
+   "Sağ tarafı kullanmışsın; toplamda sağ taraf birbirini götürür.",
+   "Sadece bir çözümün değeri.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:531575",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x + 1| ≤ 6?",
+  "o": [
+   "−7",
+   "5",
+   "−6",
+   "−8"
+  ],
+  "a": 0,
+  "e": "−6 ≤ x − (−1) ≤ 6 → −7 ≤ x ≤ 5. En küçük tam sayı −7.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktanın ötesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:539494",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x − 9| ≤ 8?",
+  "o": [
+   "1",
+   "17",
+   "−8",
+   "2"
+  ],
+  "a": 0,
+  "e": "−8 ≤ x − (9) ≤ 8 → 1 ≤ x ≤ 17. En küçük tam sayı 1.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktayı dışarıda bırakmışsın; eşitlik var."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:547413",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x − 6| = 5?",
+  "o": [
+   "10",
+   "5",
+   "12",
+   "11"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 5 birim uzakta, iki yanda. Aralarındaki fark 2 · 5 = 10.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Merkezi kullanmışsın.",
+   "Karışık işlem yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:555332",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the positive difference between the two solutions of |x − 3| = 6?",
+  "o": [
+   "12",
+   "6",
+   "9",
+   "13"
+  ],
+  "a": 0,
+  "e": "Çözümler merkezden 6 birim uzakta, iki yanda. Aralarındaki fark 2 · 6 = 12.",
+  "w": [
+   "",
+   "Yalnızca bir yarı uzaklığı yazmışsın.",
+   "Karışık işlem yapmışsın.",
+   "Hesabı yanlış sonlandırmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:563251",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "If |x + 6| = 3, what is the greatest possible value of x?",
+  "o": [
+   "−3",
+   "−9",
+   "9",
+   "3"
+  ],
+  "a": 0,
+  "e": "x + 6 = ±3. Büyük çözüm x = 3 − (6) = −3.",
+  "w": [
+   "",
+   "Küçük çözümü yazmışsın.",
+   "Sabitin işaretini ters almışsın.",
+   "İşaretleri ters almışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:571170",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of the equation |3x + 2| = 12?",
+  "o": [
+   "−4/3",
+   "8",
+   "−2/3",
+   "4/3"
+  ],
+  "a": 0,
+  "e": "3x + 2 = 12 ya da 3x + 2 = −12. Çözümlerin toplamı: (−2·2)/3 = −4/3.",
+  "w": [
+   "",
+   "Sağ tarafı kullanmışsın; toplamda sağ taraf birbirini götürür.",
+   "Sadece bir çözümün değeri.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:579089",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x − 4| ≤ 5?",
+  "o": [
+   "−1",
+   "9",
+   "−5",
+   "−2"
+  ],
+  "a": 0,
+  "e": "−5 ≤ x − (4) ≤ 5 → −1 ≤ x ≤ 9. En küçük tam sayı −1.",
+  "w": [
+   "",
+   "En büyük değeri yazmışsın.",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktanın ötesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:594927",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of the equation |2x + 3| = 6?",
+  "o": [
+   "−3",
+   "6",
+   "−3/2",
+   "3"
+  ],
+  "a": 0,
+  "e": "2x + 3 = 6 ya da 2x + 3 = −6. Çözümlerin toplamı: (−2·3)/2 = −3.",
+  "w": [
+   "",
+   "Sağ tarafı kullanmışsın; toplamda sağ taraf birbirini götürür.",
+   "Sadece bir çözümün değeri.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:602846",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the least integer x that satisfies |x + 3| ≤ 3?",
+  "o": [
+   "−6",
+   "−3",
+   "−5",
+   "−7"
+  ],
+  "a": 0,
+  "e": "−3 ≤ x − (−3) ≤ 3 → −6 ≤ x ≤ 0. En küçük tam sayı −6.",
+  "w": [
+   "",
+   "Merkezi hesaba katmamışsın.",
+   "Uç noktayı dışarıda bırakmışsın; eşitlik var.",
+   "Uç noktanın ötesini almışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:610765",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of |x − 4| = 2?",
+  "o": [
+   "8",
+   "4",
+   "6",
+   "2"
+  ],
+  "a": 0,
+  "e": "Çözümler x = 4 ± 2: 6 ve 2. Toplam 8.",
+  "w": [
+   "",
+   "Yalnızca merkez değeri yazmışsın.",
+   "Yalnızca bir çözümü yazmışsın.",
+   "Yalnızca bir çözümü yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:2:618684",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the sum of the solutions of |x + 1| = 1?",
+  "o": [
+   "−2",
+   "−1",
+   "2",
+   "−3"
+  ],
+  "a": 0,
+  "e": "Çözümler x = −1 ± 1: 0 ve −2. Toplam −2.",
+  "w": [
+   "",
+   "Yalnızca merkez değeri yazmışsın.",
+   "Uzaklığın iki katını yazmışsın.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
   "id": "g:m-abs:3:8922",
   "skill": "m-abs",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "1−2 < x < 1+2 aralığı, uçlar hariç: −1 < x < 3. Tam sayı sayısı 3.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:515738",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 4| < 4?",
+  "o": [
+   "7",
+   "8",
+   "4",
+   "9"
+  ],
+  "a": 0,
+  "e": "0 < x < 8. Tam sayılar: 7 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:531576",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x + 4| < 4?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "−4−4 < x < −4+4 aralığı, uçlar hariç: −8 < x < 0. Tam sayı sayısı 7.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:539495",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |6x + 12| = 36?",
+  "o": [
+   "−4",
+   "4",
+   "−2",
+   "6"
+  ],
+  "a": 0,
+  "e": "6x + 12 = ±36. Çözümler x = (24)/6 ve x = (−48)/6. Toplam −4.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sağ tarafı katsayıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:547414",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x + 1| < 4?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "−1−4 < x < −1+4 aralığı, uçlar hariç: −5 < x < 3. Tam sayı sayısı 7.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:579090",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 2| < 5?",
+  "o": [
+   "9",
+   "10",
+   "5",
+   "11"
+  ],
+  "a": 0,
+  "e": "-3 < x < 7. Tam sayılar: 9 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:602847",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |3x − 15| = 21?",
+  "o": [
+   "10",
+   "−10",
+   "5",
+   "7"
+  ],
+  "a": 0,
+  "e": "3x − 15 = ±21. Çözümler x = (36)/3 ve x = (−6)/3. Toplam 10.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sağ tarafı katsayıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:618685",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x + 4| < 2?",
+  "o": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "a": 0,
+  "e": "−4−2 < x < −4+2 aralığı, uçlar hariç: −6 < x < −2. Tam sayı sayısı 3.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:626604",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 9| < 5?",
+  "o": [
+   "9",
+   "10",
+   "5",
+   "11"
+  ],
+  "a": 0,
+  "e": "4 < x < 14. Tam sayılar: 9 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:634523",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x − 7| < 4?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "7−4 < x < 7+4 aralığı, uçlar hariç: 3 < x < 11. Tam sayı sayısı 7.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:650361",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 7| < 6?",
+  "o": [
+   "11",
+   "12",
+   "6",
+   "13"
+  ],
+  "a": 0,
+  "e": "1 < x < 13. Tam sayılar: 11 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:666199",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 1| < 4?",
+  "o": [
+   "7",
+   "8",
+   "4",
+   "9"
+  ],
+  "a": 0,
+  "e": "-3 < x < 5. Tam sayılar: 7 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:674118",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |6x − 6| = 30?",
+  "o": [
+   "2",
+   "−2",
+   "1",
+   "5"
+  ],
+  "a": 0,
+  "e": "6x − 6 = ±30. Çözümler x = (36)/6 ve x = (−24)/6. Toplam 2.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sağ tarafı katsayıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:682037",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integer values of x satisfy |x − 7| < 4?",
+  "o": [
+   "7",
+   "8",
+   "4",
+   "9"
+  ],
+  "a": 0,
+  "e": "3 < x < 11. Tam sayılar: 7 adet.",
+  "w": [
+   "",
+   "Sınır değerleri de saymışsın; < kesin eşitsizlik.",
+   "Sadece bir tarafı saymışsın.",
+   "Sınırlar dahil sanmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:689956",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x − 6| < 2?",
+  "o": [
+   "3",
+   "4",
+   "5",
+   "2"
+  ],
+  "a": 0,
+  "e": "6−2 < x < 6+2 aralığı, uçlar hariç: 4 < x < 8. Tam sayı sayısı 3.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:697875",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |3x + 9| = 18?",
+  "o": [
+   "−6",
+   "6",
+   "−3",
+   "9"
+  ],
+  "a": 0,
+  "e": "3x + 9 = ±18. Çözümler x = (9)/3 ve x = (−27)/3. Toplam −6.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sabiti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:713713",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x − 1| < 3?",
+  "o": [
+   "5",
+   "6",
+   "7",
+   "3"
+  ],
+  "a": 0,
+  "e": "1−3 < x < 1+3 aralığı, uçlar hariç: −2 < x < 4. Tam sayı sayısı 5.",
+  "w": [
+   "",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Uçları da saymışsın; eşitlik yok.",
+   "Yalnızca bir tarafı saymışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:737470",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |4x + 4| = 8?",
+  "o": [
+   "−2",
+   "2",
+   "−1",
+   "4"
+  ],
+  "a": 0,
+  "e": "4x + 4 = ±8. Çözümler x = (4)/4 ve x = (−12)/4. Toplam −2.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sabiti yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:745389",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |2x + 10| = 12?",
+  "o": [
+   "−10",
+   "10",
+   "−5",
+   "6"
+  ],
+  "a": 0,
+  "e": "2x + 10 = ±12. Çözümler x = (2)/2 ve x = (−22)/2. Toplam −10.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sağ tarafı katsayıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:753308",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the sum of the solutions of |3x + 3| = 24?",
+  "o": [
+   "−2",
+   "2",
+   "−1",
+   "8"
+  ],
+  "a": 0,
+  "e": "3x + 3 = ±24. Çözümler x = (21)/3 ve x = (−27)/3. Toplam −2.",
+  "w": [
+   "",
+   "İşareti ters almışsın.",
+   "Yalnızca yarısını almışsın.",
+   "Sağ tarafı katsayıya bölmüşsün."
+  ]
+ },
+ {
+  "id": "g:m-abs:3:761227",
+  "skill": "m-abs",
+  "sec": "M",
+  "d": 3,
+  "q": "How many integers x satisfy |x − 3| < 4?",
+  "o": [
+   "7",
+   "8",
+   "9",
+   "4"
+  ],
+  "a": 0,
+  "e": "3−4 < x < 3+4 aralığı, uçlar hariç: −1 < x < 7. Tam sayı sayısı 7.",
   "w": [
    "",
    "Uçları da saymışsın; eşitlik yok.",

@@ -1050,6 +1050,426 @@
   ]
  },
  {
+  "id": "g:m-ineq:1:420708",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to 3x + 2 > 5?",
+  "o": [
+   "x > 1",
+   "x < 1",
+   "x > 3",
+   "x > −1"
+  ],
+  "a": 0,
+  "e": "2'yi karşıya at: 3x > 3. 3'ya böl: x > 1.",
+  "w": [
+   "",
+   "İşareti gereksiz çevirmişsin; pozitif sayıya bölünce yön değişmez.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:428627",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which of the following values of x satisfies x + 8 > 25?",
+  "o": [
+   "18",
+   "17",
+   "16",
+   "15"
+  ],
+  "a": 0,
+  "e": "x > 17. Bundan büyük olan tek seçenek 18.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "Sınırın altında kalmışsın.",
+   "Sınırın altında kalmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:436546",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the smallest integer x such that x + 2 > 21?",
+  "o": [
+   "20",
+   "19",
+   "23",
+   "18"
+  ],
+  "a": 0,
+  "e": "x > 19. Bundan büyük en küçük tam sayı 20.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:444465",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 3x < 34?",
+  "o": [
+   "11",
+   "12",
+   "10",
+   "31"
+  ],
+  "a": 0,
+  "e": "x < 34/3 ≈ 11.33. Bu değerden küçük en büyük tam sayı 11.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:452384",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the smallest integer x such that x + 4 > 14?",
+  "o": [
+   "11",
+   "10",
+   "18",
+   "9"
+  ],
+  "a": 0,
+  "e": "x > 10. Bundan büyük en küçük tam sayı 11.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:460303",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to 3x − 4 > 5?",
+  "o": [
+   "x > 3",
+   "x < 3",
+   "x > 9",
+   "x > −3"
+  ],
+  "a": 0,
+  "e": "−4'yi karşıya at: 3x > 9. 3'ya böl: x > 3.",
+  "w": [
+   "",
+   "İşareti gereksiz çevirmişsin; pozitif sayıya bölünce yön değişmez.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:468222",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the smallest integer x such that x + 5 > 16?",
+  "o": [
+   "12",
+   "11",
+   "21",
+   "10"
+  ],
+  "a": 0,
+  "e": "x > 11. Bundan büyük en küçük tam sayı 12.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:476141",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 5x < 56?",
+  "o": [
+   "11",
+   "12",
+   "10",
+   "51"
+  ],
+  "a": 0,
+  "e": "x < 56/5 ≈ 11.2. Bu değerden küçük en büyük tam sayı 11.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:484060",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 6x < 63?",
+  "o": [
+   "10",
+   "11",
+   "9",
+   "57"
+  ],
+  "a": 0,
+  "e": "x < 21/2 ≈ 10.5. Bu değerden küçük en büyük tam sayı 10.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:491979",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 4x < 47?",
+  "o": [
+   "11",
+   "12",
+   "10",
+   "43"
+  ],
+  "a": 0,
+  "e": "x < 47/4 ≈ 11.75. Bu değerden küçük en büyük tam sayı 11.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:499898",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to x + 6 < 12?",
+  "o": [
+   "x < 6",
+   "x > 6",
+   "x < 18",
+   "x > 18"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan 6 çıkar: x < 12 − 6 = 6.",
+  "w": [
+   "",
+   "Eşitsizliğin yönünü çevirmişsin; toplama/çıkarma yönü değiştirmez.",
+   "Sabiti yanlış işaretle taşımışsın.",
+   "Hem yönü hem sabiti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:507817",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to 2x + 1 > 7?",
+  "o": [
+   "x > 3",
+   "x < 3",
+   "x > 6",
+   "x > −3"
+  ],
+  "a": 0,
+  "e": "1'yi karşıya at: 2x > 6. 2'ya böl: x > 3.",
+  "w": [
+   "",
+   "İşareti gereksiz çevirmişsin; pozitif sayıya bölünce yön değişmez.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:515736",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which of the following values of x satisfies x + 5 > 10?",
+  "o": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "a": 0,
+  "e": "x > 5. Bundan büyük olan tek seçenek 6.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "Sınırın altında kalmışsın.",
+   "Sınırın altında kalmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:523655",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to x + 8 < 21?",
+  "o": [
+   "x < 13",
+   "x > 13",
+   "x < 29",
+   "x > 29"
+  ],
+  "a": 0,
+  "e": "Her iki taraftan 8 çıkar: x < 21 − 8 = 13.",
+  "w": [
+   "",
+   "Eşitsizliğin yönünü çevirmişsin; toplama/çıkarma yönü değiştirmez.",
+   "Sabiti yanlış işaretle taşımışsın.",
+   "Hem yönü hem sabiti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:531574",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the smallest integer x such that x + 2 > 17?",
+  "o": [
+   "16",
+   "15",
+   "19",
+   "14"
+  ],
+  "a": 0,
+  "e": "x > 15. Bundan büyük en küçük tam sayı 16.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:539493",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to 2x − 3 > −1?",
+  "o": [
+   "x > 1",
+   "x < 1",
+   "x > 2",
+   "x > −1"
+  ],
+  "a": 0,
+  "e": "−3'yi karşıya at: 2x > 2. 2'ya böl: x > 1.",
+  "w": [
+   "",
+   "İşareti gereksiz çevirmişsin; pozitif sayıya bölünce yön değişmez.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:547412",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which inequality is equivalent to 5x + 2 > −13?",
+  "o": [
+   "x > −3",
+   "x < −3",
+   "x > −15",
+   "x > 3"
+  ],
+  "a": 0,
+  "e": "2'yi karşıya at: 5x > −15. 5'ya böl: x > −3.",
+  "w": [
+   "",
+   "İşareti gereksiz çevirmişsin; pozitif sayıya bölünce yön değişmez.",
+   "Katsayıya bölmeyi unutmuşsun.",
+   "İşaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:555331",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 5x < 11?",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "6"
+  ],
+  "a": 0,
+  "e": "x < 11/5 ≈ 2.2. Bu değerden küçük en büyük tam sayı 2.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:563250",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "Which of the following values of x satisfies x + 4 > 14?",
+  "o": [
+   "12",
+   "10",
+   "9",
+   "8"
+  ],
+  "a": 0,
+  "e": "x > 10. Bundan büyük olan tek seçenek 12.",
+  "w": [
+   "",
+   "Sınır değeri dahil etmişsin; eşitlik yok.",
+   "Sınırın altında kalmışsın.",
+   "Sınırın altında kalmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:1:571169",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 1,
+  "q": "What is the greatest integer x that satisfies 3x < 37?",
+  "o": [
+   "12",
+   "13",
+   "11",
+   "34"
+  ],
+  "a": 0,
+  "e": "x < 37/3 ≈ 12.33. Bu değerden küçük en büyük tam sayı 12.",
+  "w": [
+   "",
+   "Sınırı dahil etmişsin; sonuç tam sayı değil.",
+   "Fazla küçük almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
   "id": "g:m-ineq:2:8921",
   "skill": "m-ineq",
   "sec": "M",
@@ -2100,6 +2520,426 @@
   ]
  },
  {
+  "id": "g:m-ineq:2:412790",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −2x + 2 > 10?",
+  "o": [
+   "x < −4",
+   "x > −4",
+   "x < 4",
+   "x > 4"
+  ],
+  "a": 0,
+  "e": "2'yi karşıya at: −2x > 8. −2'ya bölünce yön değişir: x < −4.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:420709",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality represents “6 times a number, increased by 3, is at most 29”?",
+  "o": [
+   "6x + 3 ≤ 29",
+   "6x + 3 ≥ 29",
+   "6x + 3 < 29",
+   "9x ≤ 29"
+  ],
+  "a": 0,
+  "e": "“En fazla” ≤ demektir. İfade: 6x + 3 ≤ 29.",
+  "w": [
+   "",
+   "“En fazla” ≤ demektir, ≥ değil.",
+   "“En fazla” eşitliği de içerir.",
+   "Sabiti katsayıya eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:428628",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −5x + 7 > 12?",
+  "o": [
+   "x < −1",
+   "x > −1",
+   "x < 1",
+   "x > 1"
+  ],
+  "a": 0,
+  "e": "7'yi karşıya at: −5x > 5. −5'ya bölünce yön değişir: x < −1.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:436547",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A mechanic earns $13 per hour and wants to earn at least $46. What is the minimum whole number of hours the mechanic must work?",
+  "o": [
+   "4",
+   "3",
+   "5",
+   "46"
+  ],
+  "a": 0,
+  "e": "13h ≥ 46. h ≥ 3.54. Gereken en az tam saat 4.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:444466",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A lifeguard earns $24 per hour and wants to earn at least $190. What is the minimum whole number of hours the lifeguard must work?",
+  "o": [
+   "8",
+   "7",
+   "9",
+   "190"
+  ],
+  "a": 0,
+  "e": "24h ≥ 190. h ≥ 7.92. Gereken en az tam saat 8.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:452385",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −3x + 6 > 3?",
+  "o": [
+   "x < 1",
+   "x > 1",
+   "x < −1",
+   "x > −1"
+  ],
+  "a": 0,
+  "e": "6'yi karşıya at: −3x > −3. −3'ya bölünce yön değişir: x < 1.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:460304",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "What is the greatest integer x for which 7x − 1 ≤ 45?",
+  "o": [
+   "6",
+   "7",
+   "5",
+   "46"
+  ],
+  "a": 0,
+  "e": "7x ≤ 46. x ≤ 6.57. En büyük tam sayı 6.",
+  "w": [
+   "",
+   "Sınır tam sayı değil; bir fazla almışsın.",
+   "Bir eksik almışsın.",
+   "Bölmeyi unutmuşsun."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:468223",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality represents “7 times a number, increased by 3, is at most 26”?",
+  "o": [
+   "7x + 3 ≤ 26",
+   "7x + 3 ≥ 26",
+   "7x + 3 < 26",
+   "10x ≤ 26"
+  ],
+  "a": 0,
+  "e": "“En fazla” ≤ demektir. İfade: 7x + 3 ≤ 26.",
+  "w": [
+   "",
+   "“En fazla” ≤ demektir, ≥ değil.",
+   "“En fazla” eşitliği de içerir.",
+   "Sabiti katsayıya eklemişsin."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:484061",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A tutor earns $19 per hour and wants to earn at least $80. What is the minimum whole number of hours the tutor must work?",
+  "o": [
+   "5",
+   "4",
+   "6",
+   "80"
+  ],
+  "a": 0,
+  "e": "19h ≥ 80. h ≥ 4.21. Gereken en az tam saat 5.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:499899",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −3x + 5 > 2?",
+  "o": [
+   "x < 1",
+   "x > 1",
+   "x < −1",
+   "x > −1"
+  ],
+  "a": 0,
+  "e": "5'yi karşıya at: −3x > −3. −3'ya bölünce yön değişir: x < 1.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:515737",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A lifeguard earns $21 per hour and wants to earn at least $202. What is the minimum whole number of hours the lifeguard must work?",
+  "o": [
+   "10",
+   "9",
+   "11",
+   "202"
+  ],
+  "a": 0,
+  "e": "21h ≥ 202. h ≥ 9.62. Gereken en az tam saat 10.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:523656",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −4x + 5 > −7?",
+  "o": [
+   "x < 3",
+   "x > 3",
+   "x < −3",
+   "x > −3"
+  ],
+  "a": 0,
+  "e": "5'yi karşıya at: −4x > −12. −4'ya bölünce yön değişir: x < 3.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:539494",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −6x ≥ 54?",
+  "o": [
+   "x ≤ −9",
+   "x ≥ −9",
+   "x ≤ 9",
+   "x ≥ 9"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı −6 ile böl; yön değişir: x ≤ −9.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizliğin yönü değişir.",
+   "İşareti ters almışsın.",
+   "Hem yönü hem işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:547413",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A tutor earns $20 per hour and wants to earn at least $106. What is the minimum whole number of hours the tutor must work?",
+  "o": [
+   "6",
+   "5",
+   "7",
+   "106"
+  ],
+  "a": 0,
+  "e": "20h ≥ 106. h ≥ 5.3. Gereken en az tam saat 6.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:555332",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A lifeguard earns $22 per hour and wants to earn at least $206. What is the minimum whole number of hours the lifeguard must work?",
+  "o": [
+   "10",
+   "9",
+   "11",
+   "206"
+  ],
+  "a": 0,
+  "e": "22h ≥ 206. h ≥ 9.36. Gereken en az tam saat 10.",
+  "w": [
+   "",
+   "Aşağı yuvarlamışsın; kazanç yetmez.",
+   "Gereğinden fazla saat vermişsin.",
+   "Tutarı yazmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:563251",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −6x ≥ 18?",
+  "o": [
+   "x ≤ −3",
+   "x ≥ −3",
+   "x ≤ 3",
+   "x ≥ 3"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı −6 ile böl; yön değişir: x ≤ −3.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizliğin yönü değişir.",
+   "İşareti ters almışsın.",
+   "Hem yönü hem işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:571170",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "A budget allows at most $95 to be spent on tickets. Each ticket costs $11. What is the greatest number of tickets that can be bought?",
+  "o": [
+   "8",
+   "9",
+   "7",
+   "84"
+  ],
+  "a": 0,
+  "e": "11n ≤ 95. n ≤ 8.64. En büyük tam sayı 8.",
+  "w": [
+   "",
+   "Bütçeyi aşan bir bilet daha saymışsın.",
+   "Bir bilet eksik saymışsın.",
+   "Çıkarma yapmışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:579089",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −5x ≥ 25?",
+  "o": [
+   "x ≤ −5",
+   "x ≥ −5",
+   "x ≤ 5",
+   "x ≥ 5"
+  ],
+  "a": 0,
+  "e": "Her iki tarafı −5 ile böl; yön değişir: x ≤ −5.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizliğin yönü değişir.",
+   "İşareti ters almışsın.",
+   "Hem yönü hem işareti yanlış almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:587008",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −3x + 4 > −8?",
+  "o": [
+   "x < 4",
+   "x > 4",
+   "x < −4",
+   "x > −4"
+  ],
+  "a": 0,
+  "e": "4'yi karşıya at: −3x > −12. −3'ya bölünce yön değişir: x < 4.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
+  "id": "g:m-ineq:2:594927",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 2,
+  "q": "Which inequality is equivalent to −2x + 2 > 8?",
+  "o": [
+   "x < −3",
+   "x > −3",
+   "x < 3",
+   "x > 3"
+  ],
+  "a": 0,
+  "e": "2'yi karşıya at: −2x > 6. −2'ya bölünce yön değişir: x < −3.",
+  "w": [
+   "",
+   "Negatif sayıya bölünce eşitsizlik yönü değişir.",
+   "İşaret hatası.",
+   "Yön ve işaret hatası."
+  ]
+ },
+ {
   "id": "g:m-ineq:3:8922",
   "skill": "m-ineq",
   "sec": "M",
@@ -3142,6 +3982,426 @@
   ],
   "a": 0,
   "e": "4x ≤ 3, x ≤ 0.75. En büyük tam sayı 0.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Tam sayı istendiği için aşağı yuvarlamalısın.",
+   "Yukarı yuvarlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:412791",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 5x + 7 ≤ 38?",
+  "o": [
+   "6",
+   "7",
+   "6.2",
+   "8"
+  ],
+  "a": 0,
+  "e": "5x ≤ 31, x ≤ 6.2. En büyük tam sayı 6.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Tam sayı istendiği için aşağı yuvarlamalısın.",
+   "Yukarı yuvarlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:420710",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 3x + 4 ≤ 29?",
+  "o": [
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "a": 0,
+  "e": "3x ≤ 25, x ≤ 8.333333333333334. En büyük tam sayı 8.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Yukarı yuvarlamışsın.",
+   "Daha büyük bir tam sayı da sağlıyor."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:428629",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 3x + 9 ≤ 22?",
+  "o": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "a": 0,
+  "e": "3x ≤ 13, x ≤ 4.333333333333333. En büyük tam sayı 4.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Yukarı yuvarlamışsın.",
+   "Daha büyük bir tam sayı da sağlıyor."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:436548",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 4x + 2 ≤ 19?",
+  "o": [
+   "4",
+   "5",
+   "4.25",
+   "6"
+  ],
+  "a": 0,
+  "e": "4x ≤ 17, x ≤ 4.25. En büyük tam sayı 4.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Tam sayı istendiği için aşağı yuvarlamalısın.",
+   "Yukarı yuvarlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:444467",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −6x + 42 > −4?",
+  "o": [
+   "7",
+   "8",
+   "−7",
+   "6"
+  ],
+  "a": 0,
+  "e": "−6x > −46. Negatif sayıya bölünce yön değişir: x < 7.67. En büyük tam sayı 7.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:452386",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −5x + 39 > −2?",
+  "o": [
+   "8",
+   "9",
+   "−8",
+   "7"
+  ],
+  "a": 0,
+  "e": "−5x > −41. Negatif sayıya bölünce yön değişir: x < 8.2. En büyük tam sayı 8.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:460305",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 2x + 3 ≤ 27?",
+  "o": [
+   "12",
+   "13",
+   "11",
+   "14"
+  ],
+  "a": 0,
+  "e": "2x ≤ 24, x ≤ 12. En büyük tam sayı 12.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Daha büyük bir tam sayı da sağlıyor.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:468224",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −8x + 17 > −4?",
+  "o": [
+   "2",
+   "3",
+   "−2",
+   "1"
+  ],
+  "a": 0,
+  "e": "−8x > −21. Negatif sayıya bölünce yön değişir: x < 2.63. En büyük tam sayı 2.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:476143",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −3x + 1 > −7?",
+  "o": [
+   "2",
+   "3",
+   "−2",
+   "1"
+  ],
+  "a": 0,
+  "e": "−3x > −8. Negatif sayıya bölünce yön değişir: x < 2.67. En büyük tam sayı 2.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:484062",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 4x + 7 ≤ 17?",
+  "o": [
+   "2",
+   "3",
+   "2.5",
+   "4"
+  ],
+  "a": 0,
+  "e": "4x ≤ 10, x ≤ 2.5. En büyük tam sayı 2.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Tam sayı istendiği için aşağı yuvarlamalısın.",
+   "Yukarı yuvarlamışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:491981",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −5x + 10 > 3?",
+  "o": [
+   "1",
+   "2",
+   "−1",
+   "0"
+  ],
+  "a": 0,
+  "e": "−5x > −7. Negatif sayıya bölünce yön değişir: x < 1.4. En büyük tam sayı 1.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:499900",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 5x + 1 ≤ 31?",
+  "o": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "a": 0,
+  "e": "5x ≤ 30, x ≤ 6. En büyük tam sayı 6.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Daha büyük bir tam sayı da sağlıyor.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:507819",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 2x + 8 ≤ 26?",
+  "o": [
+   "9",
+   "10",
+   "8",
+   "11"
+  ],
+  "a": 0,
+  "e": "2x ≤ 18, x ≤ 9. En büyük tam sayı 9.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Daha büyük bir tam sayı da sağlıyor.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:515738",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 3x + 5 ≤ 10?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "a": 0,
+  "e": "3x ≤ 5, x ≤ 1.6666666666666667. En büyük tam sayı 1.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Yukarı yuvarlamışsın.",
+   "Daha büyük bir tam sayı da sağlıyor."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:523657",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 5x + 7 ≤ 32?",
+  "o": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "a": 0,
+  "e": "5x ≤ 25, x ≤ 5. En büyük tam sayı 5.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Daha büyük bir tam sayı da sağlıyor.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:531576",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −4x − 3 > −12?",
+  "o": [
+   "2",
+   "3",
+   "−2",
+   "1"
+  ],
+  "a": 0,
+  "e": "−4x > −9. Negatif sayıya bölünce yön değişir: x < 2.25. En büyük tam sayı 2.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:539495",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 3x + 3 ≤ 34?",
+  "o": [
+   "10",
+   "11",
+   "12",
+   "9"
+  ],
+  "a": 0,
+  "e": "3x ≤ 31, x ≤ 10.333333333333334. En büyük tam sayı 10.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Yukarı yuvarlamışsın.",
+   "Daha büyük bir tam sayı da sağlıyor."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:547414",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer x that satisfies −4x + 11 > −3?",
+  "o": [
+   "3",
+   "4",
+   "−3",
+   "2"
+  ],
+  "a": 0,
+  "e": "−4x > −14. Negatif sayıya bölünce yön değişir: x < 3.5. En büyük tam sayı 3.",
+  "w": [
+   "",
+   "Eşitsizliği negatife bölerken yönü çevirmişsin ama sınırı yanlış almışsın.",
+   "İşareti ters almışsın.",
+   "Bir eksik almışsın."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:555333",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 3x + 9 ≤ 33?",
+  "o": [
+   "8",
+   "9",
+   "7",
+   "10"
+  ],
+  "a": 0,
+  "e": "3x ≤ 24, x ≤ 8. En büyük tam sayı 8.",
+  "w": [
+   "",
+   "Bu değer eşitsizliği sağlamaz.",
+   "Daha büyük bir tam sayı da sağlıyor.",
+   "Hesap hatası: değeri yeniden kontrol et."
+  ]
+ },
+ {
+  "id": "g:m-ineq:3:563252",
+  "skill": "m-ineq",
+  "sec": "M",
+  "d": 3,
+  "q": "What is the greatest integer value of x that satisfies 4x + 9 ≤ 35?",
+  "o": [
+   "6",
+   "7",
+   "6.5",
+   "8"
+  ],
+  "a": 0,
+  "e": "4x ≤ 26, x ≤ 6.5. En büyük tam sayı 6.",
   "w": [
    "",
    "Bu değer eşitsizliği sağlamaz.",

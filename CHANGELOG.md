@@ -4,6 +4,12 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ## Unreleased
 
+### Added
+- Winter theme (New Year and Orthodox Christmas), on from 1 December to 14 January, can be switched off in settings
+- Universities: Johns Hopkins, Northwestern, Vanderbilt, Rice, USC, Notre Dame
+- More questions: new Text Structure, Tone, Cross-Text, Vocabulary and Concision questions, and a larger question bank
+- Keyboard: A–D keys pick an answer; up/down arrows move between choices in lessons
+
 ### Changed
 - **Math is shown like real math.** Fractions are stacked (numerator over denominator), exponents are real superscripts, square roots get a bar, and `×` `÷` `−` `≤` `≥` `π` replace `*`, `/`, `-`, `<=`, `>=`, `pi`. Applies to questions, answer choices, explanations, worked examples and the mock test review. Plain text like “and/or” or “km/h” is left alone. Desmos lessons now show both what to type and how it looks on screen
 

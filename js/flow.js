@@ -207,7 +207,10 @@ function mockres(){
 /* ---- klavye (PC): 1-4 şık, Enter ---- */
 document.addEventListener('keydown',e=>{
   if(view!=='quiz'||!Z||!Z.opts)return;
-  if(['1','2','3','4'].includes(e.key)&&Z.sel===null){const k=+e.key-1;if(k<Z.opts.length){Z.pick=k;render()}}
+  if(e.ctrlKey||e.metaKey||e.altKey||/INPUT|TEXTAREA/.test(e.target.tagName||'')&&e.key!=='Enter')return;
+  const n=Z.opts.length,j='1234'.indexOf(e.key)>=0?+e.key-1:'abcd'.indexOf(e.key.toLowerCase()),step={ArrowDown:1,ArrowUp:-1}[e.key];
+  if(e.key.length===1&&j>=0&&Z.sel===null){if(j<n){Z.pick=j;render()}}
+  else if(step&&Z.sel===null&&n){e.preventDefault();Z.pick=Z.pick==null?(step>0?0:n-1):(Z.pick+step+n)%n;render()}
   else if(e.key==='Enter'){Z.sel===null?check():next()}
 });
 /* ---- başlangıç ---- */
@@ -245,7 +248,9 @@ document.addEventListener('keydown',e=>{
   if(view!=='exam'||!EX||EX.st!=='run'||EX.review)return;
   const tag=(e.target&&e.target.tagName)||'';if(tag==='INPUT'||tag==='TEXTAREA')return;
   const q=EX.qs[EX.i];
-  if(['1','2','3','4'].includes(e.key)&&q.t!=='fill'){const k=+e.key-1;if(EX.opts[EX.i]&&k<EX.opts[EX.i].length)exSel(k)}
+  if(e.ctrlKey||e.metaKey||e.altKey)return;
+  const k='1234'.indexOf(e.key)>=0&&e.key.length===1?+e.key-1:e.key.length===1?'abcd'.indexOf(e.key.toLowerCase()):-1;
+  if(k>=0&&q.t!=='fill'){if(EX.opts[EX.i]&&k<EX.opts[EX.i].length)exSel(k)}
   else if(e.key==='ArrowRight'||e.key==='Enter')exNext();
   else if(e.key==='ArrowLeft')exPrev();
   else if(e.key==='f'||e.key==='F')exFlag();
