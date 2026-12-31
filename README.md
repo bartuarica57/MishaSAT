@@ -9,14 +9,13 @@ A free app for studying for the digital SAT. It runs in a browser and as an Andr
 You tell it which university and score you are aiming for, and it builds a study path around that. Two characters keep you company while you work: Misha, a strict Russian bear who coaches you, and Pamuk, a Van cat from Turkey who handles the Desmos lessons and test-taking tricks. They also tease you about your streak when you skip a day.
 
 <!-- latest:start -->
-**Latest release: [v0.9.3](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.3)** (2026-12-20)
+**Latest release: [v0.9.4](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.4)** (2026-12-31)
 
-- Mock tests are solved on a computer, like the real digital SAT: flag questions, eliminate choices, review screen, per-module timer. Your phone can follow along as a companion
-- Transfer your progress between devices with a QR code
-- The Android app downloads new versions in the background
-- Redrawn mascots with more expressions, and new teasing and reference-style lines in Turkish, English and Russian
-- After a mock test: a review of every missed question and a score curve
-- English translation complete, Russian started
+- Winter theme (New Year and Orthodox Christmas), on from 1 December to 14 January, can be switched off in settings
+- Universities: Johns Hopkins, Northwestern, Vanderbilt, Rice, USC, Notre Dame
+- More questions: new Text Structure, Tone, Cross-Text, Vocabulary and Concision questions, and a larger question bank
+- Keyboard: A–D keys pick an answer; up/down arrows move between choices in lessons
+- Math is shown like real math. Fractions are stacked (numerator over denominator), exponents are real superscripts, square roots get a bar, and `×` `÷` `−` `≤` `≥` `π` replace `*`, `/`, `-`, `<=`, `>=`, `pi`. Applies to questions, answer choices, explanations, worked examples and the mock test review. Plain text like “and/or” or “km/h” is left alone. Desmos lessons now show both what to type and how it looks on screen
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 <!-- latest:end -->

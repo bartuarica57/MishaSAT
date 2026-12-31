@@ -4,6 +4,8 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ## Unreleased
 
+## 0.9.4 (2026-12-31)
+
 ### Added
 - Winter theme (New Year and Orthodox Christmas), on from 1 December to 14 January, can be switched off in settings
 - Universities: Johns Hopkins, Northwestern, Vanderbilt, Rice, USC, Notre Dame
