@@ -9,13 +9,11 @@ Dijital SAT'a hazırlanmak için ücretsiz bir uygulama. Tarayıcıda ve Android
 Hedef üniversiteni ve puanını seçiyorsun, uygulama çalışma yolunu buna göre kuruyor. Sana iki karakter eşlik ediyor: koçun Misha (sert bir Rus ayısı) ve Desmos derslerine, sınav taktiklerine bakan Pamuk (Türkiye'den bir Van kedisi). Bir gün çalışmazsan serin üzerinden seni iğnelerler.
 
 <!-- latest:start -->
-**Son sürüm (English notes): [v0.9.4](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.4)** (2026-12-31)
+**Son sürüm (English notes): [v0.9.5](https://github.com/bartuarica57/MishaSAT/releases/tag/v0.9.5)** (2026-12-31)
 
-- Winter theme (New Year and Orthodox Christmas), on from 1 December to 14 January, can be switched off in settings
-- Universities: Johns Hopkins, Northwestern, Vanderbilt, Rice, USC, Notre Dame
-- More questions: new Text Structure, Tone, Cross-Text, Vocabulary and Concision questions, and a larger question bank
-- Keyboard: A–D keys pick an answer; up/down arrows move between choices in lessons
-- Math is shown like real math. Fractions are stacked (numerator over denominator), exponents are real superscripts, square roots get a bar, and `×` `÷` `−` `≤` `≥` `π` replace `*`, `/`, `-`, `<=`, `>=`, `pi`. Applies to questions, answer choices, explanations, worked examples and the mock test review. Plain text like “and/or” or “km/h” is left alone. Desmos lessons now show both what to type and how it looks on screen
+- Misha and Pamuk redrawn as Christmas pixel art with 12 expressions
+- Flat pixel-style interface
+- The screen no longer flashes after tapping a button or checkbox
 
 Full list: [CHANGELOG.md](CHANGELOG.md)
 <!-- latest:end -->

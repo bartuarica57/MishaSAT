@@ -124,7 +124,7 @@ ul.pl{padding-left:20px;margin:6px 0}ul.pl li{margin:6px 0}
 .bars i{display:block;background:var(--pri);border-radius:6px 6px 0 0;min-height:3px;margin-bottom:4px}
 .score{font-size:40px;font-weight:800;letter-spacing:-1px}
 /* animasyon */
-@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes up{from{transform:translateY(10px)}to{opacity:1;transform:none}}
 @keyframes slideUp{from{transform:translateY(100%)}to{transform:none}}
 @keyframes slideIn{from{opacity:0;transform:translateX(36px)}to{opacity:1;transform:none}}
 @keyframes pop{0%{transform:scale(.9)}60%{transform:scale(1.05)}100%{transform:scale(1)}}
@@ -140,7 +140,7 @@ ul.pl{padding-left:20px;margin:6px 0}ul.pl li{margin:6px 0}
 #app.enter>*{animation:up .35s both}
 #app.enter>*:nth-child(2){animation-delay:.05s}#app.enter>*:nth-child(3){animation-delay:.1s}#app.enter>*:nth-child(4){animation-delay:.15s}
 .slidein{animation:slideIn .28s both}
-.node{animation:popin .4s both}
+#app.enter .node{animation:popin .4s both}
 .node.cur{animation:popin .4s both,ring 1.8s .6s infinite}
 .float{animation:floaty 3s ease-in-out infinite}
 .hop{animation:hop .5s}.wob{animation:wob .5s}.tada{animation:tada .9s both}
@@ -230,3 +230,34 @@ html[data-season="winter"][data-greet]::after{content:attr(data-greet);position:
 html[data-season="winter"] body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:29;opacity:.55;background-image:radial-gradient(circle,#9cc3e0 2px,transparent 3px),radial-gradient(circle,#b9d4ea 1.5px,transparent 2.5px);background-size:170px 190px,110px 130px;animation:snow 14s linear infinite}
 @keyframes snow{to{background-position:40px 380px,-20px 260px}}
 @media (prefers-reduced-motion:reduce){html[data-season="winter"] body::after{animation:none;display:none}}
+
+/* telefonda yana kayma olmasın: uzun metin kırılır, uzun denklem kendi kutusunda kayar */
+#app{overflow-x:clip}
+#app{overflow-wrap:anywhere;min-width:0}
+#app p,#app .passage{max-width:100%;overflow-x:auto}
+.fillbox,.fillbox input{max-width:100%;min-width:0}
+
+/* ---- piksel arayüz: düz renk, keskin köşe, sert gölge ---- */
+.card,.stat,.opt,.opt .key,.skill,.skill .ib,.uni,.uni .ib,.goal,.btn,.btn.cta,.chip,.pill,.passage,.fillbox input,.nav button,.kb,.calcbtn,.updbar,.bar,.bar *{border-radius:3px!important}
+.card,.stat,.opt,.skill,.uni,.goal,.passage,.fillbox input{border:2px solid var(--line);box-shadow:3px 3px 0 var(--line)}
+.passage{border-left:6px solid var(--rw)}
+.btn{border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);text-shadow:none;background-image:none}
+.btn.sec{border-color:var(--ink);box-shadow:3px 3px 0 var(--ink)}
+.btn.bad{box-shadow:3px 3px 0 var(--ink)}
+.btn.cta{box-shadow:4px 4px 0 var(--ink)}
+.btn:active:not(:disabled){transform:translate(3px,3px);box-shadow:none}
+.btn:disabled{border-color:var(--line);box-shadow:none}
+.node{border-radius:6px!important}
+.nav{border-top:3px solid var(--ink)}
+input[type=text],input[type=date],select,.bubble{border-radius:3px!important;border-width:2px}
+html[data-season="winter"][data-greet]::after{font-family:inherit;font-weight:800;border-radius:3px}
+
+/* gölgeler koyu, kar içeriğin arkasında, kutlama yazısı üstte */
+.btn,.btn.cta,.btn.bad{border-color:var(--pri-d);box-shadow:0 4px 0 var(--pri-d)}
+.btn.sec{border-color:var(--line);box-shadow:0 4px 0 var(--line)}
+.btn.bad{border-color:var(--bad-d);box-shadow:0 4px 0 var(--bad-d)}
+.btn:active:not(:disabled){transform:translateY(4px);box-shadow:none}
+.nav{border-top:2px solid var(--line)}
+html[data-season="winter"] body::after{z-index:-1}
+html[data-season="winter"][data-greet]::after{content:none}
+html[data-season="winter"] #app::before{content:attr(data-greet);height:auto;padding:0 0 12px;text-align:center;font-weight:800;font-size:13px;background:repeating-linear-gradient(90deg,#b4232f 0 24px,#d4a53a 24px 32px,#1f6f54 32px 56px) top/100% 8px no-repeat;padding-top:14px}

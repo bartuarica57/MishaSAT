@@ -15,11 +15,13 @@ const mastery=id=>{const s=score(id);return s===null?0:Math.round(s*100)};
 const STAT={new:'Yeni',weak:'Zayıf',learning:'Öğreniyor',strong:'Güçlü'};
 const go=v=>{view=v;render()};
 function render(){
+  applySeason();
   let h='';
   const V={onboard,home:()=>home()+nav('home'),map:()=>skillMap()+nav('map'),mock:()=>mockMenu()+nav('mock'),profile:()=>profile()+nav('profile'),settings:()=>settings()+nav('settings'),learn,quiz,dailyres,result,modbreak,mockres,placeres,tactics:()=>tacticsView()+nav('tactics'),dlesson,tutor:tutorMenu,tutorlesson:tutorTeach,tutorres,exam:examView,rhost,rjoin:rjoinView,rexam:rexamView,xfsend:xfSendView,xfrecv:xfRecvView};
   h=(V[view]||home)();
   $('#app').innerHTML=h+(view==='home'?homeFooter():'');i18nApply($('#app'));
   if(view!==lastView){window.scrollTo(0,0);lastView=view;const a=$('#app');a.classList.remove('enter');void a.offsetWidth;a.classList.add('enter')}
+  else $('#app').classList.remove('enter'); // aynı ekranda dokununca giriş animasyonu tekrar oynamasın
   if(ANIM){const q=$('.qrow');if(q)q.classList.add('slidein');ANIM=false}
   if(view==='result'||view==='mockres'||view==='placeres')celebrate();
   const fi=$('#fi');if(fi&&!fi.disabled&&window.matchMedia&&matchMedia('(hover:hover)').matches)fi.focus();

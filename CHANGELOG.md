@@ -4,6 +4,17 @@ All notable changes are documented here, newest first. The format follows [Keep 
 
 ## Unreleased
 
+## 0.9.5 (2026-12-31)
+
+### Changed
+- Misha and Pamuk redrawn as Christmas pixel art with 12 expressions
+- Flat pixel-style interface
+
+### Fixed
+- Typed-answer questions no longer scroll sideways on phones, and the winter greeting follows the selected language
+- New app icon with the pixel art Misha
+- The screen no longer flashes after tapping a button or checkbox
+
 ## 0.9.4 (2026-12-31)
 
 ### Added
