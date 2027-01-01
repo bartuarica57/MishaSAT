@@ -25,7 +25,7 @@ jobs:
       - run: mkdir -p ~/.android && cp tools/debug.keystore ~/.android/debug.keystore
       - run: cd android && ./gradlew assembleDebug
       - run: cp android/app/build/outputs/apk/debug/app-debug.apk Misha-SAT.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with: { name: Misha-SAT-apk, path: Misha-SAT.apk }
       # Sabit adres: github.com/bartuarica57/MishaSAT/releases/download/apk-latest/Misha-SAT.apk (girişsiz indirilir)
       - name: Move the apk-latest tag
