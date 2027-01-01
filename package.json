@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@capacitor/assets": "^4.0.0",
-    "@capacitor/cli": "^9.2.0",
+    "@capacitor/cli": "^9.2.1",
     "@playwright/test": "^1.66.0",
     "acorn": "^8.19.2",
     "acorn-walk": "^8.3.5"
